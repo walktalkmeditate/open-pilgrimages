@@ -6,11 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
-## [Unreleased]
+## [1.13.1] — 2026-11-30
+
+Cruz de Ferro is back in the Camino Francés packages, on the stage it stands on; route pages stop linking a frozen CDN alias; and a stage's number is now a public address that CI keeps from moving.
 
 ### Fixed
 
-- **Cruz de Ferro is on the stage it stands on.** `wp-cruz-de-ferro` in `camino-frances` named stage 22 (Astorga to Foncebadón), but it sits 537.7 km along the walked line, about 2 km past Foncebadón, on stage 23 (Foncebadón to Ponferrada). `build-ways` had dropped it from the packages because its `stageIndex` named a stage that does not reach it. It is now a moment of stage 23, at frac 0.071. No stage moved and no stage count changed.
+- **Data alignment: Cruz de Ferro is on the stage it stands on.** `wp-cruz-de-ferro` in `camino-frances` named stage 22 (Astorga to Foncebadón), but it sits 537.7 km along the walked line, about 2 km past Foncebadón, on stage 23 (Foncebadón to Ponferrada). `build-ways` had dropped it from the packages because its `stageIndex` named a stage that does not reach it. It is now a moment of stage 23, at frac 0.071. No stage moved and no stage count changed.
+- **Site: route pages link `@main`, not the frozen `@v1` alias.** jsDelivr caches a tag URL permanently and `@v1` still served its March 2026 build, so every route added since had broken links. `check-site` now requires every detail page's jsDelivr URLs to name `@main`.
+- **Pipeline: stage coordinates must be finite numbers.** Malformed positions passed array checks and turned into NaN distances; they now fail validation.
+
+### Added
+
+- **`npm run check-stage-numbering`.** Stage numbers are public addresses (`honor.pilgrimapp.org/<route>/<stage>`), so CI compares every walkable route against the last release tag and fails if a stage count changes or a stage's start or end moves more than 500 m, unless the release is MAJOR. The rule is written into the README and CLAUDE.md, and `/release` checks it before tagging.
 
 ## [1.13.0] — 2026-10-28
 
@@ -1139,6 +1147,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.13.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.13.0...v1.13.1
 [1.13.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.12.0...v1.13.0
 [1.12.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.11.0...v1.12.0
 [1.11.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.10.0...v1.11.0
