@@ -905,7 +905,6 @@
       "marks": 43,
       "marksTrimmed": 0,
       "dropped": [
-        "wp-cruz-de-ferro (\"Cruz de Ferro\") is 10 m from the section's walked line, 537.7 km along it, and stage 22 covers 510.3–535.7 km — its stageIndex names a stage that does not reach it, so the 1568 m is to a different stretch of the same line",
         "wp-osm-food-node13615075442 (\"Café Bar Bambú\") is 428 m from the line, beyond the 300 m limit",
         "wp-osm-water_source-node3637122246 (\"Unnamed\") is 62 m from the section's walked line, 537.7 km along it, and stage 22 covers 510.3–535.7 km — its stageIndex names a stage that does not reach it, so the 1505 m is to a different stretch of the same line",
         "wp-osm-water_source-node6386277651 (\"Unnamed\") is 396 m from the line, beyond the 300 m limit",
@@ -921,9 +920,9 @@
       "passedGate": true,
       "boundaryMode": "snap",
       "routePoints": 253,
-      "moments": 3,
-      "momentsBeyondEnds": 0,
-      "momentsWithText": 2,
+      "moments": 4,
+      "momentsBeyondEnds": 1,
+      "momentsWithText": 3,
       "marks": 71,
       "marksTrimmed": 0,
       "dropped": [
@@ -1259,9 +1258,9 @@
   "dropped": [],
   "places": {
     "sparse": true,
-    "stagesWithMomentBeyondEnds": 3,
+    "stagesWithMomentBeyondEnds": 4,
     "halfOfStages": 17,
     "placesPerStage": 0.1,
-    "note": "only 3 of 33 stages carry a place beyond their own start and end; the app's card will say \"few places marked yet\""
+    "note": "only 4 of 33 stages carry a place beyond their own start and end; the app's card will say \"few places marked yet\""
   }
 }
