@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [Unreleased]
+
+### Fixed
+
+- **Cruz de Ferro is on the stage it stands on.** `wp-cruz-de-ferro` in `camino-frances` named stage 22 (Astorga to Foncebadón), but it sits 537.7 km along the walked line, about 2 km past Foncebadón, on stage 23 (Foncebadón to Ponferrada). `build-ways` had dropped it from the packages because its `stageIndex` named a stage that does not reach it. It is now a moment of stage 23, at frac 0.071. No stage moved and no stage count changed.
+
 ## [1.13.0] — 2026-10-28
 
 The St. Olav Ways arrive. The Gudbrandsdalsleden, the pilgrim way from Oslo to Nidarosdomen in Trondheim, is the first Norwegian route in the dataset: 643 km in 24 stages, with a `ways/` package the Pilgrim app can walk.
