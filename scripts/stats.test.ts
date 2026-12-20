@@ -11,7 +11,7 @@ const ROOT = join(import.meta.dirname, "..");
 test("totals match the figures published on the site and README", () => {
   const { totals } = computeStats(ROOT);
 
-  assert.equal(totals.routes, 14);
+  assert.equal(totals.routes, 15);
   assert.equal(totals.routePoints, 191891);
   assert.equal(totals.waypoints, 11831);
   assert.equal(totals.stages, 167);

@@ -101,6 +101,7 @@ test("scans every top-level route directory", () => {
     "camino-norte",
     "camino-portugues",
     "camino-primitivo",
+    "cammino-storico-di-sant-agostino",
     "kumano-kodo-iseji",
     "kumano-kodo-kohechi",
     "kumano-kodo-nakahechi",

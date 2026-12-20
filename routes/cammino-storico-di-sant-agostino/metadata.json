@@ -1,0 +1,601 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "cammino-storico-di-sant-agostino",
+  "metadataOnly": "The organizer supplies stage tracks for download, but their republication terms are unverified and no matching open route relation has been verified.",
+  "lastUpdated": "2026-12-19T00:00:00Z",
+  "name": {
+    "en": "Cammino Storico di Sant’Agostino",
+    "it": "Cammino Storico di Sant’Agostino"
+  },
+  "description": {
+    "en": "A four-day Augustinian pilgrimage from Cassago Brianza to Pavia, inaugurated on 5–8 December 2026. It links the Lombard countryside associated with Augustine’s retreat, the city of his baptism and the basilica that keeps his relics. The route goes through Monza, Milan, Binasco and the Certosa di Pavia.",
+    "it": "Pellegrinaggio agostiniano di quattro giorni da Cassago Brianza a Pavia, inaugurato dal 5 all’8 dicembre 2026. Collega i luoghi lombardi del ritiro, del battesimo e della memoria di Agostino, passando per Monza, Milano, Binasco e la Certosa di Pavia."
+  },
+  "overview": {
+    "distanceKm": 90,
+    "distanceNote": {
+      "en": "Published itinerary total. The organizer’s detailed entries and download titles give 22, 25, 19 and 24 km. The summary on the same page changes the stage estimates while still totaling 90 km. An earlier 88 km launch notice places the third night at Certosa di Pavia. The post-walk report confirms Binasco. These are planning distances."
+    },
+    "estimatedDays": {
+      "min": 4,
+      "max": 4,
+      "typical": 4
+    },
+    "topology": "linear",
+    "direction": "south",
+    "startPoint": {
+      "name": {
+        "en": "Church of Saints James and Brigid, Cassago Brianza",
+        "it": "Chiesa dei Santi Giacomo e Brigida, Cassago Brianza"
+      },
+      "coordinates": [
+        9.295265,
+        45.73943
+      ],
+      "source": "https://www.openstreetmap.org/way/675238641"
+    },
+    "endPoint": {
+      "name": {
+        "en": "Basilica of San Pietro in Ciel d’Oro, Pavia",
+        "it": "Basilica di San Pietro in Ciel d’Oro, Pavia"
+      },
+      "coordinates": [
+        9.154631,
+        45.191346
+      ],
+      "source": "https://www.openstreetmap.org/way/970915465"
+    },
+    "difficulty": "moderate",
+    "difficultyNote": {
+      "en": "Editorial planning grade based on four consecutive 19–25 km days, the mix of city and rural paths, and generally gentle terrain. Street access and mobility conditions vary."
+    },
+    "terrainTypes": [
+      "paved",
+      "dirt",
+      "urban"
+    ],
+    "bestMonths": [
+      4,
+      5,
+      9,
+      10
+    ],
+    "countries": [
+      "IT"
+    ],
+    "publishedItinerary": {
+      "source": "https://sites.google.com/view/camminodiagostino/il-cammino-storico",
+      "stages": [
+        {
+          "day": 1,
+          "start": {
+            "name": {
+              "en": "Church of Saints James and Brigid, Cassago Brianza",
+              "it": "Chiesa dei Santi Giacomo e Brigida, Cassago Brianza"
+            },
+            "coordinates": [
+              9.295265,
+              45.73943
+            ],
+            "source": "https://www.openstreetmap.org/way/675238641"
+          },
+          "end": {
+            "name": {
+              "en": "Santuario di Santa Maria delle Grazie, Monza",
+              "it": "Santuario di Santa Maria delle Grazie, Monza"
+            },
+            "coordinates": [
+              9.284949,
+              45.591663
+            ],
+            "source": "https://www.openstreetmap.org/way/204485048"
+          },
+          "publishedDistanceKm": 22,
+          "officialGpxUrl": "https://drive.google.com/file/d/1jcjRHnUTCangU_MUm3nhUuFD3w_xdGIC/view",
+          "terrainNotes": {
+            "en": "Rolling Brianza countryside, village streets and park paths approaching Monza."
+          },
+          "places": [
+            "Rus Cassiciacum",
+            "Parco di Monza",
+            "Santuario di Santa Maria delle Grazie"
+          ],
+          "trackNote": {
+            "en": "The GPX currently orders trackpoints from Monza to Cassago, opposite the published pilgrimage direction."
+          },
+          "reflection": {
+            "en": "Augustine took time away from teaching before returning to Milan. What could you hear more clearly if you gave one of your obligations a day’s distance?"
+          }
+        },
+        {
+          "day": 2,
+          "start": {
+            "name": {
+              "en": "Santuario di Santa Maria delle Grazie, Monza",
+              "it": "Santuario di Santa Maria delle Grazie, Monza"
+            },
+            "coordinates": [
+              9.284949,
+              45.591663
+            ],
+            "source": "https://www.openstreetmap.org/way/204485048"
+          },
+          "end": {
+            "name": {
+              "en": "Basilica di Sant’Ambrogio, Milan",
+              "it": "Basilica di Sant’Ambrogio, Milano"
+            },
+            "coordinates": [
+              9.175846,
+              45.462375
+            ],
+            "source": "https://www.openstreetmap.org/relation/37717"
+          },
+          "publishedDistanceKm": 25,
+          "officialGpxUrl": "https://drive.google.com/file/d/1Tx16dkeT9_lO0GwlP6iun96VP_ixTP_D/view",
+          "terrainNotes": {
+            "en": "Suburbs, Parco Nord and city streets on the approach to the centre of Milan."
+          },
+          "places": [
+            "Parco Nord Milano",
+            "Santa Maria alla Fontana",
+            "Duomo di Milano",
+            "Santa Maria delle Grazie",
+            "Basilica di Sant’Ambrogio"
+          ],
+          "reflection": {
+            "en": "Augustine came to hear Ambrose speak and found himself listening for more than the quality of his rhetoric. When has paying attention changed the question you arrived with?"
+          }
+        },
+        {
+          "day": 3,
+          "start": {
+            "name": {
+              "en": "Basilica di Sant’Ambrogio, Milan",
+              "it": "Basilica di Sant’Ambrogio, Milano"
+            },
+            "coordinates": [
+              9.175846,
+              45.462375
+            ],
+            "source": "https://www.openstreetmap.org/relation/37717"
+          },
+          "end": {
+            "name": {
+              "en": "Church of Saints John the Baptist and Stephen, Binasco",
+              "it": "Chiesa dei Santi Giovanni Battista e Stefano, Binasco"
+            },
+            "coordinates": [
+              9.100192,
+              45.332713
+            ],
+            "source": "https://www.openstreetmap.org/way/43327028"
+          },
+          "publishedDistanceKm": 19,
+          "officialGpxUrl": "https://drive.google.com/file/d/1REMJg1eurwHFZgyRCdtd0a-GzXOuOw0e/view",
+          "terrainNotes": {
+            "en": "City streets give way to suburbs and the agricultural plain around Rozzano and Binasco."
+          },
+          "places": [
+            "Rozzano",
+            "Parish church of Saints John the Baptist and Stephen",
+            "Relics of Blessed Veronica of Binasco"
+          ],
+          "trackNote": {
+            "en": "The organizer’s GPX has a wide spacing between trackpoints in places. Its last point is about 1.5 km in a straight line from the parish church shown at the start of day four. Confirm the local approach before following the track into Binasco."
+          },
+          "reflection": {
+            "en": "In Binasco the story shifts to Veronica, whose life was shaped by the same tradition a millennium later. Which small practice has carried something important across generations for you?"
+          }
+        },
+        {
+          "day": 4,
+          "start": {
+            "name": {
+              "en": "Church of Saints John the Baptist and Stephen, Binasco",
+              "it": "Chiesa dei Santi Giovanni Battista e Stefano, Binasco"
+            },
+            "coordinates": [
+              9.100192,
+              45.332713
+            ],
+            "source": "https://www.openstreetmap.org/way/43327028"
+          },
+          "end": {
+            "name": {
+              "en": "Basilica of San Pietro in Ciel d’Oro, Pavia",
+              "it": "Basilica di San Pietro in Ciel d’Oro, Pavia"
+            },
+            "coordinates": [
+              9.154631,
+              45.191346
+            ],
+            "source": "https://www.openstreetmap.org/way/970915465"
+          },
+          "publishedDistanceKm": 24,
+          "officialGpxUrl": "https://drive.google.com/file/d/1N8BkYcWazEspLmhPw39f7XUAi1fKCR5B/view",
+          "terrainNotes": {
+            "en": "Lowland roads and paths, including canal-side sections in the Pavia plain, followed by city streets."
+          },
+          "places": [
+            "Certosa di Pavia",
+            "Naviglio Pavese",
+            "Basilica di San Pietro in Ciel d’Oro",
+            "Arca di Sant’Agostino"
+          ],
+          "reflection": {
+            "en": "The walk finishes at a place where people have preserved Augustine’s memory for centuries. Who has kept a memory alive for you, and what did they do to keep it present?"
+          }
+        }
+      ]
+    }
+  },
+  "tradition": {
+    "type": "christian",
+    "primaryFaith": "Roman Catholic",
+    "saint": {
+      "en": "Augustine of Hippo",
+      "it": "Agostino d’Ippona"
+    },
+    "origin": {
+      "en": "The Associazione Cammino di Sant’Agostino developed the Historic Way as a short Augustinian pilgrimage alongside the older Marian Cammino della Rosa. The inaugural group walked from Cassago Brianza on 5 December 2026 to San Pietro in Ciel d’Oro in Pavia on 8 December. The organizers dedicated the walk to Pope Leo XIV and his intentions for peace."
+    },
+    "credentialSystem": {
+      "name": {
+        "en": "Pilgrim’s Credential",
+        "it": "Credenziale del Pellegrino"
+      },
+      "description": {
+        "en": "The Historic Way uses the same booklet as the longer Cammino di Sant’Agostino, with fewer designated stamps. Ask for it at the Associazione Sant’Agostino on Piazza Don Giovanni Motta in Cassago Brianza. The organizer lists stamps at the Cassago parish church, the Monza shrine, Santa Maria alla Fontana, the Duomo and Santa Maria delle Grazie in Milan, Sant’Ambrogio, the Certosa and San Pietro in Ciel d’Oro."
+      },
+      "completionCertificate": {
+        "en": "Testimonium"
+      },
+      "completionNote": {
+        "en": "The inauguration program included a Testimonium in Pavia. For independent walks, confirm the current rules with the route association or the basilica sacristy. The general credential page publishes a stamp threshold for the longer cammino."
+      }
+    }
+  },
+  "cultural": {
+    "historicalSignificance": {
+      "en": "After his conversion in Milan, Augustine withdrew in 386 to the country estate of his friend Verecundus. Cassago Brianza preserves the local identification with Cassiciacum, which has also been identified with Casciago near Varese. Ambrose baptized Augustine in Milan at Easter 387, at the baptistery now beneath the Duomo. Augustine died in Hippo in 430. His relics reached Pavia from Sardinia in the eighth century under the Lombard king Liutprand, and the basilica now houses them beneath the fourteenth-century marble Arca."
+    },
+    "practices": [
+      {
+        "name": {
+          "en": "Collecting stamps",
+          "it": "Vidimazione della credenziale"
+        },
+        "description": {
+          "en": "Present the credential at the designated churches. In Milan the organizer directs pilgrims to the Duomo sacristy and the Sant’Ambrogio basilica office. The Pavia basilica’s sacristy is the final stamp point."
+        }
+      },
+      {
+        "name": {
+          "en": "Prayer at the tomb"
+        },
+        "description": {
+          "en": "The route concludes at the relics of Augustine beneath the marble Arca. The inaugural group gathered there for its concluding prayer on the Feast of the Immaculate Conception."
+        },
+        "location": {
+          "coordinates": [
+            9.154631,
+            45.191346
+          ],
+          "stageIndex": 3
+        }
+      }
+    ],
+    "etiquette": [
+      {
+        "en": "These churches are working places of worship. Visit quietly, defer to services and ask church staff about access to the sacristy or the relics."
+      },
+      {
+        "en": "Allow time for church closures and separate visitor arrangements at the Duomo archaeological area and the Certosa."
+      }
+    ],
+    "associatedLiterature": [
+      {
+        "title": "Confessions, Books VIII–IX",
+        "author": "Augustine of Hippo",
+        "type": "memoir",
+        "relevance": {
+          "en": "Augustine’s account of his conversion in Milan, the stay at Cassiciacum and his baptism."
+        },
+        "url": "https://faculty.georgetown.edu/jod/conf/comm9.html"
+      },
+      {
+        "title": "Against the Academics",
+        "author": "Augustine of Hippo",
+        "type": "nonfiction",
+        "relevance": {
+          "en": "One of the dialogues written during the retreat, staged as a discussion of whether people can attain knowledge."
+        },
+        "url": "https://bmcr.brynmawr.edu/2020/2020.01.36/"
+      }
+    ],
+    "events": [
+      {
+        "name": {
+          "en": "Inaugural pilgrimage",
+          "it": "Pellegrinaggio inaugurale"
+        },
+        "date": {
+          "year": 2026,
+          "month": 12,
+          "day": 5
+        },
+        "recurrence": "irregular",
+        "description": {
+          "en": "The inaugural walk ran 5–8 December 2026 and concluded at the relics in Pavia."
+        }
+      }
+    ]
+  },
+  "logistics": {
+    "seasonalAvailability": {
+      "notes": {
+        "en": "Spring and early autumn are practical for four long walking days. Plan for heat and exposed stretches in summer, and shorter daylight and possible fog on the plain in winter. Check opening times, especially for stamps and monastery visits."
+      }
+    },
+    "accommodationTypes": [
+      "hotel",
+      "hostel"
+    ],
+    "accommodationNotes": {
+      "en": "The organizers list hostels and commercial rooms for Monza and Milan, and hotels plus an advance-arrangement donation option at the Binasco oratory. A bed or stamp at a religious site can depend on availability and opening hours. Binasco’s bus link allows a return to Milan or onward travel to Pavia."
+    },
+    "currency": "EUR",
+    "languages": [
+      "it"
+    ],
+    "transportLinks": [
+      {
+        "type": "train",
+        "name": {
+          "en": "Cassago–Nibionno–Bulciago"
+        },
+        "code": "S7",
+        "nearStage": 0,
+        "notes": {
+          "en": "The station is separate from the church at the route start. Trenord lists a replacement bus between Triuggio-Ponte Albiate and Villasanta during works scheduled through 2 September 2027."
+        }
+      },
+      {
+        "type": "train",
+        "name": {
+          "en": "Monza railway station"
+        },
+        "nearStage": 1,
+        "notes": {
+          "en": "Rail connections to Milan, with a walk between the main station and the stage’s shrine."
+        }
+      },
+      {
+        "type": "bus",
+        "name": {
+          "en": "Binasco bus station"
+        },
+        "code": "175",
+        "nearStage": 2,
+        "notes": {
+          "en": "Autoguidovie service to Milano Famagosta M2 and Pavia. Check the operator’s day-specific timetable."
+        }
+      },
+      {
+        "type": "train",
+        "name": {
+          "en": "Certosa di Pavia and Pavia"
+        },
+        "code": "S13",
+        "nearStage": 3,
+        "notes": {
+          "en": "Trenord service toward Milan. Allow walking time between the Certosa station and the monastery."
+        }
+      }
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "name": "Associazione Cammino di Sant’Agostino — Historic Way",
+        "url": "https://sites.google.com/view/camminodiagostino/il-cammino-storico",
+        "license": "reference",
+        "dataTypes": [
+          "overview",
+          "published itinerary",
+          "sacred sites",
+          "credential",
+          "external GPX links"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Use the detailed stage entries for distances and landmarks. The GPX is referenced at source. The downloaded files declare no copyright or license metadata and the route page supplies no express open republication terms."
+      },
+      {
+        "name": "Associazione Cammino di Sant’Agostino — launch notice",
+        "url": "https://sites.google.com/view/camminodiagostino/inaugurazione_cammino_storico",
+        "license": "reference",
+        "dataTypes": [
+          "inauguration",
+          "credential"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Announcement and event program. The opening itinerary summary retains an earlier stage split at the Certosa."
+      },
+      {
+        "name": "Casateonline — inaugural walk report",
+        "url": "https://www.casateonline.it/notizie/158336/cammino-storico-di-sant-agostino-il-resoconto-del-viaggio-da-cassago-a-pavia",
+        "license": "reference",
+        "dataTypes": [
+          "inauguration",
+          "published itinerary",
+          "sacred sites"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Post-walk reporting confirms the dates, the Binasco overnight split and the arrival in Pavia."
+      },
+      {
+        "name": "Viaggiare con Lentezza — Historic Way",
+        "url": "https://www.viaggiareconlentezza.com/2026/12/06/cammino-storico-sant-agostino/",
+        "license": "reference",
+        "dataTypes": [
+          "terrain",
+          "season",
+          "waymarking"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Independent route coverage, including limits of what is known about sign continuity."
+      },
+      {
+        "name": "James J. O’Donnell — Confessions, book IX commentary",
+        "url": "https://faculty.georgetown.edu/jod/conf/comm9.html",
+        "license": "reference",
+        "dataTypes": [
+          "literature",
+          "historical context"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Discusses Cassago and Casciago as proposed locations for Augustine’s retreat."
+      },
+      {
+        "name": "Benedict XVI — General Audience on Augustine",
+        "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080109.html",
+        "license": "reference",
+        "dataTypes": [
+          "historical context"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Context for the retreat, baptism and life in North Africa."
+      },
+      {
+        "name": "Veneranda Fabbrica del Duomo — archaeological area",
+        "url": "https://www.duomomilano.it/cultura-e-arte/larea-archeologica/",
+        "license": "reference",
+        "dataTypes": [
+          "sacred sites",
+          "historical context"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Identifies the baptistery of San Giovanni alle Fonti beneath the Duomo as the site of the baptism."
+      },
+      {
+        "name": "Basilica di Sant’Ambrogio — history",
+        "url": "https://www.basilicasantambrogio.it/en/storia",
+        "license": "reference",
+        "dataTypes": [
+          "sacred sites"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "History of the separate basilica at the Milan stage boundary."
+      },
+      {
+        "name": "Comune di Monza — Santuario Madonna delle Grazie",
+        "url": "https://www.comune.monza.it/it/vivere/santuario-madonna-delle-grazie",
+        "license": "reference",
+        "dataTypes": [
+          "sacred sites"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Confirms the Franciscan shrine and its address."
+      },
+      {
+        "name": "Pro Loco Binasco — parish church",
+        "url": "https://www.prolocobinasco.it/binasco-in-codice/3-chiesa/",
+        "license": "reference",
+        "dataTypes": [
+          "sacred sites"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Parish church history and the chapel of Blessed Veronica."
+      },
+      {
+        "name": "Lombardia Beni Culturali — monastery of Santa Maria delle Grazie",
+        "url": "https://www.lombardiabeniculturali.it/istituzioni/schede/11500110/?hid=9003013&view=toponimi",
+        "license": "reference",
+        "dataTypes": [
+          "sacred sites",
+          "historical context"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Records the 1396 foundation of the Certosa di Pavia."
+      },
+      {
+        "name": "Comune di Pavia — Basilica San Pietro in Ciel d’Oro",
+        "url": "https://www.comune.pavia.it/vivere-comune/luoghi/basilica-san-pietro-ciel-doro",
+        "license": "reference",
+        "dataTypes": [
+          "sacred sites",
+          "historical context"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Relics, Liutprand and the Romanesque basilica."
+      },
+      {
+        "name": "Associazione Cammino di Sant’Agostino — credential",
+        "url": "https://sites.google.com/view/camminodiagostino/credenziale",
+        "license": "reference",
+        "dataTypes": [
+          "credential"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Where to obtain and stamp the booklet. Its published numeric Testimonium requirements concern the longer route."
+      },
+      {
+        "name": "Associazione Cammino di Sant’Agostino — Historic Way logistics",
+        "url": "https://sites.google.com/view/camminodiagostino/il-cammino-storico-info",
+        "license": "reference",
+        "dataTypes": [
+          "accommodation",
+          "logistics"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Organizer’s service maps and suggested accommodation."
+      },
+      {
+        "name": "Trenord — works between Triuggio and Villasanta",
+        "url": "https://www.trenord.it/news/trenord-informa/comunicati-stampa/linea-s7-sospesa-triuggio-villasanta/",
+        "license": "reference",
+        "dataTypes": [
+          "transport"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "S7 replacement bus dates and alternatives."
+      },
+      {
+        "name": "Autoguidovie — Line 175",
+        "url": "https://pavia.autoguidovie.it/files/Pavia/linee/Extraurbano/Invernale_scolastico/Linea%20175_FER%20INV%20s.pdf",
+        "license": "reference",
+        "dataTypes": [
+          "transport"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Operator timetable lists Binasco between Milano Famagosta and Pavia."
+      },
+      {
+        "name": "Trenord — S13",
+        "url": "https://www.trenord.it/linee-e-orari/circolazione/le-nostre-linee/pavia-milano-passante-garbagnate-milanese/?code=S13",
+        "license": "reference",
+        "dataTypes": [
+          "transport"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Certosa di Pavia and Pavia rail access."
+      },
+      {
+        "name": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/copyright",
+        "license": "ODbL-1.0",
+        "dataTypes": [
+          "stage endpoint coordinates",
+          "route relation query"
+        ],
+        "accessDate": "2026-12-19",
+        "notes": "Mapped building centres or mapped place coordinates for the five published stage boundaries. The OSM object URLs are in the itinerary. No track was taken from the organizer’s files."
+      }
+    ],
+    "license": "ODbL-1.0"
+  },
+  "osm": {
+    "note": "No verified relation for this specific itinerary as of 2026-12-19. The regional route relation 5305706 is the older Cammino della Rosa’s Foglia Orientale. The successful corridor query returned a May 2026 snapshot, which predates the inauguration. A post-launch relation has not been confirmed."
+  }
+}

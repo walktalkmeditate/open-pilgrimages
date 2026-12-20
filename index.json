@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "release": "v1.13.1",
-  "generatedAt": "2026-12-01T01:39:51.174Z",
+  "generatedAt": "2026-12-20T03:19:46.491Z",
   "pilgrimages": [
     {
       "id": "camino-de-santiago",
@@ -228,6 +228,19 @@
       "tradition": "christian",
       "path": "routes/camino-primitivo",
       "pilgrimage": "camino-de-santiago"
+    },
+    {
+      "id": "cammino-storico-di-sant-agostino",
+      "name": {
+        "en": "Cammino Storico di Sant’Agostino",
+        "it": "Cammino Storico di Sant’Agostino"
+      },
+      "region": "Europe",
+      "country": "IT",
+      "distanceKm": 90,
+      "topology": "linear",
+      "tradition": "christian",
+      "path": "routes/cammino-storico-di-sant-agostino"
     },
     {
       "id": "kumano-kodo-iseji",

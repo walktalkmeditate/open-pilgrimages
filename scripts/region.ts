@@ -35,19 +35,13 @@ export function regionOf(country: string): string {
  * REGION_BY_COUNTRY above answers a different question (which continent a
  * route is filed under) and cannot stand in for this one.
  *
- * Deliberately not an ISO 3166 table. It covers exactly the four codes the
- * corpus uses today — ES, FR, JP, PT are the only codes any metadata.json
- * under routes/ carries — because countryName returns undefined for anything
- * else and its caller
- * treats that as "nothing to compare" rather than a failure. A route through
- * Italy would then publish an unchecked Countries cell until someone adds IT
- * here, which is the right way round: a new country must not break CI before
- * anyone has written its page. Growing this map is how that coverage is
- * turned back on.
+ * Extend this mapping as routes are added. For an unknown code, the caller
+ * skips the Countries-cell comparison until its English name is defined here.
  */
 const COUNTRY_NAME: Record<string, string> = {
   ES: "Spain",
   FR: "France",
+  IT: "Italy",
   JP: "Japan",
   PT: "Portugal",
 };
