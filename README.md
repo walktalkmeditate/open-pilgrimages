@@ -2,7 +2,7 @@
 
 A canonical, open-source dataset of pilgrimage routes worldwide.
 
-191,891 GPS points. 11,831 waypoints. 167 stages. 14 routes across 3 traditions. All structured as JSON and GeoJSON.
+191,891 GPS points. 11,831 waypoints. 167 stages. 15 routes across 3 traditions. All structured as JSON and GeoJSON.
 
 ## What's In the Box
 
@@ -81,6 +81,17 @@ than SRTM, which has no data north of 60° N — see its `metadata.json`. Its se
 credential and pilgrim figures come from the national pilgrim office, which granted
 their reuse under ODbL with attribution.
 
+### Cammino Storico di Sant’Agostino
+
+| Route | Distance | Topology | Tradition | Route Points | Waypoints | Stats |
+|-------|----------|----------|-----------|-----------|-----------|-------|
+| [Cammino Storico di Sant’Agostino](routes/cammino-storico-di-sant-agostino/) | 90 km | Linear | Christian | 0 | 0 | — |
+
+Inaugurated 5–8 December 2026 in Lombardy. The entry documents the four walking days from
+Cassago Brianza to Pavia, the credential, sacred sites, and transport. It links to the
+organizer’s GPX downloads, whose open reuse terms are unverified. The published stages
+and the gap between the Binasco tracks are documented in the [route guide](docs/cammino-storico-di-sant-agostino.html).
+
 ### Three Layers of Data
 
 **Layer 1 — Geometry:** Full-resolution GPS trails from OpenStreetMap. Not simplified stage endpoints — actual trail paths with 3k-39k coordinate points per route.
@@ -129,12 +140,12 @@ its `release` field names:
 
 ```
 https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.13.1/routes/camino-frances/route.geojson
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.13.1/routes/camino-frances/route.gpx
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.13.1/routes/camino-frances/waypoints.geojson
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.13.1/routes/camino-frances/stages.json
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.13.1/routes/camino-frances/metadata.json
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.13.1/routes/camino-frances/stats.json
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.14.0/routes/camino-frances/route.geojson
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.14.0/routes/camino-frances/route.gpx
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.14.0/routes/camino-frances/waypoints.geojson
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.14.0/routes/camino-frances/stages.json
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.14.0/routes/camino-frances/metadata.json
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.14.0/routes/camino-frances/stats.json
 ```
 
 Not `@v1`: jsDelivr caches a tag URL permanently, so that alias is frozen at a
@@ -187,7 +198,7 @@ package files pinned at the exact tag its `release` field names:
 
 ```
 https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.13.1/routes/camino-frances/ways/route.json
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.14.0/routes/camino-frances/ways/route.json
 ```
 
 Not `@v1`: jsDelivr caches a tag URL permanently, so that alias still serves a

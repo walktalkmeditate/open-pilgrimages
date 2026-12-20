@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [1.14.0] — 2026-12-19
+
+Open Pilgrimages adds the Cammino Storico di Sant’Agostino, a 90 km pilgrimage across Lombardy inaugurated in December 2026.
+
+### Added
+
+- **Cammino Storico di Sant’Agostino.** Four published walking days from Cassago Brianza to Pavia via Monza, Milan and Binasco. The catalog entry records the pilgrimage’s history, sacred sites, credential and stamps, lodging, transit and stage reflections.
+- **Published itinerary metadata.** Route organizers’ walking days can now be recorded with their published distances, start and end coordinates, original GPX links and track notes. The guide documents the reversed first track and the 1.5 km gap near Binasco. The organizer’s files remain available at source while open reuse terms and a corresponding OpenStreetMap route are unverified.
+
+### Changed
+
+- The catalog now lists 15 routes across 3 traditions, with 191,891 GPS points, 11,831 waypoints and 167 stage records.
+- The catalog’s release pin is `v1.14.0`.
+
 ## [1.13.1] — 2026-11-30
 
 Cruz de Ferro is back in the Camino Francés packages, on the stage it stands on; route pages stop linking a frozen CDN alias; and a stage's number is now a public address that CI keeps from moving.
@@ -1147,6 +1161,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.14.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.13.1...v1.14.0
 [1.13.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.13.0...v1.13.1
 [1.13.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.12.0...v1.13.0
 [1.12.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.11.0...v1.12.0

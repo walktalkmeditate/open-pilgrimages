@@ -23,7 +23,7 @@
     "metadataOnly": {
       "type": "string",
       "minLength": 1,
-      "description": "Present only on a section that deliberately ships with no walked line, stages or waypoints, and says in one sentence why. A section that should have geometry and never got it is indistinguishable on disk from one that never can, so check-site exempts a section from the checks over geometry-derived files — route.gpx, the glyph, the roads corridor and the detail page's references to them — only where this declaration is present."
+      "description": "Present only on a section that deliberately ships without a walked line, stages.json or waypoints.geojson, and says in one sentence why. A section that should have geometry and never got it is indistinguishable on disk from one that never can, so check-site exempts a section from the checks over geometry-derived files — route.gpx, the glyph, the roads corridor and the detail page's references to them — only where this declaration is present."
     },
     "lastUpdated": {
       "type": "string",
@@ -46,6 +46,36 @@
             "typical": { "type": "integer", "minimum": 1 }
           },
           "additionalProperties": true
+        },
+        "publishedItinerary": {
+          "type": "object",
+          "description": "The route organizer’s published walking days, with source distances and optional links to original tracks. These describe an itinerary independently of any measured stages.json or bundled geometry.",
+          "required": ["source", "stages"],
+          "properties": {
+            "source": { "type": "string", "format": "uri" },
+            "stages": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": ["day", "start", "end", "publishedDistanceKm"],
+                "properties": {
+                  "day": { "type": "integer", "minimum": 1 },
+                  "start": { "$ref": "#/$defs/NamedLocation" },
+                  "end": { "$ref": "#/$defs/NamedLocation" },
+                  "publishedDistanceKm": { "type": "number", "exclusiveMinimum": 0 },
+                  "officialGpxUrl": { "type": "string", "format": "uri" },
+                  "terrainNotes": { "$ref": "#/$defs/LocalizedString" },
+                  "places": { "type": "array", "items": { "type": "string" } },
+                  "trackNote": { "$ref": "#/$defs/LocalizedString" },
+                  "reflection": {
+                    "$ref": "#/$defs/LocalizedString",
+                    "description": "An editorial prompt about this walking day."
+                  }
+                }
+              }
+            }
+          }
         },
         "hoursNote": {
           "$ref": "#/$defs/LocalizedString",

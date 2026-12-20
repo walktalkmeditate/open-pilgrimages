@@ -38,7 +38,8 @@ test("every country code the corpus uses has an English name, and one it does no
   assert.equal(countryName("FR"), "France");
   assert.equal(countryName("JP"), "Japan");
   assert.equal(countryName("PT"), "Portugal");
-  assert.equal(countryName("IT"), undefined);
+  assert.equal(countryName("IT"), "Italy");
+  assert.equal(countryName("NZ"), undefined);
 });
 
 test("every route's ways card and its index.json entry agree on country and region", () => {
