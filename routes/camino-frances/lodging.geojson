@@ -9429,6 +9429,8 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/4247425092",
+        "notice": "The pilgrim association of Burgos lists it as closed. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+34606046298"
         },
@@ -14961,6 +14963,48 @@
         "stageIndex": 14,
         "kmFromStart": 321.6,
         "offRouteMeters": 70,
+        "locality": "Castrojeriz"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node2435775927",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1426381,
+          42.2890848
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Refugio de peregrinos de San Juan",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/2435775927",
+        "capacity": 28,
+        "rooms": 2,
+        "contact": {
+          "phone": "+34947377400"
+        },
+        "hours": "Apr-Oct 15:00-22:30",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "notice": "Sources disagree on whether it is still open. Call before counting on it.",
+        "checkedOn": "2026-12-27",
+        "stageIndex": 14,
+        "kmFromStart": 321.7,
+        "offRouteMeters": 50,
         "locality": "Castrojeriz"
       }
     },
@@ -27377,7 +27421,7 @@
         "routeId": "camino-frances",
         "name": "Casa Peltre",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/2463740652",
         "host": "private",
@@ -30688,7 +30732,7 @@
         "routeId": "camino-frances",
         "name": "Pensión O Castelo",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/3604256493",
         "host": "private",

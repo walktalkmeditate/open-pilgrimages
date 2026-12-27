@@ -2306,8 +2306,15 @@
       "note": "Closed (https://www.alberguescaminosantiago.com/camino-frances/guia-albergues/albergue-108-to-santiago-barbadelo-lugo/; https://www.caminosleeps.com/en/towns/vilei.html)"
     },
     "node/2435775927": {
-      "hide": true,
-      "note": "Closed (https://www.alberguescaminosantiago.com/camino-frances/guia-albergues/refugio-tradicional-de-peregrinos-san-juan-castrojeriz-burgos/; https://www.caminosantiago.org/CPPEREGRINO/caminos/albficha.asp?AlbergueId=100&PoblacionId=137&CaminoId=1; https://www.caminosleeps.com/en/towns/castrojeriz.html; https://www.mycaminobed.com/hotel/refugio-de-peregrinos-de-san-juan/)"
+      "set": {
+        "notice": "Sources disagree on whether it is still open. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-frances/guia-albergues/refugio-tradicional-de-peregrinos-san-juan-castrojeriz-burgos/",
+        "https://www.mycaminobed.com/hotel/refugio-de-peregrinos-de-san-juan/",
+        "https://www.caminosantiagoburgos.com/albergues/"
+      ]
     },
     "node/3218417368": {
       "hide": true,
@@ -2681,7 +2688,8 @@
           "phone": "+34606226067",
           "url": "https://www.alberguecasapeltre.es/"
         },
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "subtype": "hostel"
       },
       "sources": [
         "https://pilgrim8.com/camino-frances/sarria/casa-peltre"
@@ -3656,6 +3664,15 @@
         "https://alberguederoncesvalles.com/"
       ],
       "name": "Albergue de Peregrinos de Roncesvalles"
+    },
+    "node/4247425092": {
+      "set": {
+        "notice": "The pilgrim association of Burgos lists it as closed. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.caminosantiagoburgos.com/albergues/"
+      ]
     }
   },
   "added": [

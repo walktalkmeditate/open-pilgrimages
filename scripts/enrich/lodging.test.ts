@@ -216,6 +216,13 @@ test("a name that promises both bunks and rooms, or neither, keeps the mapped ki
   assert.equal(kindOfPlace("hostel", "Beilari"), "hostel");
 });
 
+test("a hand-checked name decides the kind too, unless the kind was checked as well", () => {
+  const kindWith = (entry: object) =>
+    applyCurated([lodging({ tourism: "guest_house", name: "宇和島ユースホステル" })], { places: { "node/1": entry } }).places[0].properties.subtype;
+  assert.equal(kindWith({ name: "Uwajima Youth Hostel" }), "hostel");
+  assert.equal(kindWith({ name: "Uwajima Youth Hostel", set: { subtype: "guesthouse" } }), "guesthouse");
+});
+
 test("a hidden place is not listed", () => {
   assert.equal(applyCurated([lodging({})], { places: { "node/1": { hide: true } } }).places.length, 0);
 });

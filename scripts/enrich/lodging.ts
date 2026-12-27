@@ -493,7 +493,7 @@ export function applyCurated(
       .filter(({ properties }) => !places[properties.osmId ?? ""]?.hide)
       .map((lodging) => {
         const { name, set } = places[lodging.properties.osmId ?? ""] ?? {};
-        return { ...lodging, properties: { ...lodging.properties, ...(name && { name }), ...set } };
+        return { ...lodging, properties: { ...lodging.properties, ...(name && { name, subtype: kindOf(lodging.properties.subtype, name) }), ...set } };
       })
       .map((lodging) => withoutDeadWebsite(lodging, deadWebsites)),
     unmatched: Object.keys(places).filter((osmId) => !listed.has(osmId)),

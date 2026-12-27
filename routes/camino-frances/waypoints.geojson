@@ -35162,6 +35162,29 @@
     },
     {
       "type": "Feature",
+      "id": "wp-osm-accommodation-node2435775927",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.1426381,
+          42.2890848
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Refugio de peregrinos de San Juan",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "stageIndex": 14,
+        "kmFromStart": 322.1,
+        "icon": "hostel",
+        "source": "osm",
+        "osmId": "node/2435775927",
+        "hours": "Apr-Oct 15:00-22:30"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "wp-osm-water_source-node2713190817",
       "geometry": {
         "type": "Point",
@@ -54830,10 +54853,10 @@
         "routeId": "camino-frances",
         "name": "Casa Peltre",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "stageIndex": 27,
         "kmFromStart": 649,
-        "icon": "guesthouse",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/2463740652",
         "hours": "Mar-Nov: 11:00-22:30"
