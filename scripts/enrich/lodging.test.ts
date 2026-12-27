@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import type { Position } from "../ways/types.js";
 import {
   addedLodging, applyCurated, buildLodgingQuery, cacheKey, fetchLodging, fetchSettlements, hostOf, listLodging,
-  mergeDuplicates, openMonths, placeLodging, sectionBoxes, toLodging, type Lodging, type OsmElement,
+  mergeDuplicates, openMonths, placeLodging, sectionBoxes, sectionsFor, toLodging, walkBetween, type Lodging, type OsmElement,
 } from "./lodging.js";
 
 const LINE: Position[] = [[0, 42], [0.05, 42], [0.1, 42]];
@@ -22,9 +22,9 @@ function lodging(tags: Record<string, string>, over: Partial<OsmElement> = {}): 
   return found;
 }
 
-test("the query asks for points, buildings and areas", () => {
-  const query = buildLodgingQuery([0, 42, 0.1, 42.1]);
-  assert.match(query, /nwr\["tourism"~/);
+test("one query asks for points, buildings and areas in every section", () => {
+  const query = buildLodgingQuery([[0, 42, 0.1, 42.1], [0.1, 42, 0.2, 42.1]]);
+  assert.equal(query.match(/nwr\["tourism"~/g)?.length, 2);
   assert.match(query, /out center tags;/);
 });
 
@@ -35,19 +35,31 @@ test("the section boxes together cover the whole line with the margin around it"
   assert.ok(boxes[0][2] >= boxes[1][0]);
 });
 
-test("one failed section fails the whole fetch", async () => {
-  let calls = 0;
-  const query = async () => {
-    calls++;
-    if (calls === 2) throw new Error("Overpass API 504");
-    return { elements: [] };
-  };
-  await assert.rejects(fetchLodging(LINE, "test-route", 2, query), /504/);
+test("a longer line is asked about in more sections", () => {
+  assert.equal(sectionsFor(764_000), 24);
+  assert.equal(sectionsFor(36_000), 2);
+  assert.equal(sectionsFor(5_000), 1);
 });
 
-test("an element two sections both return is kept once", async () => {
-  const query = async () => ({ elements: [element({})] });
-  assert.equal((await fetchLodging(LINE, "test-route", 2, query)).length, 1);
+test("a failed fetch is not swallowed", async () => {
+  await assert.rejects(fetchLodging(LINE, "test-route", async () => { throw new Error("Overpass API 504"); }), /504/);
+});
+
+test("a national phone number gets its country's code when the route has one country", () => {
+  const phone = (countries: string[], number: string) =>
+    toLodging(element({ phone: number }), "test-route", countries)?.properties.contact?.phone;
+  assert.equal(phone(["JP"], "088-689-0012"), "+81886890012");
+  assert.equal(phone(["ES"], "942 86 01 52"), "+34942860152");
+  assert.equal(phone(["NO"], "61 26 46 50"), "+4761264650");
+  assert.equal(phone(["PT", "ES"], "258 821 482"), undefined);
+});
+
+test("a Japanese toll-free number is left out, since it cannot be dialed from abroad", () => {
+  assert.equal(toLodging(element({ phone: "0120-123-456" }), "test-route", ["JP"])?.properties.contact, undefined);
+});
+
+test("a number that is the wrong length for its country is left out", () => {
+  assert.equal(toLodging(element({ phone: "942 86 01" }), "test-route", ["ES"])?.properties.contact, undefined);
 });
 
 test("contact details carry the first phone and the website, and never an email", () => {
@@ -223,6 +235,8 @@ test("the host is also read from who operates an albergue", () => {
   assert.equal(host("Junta Vecinal de El Acebo"), "municipal");
   assert.equal(host("Parroquia de San Miguel"), "parish");
   assert.equal(host("Xunta de Galicia", "Albergue Municipal de Arzúa"), "public");
+  assert.equal(host("Junta de Freguesia de Rubiães"), "municipal");
+  assert.equal(host("", "Albergue Paroquial São João da Cruz dos Caminhos"), "parish");
 });
 
 test("an albergue and a hostal sharing a name are both kept when OSM calls both hostels", () => {
@@ -276,4 +290,34 @@ test("towns are looked for as far out as their names reach", async () => {
 test("a changed query is never answered from the old one's cache", () => {
   assert.notEqual(cacheKey("lodging-test-1of2", "a"), cacheKey("lodging-test-1of2", "b"));
   assert.equal(cacheKey("lodging-test-1of2", "a"), cacheKey("lodging-test-1of2", "a"));
+});
+
+test("the walk between stage towns leaves out side branches stitched into the same line", () => {
+  const east: Position[] = [[0, 42], [0.004, 42], [0.008, 42], [0.012, 42]];
+  const branch: Position[] = [[0.004, 42.05], [0.004, 42.045], [0.004, 42.04]];
+  const { line } = walkBetween([...branch, ...east], [[0, 42], [0.012, 42]]);
+  assert.deepEqual(line, east);
+});
+
+test("a stage the line does not connect is refused", () => {
+  assert.throws(() => walkBetween([[0, 42], [0.004, 42], [1, 42], [1.004, 42]], [[0, 42], [1.004, 42]]), /no connected path/);
+});
+
+test("a mountain hut nobody can call or book is a shelter, not lodging", () => {
+  assert.equal(toLodging(element({ tourism: "alpine_hut" }), "test-route"), null);
+  assert.ok(toLodging(element({ tourism: "alpine_hut", website: "https://example.org/" }), "test-route"));
+  assert.ok(toLodging(element({ tourism: "alpine_hut", beds: "12" }), "test-route"));
+});
+
+test("one place mapped twice under exactly the same name is one place, whatever each record calls it", () => {
+  const pair = [
+    lodging({ name: "Txiki Polit", tourism: "hotel" }),
+    lodging({ name: "Txiki Polit", phone: "+34943835357" }, { id: 2 }),
+  ];
+  assert.equal(mergeDuplicates(pair).length, 1);
+});
+
+test("a campsite and the hostel on it are both kept", () => {
+  const pair = [lodging({ name: "Gran Camping Zarautz", tourism: "camp_site" }), lodging({ name: "Gran Camping Zarautz" }, { id: 2 })];
+  assert.equal(mergeDuplicates(pair).length, 2);
 });
