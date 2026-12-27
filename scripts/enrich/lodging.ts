@@ -34,6 +34,9 @@ const SUBTYPES: Record<string, string> = {
 /** How far a settlement's name reaches, so a city's hotel is not filed under the hamlet beside it. */
 const SETTLEMENT_REACH_METERS: Record<string, number> = { city: 4000, town: 2500, village: 1500, hamlet: 1000 };
 
+/** Rural Japan maps a hamlet as a quarter of the city that absorbed it. These only name a place no settlement above reaches. */
+const QUARTER_REACH_METERS: Record<string, number> = { quarter: 1500, neighbourhood: 1000 };
+
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 export type Box = [west: number, south: number, east: number, north: number];
@@ -81,12 +84,13 @@ export interface Settlement {
 
 /** What people have checked by hand, kept apart from OSM so that a refresh never erases it. */
 export interface CuratedLodging {
-  places?: Record<string, { hide?: boolean; note?: string; set?: Record<string, unknown>; sources?: string[] }>;
+  places?: Record<string, { hide?: boolean; note?: string; name?: string; set?: Record<string, unknown>; sources?: string[] }>;
   added?: Array<{
     id: string;
     name: string;
     subtype: string;
     coordinates: Position;
+    native?: string;
     facts: Record<string, unknown>;
     sources: string[];
   }>;
@@ -157,18 +161,27 @@ export async function fetchLodging(line: Position[], routeId: string, ask: Ask =
 }
 
 /** A place can stand a kilometre off the line and still belong to a town whose center is far beyond it. */
-export async function fetchSettlements(line: Position[], routeId: string, ask: Ask = queryOverpass): Promise<Settlement[]> {
-  const kinds = Object.keys(SETTLEMENT_REACH_METERS).join("|");
+export async function fetchSettlements(
+  line: Position[],
+  routeId: string,
+  ask: Ask = queryOverpass,
+  countries: string[] = [],
+): Promise<Settlement[]> {
+  const quarters = countries.includes("JP") ? Object.keys(QUARTER_REACH_METERS) : [];
+  const kinds = [...Object.keys(SETTLEMENT_REACH_METERS), ...quarters].join("|");
   const margin = MAX_OFF_ROUTE_METERS + Math.max(...Object.values(SETTLEMENT_REACH_METERS));
   const boxes = sectionBoxes(line, sectionsFor(lineLengthMeters(line)), margin);
   const query = overpassQuery(boxes, (box) => `node["place"~"^(${kinds})$"]${box}`, "body");
   const data = await ask(query, cacheKey(`settlements-${routeId}`, query));
   return (data as { elements: OsmElement[] }).elements.flatMap((element) => {
-    const name = resolveName(element.tags);
+    const name = nameOf(element.tags);
     const coordinates = positionOf(element);
     return name && coordinates ? [{ name, kind: element.tags.place, coordinates }] : [];
   });
 }
+
+const nameOf = (tags: Record<string, string>): string | undefined =>
+  tags["name:en"] || tags["name:ja-Latn"] || tags["name:ja_rm"] || resolveName(tags);
 
 function positionOf(element: OsmElement): Position | undefined {
   const at = element.center ?? element;
@@ -199,7 +212,8 @@ function phoneOf(tags: Record<string, string>, countries: string[]): string | un
 
 function websiteOf(tags: Record<string, string>): string | undefined {
   const url = tags["contact:website"] ?? tags.website;
-  return url && /^https?:\/\//.test(url) && URL.canParse(url) ? url : undefined;
+  if (!url || !/^https?:\/\//.test(url) || !URL.canParse(url)) return undefined;
+  return /^[\x21-\x7e]+$/.test(url) ? url : new URL(url).href;
 }
 
 /** A month counts when the place is open on any day of it; `hours` keeps the exact dates. */
@@ -244,7 +258,7 @@ function amenitiesOf(tags: Record<string, string>): string[] {
 export function toLodging(element: OsmElement, routeId: string, countries: string[] = []): Lodging | null {
   const tags = element.tags ?? {};
   const subtype = SUBTYPES[tags.tourism];
-  const name = resolveName(tags)?.split(";")[0].trim();
+  const name = nameOf(tags)?.split(";")[0].trim();
   const coordinates = positionOf(element);
   if (!subtype || !name || !coordinates || isShut(tags)) return null;
 
@@ -284,14 +298,17 @@ export function toLodging(element: OsmElement, routeId: string, countries: strin
   };
 }
 
-function localityOf(at: Position, settlements: Settlement[]): string | undefined {
+function nearestWithin(at: Position, settlements: Settlement[], reach: Record<string, number>): string | undefined {
   let best: { name: string; share: number } | undefined;
   for (const { name, kind, coordinates } of settlements) {
-    const share = haversineMeters(at, coordinates) / SETTLEMENT_REACH_METERS[kind];
+    const share = haversineMeters(at, coordinates) / (reach[kind] ?? 0);
     if (share <= 1 && share < (best?.share ?? Infinity)) best = { name, share };
   }
   return best?.name;
 }
+
+const localityOf = (at: Position, settlements: Settlement[]): string | undefined =>
+  nearestWithin(at, settlements, SETTLEMENT_REACH_METERS) ?? nearestWithin(at, settlements, QUARTER_REACH_METERS);
 
 /**
  * Stages declare rounded distances that differ slightly from the line's own
@@ -311,7 +328,8 @@ export function placeLodging(
   return lodgings.flatMap((lodging) => {
     const at = lodging.geometry.coordinates;
     const { frac, offLineMeters } = projectOnLine(line, cumulative, at);
-    if (offLineMeters > MAX_OFF_ROUTE_METERS) return [];
+    // Someone put a hand-added place on this route on purpose, like the inns of an onsen village a bus ride off it.
+    if (offLineMeters > MAX_OFF_ROUTE_METERS && lodging.properties.source !== "curated") return [];
 
     const along = frac * total;
     const next = edges.findIndex((edge, i) => i > 0 && along < edge);
@@ -404,12 +422,18 @@ export function mergeDuplicates(lodgings: Lodging[], checkedIds: ReadonlySet<str
 }
 
 export function addedLodging({ added = [] }: CuratedLodging, routeId: string): Lodging[] {
-  return added.map(({ id, name, subtype, coordinates, facts }) => ({
-    type: "Feature",
-    id: `lodging-${id}`,
-    geometry: { type: "Point", coordinates },
-    properties: { routeId, name, type: "accommodation", subtype, source: "curated", ...facts },
-  }));
+  return added.map(({ id, name, native, subtype, coordinates, facts }) => {
+    const months = typeof facts.hours === "string" ? openMonths(facts.hours) : undefined;
+    return {
+      type: "Feature",
+      id: `lodging-${id}`,
+      geometry: { type: "Point", coordinates },
+      properties: {
+        routeId, name, ...(native && { nameLocalized: { ja: native } }), type: "accommodation", subtype, source: "curated",
+        ...(months && { seasonalAvailability: { openMonths: months } }), ...facts,
+      },
+    };
+  });
 }
 
 export function applyCurated(
@@ -430,6 +454,7 @@ export function applyCurated(
           properties: {
             ...facts,
             ...(Object.keys(kept).length > 0 && { contact: kept }),
+            ...(places[facts.osmId ?? ""]?.name && { name: places[facts.osmId ?? ""].name }),
             ...places[facts.osmId ?? ""]?.set,
           },
         };
@@ -476,7 +501,7 @@ async function main() {
   const { id: routeId, overview } = read("metadata.json");
   const curated: CuratedLodging = existsSync(join(routeDir, "lodging.curated.json")) ? read("lodging.curated.json") : {};
 
-  const settlements = await fetchSettlements(line, path.replaceAll("/", "-"));
+  const settlements = await fetchSettlements(line, path.replaceAll("/", "-"), queryOverpass, overview.countries);
   const elements = await fetchLodging(line, path.replaceAll("/", "-"));
   const { places, unmatched } = listLodging(elements, settlements, line, stages, curated, routeId, overview.countries);
 

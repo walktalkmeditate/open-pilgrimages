@@ -189,6 +189,15 @@ test("a hand-checked entry whose place has left OSM is reported", () => {
   assert.deepEqual(applyCurated([lodging({})], { places: { "node/9": { set: { capacity: 4 } } } }).unmatched, ["node/9"]);
 });
 
+test("a website mapped with accented letters is written as a valid address", () => {
+  assert.equal(lodging({ website: "http://www.halsetløkka.no/" }).properties.contact?.url, "http://www.xn--halsetlkka-6cb.no/");
+  assert.equal(lodging({ website: "https://aviles.es/pedro-solís" }).properties.contact?.url, "https://aviles.es/pedro-sol%C3%ADs");
+});
+
+test("a website that is already valid stays as it was mapped", () => {
+  assert.equal(lodging({ website: "https://example.org" }).properties.contact?.url, "https://example.org");
+});
+
 test("a website that no longer works is left out and the phone stays", () => {
   const place = lodging({ phone: "+34948760031", website: "http://gone.example/" });
   const { places } = applyCurated([place], { deadWebsites: ["http://gone.example/"] });
@@ -320,4 +329,49 @@ test("one place mapped twice under exactly the same name is one place, whatever 
 test("a campsite and the hostel on it are both kept", () => {
   const pair = [lodging({ name: "Gran Camping Zarautz", tourism: "camp_site" }), lodging({ name: "Gran Camping Zarautz" }, { id: 2 })];
   assert.equal(mergeDuplicates(pair).length, 2);
+});
+
+test("a place outside every town's reach takes the name of the quarter it stands in", () => {
+  const settlements = [
+    { name: "Chikatsuyu", kind: "quarter", coordinates: [0.03, 42.003] as Position },
+    { name: "Tanabe", kind: "city", coordinates: [0.09, 42] as Position },
+  ];
+  const localityAt = (lon: number) => placeLodging([lodging({}, { lon })], LINE, STAGES, settlements)[0].properties.locality;
+  assert.equal(localityAt(0.03), "Chikatsuyu");
+  assert.equal(localityAt(0.05), "Tanabe");
+});
+
+test("a Japanese name is given in Latin letters where OSM has them", () => {
+  assert.equal(lodging({ name: "ホテル昴", "name:ja-Latn": "Hotel Subaru" }).properties.name, "Hotel Subaru");
+  assert.equal(lodging({ name: "ホテル昴", "name:ja_rm": "Hoteru Subaru" }).properties.name, "Hoteru Subaru");
+  assert.equal(lodging({ name: "ホテル昴", "name:ja-Latn": "Hoteru", "name:en": "Hotel Subaru" }).properties.name, "Hotel Subaru");
+});
+
+test("a place added by hand keeps its place in the list however far off the road it stands", () => {
+  const curated = { added: [{ id: "yunomine", name: "Yunomine Inn", subtype: "guesthouse", coordinates: [0.05, 42.025] as Position, facts: {}, sources: [] }] };
+  const { places } = listLodging([], [], LINE, STAGES, curated, "test-route");
+  assert.equal(places.length, 1);
+  assert.equal(places[0].properties.offRouteMeters, 2780);
+});
+
+test("a place added by hand gives way to the same one once OSM has it, and keeps its checked facts", () => {
+  const curated = { added: [{ id: "uno", name: "Albergue Uno", subtype: "hostel", coordinates: [0.01, 42] as Position, facts: { capacity: 14 }, sources: [] }] };
+  const { places } = listLodging([element({ beds: "20", phone: "+34948760031" })], [], LINE, STAGES, curated, "test-route");
+  assert.equal(places.length, 1);
+  assert.equal(places[0].properties.capacity, 14);
+  assert.equal(places[0].properties.contact?.phone, "+34948760031");
+});
+
+test("a hand-given name replaces one in a script the reader may not know, which stays beside it", () => {
+  const place = lodging({ name: "ホテル昴" });
+  const { places } = applyCurated([place], { places: { "node/1": { name: "Hotel Subaru" } } });
+  assert.equal(places[0].properties.name, "Hotel Subaru");
+  assert.deepEqual(places[0].properties.nameLocalized, { ja: "ホテル昴" });
+});
+
+test("a season given by hand becomes months like any other", () => {
+  const [place] = addedLodging({
+    added: [{ id: "a", name: "A", subtype: "hostel", coordinates: [0, 42], facts: { hours: "Jun-Sep" }, sources: [] }],
+  }, "test-route");
+  assert.deepEqual(place.properties.seasonalAvailability, { openMonths: [6, 7, 8, 9] });
 });

@@ -162,6 +162,10 @@
               "minimum": 0,
               "description": "Straight-line distance from the walked line"
             },
+            "notice": {
+              "type": "string",
+              "description": "Something a walker has to know before counting on this place, such as a temporary closure, in English"
+            },
             "checkedOn": {
               "type": "string",
               "format": "date",

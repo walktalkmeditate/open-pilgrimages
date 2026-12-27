@@ -23,7 +23,8 @@ const TAKEN_OVER = new RegExp([
 ].join("|"), "i");
 const RESELLERS = /(^|\.)(sedo|dan|afternic|hugedomains|nicsell|godaddy|above|bodis|parklogic)\.com$/;
 
-const siteOf = (url: string) => new URL(url).hostname.replace(/^(www|es|en|ww\d+)\./, "");
+/** The name without its ending: hosts move from .es to .com, and blogs from one country's address to another. */
+const siteOf = (url: string) => new URL(url).hostname.replace(/^(www|es|en|m)\./, "").replace(/(\.[a-z]{2,3}){1,2}$/, "");
 
 /** Only what is certainly gone is dead. A slow or refusing server may be fine tomorrow, so it keeps its link. */
 export function judge(url: string, answer: Answer | Failure): Verdict {

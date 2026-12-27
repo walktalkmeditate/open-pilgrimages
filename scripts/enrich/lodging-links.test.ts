@@ -36,3 +36,8 @@ test("ordinary legal text and site-builder code are not mistaken for either", ()
 test("a site that now sends visitors to a different address needs a person to look", () => {
   assert.equal(page({ finalUrl: "https://otherhotel.example/" }), "look");
 });
+
+test("a site that only changed its ending, or a blog its country, still works", () => {
+  assert.equal(judge("http://www.hotelsanlazaro.es/", { status: 200, finalUrl: "https://hotelsanlazaro.com/", body: "" }), "works");
+  assert.equal(judge("http://casadachanca.blogspot.com.es/", { status: 200, finalUrl: "http://casadachanca.blogspot.com/", body: "" }), "works");
+});
