@@ -269,7 +269,7 @@ Facts come from the host, the council, the regional government, an official tour
 
 Credit is due under CC BY 4.0 to the Federación Española de Asociaciones de Amigos del Camino de Santiago, to Turismo Asturias (Principado de Asturias), to Open Data Euskadi (Basque Government) and to the Junta de Castilla y León for its Registro de Turismo, and each has a `provenance` entry on the routes that use it.
 
-`build-lodging` also carries what was checked into `waypoints.geojson`, where the app's stage packages get their beds: beds the list leaves out leave it too, and the rest take the listed name, kind and hours. A place shut with no reopening in sight carries `closed: true` beside its `notice`, and the packages do not draw it; take the flag off when it reopens. Run `build-ways` after it.
+`build-lodging` also carries what was checked into `waypoints.geojson`, where the app's stage packages get their beds: beds the list leaves out leave it too, and the rest take the listed name, kind and hours. A place shut with no reopening in sight carries `closed: true` beside its `notice`, and the packages do not draw it; take the flag off when it reopens. A bed that leaves is not added back by itself, so the script names each one it removes. Run `build-ways` after it.
 
 **Refreshing:** run `check-lodging-links`, then `build-lodging`, for each route. That check finds websites that no longer answer, not the ones someone else has taken over: read a site before trusting it, because lapsed addresses turn into gambling pages. Notices carry dates, so read every one again at the start of each season.
 

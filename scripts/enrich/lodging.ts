@@ -427,9 +427,12 @@ function isSamePlace(a: Placed, b: Placed): boolean {
     && nameKey(one.name) === nameKey(other.name);
 }
 
-/** `hours` and the months read from them describe one timetable, so they are only ever taken together. */
+/**
+ * `hours` and the months read from them describe one timetable, so they are only ever taken together.
+ * A closure belongs to the entry it was written for: the one kept may be the same place, open again.
+ */
 function fillGaps(kept: Lodging, other: Lodging): Lodging {
-  const { hours, seasonalAvailability, ...facts } = other.properties;
+  const { hours, seasonalAvailability, closed: _, notice: __, ...facts } = other.properties;
   const timetable = kept.properties.hours ? {} : { ...(hours && { hours }), ...(seasonalAvailability && { seasonalAvailability }) };
   const contact = { ...other.properties.contact, ...kept.properties.contact };
   return {
@@ -558,7 +561,12 @@ function asListed<T extends Waypoint>(waypoint: T, { properties: bed }: Lodging)
  * The walking packages take their beds from the waypoints, so the lodging list has the last word there as well.
  * A bed it leaves out has closed, has no name or is not lodging, unless OSM only gave the place a new id.
  */
-export function syncWaypoints<T extends Waypoint>(waypoints: T[], lodgings: Lodging[], line: Position[]): T[] {
+export function syncWaypoints<T extends Waypoint>(
+  waypoints: T[],
+  lodgings: Lodging[],
+  line: Position[],
+  { places = {} }: CuratedLodging,
+): T[] {
   const cumulative = cumulativeMeters(line);
   const listed = new Map(lodgings.filter(({ properties }) => properties.osmId).map((bed) => [bed.properties.osmId, bed]));
   const present = new Set(waypoints.map(({ properties }) => properties.osmId));
@@ -566,6 +574,7 @@ export function syncWaypoints<T extends Waypoint>(waypoints: T[], lodgings: Lodg
   return waypoints.flatMap((waypoint) => {
     const { type, osmId } = waypoint.properties;
     if (type !== "accommodation" || !osmId) return [waypoint];
+    if (places[osmId]?.hide) return [];
 
     const bed = listed.get(osmId);
     if (bed) return [asListed(waypoint, bed)];
@@ -575,14 +584,14 @@ export function syncWaypoints<T extends Waypoint>(waypoints: T[], lodgings: Lodg
       const isInReach = projectOnLine(line, cumulative, waypoint.geometry.coordinates).offLineMeters <= MAX_OFF_ROUTE_METERS;
       return isInReach ? [] : [waypoint];
     }
-    const { osmId: newId, stageIndex, kmFromStart } = moved.properties;
+    const newId = moved.properties.osmId;
     present.add(newId);
     const followed = asListed(waypoint, moved);
     return [{
       ...followed,
       id: `wp-osm-accommodation-${newId!.replace("/", "")}`,
       geometry: moved.geometry,
-      properties: { ...followed.properties, osmId: newId, stageIndex, kmFromStart },
+      properties: { ...followed.properties, osmId: newId },
     }];
   });
 }
@@ -613,7 +622,12 @@ async function main() {
   );
   if (existsSync(join(routeDir, "waypoints.geojson"))) {
     const waypoints = read("waypoints.geojson");
-    const features = syncWaypoints(waypoints.features, places, line);
+    const features = syncWaypoints<Waypoint>(waypoints.features, places, line, curated);
+    const kept = new Set(features.map(({ properties }) => properties.osmId));
+    for (const { properties } of waypoints.features as Waypoint[]) {
+      if (properties.type !== "accommodation" || kept.has(properties.osmId)) continue;
+      console.log(`  ${properties.name} (${properties.osmId}) left the waypoints; put it back by hand if it is open`);
+    }
     writeFileSync(join(routeDir, "waypoints.geojson"), JSON.stringify({ ...waypoints, features }, null, 2) + "\n");
   }
   const declaredKm = stages.reduce((sum: number, stage: AnchoredStage) => sum + stage.distanceKm, 0);

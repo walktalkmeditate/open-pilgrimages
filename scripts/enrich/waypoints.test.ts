@@ -11,7 +11,7 @@ import Ajv2020 from "ajv/dist/2020.js";
 import { classifyNode, OSM_TAG_MAP, type OsmNode } from "./osm.js";
 import {
   keepsNode, wholeRouteRange, stageAssignmentRefusal, enforceStageAssignmentRefusal,
-  decimalsOf, isSamePlace, duplicatesCurated, OVERWRITE_FLAG,
+  decimalsOf, isSamePlace, duplicatesCurated, survivesRefresh, OVERWRITE_FLAG,
 } from "./waypoints.js";
 import { MOMENT_TYPES } from "../ways/moments.js";
 
@@ -409,4 +409,11 @@ test("a waypoint sourced from an OSM way validates", () => {
   };
   // #then the schema accepts it — the node-only pattern would have refused
   assert.equal(validateWaypoint(feature), true);
+});
+
+test("a refresh replaces what OSM maps as points, and keeps beds it maps as buildings", () => {
+  assert.equal(survivesRefresh({ type: "sacred_site" }), true);
+  assert.equal(survivesRefresh({ type: "accommodation", source: "osm", osmId: "way/9" }), true);
+  assert.equal(survivesRefresh({ type: "accommodation", source: "osm", osmId: "node/9" }), false);
+  assert.equal(survivesRefresh({ type: "food", source: "osm", osmId: "node/9" }), false);
 });

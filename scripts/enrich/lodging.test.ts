@@ -223,6 +223,14 @@ test("a hand-checked name decides the kind too, unless the kind was checked as w
   assert.equal(kindWith({ name: "Uwajima Youth Hostel", set: { subtype: "guesthouse" } }), "guesthouse");
 });
 
+test("a place does not close because an old entry for it did", () => {
+  const reopened = lodging({}, { id: 1 });
+  const old = lodging({}, { id: 2 });
+  Object.assign(old.properties, { closed: true, notice: "Closed since 2020." });
+  const [merged] = mergeDuplicates([reopened, old], new Set([reopened.id]));
+  assert.deepEqual([merged.properties.closed, merged.properties.notice], [undefined, undefined]);
+});
+
 test("a hidden place is not listed", () => {
   assert.equal(applyCurated([lodging({})], { places: { "node/1": { hide: true } } }).places.length, 0);
 });
@@ -236,22 +244,26 @@ const bed = (over: Partial<Bed> = {}, at: Position = [0.01, 42]) => ({
 });
 
 test("a bed by the route that is not on the lodging list leaves the waypoints", () => {
-  assert.deepEqual(syncWaypoints([bed()], [], LINE), []);
+  assert.deepEqual(syncWaypoints([bed()], [], LINE, {}), []);
 });
 
 test("a bed beyond the lodging list's reach stays among the waypoints", () => {
   const far = bed({}, [0.01, 42.05]);
-  assert.deepEqual(syncWaypoints([far], [], LINE), [far]);
+  assert.deepEqual(syncWaypoints([far], [], LINE, {}), [far]);
+});
+
+test("a hidden bed leaves the waypoints however far off it stands", () => {
+  assert.deepEqual(syncWaypoints([bed({}, [0.01, 42.05])], [], LINE, { places: { "node/1": { hide: true } } }), []);
 });
 
 test("a waypoint that is not a bed is left alone", () => {
   const bar = bed({ type: "food", name: "Bar" });
-  assert.deepEqual(syncWaypoints([bar], [lodging({})], LINE), [bar]);
+  assert.deepEqual(syncWaypoints([bar], [lodging({})], LINE, {}), [bar]);
 });
 
 test("a bed among the waypoints takes the name, kind and hours the lodging list gives it", () => {
   const listed = lodging({ name: "New Name", tourism: "guest_house", opening_hours: "Apr-Oct" });
-  const [{ properties }] = syncWaypoints([bed({ hours: "Mar-Nov" })], [listed], LINE);
+  const [{ properties }] = syncWaypoints([bed({ hours: "Mar-Nov" })], [listed], LINE, {});
   assert.deepEqual(
     [properties.name, properties.subtype, properties.icon, properties.hours],
     ["New Name", "guesthouse", "guesthouse", "Apr-Oct"],
@@ -259,14 +271,14 @@ test("a bed among the waypoints takes the name, kind and hours the lodging list 
 });
 
 test("hours the lodging list no longer gives are not left among the waypoints", () => {
-  assert.equal("hours" in syncWaypoints([bed({ hours: "Mar-Nov" })], [lodging({})], LINE)[0].properties, false);
+  assert.equal("hours" in syncWaypoints([bed({ hours: "Mar-Nov" })], [lodging({})], LINE, {})[0].properties, false);
 });
 
 test("a waypoint keeps its name only when that is the listed place's own Japanese name", () => {
   const nameAfter = (name: string, nameLocalized: Record<string, string>) => {
     const listed = lodging({ name: "New Name" });
     listed.properties.nameLocalized = nameLocalized;
-    return syncWaypoints([bed({ name })], [listed], LINE)[0].properties.name;
+    return syncWaypoints([bed({ name })], [listed], LINE, {})[0].properties.name;
   };
   assert.equal(nameAfter("民宿くもも", { ja: "民宿くもも" }), "民宿くもも");
   assert.equal(nameAfter("Erromesen aterpetxea", { eu: "Erromesen aterpetxea" }), "New Name");
@@ -275,15 +287,15 @@ test("a waypoint keeps its name only when that is the listed place's own Japanes
 test("a closure on the lodging list is marked on the waypoint, and lifted with it", () => {
   const listed = lodging({});
   listed.properties.closed = true;
-  const [shut] = syncWaypoints([bed()], [listed], LINE);
+  const [shut] = syncWaypoints([bed()], [listed], LINE, {});
   assert.equal(shut.properties.closed, true);
-  assert.equal("closed" in syncWaypoints([shut], [lodging({})], LINE)[0].properties, false);
+  assert.equal("closed" in syncWaypoints([shut], [lodging({})], LINE, {})[0].properties, false);
 });
 
-test("a bed that OSM now maps under another id follows it there", () => {
+test("a bed that OSM now maps under another id follows it there, and keeps its place in the walking order", () => {
   const moved = lodging({}, { type: "way", id: 9, lat: undefined, lon: undefined, center: { lat: 42.0001, lon: 0.0101 } });
-  Object.assign(moved.properties, { stageIndex: 0, kmFromStart: 0.8 });
-  const [followed] = syncWaypoints([bed({ name: "Albergue Uno" })], [moved], LINE);
+  Object.assign(moved.properties, { stageIndex: 0, kmFromStart: 0.9 });
+  const [followed] = syncWaypoints([bed({ name: "Albergue Uno", kmFromStart: 0.8 })], [moved], LINE, {});
   assert.deepEqual(
     [followed.id, followed.properties.osmId, followed.properties.kmFromStart, followed.geometry.coordinates],
     ["wp-osm-accommodation-way9", "way/9", 0.8, [0.0101, 42.0001]],
@@ -293,7 +305,7 @@ test("a bed that OSM now maps under another id follows it there", () => {
 test("a bed is not listed twice when both its old and its new id are waypoints", () => {
   const moved = lodging({}, { id: 9 });
   const both = [bed({ name: "Albergue Uno" }), bed({ name: "Albergue Uno", osmId: "node/9" })];
-  assert.deepEqual(syncWaypoints(both, [moved], LINE).map(({ properties }) => properties.osmId), ["node/9"]);
+  assert.deepEqual(syncWaypoints(both, [moved], LINE, {}).map(({ properties }) => properties.osmId), ["node/9"]);
 });
 
 test("a hand-checked entry whose place has left OSM is reported", () => {

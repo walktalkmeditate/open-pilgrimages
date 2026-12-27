@@ -922,30 +922,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node6647823995",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.609923,
-          41.1440531
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Cats Hostels",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/6647823995",
-        "checkedOn": "2024-06-10",
-        "stageIndex": 0,
-        "kmFromStart": 0,
-        "offRouteMeters": 140,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node6647824070",
       "geometry": {
         "type": "Point",
