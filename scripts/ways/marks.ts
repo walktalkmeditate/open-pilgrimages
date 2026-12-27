@@ -56,7 +56,7 @@ export function buildMarks(
 
   for (const feature of input.waypoints) {
     const kind = MARK_KIND_BY_TYPE[feature.properties.type];
-    if (!kind) continue;
+    if (!kind || feature.properties.closed) continue;
 
     const rawId = feature.id;
     if (!rawId) continue;

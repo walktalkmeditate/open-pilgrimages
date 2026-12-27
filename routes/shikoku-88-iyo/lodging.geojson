@@ -212,6 +212,8 @@
         "nameLocalized": {
           "ja": "とみや"
         },
+        "notice": "We found no recent sign of it, and it is missing from the prefecture’s December 2025 list of licensed inns.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 25.2,
         "offRouteMeters": 350,
@@ -305,7 +307,8 @@
           "url": "http://www.yamashiroyaryokan.jp/"
         },
         "capacity": 25,
-        "checkedOn": "2026-12-26",
+        "checkedOn": "2026-12-27",
+        "notice": "Closed from December 25, 2026 to January 4, 2027.",
         "stageIndex": 1,
         "kmFromStart": 27.4,
         "offRouteMeters": 20,
@@ -444,7 +447,7 @@
         "routeId": "shikoku-88-iyo",
         "name": "Uwajima Youth Hostel Mori no Yado",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/12090000167",
         "nameLocalized": {
@@ -917,28 +920,32 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node11564088770",
+      "id": "lodging-tobeya-mima",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          132.5934556,
-          33.3075868
+          132.578189,
+          33.312596
         ]
       },
       "properties": {
         "routeId": "shikoku-88-iyo",
-        "name": "Camp Site",
-        "type": "accommodation",
-        "subtype": "campsite",
-        "source": "osm",
-        "osmId": "node/11564088770",
+        "name": "Minshuku Tōbeya",
         "nameLocalized": {
-          "ja": "キャンプ場"
+          "ja": "民宿とうべや"
         },
-        "stageIndex": 2,
-        "kmFromStart": 78.7,
-        "offRouteMeters": 600,
-        "locality": "Mimacho-Ofuji"
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81895582382"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-27",
+        "stageIndex": 3,
+        "kmFromStart": 80.5,
+        "offRouteMeters": 0,
+        "locality": "Mimacho-Sunawachi"
       }
     },
     {
@@ -1400,6 +1407,8 @@
         "nameLocalized": {
           "ja": "来楽苦"
         },
+        "notice": "We found no recent sign of it, and it is missing from the prefecture’s December 2025 list of licensed inns.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 138.9,
         "offRouteMeters": 10
@@ -1708,6 +1717,8 @@
         "nameLocalized": {
           "ja": "国民宿舎古岩屋荘"
         },
+        "notice": "It may close in snow, so call first in winter.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 6,
         "kmFromStart": 168.9,
         "offRouteMeters": 10
@@ -2138,9 +2149,6 @@
         "osmId": "node/5635161091",
         "nameLocalized": {
           "ja": "常磐荘"
-        },
-        "contact": {
-          "url": "https://tokiwasou.sakura.ne.jp/"
         },
         "stageIndex": 8,
         "kmFromStart": 211.6,
@@ -2575,29 +2583,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node4758834167",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.7828995,
-          33.8534807
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Sen Guesthouse",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/4758834167",
-        "stageIndex": 8,
-        "kmFromStart": 212,
-        "offRouteMeters": 140,
-        "locality": "Matsuyama"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node2306404369",
       "geometry": {
         "type": "Point",
@@ -2778,15 +2763,14 @@
         "routeId": "shikoku-88-iyo",
         "name": "Hōjō Suigun Youth Hostel",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/11535058569",
         "nameLocalized": {
           "ja": "北条水軍ユースホステル"
         },
         "contact": {
-          "phone": "+81899924150",
-          "url": "https://hojosuigun.com/"
+          "phone": "+81899924150"
         },
         "stageIndex": 9,
         "kmFromStart": 234.4,
@@ -3043,29 +3027,6 @@
         "kmFromStart": 255.5,
         "offRouteMeters": 80,
         "locality": "Onishicho-Shinmachi"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node8323941448",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.9909914,
-          34.0764622
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "home stay BEE",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/8323941448",
-        "stageIndex": 9,
-        "kmFromStart": 262.6,
-        "offRouteMeters": 830,
-        "locality": "Imabari"
       }
     },
     {
@@ -3596,6 +3557,9 @@
           "phone": "+818040329245",
           "url": "https://tabiyado-maruichi.wixsite.com/mysite"
         },
+        "notice": "Its website says it is closed for now.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
         "stageIndex": 10,
         "kmFromStart": 290.8,
         "offRouteMeters": 670,
@@ -3655,6 +3619,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "Closed from February 27 to March 6, 2027.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 294.2,
         "offRouteMeters": 10,
@@ -3747,38 +3713,6 @@
         "kmFromStart": 315.5,
         "offRouteMeters": 290,
         "locality": "Komatsu"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node11402656769",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.1295083,
-          33.8953248
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Guesthouse Himi",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "source": "osm",
-        "osmId": "node/11402656769",
-        "nameLocalized": {
-          "ja": "ゲストハウス氷見"
-        },
-        "contact": {
-          "phone": "+817043946309"
-        },
-        "amenities": [
-          "wifi"
-        ],
-        "stageIndex": 11,
-        "kmFromStart": 316.7,
-        "offRouteMeters": 20,
-        "locality": "Himi-hei"
       }
     },
     {

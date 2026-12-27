@@ -936,6 +936,17 @@
   ],
   "marks": [
     {
+      "id": "wp-osm-accommodation-way1509093818",
+      "kind": "bed",
+      "name": "Albergue Mirador de Pedrouzo",
+      "at": {
+        "lat": 42.907047,
+        "lon": -8.360031
+      },
+      "frac": 0.023610728961896518,
+      "offLineMeters": 297
+    },
+    {
       "id": "wp-osm-accommodation-node10959921150",
       "kind": "bed",
       "name": "Pensión Lo",
@@ -1695,15 +1706,15 @@
       "offLineMeters": 124.3
     },
     {
-      "id": "wp-osm-accommodation-node2627367668",
+      "id": "wp-osm-accommodation-node9959453317",
       "kind": "bed",
-      "name": "Albergue Acuario",
+      "name": "A Fonte de Compostela",
       "at": {
-        "lat": 42.886694,
-        "lon": -8.525935
+        "lat": 42.886667,
+        "lon": -8.526077
       },
-      "frac": 0.9048115724276854,
-      "offLineMeters": 28.8
+      "frac": 0.9054144973194982,
+      "offLineMeters": 27.2
     },
     {
       "id": "wp-osm-water_source-node9005390218",
@@ -2665,7 +2676,7 @@
     {
       "id": "wp-osm-accommodation-node10873286105",
       "kind": "bed",
-      "name": "Hospedería San Martin Pinario",
+      "name": "Hospedería San Martín Pinario",
       "at": {
         "lat": 42.881351,
         "lon": -8.544771

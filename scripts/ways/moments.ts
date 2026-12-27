@@ -12,6 +12,8 @@ export interface WaypointProperties {
   description?: string;
   stageIndex?: number;
   kmFromStart?: number;
+  /** A bed that has shut with no reopening in sight. */
+  closed?: boolean;
   templeNumber?: number;
   tradition?: string;
   denomination?: string;

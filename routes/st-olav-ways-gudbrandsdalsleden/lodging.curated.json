@@ -35,10 +35,798 @@
       "note": "old name of a closed hotel; the building at Nordre gate 24 is now City Living Sentrum, already listed as node/956343622 (https://www.adressa.no/okonomi/i/ePgglg/na-blir-det-hotell-igjen-i-denne-bygarden)"
     },
     "node/2248480444": {
-      "name": "Kvam Inn"
+      "name": "Kvam Inn",
+      "set": {
+        "notice": "The pilgrim centers’ May 2025 list marks it as closed. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf",
+        "https://www.gd.no/her-har-det-vart-stengt-siden-2022-na-apnes-kvam-inn/s/5-18-2018022"
+      ]
     },
     "node/9851317250": {
       "name": "Savoy 1918"
+    },
+    "node/3663315384": {
+      "set": {
+        "contact": {
+          "phone": "+4794971539",
+          "url": "https://kirketeigen.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://kirketeigen.com/"
+      ]
+    },
+    "node/3663315347": {
+      "set": {
+        "contact": {
+          "phone": "+4741222333",
+          "url": "http://www.hunderfossen-camping.no"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://www.hunderfossen-camping.no"
+      ]
+    },
+    "way/312329189": {
+      "set": {
+        "contact": {
+          "phone": "+4790474282",
+          "url": "https://www.vollheim.no/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.vollheim.no/"
+      ]
+    },
+    "node/3663316378": {
+      "set": {
+        "contact": {
+          "phone": "+4747660680",
+          "url": "https://www.sjoaraftingsenter.no/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.sjoaraftingsenter.no/"
+      ]
+    },
+    "way/28473177": {
+      "set": {
+        "hours": "May 15-Sep 15",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://topcamp.no/topcamp-ekeberg"
+      ]
+    },
+    "way/697935467": {
+      "set": {
+        "notice": "Closed from December 13, 2026 to January 4, 2027.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.sundvolden.no"
+      ]
+    },
+    "node/3663315291": {
+      "set": {
+        "notice": "The campsite is closed for the winter.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://heggerud.no/"
+      ]
+    },
+    "node/3663314586": {
+      "set": {
+        "hours": "May 1-Oct 1",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://www.elstadcamping.no"
+      ]
+    },
+    "way/612311647": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.odincamping.com/"
+      ]
+    },
+    "way/38498761": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://lillehammer-camping.no/"
+      ]
+    },
+    "relation/8593719": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.sveastranda.no/"
+      ]
+    },
+    "node/3663315613": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.magelicamping.no/"
+      ]
+    },
+    "way/75923474": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.oysandcamping.no/"
+      ]
+    },
+    "way/1004842071": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/artikler/eventyrlig-til-land-og-til-vanns-i-gudbrandsdalen",
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/6808271311": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.mustadnaeringspark.no/post/brusveen-g%C3%A5rd-i-ny-drakt",
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "way/1192395534": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/1821221821": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf",
+        "https://data.brreg.no/enhetsregisteret/api/enheter/969752999"
+      ]
+    },
+    "node/3663314987": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://nor.camp/en/norway/favang-turistsenter.429.1.html"
+      ]
+    },
+    "node/3663316796": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://data.brreg.no/enhetsregisteret/api/enheter/980733386",
+        "https://nor.camp/en/norway/storrusten-gjestehus-camping-sjoa.420.1.html",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/3663317744": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.dcu.dk/da/campingpladser/vangen-camping"
+      ]
+    },
+    "node/3663316162": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.selhistorie.no/selsverket/ulvolden/turistverten_paa_ulvolden.html",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/3663314596": {
+      "set": {
+        "notice": "The business was deregistered in 2024. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://data.brreg.no/enhetsregisteret/api/enheter/981424212",
+        "https://nor.camp/en/norway/enden-camping.37.1.html"
+      ]
+    },
+    "node/3663315261": {
+      "set": {
+        "notice": "Reported to take mostly long-term tenants. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.opp.no/nyheter/n/pp2GQG/vi-skiller-oss-ut-fra-andre-campingplasser",
+        "http://www.ser.mr.no/Websted/Velkommen_1.html",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/944588936": {
+      "set": {
+        "notice": "The company that ran it went bankrupt in October 2026. Call to ask whether it has reopened.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://data.brreg.no/enhetsregisteret/api/enheter/932090996",
+        "https://data.brreg.no/enhetsregisteret/api/enheter/938861048",
+        "https://www.pilegrimsleden.no/en/interest-points/oppdalsporten",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/6808271341": {
+      "set": {
+        "notice": "Closed from December 23 to January 3. No dinner in autumn and winter.",
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      },
+      "sources": [
+        "https://frich.no/hotell/dale-gudbrands-gard/",
+        "https://www.pilegrimsleden.no/en/interest-points/dale-gudbrand-gard",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/3663315296": {
+      "set": {
+        "notice": "One camping guide lists it as closed for now. Call before counting on it.",
+        "checkedOn": "2026-12-27",
+        "hours": "May 15-Sep 15",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "contact": {
+          "phone": "+4795860365"
+        }
+      },
+      "sources": [
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf",
+        "https://nor.camp/en/norway/heimtun-camping.599.1.html",
+        "https://data.brreg.no/enhetsregisteret/api/enheter/984957157"
+      ]
+    },
+    "node/6808271323": {
+      "set": {
+        "hours": "Jun 21-Aug 15",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.budsjord.no/",
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/9040020597": {
+      "set": {
+        "hours": "May 15-Sep 15",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/en/interest-points/ry-herberge",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "way/708001653": {
+      "set": {
+        "hours": "May-Sep",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/en/interest-points/gildesvollen-pilegrimsherberge",
+        "https://www.gildesvollen.com/",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/2687169421": {
+      "set": {
+        "notice": "Pilgrim hostel from June 1 to September 1, hotel from July 1 to August 9. Book ahead.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/en/interest-points/sygard-grytting-middelalderloft",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/3663314978": {
+      "set": {
+        "contact": {
+          "phone": "+4795905000",
+          "url": "https://www.dovrefjell-lodge.no/"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      },
+      "sources": [
+        "https://www.dovrefjell-lodge.no/",
+        "https://www.pilegrimsleden.no/en/interest-points/furuhaugli-turisthytter",
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf"
+      ],
+      "name": "Dovrefjell Lodge"
+    },
+    "node/6817588285": {
+      "set": {
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      },
+      "sources": [
+        "https://www.lokkenverk.no/pilegrimsvandring",
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ],
+      "name": "Bergmannshuset"
+    },
+    "way/1192395517": {
+      "set": {
+        "contact": {
+          "phone": "+4790175124"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "May-Sep",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "sources": [
+        "https://www.furuodden.no/",
+        "https://www.pilegrimsleden.no/en/interest-points/furuodden-camping",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/6808271336": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.lillehammer.com/overnatting/lillehammer-vandrerhjem-stasjonen-p634803",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf",
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf"
+      ]
+    },
+    "node/12881707301": {
+      "set": {
+        "hours": "May-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/en/interest-points/gumdal",
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/1259163400": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.klaekken.no/",
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "way/928625231": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://hoffgjestgiveri.com/",
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/6808271312": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://vertshusetv-e6.no/",
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/472707691": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.hunderfossenhotell.no/nb"
+      ]
+    },
+    "node/203142757": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://dovreskogengjestegard.no/",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "node/6542721068": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.dovregubben.com/",
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
+    },
+    "way/945271281": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.op-vrije-voeten.nl/content/documents/overnattingsliste_gudbrandsdalsleden.pdf",
+        "https://viagaia.nl/content/documents/gudbrandsdalsleden/accommodation_list_20260708.pdf"
+      ]
     }
   },
   "added": [
@@ -1324,7 +2112,24 @@
         "contact": {
           "url": "https://www.pilegrimsleden.no/interessepunkter/mjuklia-overnatting-i-rennebu"
         },
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
       },
       "sources": [
         "https://www.pilegrimsleden.no/interessepunkter/mjuklia-overnatting-i-rennebu"
@@ -1360,6 +2165,7 @@
     "https://www.rudigard.no/hotell/",
     "https://www.thonhotels.no/hoteller/land/norge/oslo/bristol/",
     "https://www.thonhotels.no/hoteller/land/norge/oslo/thon-hotel-europa/",
-    "https://www.thonhotels.no/hoteller/land/norge/oslo/thon-hotel-stefan/"
+    "https://www.thonhotels.no/hoteller/land/norge/oslo/thon-hotel-stefan/",
+    "http://www.onsakervika.no"
   ]
 }

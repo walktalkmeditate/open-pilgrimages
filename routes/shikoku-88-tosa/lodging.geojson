@@ -58,6 +58,8 @@
           "phone": "+817044125317",
           "url": "https://ichithehostel.com/"
         },
+        "notice": "It announced a winter closure on November 28, 2026. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0.3,
         "offRouteMeters": 300,
@@ -195,8 +197,7 @@
           "ja": "ビジネスホテル．ケアンズ"
         },
         "contact": {
-          "phone": "+81884771211",
-          "url": "http://www.hotel-cairns.net/"
+          "phone": "+81884771211"
         },
         "stageIndex": 0,
         "kmFromStart": 0.5,
@@ -286,6 +287,8 @@
         "contact": {
           "phone": "+81884720141"
         },
+        "notice": "It is missing from the town’s current list of places to stay. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 15.3,
         "offRouteMeters": 10,
@@ -512,7 +515,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-tosa",
-        "name": "Minshuku Ōzunasō",
+        "name": "Minshuku Ozuna",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
@@ -523,6 +526,7 @@
         "contact": {
           "phone": "+81884701265"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 21.7,
         "offRouteMeters": 20,
@@ -549,9 +553,9 @@
         "nameLocalized": {
           "ja": "民宿 吉田"
         },
-        "contact": {
-          "phone": "+81884731326"
-        },
+        "contact": {},
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 22.3,
         "offRouteMeters": 280
@@ -779,6 +783,8 @@
         "contact": {
           "phone": "+81884763480"
         },
+        "notice": "It is missing from the town’s current list of places to stay. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 31,
         "offRouteMeters": 20,
@@ -837,6 +843,8 @@
         "contact": {
           "phone": "+81884762406"
         },
+        "notice": "It is missing from the town’s current list of places to stay. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 1,
         "kmFromStart": 32.3,
         "offRouteMeters": 20,
@@ -1036,8 +1044,9 @@
           "ja": "白浜キャンプ場"
         },
         "contact": {
-          "phone": "+81887293395"
+          "phone": "+815054823336"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 1,
         "kmFromStart": 38.8,
         "offRouteMeters": 290,
@@ -1524,31 +1533,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node1393141616",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.1825796,
-          33.2577178
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Hoshino Resort Utoco Auberge and Spa",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "node/1393141616",
-        "nameLocalized": {
-          "ja": "星野リゾート ウトコ オーベルジュ＆スパ"
-        },
-        "stageIndex": 2,
-        "kmFromStart": 75.5,
-        "offRouteMeters": 120
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node5547739722",
       "geometry": {
         "type": "Point",
@@ -1658,6 +1642,8 @@
         "nameLocalized": {
           "ja": "まぜの宿"
         },
+        "notice": "It is missing from the town’s current list of places to stay. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 79.3,
         "offRouteMeters": 20
@@ -1826,6 +1812,8 @@
         "nameLocalized": {
           "ja": "和の宿 角屋"
         },
+        "notice": "It is missing from the town’s current list of places to stay. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 3,
         "kmFromStart": 92.9,
         "offRouteMeters": 10,
@@ -2185,6 +2173,8 @@
         "nameLocalized": {
           "ja": "月見山こどもの森キャンプ場"
         },
+        "notice": "Free, but reserve by phone and collect a permit by 5 pm. Closed from December 29 to January 3.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+81887551682"
         },
@@ -2492,12 +2482,13 @@
         },
         "contact": {
           "phone": "+81888942536",
-          "url": "http://henro-guesthouse.com"
+          "url": "https://www.henro-guesthouse.com/haruno/"
         },
         "hours": "24/7",
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 6,
         "kmFromStart": 202.3,
         "offRouteMeters": 570,
@@ -2734,6 +2725,8 @@
         "nameLocalized": {
           "ja": "暮らしのねっこ"
         },
+        "notice": "It takes one group a day, and plans to close at the end of February 2027.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+815088086388"
         },
@@ -2766,29 +2759,6 @@
         "stageIndex": 8,
         "kmFromStart": 249.2,
         "offRouteMeters": 450,
-        "locality": "Susaki"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way1124322599",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.2602731,
-          33.3705978
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Resort Inn KoJo",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "way/1124322599",
-        "stageIndex": 8,
-        "kmFromStart": 252.2,
-        "offRouteMeters": 30,
         "locality": "Susaki"
       }
     },
@@ -2946,11 +2916,15 @@
       },
       "properties": {
         "routeId": "shikoku-88-tosa",
-        "name": "Sou Town Hostel",
+        "name": "Shimanto Hütte",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/1317150632",
+        "nameLocalized": {
+          "ja": "Shimanto Hütte"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 9,
         "kmFromStart": 280.3,
         "offRouteMeters": 20,
@@ -3320,6 +3294,20 @@
         "nameLocalized": {
           "ja": "入野松原キャンプ場"
         },
+        "hours": "Apr-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 11,
         "kmFromStart": 314.9,
         "offRouteMeters": 60,
@@ -3691,6 +3679,9 @@
         "nameLocalized": {
           "ja": "金剛福寺宿坊"
         },
+        "notice": "Reported as paused in 2026, with no reopening date. There are inns near the cape.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
         "stageIndex": 13,
         "kmFromStart": 363.6,
         "offRouteMeters": 140,
@@ -3776,6 +3767,8 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/11535055771",
+        "notice": "Closed on Saturdays. There are no shops nearby, so bring food.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+818029902948"
         },

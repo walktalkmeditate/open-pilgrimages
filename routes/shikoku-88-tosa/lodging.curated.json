@@ -67,7 +67,14 @@
       "note": "Nothing official says a walker may camp here overnight."
     },
     "node/11544133470": {
-      "name": "Ichi The Hostel"
+      "name": "Ichi The Hostel",
+      "set": {
+        "notice": "It announced a winter closure on November 28, 2026. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://ichithehostel.com/"
+      ]
     },
     "way/286692854": {
       "name": "Funatsuki Ryokan"
@@ -82,7 +89,16 @@
       "name": "Murakami Ryokan"
     },
     "way/313355657": {
-      "name": "Azuma Minshuku"
+      "name": "Azuma Minshuku",
+      "set": {
+        "notice": "It is missing from the town’s current list of places to stay. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.town.tokushima-mugi.lg.jp/doc/2024111400038/",
+        "https://mugi-kankou.com/stay/",
+        "https://tabelog.com/tokushima/A3602/A360203/36005955/"
+      ]
     },
     "way/313356762": {
       "name": "Sugimoto Minshuku"
@@ -100,10 +116,27 @@
       "name": "Uchizumasō"
     },
     "way/313646569": {
-      "name": "Minshuku Ōzunasō"
+      "name": "Minshuku Ozuna",
+      "set": {
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.kaiyo-kankou.jp/spots/spots-1143/",
+        "https://min88.jp/inn/698/",
+        "https://ozunacamplodge.com/"
+      ]
     },
     "way/313645776": {
-      "name": "Minshuku Yoshida"
+      "name": "Minshuku Yoshida",
+      "set": {
+        "notice": "We could not confirm that it still takes guests.",
+        "contact": {},
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.kaiyo-kankou.jp/spots_cat/stay/",
+        "https://www.kaiyo-kankou.jp/spots/spots-1639/"
+      ]
     },
     "way/313768611": {
       "name": "Murakami Ryokan"
@@ -121,10 +154,26 @@
       "name": "Fureai no Yado Yūyū NASA"
     },
     "way/313643927": {
-      "name": "Hotel Nasa"
+      "name": "Hotel Nasa",
+      "set": {
+        "notice": "It is missing from the town’s current list of places to stay. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://mizutokushima.com/hotel.php",
+        "https://www.kaiyo-kankou.jp/spots_cat/stay/"
+      ]
     },
     "way/313639097": {
-      "name": "Shiosaisō"
+      "name": "Shiosaisō",
+      "set": {
+        "notice": "It is missing from the town’s current list of places to stay. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.kaiyo-kankou.jp/spots_cat/stay/",
+        "http://mizutokushima.com/hotel.php"
+      ]
     },
     "way/313636599": {
       "name": "Bentenya Ryokan"
@@ -172,7 +221,16 @@
       "name": "Murotosō"
     },
     "node/5552357722": {
-      "name": "Maze no Yado"
+      "name": "Maze no Yado",
+      "set": {
+        "notice": "It is missing from the town’s current list of places to stay. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.japan47go.travel/ja/detail/d1f3d685-a5ea-4dde-9d83-1c2d693d2760",
+        "https://www.city.muroto.kochi.jp/pbfile/m000328/pbf20260626144428_jF9JH7NZvhaa.pdf",
+        "https://www.muroto-kankou.com/search_spot/yado_henro/"
+      ]
     },
     "node/14157497101": {
       "name": "Hotel Fuji"
@@ -184,7 +242,16 @@
       "name": "Minshuku Urashima"
     },
     "node/5558320721": {
-      "name": "Wa no Yado Kadoya"
+      "name": "Wa no Yado Kadoya",
+      "set": {
+        "notice": "It is missing from the town’s current list of places to stay. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://min88.jp/inn/741/",
+        "https://www.city.muroto.kochi.jp/pbfile/m000328/pbf20260626144428_jF9JH7NZvhaa.pdf",
+        "https://higashi-kochi.jp/hotel/detail.php?id=81"
+      ]
     },
     "way/406772851": {
       "name": "Mercure Kochi Tosa Resort & Spa"
@@ -241,10 +308,120 @@
       "name": "Ōki Marine"
     },
     "node/9444928782": {
-      "name": "Kongōfukuji Shukubō"
+      "name": "Kongōfukuji Shukubō",
+      "set": {
+        "notice": "Reported as paused in 2026, with no reopening date. There are inns near the cape.",
+        "checkedOn": "2026-12-27",
+        "closed": true
+      },
+      "sources": [
+        "https://min88.jp/inn/8585/",
+        "https://ohenrocar.com/%e3%81%8a%e9%81%8d%e8%b7%af%e3%81%95%e3%82%93%e3%81%ae%e5%ae%bf%e5%9d%8a%e3%81%ae%e8%aa%bf%e6%9f%bb/"
+      ]
     },
     "node/13172201001": {
       "name": "Mihara Campsite"
+    },
+    "way/1124322599": {
+      "hide": true,
+      "note": "A love hotel (https://happyhotel.jp/hotels/720427)"
+    },
+    "node/1393141616": {
+      "hide": true,
+      "note": "Closed since June 2020: the city is looking for a new operator (https://www.kochinews.co.jp/article/detail/981082; https://kaiten-heiten.com/utoco/)"
+    },
+    "node/11544719969": {
+      "set": {
+        "notice": "It takes one group a day, and plans to close at the end of February 2027.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://kurasusaki.com/blog/news/74445/",
+        "https://kurasusaki.com/",
+        "https://sta2020.com/susaki_info/stay/7749/"
+      ]
+    },
+    "node/1651256522": {
+      "set": {
+        "notice": "Free, but reserve by phone and collect a permit by 5 pm. Closed from December 29 to January 3.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://tukimiyama.sakura.ne.jp/guide.html"
+      ]
+    },
+    "node/11535055771": {
+      "set": {
+        "notice": "Closed on Saturdays. There are no shops nearby, so bring food.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://henrohouse.jp/en/houses/53",
+        "https://min88.jp/inn/890/",
+        "https://hagimorilist.com/遍路宿一覧リスト/"
+      ]
+    },
+    "node/11377109969": {
+      "set": {
+        "hours": "Apr-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://www.iwk.ne.jp/~seinan/navi_ougata_camp.html",
+        "https://kuroshio-kanko.net/info/irinomatsubaracampjyo/"
+      ]
+    },
+    "way/1317150632": {
+      "set": {
+        "nameLocalized": {
+          "ja": "Shimanto Hütte"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://min88.jp/inn/806/",
+        "https://henro88map.com/wp-content/uploads/2026/10/Shikoku-Japan-88-Route-Guide-2025-Update-November-2026.pdf",
+        "https://ohenrocompass.com/ja/%e5%ae%bf%e6%b3%8a%e3%82%ac%e3%82%a4%e3%83%89/%e5%ae%bf%e6%a4%9c%e7%b4%a2/"
+      ],
+      "name": "Shimanto Hütte"
+    },
+    "node/11416936769": {
+      "set": {
+        "contact": {
+          "phone": "+81888942536",
+          "url": "https://www.henro-guesthouse.com/haruno/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.henro-guesthouse.com/haruno/",
+        "https://www.city.kochi.kochi.jp/soshiki/36/opendata.html",
+        "https://min88.jp/inn/1309/"
+      ]
+    },
+    "node/11531758569": {
+      "set": {
+        "contact": {
+          "phone": "+815054823336"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://kochi-tabi.jp/search_spot_inn.html?id=3978",
+        "https://higashi-kochi.jp/hotel/?area=9"
+      ]
     }
   },
   "added": [
@@ -1003,6 +1180,7 @@
     "https://higashi-kochi.jp/stay/post-82.html",
     "https://kurashinonekko.com/",
     "https://oceanrivermountain-retreat.business.site/",
-    "https://www.muroto-kadoya.com/about_kadoya.html"
+    "https://www.muroto-kadoya.com/about_kadoya.html",
+    "http://www.hotel-cairns.net/"
   ]
 }

@@ -240,14 +240,18 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "本木ビジネスホテル",
+        "name": "Hondai Business Hotel",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/5980700786",
         "nameLocalized": {
-          "ja": "本木ビジネスホテル"
+          "ja": "本大ビジネスホテル"
         },
+        "contact": {
+          "phone": "+81875241384"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 1,
         "kmFromStart": 43.6,
         "offRouteMeters": 200,
@@ -1121,15 +1125,19 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "Yashima Royal Hotel",
+        "name": "Hotel Taiyo Noen Yashima",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/2000655100",
         "nameLocalized": {
-          "ja": "屋島ロイヤルホテル"
+          "ja": "ホテルたいよう農園 屋島"
         },
-        "checkedOn": "2023-12-31",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+81878135100",
+          "url": "https://hotel.taiyo-noen.com/yashima/"
+        },
         "stageIndex": 3,
         "kmFromStart": 127.7,
         "offRouteMeters": 330,
@@ -1391,6 +1399,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "Closed from December 26, 2026 to January 3, 2027, and on some weekends. Its website lists the days.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 162.6,
         "offRouteMeters": 10
@@ -1438,7 +1448,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "Guesthouse Mocha",
+        "name": "Oyado & Cafe Bar Moka",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
@@ -1452,6 +1462,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 184.5,
         "offRouteMeters": 550,

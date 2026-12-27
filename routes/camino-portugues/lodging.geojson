@@ -248,7 +248,7 @@
         "routeId": "camino-portugues",
         "name": "Pensão Mondariz",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12453514117",
         "stageIndex": 0,
@@ -1109,29 +1109,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node6640652577",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6090437,
-          41.1460603
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Loft by Gio Rodrigues",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/6640652577",
-        "stageIndex": 0,
-        "kmFromStart": 0,
-        "offRouteMeters": 370,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node6647823872",
       "geometry": {
         "type": "Point",
@@ -1150,53 +1127,6 @@
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 40,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node6647823985",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6098546,
-          41.1441169
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "ORM Chã Apartments",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/6647823985",
-        "stageIndex": 0,
-        "kmFromStart": 0,
-        "offRouteMeters": 150,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node6647823995",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.609923,
-          41.1440531
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Cats Hostels",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/6647823995",
-        "checkedOn": "2024-06-10",
-        "stageIndex": 0,
-        "kmFromStart": 0,
-        "offRouteMeters": 140,
         "locality": "Porto"
       }
     },
@@ -1632,7 +1562,7 @@
         "routeId": "camino-portugues",
         "name": "Pensão Astória",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/211479392",
         "stageIndex": 0,
@@ -1683,7 +1613,7 @@
         "routeId": "camino-portugues",
         "name": "Apart-Hotel Porto Sol",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "hotel",
         "source": "osm",
         "osmId": "way/211737434",
         "stageIndex": 0,
@@ -3184,29 +3114,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node9895792870",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6151719,
-          41.1402806
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Riverside Apartments",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/9895792870",
-        "stageIndex": 0,
-        "kmFromStart": 0.3,
-        "offRouteMeters": 290,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way210738233",
       "geometry": {
         "type": "Point",
@@ -3329,29 +3236,6 @@
         "stageIndex": 0,
         "kmFromStart": 0.4,
         "offRouteMeters": 220,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node12505592123",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6145791,
-          41.142998
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Oporto Tourist Apartments",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/12505592123",
-        "stageIndex": 0,
-        "kmFromStart": 0.4,
-        "offRouteMeters": 20,
         "locality": "Porto"
       }
     },
@@ -3950,29 +3834,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node12453706949",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6041322,
-          41.1505008
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Blue Tiles",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/12453706949",
-        "stageIndex": 0,
-        "kmFromStart": 0.6,
-        "offRouteMeters": 980,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node12543621083",
       "geometry": {
         "type": "Point",
@@ -4258,7 +4119,7 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Sport Hostel Lissabon",
+        "name": "Change The World Hostels Porto Santa Catarina",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -4266,6 +4127,7 @@
         "contact": {
           "phone": "+351223265681"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0.6,
         "offRouteMeters": 750,
@@ -4422,13 +4284,12 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/6647824261",
-        "contact": {
-          "phone": "+351222085365",
-          "url": "https://rosalmahostel.com/"
-        },
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+351222085365"
+        },
         "stageIndex": 0,
         "kmFromStart": 0.6,
         "offRouteMeters": 890,
@@ -4507,8 +4368,7 @@
         "source": "osm",
         "osmId": "node/7992524124",
         "contact": {
-          "phone": "+351962311656",
-          "url": "https://bofernandestomas.com/"
+          "phone": "+351962311656"
         },
         "stageIndex": 0,
         "kmFromStart": 0.6,
@@ -4918,35 +4778,13 @@
         "source": "osm",
         "osmId": "way/266654329",
         "contact": {
-          "phone": "+351222013478",
+          "phone": "+351229769300",
           "url": "https://www.ocahotels.com/hoteles/oca-flores-hotel-boutique"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0.6,
         "offRouteMeters": 80,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way365208782",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.606443,
-          41.1487531
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Oporto City Center Appartments",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "way/365208782",
-        "stageIndex": 0,
-        "kmFromStart": 0.6,
-        "offRouteMeters": 710,
         "locality": "Porto"
       }
     },
@@ -4964,9 +4802,13 @@
         "routeId": "camino-portugues",
         "name": "Hotel Século",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "hotel",
         "source": "osm",
         "osmId": "way/365587089",
+        "contact": {
+          "phone": "+351225099120"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0.6,
         "offRouteMeters": 850,
@@ -5106,9 +4948,13 @@
         "routeId": "camino-portugues",
         "name": "Residencial Caldeira",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/2729082522",
+        "contact": {
+          "phone": "+351222088603"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0.8,
         "offRouteMeters": 130,
@@ -6243,29 +6089,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node11228689137",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6149837,
-          41.1498292
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "invictus hostel porto",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/11228689137",
-        "stageIndex": 0,
-        "kmFromStart": 1.3,
-        "offRouteMeters": 140,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node11417637391",
       "geometry": {
         "type": "Point",
@@ -6424,7 +6247,7 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Pilop Design Hostel & Bar",
+        "name": "Pilot Hostel",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -6435,6 +6258,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 1.3,
         "offRouteMeters": 150,
@@ -6817,7 +6641,7 @@
         "routeId": "camino-portugues",
         "name": "Pensão Favorita",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/11432217596",
         "contact": {
@@ -8049,6 +7873,10 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/10567307345",
+        "contact": {
+          "phone": "+351222081050"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 2.1,
         "offRouteMeters": 190,
@@ -8423,13 +8251,13 @@
         "source": "osm",
         "osmId": "node/14014672202",
         "contact": {
-          "phone": "+351937167957",
+          "phone": "+351960478216",
           "url": "https://www.casinhasnocarolinaporto.com"
         },
         "amenities": [
           "wifi"
         ],
-        "checkedOn": "2026-07-14",
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 2.4,
         "offRouteMeters": 210,
@@ -8500,7 +8328,7 @@
         "routeId": "camino-portugues",
         "name": "Residencial Costa Verde",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12778305501",
         "stageIndex": 0,
@@ -8884,29 +8712,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way372196853",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6285482,
-          41.2006926
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Havai",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/372196853",
-        "stageIndex": 0,
-        "kmFromStart": 7.3,
-        "offRouteMeters": 410,
-        "locality": "São Mamede de Infesta"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way1378342581",
       "geometry": {
         "type": "Point",
@@ -8917,11 +8722,15 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Estalagem da Via Norte",
+        "name": "ViaNorte Hotel",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/1378342581",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+351229448294"
+        },
         "stageIndex": 0,
         "kmFromStart": 9,
         "offRouteMeters": 810,
@@ -9032,6 +8841,10 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/10727037048",
+        "contact": {
+          "phone": "+351229482128"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 13.7,
         "offRouteMeters": 540,
@@ -9373,8 +9186,9 @@
         "source": "osm",
         "osmId": "node/13195643301",
         "contact": {
-          "phone": "+351913207459"
+          "phone": "+351927440357"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 1,
         "kmFromStart": 45.5,
         "offRouteMeters": 10,
@@ -9668,12 +9482,13 @@
         "osmId": "node/9578170686",
         "rooms": 7,
         "contact": {
-          "phone": "+351253185819",
+          "phone": "+351932117730",
           "url": "https://residencial41.wixsite.com/residencial41?lang=en"
         },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 55.3,
         "offRouteMeters": 200,
@@ -9912,6 +9727,8 @@
           "breakfast",
           "dinner"
         ],
+        "notice": "Closed in winter. It has ten beds, so call early.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 73.5,
         "offRouteMeters": 40,
@@ -9961,9 +9778,9 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/13197870903",
-        "contact": {
-          "phone": "+351946257171"
-        },
+        "contact": {},
+        "notice": "Sources disagree on whether it is still open.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 77.9,
         "offRouteMeters": 10,
@@ -9987,6 +9804,10 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/2477489349",
+        "contact": {
+          "phone": "+351258943775"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 81.4,
         "offRouteMeters": 420,
@@ -10010,6 +9831,10 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/14101306349",
+        "contact": {
+          "phone": "+351916164877"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 83.3,
         "offRouteMeters": 960,
@@ -10059,6 +9884,10 @@
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+351258751321"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 86.1,
         "offRouteMeters": 230,
@@ -10139,9 +9968,10 @@
         "source": "osm",
         "osmId": "node/1930169281",
         "contact": {
-          "phone": "+351253254197",
+          "phone": "+351258009008",
           "url": "https://www.hotelimperiodonorte.com/"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 86.7,
         "offRouteMeters": 50,
@@ -10322,6 +10152,8 @@
         "contact": {
           "phone": "+351915215020"
         },
+        "notice": "You sleep in tents. It may close from November to mid-March.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 3,
         "kmFromStart": 92.7,
         "offRouteMeters": 100
@@ -10625,6 +10457,8 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/14201743401",
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 4,
         "kmFromStart": 113.6,
         "offRouteMeters": 10,
@@ -10679,13 +10513,17 @@
         "routeId": "camino-portugues",
         "name": "Albergue Quinta Estrada Romana",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/9761194758",
         "rooms": 3,
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+351933736078"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 4,
         "kmFromStart": 116.2,
         "offRouteMeters": 10,
@@ -10894,6 +10732,7 @@
         "checkedOn": "2026-12-26",
         "host": "municipal",
         "notice": "Closed for renovation since November 27, 2026. The town expects to reopen it in 2027 but has not given a date.",
+        "closed": true,
         "stageIndex": 4,
         "kmFromStart": 122.7,
         "offRouteMeters": 70,
@@ -11187,6 +11026,8 @@
         "contact": {
           "phone": "+34644557194"
         },
+        "notice": "Closed from December to February.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 126.3,
         "offRouteMeters": 60,
@@ -11268,8 +11109,8 @@
         "contact": {
           "phone": "+34650820685"
         },
-        "notice": "Reported closed in 2026. Call before counting on it.",
-        "checkedOn": "2026-12-26",
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 126.6,
         "offRouteMeters": 10,
@@ -11330,7 +11171,7 @@
         "capacity": 22,
         "rooms": 3,
         "contact": {
-          "phone": "+34661334050"
+          "phone": "+34686342075"
         },
         "hours": "12:00-14:00,16:30-21:00",
         "amenities": [
@@ -11338,6 +11179,7 @@
           "laundry",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 126.9,
         "offRouteMeters": 10,
@@ -11405,29 +11247,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way1270419922",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.629703,
-          42.0845458
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Motel Trébol",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/1270419922",
-        "stageIndex": 5,
-        "kmFromStart": 131.8,
-        "offRouteMeters": 620,
-        "locality": "Montes dos Cucos"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way823337556",
       "geometry": {
         "type": "Point",
@@ -11440,12 +11259,28 @@
         "routeId": "camino-portugues",
         "name": "Albergue Casa Alternativo y Bar",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "way/823337556",
         "contact": {
-          "phone": "+34722519452"
+          "phone": "+34622900377"
         },
+        "hours": "Feb 15-Nov 15",
+        "seasonalAvailability": {
+          "openMonths": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 134.9,
         "offRouteMeters": 490,
@@ -11616,9 +11451,9 @@
         "osmId": "node/4786691996",
         "capacity": 40,
         "contact": {
-          "phone": "+34604034301",
-          "url": "http://www.alojamientocaminoportugues.com"
+          "phone": "+34604034301"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 143,
         "offRouteMeters": 90,
@@ -12483,6 +12318,8 @@
         "subtype": "campsite",
         "source": "osm",
         "osmId": "way/236255903",
+        "notice": "Guests reported in 2026 that it has closed. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 7,
         "kmFromStart": 160.9,
         "offRouteMeters": 990,
@@ -12627,7 +12464,19 @@
         "amenities": [
           "kitchen"
         ],
-        "checkedOn": "2024-06-06",
+        "checkedOn": "2026-12-27",
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
         "stageIndex": 7,
         "kmFromStart": 165.1,
         "offRouteMeters": 10,
@@ -12781,53 +12630,6 @@
         "kmFromStart": 168,
         "offRouteMeters": 660,
         "locality": "O Vao"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way1121262841",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6322121,
-          42.3666624
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Motel El Edén",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/1121262841",
-        "checkedOn": "2025-02-28",
-        "stageIndex": 7,
-        "kmFromStart": 170.8,
-        "offRouteMeters": 650,
-        "locality": "Casfalcón"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node13808932901",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6293835,
-          42.3785307
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Hotel con encanto",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "node/13808932901",
-        "stageIndex": 7,
-        "kmFromStart": 172.2,
-        "offRouteMeters": 100,
-        "locality": "O Alcouce"
       }
     },
     {
@@ -13237,7 +13039,7 @@
         "routeId": "camino-portugues",
         "name": "Pensión Santa Clara",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12540016251",
         "amenities": [
@@ -13457,7 +13259,7 @@
         "routeId": "camino-portugues",
         "name": "Acolá Hostel Sport",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/6646940086",
         "capacity": 18,
@@ -13801,7 +13603,20 @@
           "laundry",
           "breakfast"
         ],
-        "checkedOn": "2024-06-08",
+        "checkedOn": "2026-12-27",
+        "hours": "Mar 1-Oct 31",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
         "stageIndex": 8,
         "kmFromStart": 197.5,
         "offRouteMeters": 20,
@@ -14070,8 +13885,7 @@
         "capacity": 38,
         "rooms": 5,
         "contact": {
-          "phone": "+34986540165",
-          "url": "http://www.ocruceiroalbergue.com/"
+          "phone": "+34986540165"
         },
         "hours": "Mar 06-Oct 31",
         "seasonalAvailability": {
@@ -14089,6 +13903,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "A guide says the hostel has closed and only the hotel remains. Call before counting on a bunk.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 9,
         "kmFromStart": 199.1,
         "offRouteMeters": 200,
@@ -14576,6 +14392,10 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/12147699904",
+        "contact": {
+          "phone": "+34620164332"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 9,
         "kmFromStart": 216,
         "offRouteMeters": 10,
@@ -15110,7 +14930,7 @@
         "routeId": "camino-portugues",
         "name": "Hostel & Rooms Casa Maia",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/13744789501",
         "contact": {
@@ -15199,13 +15019,14 @@
         "capacity": 18,
         "rooms": 2,
         "contact": {
-          "phone": "+34615777993",
+          "phone": "+34694912784",
           "url": "https://www.olagardejesus.com"
         },
         "amenities": [
           "wifi"
         ],
-        "checkedOn": "2025-09-19",
+        "checkedOn": "2026-12-27",
+        "notice": "From late December to mid-March it opens only if you book first.",
         "stageIndex": 10,
         "kmFromStart": 223.3,
         "offRouteMeters": 90,
@@ -15547,9 +15368,10 @@
         "source": "osm",
         "osmId": "node/11626799269",
         "contact": {
-          "phone": "+34981536418",
+          "phone": "+34645749245",
           "url": "https://www.acasadasbentinas.com/"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 235.1,
         "offRouteMeters": 550,
@@ -15635,6 +15457,8 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/1527497096",
+        "notice": "A holiday home, so arrange your stay before you walk there.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 237.3,
         "offRouteMeters": 920,
@@ -15856,14 +15680,13 @@
         "host": "private",
         "capacity": 24,
         "rooms": 2,
-        "contact": {
-          "phone": "+34639228617",
-          "url": "http://www.alberguelaestacion.com/"
-        },
         "hours": "07:00+",
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+34639228617"
+        },
         "stageIndex": 10,
         "kmFromStart": 241.9,
         "offRouteMeters": 790,
@@ -15967,7 +15790,7 @@
         "routeId": "camino-portugues",
         "name": "ArArAt",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12097712312",
         "rooms": 6,
@@ -15978,7 +15801,7 @@
           "wifi"
         ],
         "reservable": true,
-        "checkedOn": "2024-08-08",
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 242.3,
         "offRouteMeters": 150,
@@ -16670,7 +16493,7 @@
         "routeId": "camino-portugues",
         "name": "Pensión Santa Cruz",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/11234499939",
         "checkedOn": "2026-05-27",
@@ -16741,7 +16564,7 @@
         "routeId": "camino-portugues",
         "name": "Guesthouse Hostel - run by Maria",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/5041666126",
         "nameLocalized": {
@@ -17002,7 +16825,7 @@
         "routeId": "camino-portugues",
         "name": "Hostal Airas Nunes",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/5600720659",
         "contact": {
@@ -17152,9 +16975,27 @@
         "routeId": "camino-portugues",
         "name": "O Códice",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/193319769",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34881183034"
+        },
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
         "stageIndex": 10,
         "kmFromStart": 242.9,
         "offRouteMeters": 10,
@@ -17198,13 +17039,13 @@
         "routeId": "camino-portugues",
         "name": "Hospedería San Martín Pinario",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/10873286105",
         "contact": {
           "phone": "+34981560282"
         },
-        "checkedOn": "2025-02-28",
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 150,
@@ -17298,9 +17139,10 @@
         "routeId": "camino-portugues",
         "name": "Hostal Costa Azul",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12090095469",
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 340,
@@ -17348,9 +17190,15 @@
         "routeId": "camino-portugues",
         "name": "Stellae Luscofusco",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12626280090",
+        "notice": "A review site lists it as closed for now. Call before counting on it.",
+        "contact": {
+          "phone": "+34981309686",
+          "url": "https://www.luscofusco.es/"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 900,
@@ -17401,6 +17249,24 @@
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+34881974992"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 180,
@@ -17458,13 +17324,14 @@
         "host": "private",
         "capacity": 20,
         "contact": {
-          "phone": "+34981582920",
+          "phone": "+34881092981",
           "url": "http://www.fogarteodomiro.com/"
         },
         "hours": "10:00-23:00",
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 390,
@@ -17568,16 +17435,21 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Albergue Roots & Boots",
+        "name": "Hotel Gaio 7",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "hotel",
         "source": "osm",
         "osmId": "node/2598587758",
         "host": "private",
         "capacity": 48,
+        "contact": {
+          "phone": "+34664190138",
+          "url": "https://hotelgaio7.es/"
+        },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 390,
@@ -17641,7 +17513,21 @@
         "amenities": [
           "wifi"
         ],
-        "checkedOn": "2024-05-20",
+        "checkedOn": "2026-12-27",
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 980,
@@ -17834,37 +17720,6 @@
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 350,
-        "locality": "Santiago de Compostela"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node4773459313",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.5393085,
-          42.887161
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Albergue Basquiños 45",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/4773459313",
-        "rooms": 10,
-        "contact": {
-          "phone": "+34661894536"
-        },
-        "amenities": [
-          "wifi"
-        ],
-        "checkedOn": "2025-02-28",
-        "stageIndex": 10,
-        "kmFromStart": 243,
-        "offRouteMeters": 930,
         "locality": "Santiago de Compostela"
       }
     },
@@ -18180,9 +18035,14 @@
         "routeId": "camino-portugues",
         "name": "Habitaciones Oxford",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/193117478",
+        "contact": {
+          "phone": "+34981194374",
+          "url": "https://www.hotelsantiagodecompostelaoxfordsuites.com/"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 220,
@@ -18393,6 +18253,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 210,
@@ -18479,6 +18341,8 @@
           "wifi",
           "wheelchair"
         ],
+        "notice": "Closed for renovation until February 2027.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 310,
@@ -18557,9 +18421,14 @@
         "routeId": "camino-portugues",
         "name": "O Patrón",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/542929715",
+        "contact": {
+          "phone": "+34981576487",
+          "url": "https://www.hostalparrilladaopatron.com/"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 190,

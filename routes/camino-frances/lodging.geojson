@@ -3,60 +3,55 @@
   "features": [
     {
       "type": "Feature",
-      "id": "lodging-node10802492229",
+      "id": "lodging-casa-camino-real-saint-jean",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.2363001,
-          43.163099
+          -1.236804,
+          43.162944
         ]
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Plan B",
+        "name": "Casa Camino Real",
         "type": "accommodation",
         "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/10802492229",
-        "amenities": [
-          "wifi"
-        ],
-        "checkedOn": "2023-04-11",
+        "source": "curated",
+        "contact": {
+          "phone": "+33789513282"
+        },
+        "capacity": 4,
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0,
-        "offRouteMeters": 110,
+        "offRouteMeters": 80,
         "locality": "Saint-Jean-Pied-de-Port"
       }
     },
     {
       "type": "Feature",
-      "id": "lodging-node2408296585",
+      "id": "lodging-esteban-etxea",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.2347022,
-          43.1636988
+          -1.236121,
+          43.163285
         ]
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Refuge Municipal Accueil Pelerin",
+        "name": "Esteban Etxea",
         "type": "accommodation",
         "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/2408296585",
-        "host": "municipal",
-        "capacity": 32,
+        "source": "curated",
         "contact": {
-          "phone": "+33559370509",
-          "url": "http://www.aucoeurduchemin.org"
+          "phone": "+33638228005"
         },
-        "amenities": [
-          "wifi"
-        ],
+        "capacity": 10,
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0,
-        "offRouteMeters": 250,
+        "offRouteMeters": 140,
         "locality": "Saint-Jean-Pied-de-Port"
       }
     },
@@ -80,15 +75,26 @@
         "capacity": 14,
         "rooms": 5,
         "contact": {
-          "phone": "+33559370236",
-          "url": "http://gitecompostella.jimdo.com/english/"
+          "phone": "+33559370236"
         },
         "amenities": [
           "wifi",
           "kitchen",
           "breakfast"
         ],
-        "checkedOn": "2023-04-11",
+        "checkedOn": "2026-12-27",
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 280,
@@ -162,7 +168,20 @@
           "phone": "+33559370022",
           "url": "https://centralhotel64.com/"
         },
-        "hours": "Mo-Su 07:30-23:00",
+        "hours": "Apr-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 100,
@@ -181,7 +200,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Esponda",
+        "name": "Villa Esponda",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -191,8 +210,27 @@
         },
         "rooms": 8,
         "contact": {
-          "phone": "+33679075252"
+          "phone": "+33610465479",
+          "url": "https://www.villaesponda.com/"
         },
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 220,
@@ -220,7 +258,8 @@
         "contact": {
           "phone": "+33559370366"
         },
-        "checkedOn": "2024-09-04",
+        "checkedOn": "2026-12-27",
+        "notice": "We could not confirm that it is still open. Call before counting on it.",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 180,
@@ -288,7 +327,7 @@
         "capacity": 18,
         "rooms": 4,
         "contact": {
-          "phone": "+33559372468",
+          "phone": "+33630028667",
           "url": "https://www.beilari.info/"
         },
         "hours": "Apr-Oct",
@@ -303,6 +342,7 @@
             10
           ]
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 160,
@@ -323,70 +363,35 @@
         "routeId": "camino-frances",
         "name": "Maison E. Bernat",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/5209321425",
         "host": "private",
         "rooms": 3,
+        "contact": {
+          "phone": "+33621328641"
+        },
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "phone": "+33559372310"
-        },
-        "stageIndex": 0,
-        "kmFromStart": 0,
-        "offRouteMeters": 90,
-        "locality": "Saint-Jean-Pied-de-Port"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node5209321426",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.2369557,
-          43.1626877
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Ultreïa",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/5209321426",
-        "nameLocalized": {
-          "fr": "Gîte Ultreïa"
-        },
-        "host": "private",
-        "capacity": 11,
-        "rooms": 2,
-        "hours": "Apr-Oct",
+        "checkedOn": "2026-12-27",
+        "hours": "Mar-Nov",
         "seasonalAvailability": {
           "openMonths": [
+            3,
             4,
             5,
             6,
             7,
             8,
             9,
-            10
+            10,
+            11
           ]
-        },
-        "amenities": [
-          "wifi",
-          "kitchen",
-          "laundry",
-          "breakfast"
-        ],
-        "contact": {
-          "phone": "+33680884622"
         },
         "stageIndex": 0,
         "kmFromStart": 0,
-        "offRouteMeters": 40,
+        "offRouteMeters": 90,
         "locality": "Saint-Jean-Pied-de-Port"
       }
     },
@@ -402,18 +407,19 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Izaxulo",
+        "name": "Gîte Izaxulo",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/5209321428",
         "nameLocalized": {
           "fr": "Gite Izaxulo"
         },
         "contact": {
-          "phone": "+33524341900",
-          "url": "https://www.gite-izaxulo.com/"
+          "phone": "+33684331205"
         },
+        "capacity": 22,
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 180,
@@ -432,17 +438,36 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Gite Makila",
+        "name": "Maison Mâje",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/5209321429",
         "contact": {
-          "phone": "+33663101346"
+          "phone": "+33672523998",
+          "url": "https://magiemaje.com/"
         },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 160,
@@ -469,8 +494,8 @@
         "host": "private",
         "capacity": 48,
         "contact": {
-          "phone": "+33559491086",
-          "url": "http://aubergedupelerin.com/"
+          "phone": "+33659607377",
+          "url": "https://www.aubergedupelerin.net/"
         },
         "hours": "Mar-Oct",
         "seasonalAvailability": {
@@ -488,6 +513,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 130,
@@ -573,16 +599,16 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Hôtel Ramuntcho",
+        "name": "Hostel 20 Ramuntcho",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/8725359368",
         "contact": {
-          "phone": "+33559370391",
-          "url": "https://www.hotel-ramuntcho.com/"
+          "phone": "+33961070023",
+          "url": "https://www.hostel20-ramuntcho.fr/"
         },
-        "checkedOn": "2023-04-11",
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 100,
@@ -610,9 +636,10 @@
           "fr": "Les Remparts"
         },
         "contact": {
-          "phone": "+33559371379",
+          "phone": "+33676122858",
           "url": "https://www.hoteldesremparts.fr/"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 170,
@@ -642,6 +669,22 @@
         "contact": {
           "phone": "+33617103189"
         },
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "notice": "Closed until February 28, 2027.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 260,
@@ -668,7 +711,21 @@
         "capacity": 14,
         "rooms": 5,
         "contact": {
-          "phone": "+33559370053"
+          "phone": "+33609602792"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Mar-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
         },
         "stageIndex": 0,
         "kmFromStart": 0,
@@ -695,34 +752,12 @@
         "osmId": "node/9237756879",
         "capacity": 15,
         "contact": {
-          "phone": "+33620731117"
+          "phone": "+33630997561"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 240,
-        "locality": "Saint-Jean-Pied-de-Port"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way64594328",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.2371278,
-          43.1640292
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Gîtes Izaxulo",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "way/64594328",
-        "stageIndex": 0,
-        "kmFromStart": 0,
-        "offRouteMeters": 190,
         "locality": "Saint-Jean-Pied-de-Port"
       }
     },
@@ -754,39 +789,23 @@
           "breakfast",
           "wheelchair"
         ],
-        "checkedOn": "2026-06-03",
-        "stageIndex": 0,
-        "kmFromStart": 0.1,
-        "offRouteMeters": 10,
-        "locality": "Saint-Jean-Pied-de-Port"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node3352831027",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.2409287,
-          43.1629951
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Maison Ziberoa",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "source": "osm",
-        "osmId": "node/3352831027",
-        "host": "private",
-        "rooms": 4,
-        "contact": {
-          "phone": "+33661235944",
-          "url": "http://www.ziberoa.com/"
+        "checkedOn": "2026-12-27",
+        "hours": "Mar 16-Oct 20",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
         },
         "stageIndex": 0,
         "kmFromStart": 0.1,
-        "offRouteMeters": 310,
+        "offRouteMeters": 10,
         "locality": "Saint-Jean-Pied-de-Port"
       }
     },
@@ -863,6 +882,50 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-gite-larraldia",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.245423,
+          43.163281
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Gîte Larraldia",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "contact": {
+          "phone": "+33633888217"
+        },
+        "capacity": 12,
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "stageIndex": 0,
+        "kmFromStart": 0.2,
+        "offRouteMeters": 650,
+        "locality": "Uhart-Cize"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-node2417759212",
       "geometry": {
         "type": "Point",
@@ -882,7 +945,19 @@
         "contact": {
           "phone": "+33559376517"
         },
-        "checkedOn": "2023-04-11",
+        "checkedOn": "2026-12-27",
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
         "stageIndex": 0,
         "kmFromStart": 0.2,
         "offRouteMeters": 0,
@@ -910,6 +985,20 @@
         "amenities": [
           "wifi"
         ],
+        "hours": "Mar-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+33559373588"
         },
@@ -939,16 +1028,60 @@
         "host": "private",
         "rooms": 5,
         "contact": {
-          "phone": "+33559370232",
-          "url": "http://www.donamaria.fr/"
+          "phone": "+33622488800"
         },
         "amenities": [
           "wifi"
         ],
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0.4,
         "offRouteMeters": 300,
         "locality": "Eiheraberri"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-gite-zazpiak-bat",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.239551,
+          43.157922
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Gîte Zazpiak Bat",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+33631011963",
+          "url": "http://www.gite-zazpiak-bat.com/"
+        },
+        "checkedOn": "2026-12-27",
+        "stageIndex": 0,
+        "kmFromStart": 0.5,
+        "offRouteMeters": 0,
+        "locality": "Larroinea"
       }
     },
     {
@@ -965,7 +1098,7 @@
         "routeId": "camino-frances",
         "name": "Villa Goxoki",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/1216797363",
         "contact": {
@@ -974,6 +1107,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 1.1,
         "offRouteMeters": 60,
@@ -1007,10 +1141,50 @@
           "breakfast",
           "dinner"
         ],
+        "hours": "Mar-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 1.4,
         "offRouteMeters": 20,
         "locality": "Zihe"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-gite-antton",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2397,
+          43.1445
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Gîte Antton",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+33665195073"
+        },
+        "capacity": 14,
+        "checkedOn": "2026-12-27",
+        "stageIndex": 0,
+        "kmFromStart": 2.2,
+        "offRouteMeters": 40
       }
     },
     {
@@ -1032,9 +1206,9 @@
         "osmId": "way/82849250",
         "capacity": 22,
         "contact": {
-          "phone": "+33559371117",
-          "url": "http://www.sejour-pays-basque.fr/"
+          "phone": "+33559491303"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 5.1,
         "offRouteMeters": 20,
@@ -1060,7 +1234,7 @@
         "osmId": "node/2418174011",
         "capacity": 12,
         "contact": {
-          "phone": "+33681497956",
+          "phone": "+33638269738",
           "url": "http://www.refuge-orisson.com/"
         },
         "hours": "Apr 1-Oct 15",
@@ -1075,6 +1249,7 @@
             10
           ]
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 6.4,
         "offRouteMeters": 20,
@@ -1104,10 +1279,9 @@
           "phone": "+33638269738",
           "url": "https://www.refuge-orisson.com"
         },
-        "hours": "Mar-Oct",
+        "hours": "Apr-Oct 17",
         "seasonalAvailability": {
           "openMonths": [
-            3,
             4,
             5,
             6,
@@ -1118,6 +1292,7 @@
           ]
         },
         "reservable": true,
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 7.5,
         "offRouteMeters": 10
@@ -1140,7 +1315,7 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/9572026791",
-        "capacity": 4,
+        "capacity": 14,
         "rooms": 2,
         "contact": {
           "phone": "+33661929743",
@@ -1150,6 +1325,7 @@
           "wifi"
         ],
         "reservable": true,
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 8.4,
         "offRouteMeters": 90,
@@ -1168,9 +1344,9 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Erromesen aterpetxea",
+        "name": "Albergue de Peregrinos de Roncesvalles",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/1896340970",
         "nameLocalized": {
@@ -1201,6 +1377,7 @@
           "wifi",
           "kitchen"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 1,
         "kmFromStart": 24.2,
         "offRouteMeters": 160,
@@ -1300,41 +1477,6 @@
         "stageIndex": 1,
         "kmFromStart": 24.3,
         "offRouteMeters": 30,
-        "locality": "Orreaga / Roncesvalles"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way42798231",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.3194434,
-          43.0084442
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Orreagako ostatua",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "way/42798231",
-        "nameLocalized": {
-          "es": "La Posada de Roncesvalles",
-          "eu": "Orreagako ostatua"
-        },
-        "rooms": 19,
-        "contact": {
-          "phone": "+34948760225",
-          "url": "https://laposada.roncesvalles.es"
-        },
-        "amenities": [
-          "wifi"
-        ],
-        "stageIndex": 1,
-        "kmFromStart": 24.3,
-        "offRouteMeters": 10,
         "locality": "Orreaga / Roncesvalles"
       }
     },
@@ -1511,7 +1653,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Juandeaburre",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/2214612832",
         "host": "private",
@@ -1645,7 +1787,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Hostal Haizea",
+        "name": "Albergue-Hostal Haizea",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -1663,6 +1805,7 @@
           "laundry",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 1,
         "kmFromStart": 30.6,
         "offRouteMeters": 280,
@@ -2098,11 +2241,15 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "El Camino",
+        "name": "Posada El Camino",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/5131166542",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34622688535"
+        },
         "stageIndex": 1,
         "kmFromStart": 37.7,
         "offRouteMeters": 10,
@@ -2218,7 +2365,7 @@
         "capacity": 12,
         "rooms": 20,
         "contact": {
-          "phone": "+34948304353",
+          "phone": "+34679667603",
           "url": "https://www.alberguesuseia.com/"
         },
         "amenities": [
@@ -2226,6 +2373,20 @@
           "breakfast",
           "dinner"
         ],
+        "checkedOn": "2026-12-27",
+        "hours": "Mar 16-Oct 18",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
         "stageIndex": 1,
         "kmFromStart": 45.5,
         "offRouteMeters": 530,
@@ -2253,7 +2414,7 @@
         "capacity": 20,
         "rooms": 10,
         "contact": {
-          "phone": "+34948304329",
+          "phone": "+34623430289",
           "url": "http://www.hosteriadezubiri.com/"
         },
         "hours": "Mar 15-Nov 30",
@@ -2273,6 +2434,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 45.6,
         "offRouteMeters": 170,
@@ -2490,13 +2652,14 @@
         "host": "private",
         "capacity": 10,
         "contact": {
-          "phone": "+34948304306",
+          "phone": "+34613039540",
           "url": "https://pensionusoa.com"
         },
         "amenities": [
           "wifi",
           "laundry"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 45.6,
         "offRouteMeters": 90,
@@ -2622,7 +2785,7 @@
         "capacity": 46,
         "rooms": 2,
         "contact": {
-          "phone": "+34628324186"
+          "phone": "+34621150718"
         },
         "hours": "Mar-Oct: 13:00-22:00",
         "seasonalAvailability": {
@@ -2637,6 +2800,7 @@
             10
           ]
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 1,
         "kmFromStart": 45.6,
         "offRouteMeters": 240,
@@ -2796,8 +2960,7 @@
         "capacity": 10,
         "rooms": 4,
         "contact": {
-          "phone": "+34948304554",
-          "url": "http://www.pensionperegrinolarrasoana.com"
+          "phone": "+34948304554"
         },
         "hours": "Apr-Sep",
         "seasonalAvailability": {
@@ -2810,54 +2973,11 @@
             9
           ]
         },
+        "notice": "It announced that it is closed for now. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 50.7,
         "offRouteMeters": 170,
-        "locality": "Larrasoaña"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node2966144935",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.5413075,
-          42.9014908
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Bide Ederra",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/2966144935",
-        "host": "private",
-        "capacity": 6,
-        "rooms": 2,
-        "hours": "Mar-Oct",
-        "seasonalAvailability": {
-          "openMonths": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ]
-        },
-        "amenities": [
-          "wifi"
-        ],
-        "contact": {
-          "phone": "+34948304692"
-        },
-        "stageIndex": 2,
-        "kmFromStart": 51,
-        "offRouteMeters": 110,
         "locality": "Larrasoaña"
       }
     },
@@ -2989,7 +3109,7 @@
         "host": "private",
         "capacity": 14,
         "contact": {
-          "phone": "+34699556741",
+          "phone": "+34616038685",
           "url": "https://laparadadezuriain.es"
         },
         "hours": "Mar-Oct",
@@ -3010,6 +3130,7 @@
           "laundry",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 54.7,
         "offRouteMeters": 10,
@@ -3037,7 +3158,7 @@
         "capacity": 18,
         "rooms": 3,
         "contact": {
-          "phone": "+34619436863",
+          "phone": "+34699617559",
           "url": "https://www.facebook.com/ZabaldikaCaminoSantiago/"
         },
         "hours": "Apr 15-Oct 15 14:30-22:00",
@@ -3059,6 +3180,7 @@
           "breakfast",
           "dinner"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 57.8,
         "offRouteMeters": 250,
@@ -3126,6 +3248,8 @@
           "wifi",
           "wheelchair"
         ],
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 60.5,
         "offRouteMeters": 870,
@@ -3156,7 +3280,7 @@
         "capacity": 34,
         "rooms": 4,
         "contact": {
-          "phone": "+34948332941",
+          "phone": "+34691619028",
           "url": "https://alberguetrinidadearre.com/"
         },
         "hours": "Mar 01-Dec 15 12:00-20:00",
@@ -3177,6 +3301,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 61.4,
         "offRouteMeters": 0,
@@ -3210,6 +3335,8 @@
           "wifi",
           "wheelchair"
         ],
+        "notice": "Closed from December 20, 2026 to January 10, 2027.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 61.8,
         "offRouteMeters": 400,
@@ -3237,7 +3364,7 @@
         "capacity": 48,
         "rooms": 5,
         "contact": {
-          "phone": "+34649713943",
+          "phone": "+34948517731",
           "url": "https://www.aterpevillava.org/"
         },
         "hours": "12:00-20:00",
@@ -3245,7 +3372,7 @@
           "wifi",
           "wheelchair"
         ],
-        "checkedOn": "2023-09-17",
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 61.9,
         "offRouteMeters": 140,
@@ -3271,13 +3398,12 @@
         "osmId": "node/3770768316",
         "host": "private",
         "rooms": 30,
-        "contact": {
-          "phone": "+34948330077",
-          "url": "http://www.hdoncarlos.com/"
-        },
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+34948330077"
+        },
         "stageIndex": 2,
         "kmFromStart": 61.9,
         "offRouteMeters": 550,
@@ -3439,40 +3565,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node2432631875",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.6352451,
-          42.8137802
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Xarma Hostel Aterpea",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/2432631875",
-        "host": "private",
-        "capacity": 24,
-        "rooms": 6,
-        "hours": "08:00-23:00",
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
-        "contact": {
-          "phone": "+34948046449"
-        },
-        "stageIndex": 2,
-        "kmFromStart": 65,
-        "offRouteMeters": 790,
-        "locality": "Pamplona"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node2432631873",
       "geometry": {
         "type": "Point",
@@ -3485,7 +3577,7 @@
         "routeId": "camino-frances",
         "name": "Albergue Casa Ibarrola",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/2432631873",
         "host": "private",
@@ -3498,6 +3590,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "Closed until March 25, 2027.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 65.6,
         "offRouteMeters": 0,
@@ -3902,7 +3996,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Navarra",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/3646396992",
         "stageIndex": 3,
@@ -4082,6 +4176,8 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/1431941947",
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 3,
         "kmFromStart": 66.2,
         "offRouteMeters": 110,
@@ -4129,9 +4225,11 @@
         "routeId": "camino-frances",
         "name": "Pensión Sarasate",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/6161003887",
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 3,
         "kmFromStart": 66.3,
         "offRouteMeters": 280,
@@ -4386,6 +4484,8 @@
           "wifi",
           "wheelchair"
         ],
+        "notice": "Mostly a residence for young athletes, with few beds for travelers. Call first.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 3,
         "kmFromStart": 67.4,
         "offRouteMeters": 990,
@@ -4415,30 +4515,6 @@
         "stageIndex": 3,
         "kmFromStart": 67.6,
         "offRouteMeters": 670,
-        "locality": "Pamplona"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node11229979573",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.6593687,
-          42.8076803
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "UB Alojamientos Universitarios",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/11229979573",
-        "checkedOn": "2023-09-28",
-        "stageIndex": 3,
-        "kmFromStart": 68.1,
-        "offRouteMeters": 200,
         "locality": "Pamplona"
       }
     },
@@ -4714,72 +4790,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way259660964",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.6767625,
-          42.7884301
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue de Maribel Roncal",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "way/259660964",
-        "capacity": 52,
-        "rooms": 5,
-        "hours": "14:00+",
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
-        "contact": {
-          "phone": "+34948183885"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 70.9,
-        "offRouteMeters": 50,
-        "locality": "Cizur Menor"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node1914162024",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.722546,
-          42.7478057
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue de Zariquiegui",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/1914162024",
-        "host": "private",
-        "capacity": 16,
-        "rooms": 2,
-        "hours": "14:00-22:00",
-        "amenities": [
-          "wifi"
-        ],
-        "contact": {
-          "phone": "+34948353353"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 77,
-        "offRouteMeters": 40,
-        "locality": "Zariquiegui / Zarikiegi"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node2966223629",
       "geometry": {
         "type": "Point",
@@ -4846,181 +4856,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way186885005",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.7609908,
-          42.70842
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Camino del Perdón",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "way/186885005",
-        "capacity": 28,
-        "rooms": 4,
-        "contact": {
-          "phone": "+34690841980",
-          "url": "http://www.caminodelperdon.es/"
-        },
-        "hours": "Mar 01- Nov 01: 08:30-21:30",
-        "seasonalAvailability": {
-          "openMonths": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-          ]
-        },
-        "amenities": [
-          "wifi"
-        ],
-        "stageIndex": 3,
-        "kmFromStart": 83.1,
-        "offRouteMeters": 30,
-        "locality": "Uterga"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node3519381058",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.7678539,
-          42.6922806
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue El Jardín de Muruzábal",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/3519381058",
-        "host": "private",
-        "capacity": 26,
-        "rooms": 5,
-        "hours": "Apr-Oct 12:00-22:00",
-        "seasonalAvailability": {
-          "openMonths": [
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ]
-        },
-        "amenities": [
-          "wifi"
-        ],
-        "contact": {
-          "phone": "+34696688399"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 85.2,
-        "offRouteMeters": 90,
-        "locality": "Muruzábal"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node3519399193",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.7702718,
-          42.6886418
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Mendizabal",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/3519399193",
-        "host": "private",
-        "capacity": 10,
-        "contact": {
-          "phone": "+34948344169"
-        },
-        "hours": "Mar 01-Nov 15: 12:00+",
-        "seasonalAvailability": {
-          "openMonths": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-          ]
-        },
-        "amenities": [
-          "wifi"
-        ],
-        "stageIndex": 3,
-        "kmFromStart": 85.6,
-        "offRouteMeters": 120,
-        "locality": "Muruzábal"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way1335937088",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.7855541,
-          42.6798097
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Usda",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "way/1335937088",
-        "capacity": 36,
-        "rooms": 3,
-        "contact": {
-          "phone": "+34676560927"
-        },
-        "hours": "Apr 15-Oct 31 13:30-22:00",
-        "seasonalAvailability": {
-          "openMonths": [
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ]
-        },
-        "stageIndex": 3,
-        "kmFromStart": 87.3,
-        "offRouteMeters": 20,
-        "locality": "Obanos"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node474811083",
       "geometry": {
         "type": "Point",
@@ -5070,7 +4905,7 @@
         "osmId": "way/118913464",
         "capacity": 16,
         "contact": {
-          "phone": "+34638498313",
+          "phone": "+34948341017",
           "url": "https://hotelalberguejakue.com"
         },
         "hours": "Mar-Nov: 12:00-20:00",
@@ -5093,6 +4928,7 @@
           "breakfast",
           "dinner"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 3,
         "kmFromStart": 89.1,
         "offRouteMeters": 20,
@@ -5243,6 +5079,9 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "Closed since at least 2022, with no reopening date given.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
         "stageIndex": 3,
         "kmFromStart": 89.9,
         "offRouteMeters": 90,
@@ -5344,7 +5183,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Plaza",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/1331761728",
         "stageIndex": 4,
@@ -5376,6 +5215,21 @@
         "amenities": [
           "wifi"
         ],
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 4,
         "kmFromStart": 90.3,
         "offRouteMeters": 60,
@@ -5401,10 +5255,6 @@
         "osmId": "way/111225805",
         "capacity": 100,
         "rooms": 5,
-        "contact": {
-          "phone": "+34948340220",
-          "url": "http://www.campingelreal.com/albergue-santiago-apostol-puente-la-reina-navarra.htm"
-        },
         "hours": "Apr-Oct 11:00-23:00",
         "seasonalAvailability": {
           "openMonths": [
@@ -5420,6 +5270,9 @@
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+34948340220"
+        },
         "stageIndex": 4,
         "kmFromStart": 90.4,
         "offRouteMeters": 410,
@@ -5443,10 +5296,6 @@
         "subtype": "campsite",
         "source": "osm",
         "osmId": "way/248875196",
-        "contact": {
-          "phone": "+34948340220",
-          "url": "http://www.campingelreal.com/"
-        },
         "hours": "Apr-Oct 11:00-23:00",
         "seasonalAvailability": {
           "openMonths": [
@@ -5464,60 +5313,13 @@
           "laundry",
           "wheelchair"
         ],
+        "contact": {
+          "phone": "+34948340220"
+        },
         "stageIndex": 4,
         "kmFromStart": 90.8,
         "offRouteMeters": 320,
         "locality": "Puente la Reina / Gares"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way1501456110",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.8627676,
-          42.669005
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Lurgorri",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "way/1501456110",
-        "nameLocalized": {
-          "es": "Albergue Lurgorri",
-          "eu": "Lurgorri Aterpea"
-        },
-        "host": "private",
-        "capacity": 12,
-        "rooms": 1,
-        "contact": {
-          "phone": "+34686521174",
-          "url": "http://lurgorriaterpea.wordpress.com/"
-        },
-        "hours": "Mar 01-Oct 31 14:00-22:00",
-        "seasonalAvailability": {
-          "openMonths": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ]
-        },
-        "amenities": [
-          "wifi"
-        ],
-        "stageIndex": 4,
-        "kmFromStart": 94.7,
-        "offRouteMeters": 10,
-        "locality": "Mañeru"
       }
     },
     {
@@ -5541,6 +5343,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "Sources disagree on whether it is open. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+34948342142"
         },
@@ -5675,52 +5479,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node1336896122",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.992831,
-          42.6591952
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue de Villatuerta (La Casa Mágica)",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/1336896122",
-        "host": "private",
-        "capacity": 40,
-        "rooms": 5,
-        "contact": {
-          "phone": "+34948536095",
-          "url": "http://www.alberguevillatuerta.com/"
-        },
-        "hours": "Apr-Oct 12:00-22:00",
-        "seasonalAvailability": {
-          "openMonths": [
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ]
-        },
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
-        "stageIndex": 4,
-        "kmFromStart": 107.5,
-        "offRouteMeters": 50,
-        "locality": "Villatuerta"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way111459750",
       "geometry": {
         "type": "Point",
@@ -5847,7 +5605,7 @@
         "capacity": 28,
         "rooms": 2,
         "contact": {
-          "phone": "+34948550431",
+          "phone": "+34654480239",
           "url": "https://www.estella-lizarra.com/eu/albergue-de-la-parroquia-de-san-miguel/"
         },
         "hours": "Apr-Oct 13:00-22:00",
@@ -5863,6 +5621,7 @@
           ]
         },
         "reservable": false,
+        "checkedOn": "2026-12-27",
         "stageIndex": 4,
         "kmFromStart": 111.3,
         "offRouteMeters": 250,
@@ -6027,7 +5786,7 @@
         "routeId": "camino-frances",
         "name": "Alda Estella Hostel",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/9009865887",
         "contact": {
@@ -6170,82 +5929,18 @@
         "capacity": 42,
         "rooms": 3,
         "contact": {
-          "phone": "+34948554311"
+          "phone": "+34948554311",
+          "url": "https://www.alberguesancipriano.com/"
         },
         "hours": "13:00-22:00",
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 112.9,
         "offRouteMeters": 80,
         "locality": "Ayegui / Aiegi"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node6397563885",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.0362997,
-          42.6591783
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "San Cipriano Aterpetxea",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/6397563885",
-        "capacity": 42,
-        "rooms": 3,
-        "contact": {
-          "phone": "+34638755378",
-          "url": "https://www.alberguesancipriano.com/"
-        },
-        "amenities": [
-          "wifi",
-          "breakfast",
-          "dinner"
-        ],
-        "stageIndex": 5,
-        "kmFromStart": 112.9,
-        "offRouteMeters": 90,
-        "locality": "Ayegui / Aiegi"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node3033284343",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.055807,
-          42.646557
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Hotel Lurgorri",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "node/3033284343",
-        "host": "private",
-        "rooms": 30,
-        "contact": {
-          "phone": "+34948558286"
-        },
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
-        "stageIndex": 5,
-        "kmFromStart": 115.4,
-        "offRouteMeters": 30,
-        "locality": "Iratxe"
       }
     },
     {
@@ -6331,7 +6026,7 @@
         "capacity": 28,
         "rooms": 6,
         "contact": {
-          "phone": "+34948537136",
+          "phone": "+34623428216",
           "url": "http://OasisTrails.org/"
         },
         "hours": "Apr-Oct 14:00-22:15",
@@ -6349,7 +6044,7 @@
         "amenities": [
           "wifi"
         ],
-        "checkedOn": "2025-09-21",
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 120.5,
         "offRouteMeters": 60,
@@ -6377,9 +6072,10 @@
         "capacity": 8,
         "rooms": 3,
         "contact": {
-          "phone": "+34948537564",
+          "phone": "+34611874073",
           "url": "http://www.casaruralmontedeio.com/"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 120.6,
         "offRouteMeters": 150,
@@ -6406,10 +6102,6 @@
         "host": "private",
         "capacity": 20,
         "rooms": 3,
-        "contact": {
-          "phone": "+34677660586",
-          "url": "http://www.alberguevillamayordemonjardin.com/"
-        },
         "hours": "Mar-Oct: 14:00-22:00",
         "seasonalAvailability": {
           "openMonths": [
@@ -6426,6 +6118,9 @@
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+34677660586"
+        },
         "stageIndex": 5,
         "kmFromStart": 120.6,
         "offRouteMeters": 10,
@@ -6480,7 +6175,7 @@
         "capacity": 43,
         "rooms": 5,
         "contact": {
-          "phone": "+34636018348",
+          "phone": "+34948640797",
           "url": "https://www.lafuentecasadeaustria.com"
         },
         "hours": "Feb-Dec 12:30-22:30",
@@ -6504,6 +6199,7 @@
           "kitchen",
           "laundry"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 132.5,
         "offRouteMeters": 20,
@@ -6558,9 +6254,10 @@
         "capacity": 28,
         "rooms": 14,
         "contact": {
-          "phone": "+34948640000",
+          "phone": "+34646426464",
           "url": "http://www.hotelmonaco.es/"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 132.7,
         "offRouteMeters": 100,
@@ -6770,11 +6467,28 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Restaurante Codés",
+        "name": "La Vespa Hostel",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/4979758596",
+        "capacity": 24,
+        "hours": "May-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "contact": {
+          "phone": "+34681805111",
+          "url": "https://lavespahostel.es/"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 6,
         "kmFromStart": 139.5,
         "offRouteMeters": 20,
@@ -6830,48 +6544,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node1341737881",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.2671292,
-          42.5534279
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Hospital de Peregrinos Sansol",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/1341737881",
-        "host": "private",
-        "capacity": 14,
-        "rooms": 2,
-        "contact": {
-          "phone": "+34680679065"
-        },
-        "hours": "Mar-Oct: 15:00-23:00",
-        "seasonalAvailability": {
-          "openMonths": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ]
-        },
-        "stageIndex": 6,
-        "kmFromStart": 139.7,
-        "offRouteMeters": 20,
-        "locality": "Sansol"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node4883332769",
       "geometry": {
         "type": "Point",
@@ -6913,12 +6585,13 @@
         "host": "private",
         "capacity": 42,
         "contact": {
-          "phone": "+34608250121",
+          "phone": "+34948378457",
           "url": "https://alberguelapatadeoca.com/"
         },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 6,
         "kmFromStart": 140.5,
         "offRouteMeters": 0,
@@ -6946,12 +6619,13 @@
         "capacity": 50,
         "rooms": 5,
         "contact": {
-          "phone": "+34697269381"
+          "phone": "+34603359218"
         },
         "hours": "10:00-22:00",
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 6,
         "kmFromStart": 140.5,
         "offRouteMeters": 10,
@@ -7028,6 +6702,9 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "Closed until the restoration of the church is finished, with no date given.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
         "stageIndex": 6,
         "kmFromStart": 151.1,
         "offRouteMeters": 50,
@@ -7057,10 +6734,27 @@
         "contact": {
           "phone": "+34948645530"
         },
-        "hours": "12:00-22:00",
+        "hours": "Jan-Dec",
         "amenities": [
           "wifi"
         ],
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 6,
         "kmFromStart": 151.2,
         "offRouteMeters": 30,
@@ -7081,18 +6775,19 @@
         "routeId": "camino-frances",
         "name": "Pensión San Pedro",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/2429922078",
         "host": "private",
         "capacity": 8,
         "rooms": 6,
+        "contact": {
+          "phone": "+34632188374"
+        },
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "phone": "+34948645927"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 6,
         "kmFromStart": 151.2,
         "offRouteMeters": 20,
@@ -7118,14 +6813,13 @@
         "osmId": "node/3520817584",
         "host": "private",
         "rooms": 28,
-        "contact": {
-          "phone": "+34948646464",
-          "url": "http://palaciodepujadas.com/"
-        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
+        "contact": {
+          "phone": "+34948646464"
+        },
         "stageIndex": 6,
         "kmFromStart": 151.2,
         "offRouteMeters": 10,
@@ -7156,10 +6850,25 @@
           "phone": "+34688766475",
           "url": "https://albasalbergue.com"
         },
-        "hours": "11:00-22:00",
+        "hours": "Mar 1-Dec 15",
         "amenities": [
           "wifi"
         ],
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 6,
         "kmFromStart": 159.8,
         "offRouteMeters": 590,
@@ -7190,52 +6899,6 @@
         "stageIndex": 6,
         "kmFromStart": 159.8,
         "offRouteMeters": 730,
-        "locality": "Logroño"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node2438981263",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.4425823,
-          42.4674362
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Check-in Rioja",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/2438981263",
-        "host": "private",
-        "capacity": 30,
-        "contact": {
-          "phone": "+34941272329",
-          "url": "http://www.checkinrioja.com/"
-        },
-        "hours": "Mar 01-Oct 15 13:00-22:30",
-        "seasonalAvailability": {
-          "openMonths": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ]
-        },
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
-        "stageIndex": 7,
-        "kmFromStart": 160.4,
-        "offRouteMeters": 170,
         "locality": "Logroño"
       }
     },
@@ -7295,14 +6958,13 @@
         "osmId": "node/269355901",
         "host": "private",
         "rooms": 72,
-        "contact": {
-          "phone": "+34941008900",
-          "url": "http://www.fghotels.com/"
-        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
+        "contact": {
+          "phone": "+34941008900"
+        },
         "stageIndex": 7,
         "kmFromStart": 160.4,
         "offRouteMeters": 40,
@@ -7362,14 +7024,30 @@
         "capacity": 88,
         "rooms": 3,
         "contact": {
-          "phone": "+34941248686",
+          "phone": "+34941245674",
           "url": "http://www.asantiago.org/"
         },
-        "hours": "16:00-20:00",
+        "hours": "Jan-Dec",
         "amenities": [
           "wifi"
         ],
-        "checkedOn": "2025-09-23",
+        "checkedOn": "2026-12-27",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
         "stageIndex": 7,
         "kmFromStart": 160.5,
         "offRouteMeters": 10,
@@ -7516,13 +7194,15 @@
         "osmId": "node/2597482718",
         "host": "private",
         "capacity": 92,
-        "contact": {
-          "phone": "+34941271334",
-          "url": "http://www.hostellogrono.com/cas/site/"
-        },
         "amenities": [
           "wifi"
         ],
+        "notice": "Closed since 2020, with no reopening date given.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
+        "contact": {
+          "phone": "+34941271334"
+        },
         "stageIndex": 7,
         "kmFromStart": 160.6,
         "offRouteMeters": 190,
@@ -7543,7 +7223,7 @@
         "routeId": "camino-frances",
         "name": "Pension Daniel II",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/4835225366",
         "host": "private",
@@ -7601,7 +7281,7 @@
         "routeId": "camino-frances",
         "name": "Albergue exclusivo para peregrinos : alaia rooms",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/14194528603",
         "contact": {
@@ -7653,9 +7333,13 @@
         "routeId": "camino-frances",
         "name": "Pensión San Juan",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/4835225367",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34941242800"
+        },
         "stageIndex": 7,
         "kmFromStart": 160.7,
         "offRouteMeters": 250,
@@ -7819,16 +7503,17 @@
         "routeId": "camino-frances",
         "name": "Albergue Parroquial de Santiago",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "way/1431030558",
         "capacity": 30,
         "contact": {
-          "phone": "+34941209501"
+          "phone": "+34686325686"
         },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 7,
         "kmFromStart": 160.8,
         "offRouteMeters": 10,
@@ -8173,11 +7858,15 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "NH Logroño",
+        "name": "Holiday Inn Express Logroño Rioja",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/470009184",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34941519270"
+        },
         "stageIndex": 7,
         "kmFromStart": 162.9,
         "offRouteMeters": 70,
@@ -8242,10 +7931,9 @@
           "phone": "+34630982928",
           "url": "http://alberguenavarrete.com"
         },
-        "hours": "Mar-Oct: 13:30-22:00",
+        "hours": "Apr-Oct",
         "seasonalAvailability": {
           "openMonths": [
-            3,
             4,
             5,
             6,
@@ -8259,6 +7947,7 @@
           "wifi",
           "breakfast"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 7,
         "kmFromStart": 172.8,
         "offRouteMeters": 10,
@@ -8360,15 +8049,14 @@
         "host": "private",
         "capacity": 10,
         "rooms": 3,
-        "contact": {
-          "phone": "+34681252222",
-          "url": "http://www.alberguebuencamino.es/"
-        },
         "hours": "11:00+",
         "amenities": [
           "wifi",
           "wheelchair"
         ],
+        "contact": {
+          "phone": "+34681252222"
+        },
         "stageIndex": 7,
         "kmFromStart": 173,
         "offRouteMeters": 50,
@@ -8389,7 +8077,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Villa de Navarrete",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/2429922055",
         "host": "private",
@@ -8397,6 +8085,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+34941440318"
         },
@@ -8452,7 +8141,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Pilgrim's",
+        "name": "El Refugio Navarrete",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -8460,13 +8149,14 @@
         "host": "private",
         "capacity": 38,
         "rooms": 6,
+        "contact": {
+          "phone": "+34647061714"
+        },
         "hours": "12:00-23:00",
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "phone": "+34661298580"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 7,
         "kmFromStart": 173.1,
         "offRouteMeters": 70,
@@ -8725,35 +8415,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node2428203775",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.6279741,
-          42.4035089
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Loft & Garden",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "source": "osm",
-        "osmId": "node/2428203775",
-        "host": "private",
-        "capacity": 4,
-        "rooms": 2,
-        "contact": {
-          "phone": "+34607855432"
-        },
-        "stageIndex": 7,
-        "kmFromStart": 179.6,
-        "offRouteMeters": 900,
-        "locality": "Ventosa"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node3645331393",
       "geometry": {
         "type": "Point",
@@ -8771,6 +8432,9 @@
         "osmId": "node/3645331393",
         "host": "private",
         "capacity": 20,
+        "contact": {
+          "phone": "+34623233816"
+        },
         "hours": "Mar-Oct",
         "seasonalAvailability": {
           "openMonths": [
@@ -8784,9 +8448,7 @@
             10
           ]
         },
-        "contact": {
-          "phone": "+34640072753"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 7,
         "kmFromStart": 187.9,
         "offRouteMeters": 10,
@@ -8904,6 +8566,8 @@
             10
           ]
         },
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+34941360407"
         },
@@ -9007,13 +8671,13 @@
         "routeId": "camino-frances",
         "name": "Albergue Nido de Cigüeña",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/3005657966",
         "host": "private",
         "capacity": 19,
         "contact": {
-          "phone": "+34941896027",
+          "phone": "+34611095191",
           "url": "http://alberguenajera.es/"
         },
         "hours": "Apr-Oct",
@@ -9032,6 +8696,7 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 7,
         "kmFromStart": 188.6,
         "offRouteMeters": 140,
@@ -9168,6 +8833,8 @@
         "contact": {
           "phone": "+34941417067"
         },
+        "notice": "Reported closed. It was the overflow for the municipal hostel, which is next door.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 8,
         "kmFromStart": 194.5,
         "offRouteMeters": 90,
@@ -9223,13 +8890,14 @@
         "host": "municipal",
         "capacity": 100,
         "rooms": 30,
+        "contact": {
+          "phone": "+34941379325"
+        },
         "hours": "11:00-22:00",
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "phone": "+34941379220"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 8,
         "kmFromStart": 194.6,
         "offRouteMeters": 100,
@@ -9388,6 +9056,9 @@
         "osmId": "node/535152716",
         "capacity": 33,
         "rooms": 5,
+        "contact": {
+          "phone": "+34642839864"
+        },
         "hours": "May-Oct: 12:00-22:00",
         "seasonalAvailability": {
           "openMonths": [
@@ -9399,9 +9070,7 @@
             10
           ]
         },
-        "contact": {
-          "phone": "+34941340700"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 8,
         "kmFromStart": 209.3,
         "offRouteMeters": 0,
@@ -9456,7 +9125,7 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/2086526470",
-        "capacity": 213,
+        "capacity": 169,
         "contact": {
           "phone": "+34941343390",
           "url": "http://www.alberguecofradiadelsanto.com/"
@@ -9466,6 +9135,7 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 8,
         "kmFromStart": 209.5,
         "offRouteMeters": 0,
@@ -9512,7 +9182,7 @@
         "routeId": "camino-frances",
         "name": "Hostal El Molino de Floren",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/1271975248",
         "host": "private",
@@ -9656,6 +9326,8 @@
         "contact": {
           "phone": "+34666801051"
         },
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 9,
         "kmFromStart": 215.9,
         "offRouteMeters": 40,
@@ -9685,6 +9357,24 @@
         "contact": {
           "phone": "+34941420818"
         },
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 9,
         "kmFromStart": 216,
         "offRouteMeters": 20,
@@ -9742,6 +9432,8 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/4247425092",
+        "notice": "The pilgrim association of Burgos lists it as closed. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+34606046298"
         },
@@ -9829,7 +9521,7 @@
         "routeId": "camino-frances",
         "name": "Hostal El Chocolatero",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/1069467864",
         "host": "private",
@@ -9845,32 +9537,6 @@
         "stageIndex": 9,
         "kmFromStart": 221.4,
         "offRouteMeters": 190,
-        "locality": "Castildelgado"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node9180204923",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.0829017,
-          42.4369379
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Bideluze",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/9180204923",
-        "amenities": [
-          "wifi"
-        ],
-        "stageIndex": 9,
-        "kmFromStart": 221.4,
-        "offRouteMeters": 0,
         "locality": "Castildelgado"
       }
     },
@@ -9895,7 +9561,7 @@
         "capacity": 16,
         "rooms": 3,
         "contact": {
-          "phone": "+34639451660"
+          "phone": "+34610625065"
         },
         "hours": "Feb 01-Dec 08",
         "seasonalAvailability": {
@@ -9916,6 +9582,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 9,
         "kmFromStart": 223.3,
         "offRouteMeters": 10,
@@ -10028,6 +9695,9 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "Two guides list it as closed for now, with no reopening date.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
         "stageIndex": 9,
         "kmFromStart": 226.4,
         "offRouteMeters": 210,
@@ -10100,12 +9770,13 @@
         "osmId": "node/1497909990",
         "host": "municipal",
         "capacity": 40,
+        "contact": {
+          "phone": "+34636634459"
+        },
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "phone": "+34947581419"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 9,
         "kmFromStart": 231.4,
         "offRouteMeters": 30,
@@ -10562,34 +10233,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node11717601800",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.2797174,
-          42.4054503
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue la Taberna de Espinosa",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/11717601800",
-        "capacity": 22,
-        "rooms": 4,
-        "contact": {
-          "phone": "+34606878894"
-        },
-        "stageIndex": 10,
-        "kmFromStart": 239.9,
-        "offRouteMeters": 10,
-        "locality": "Espinosa del Camino"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node4574684014",
       "geometry": {
         "type": "Point",
@@ -10614,6 +10257,8 @@
           "breakfast",
           "dinner"
         ],
+        "notice": "Closed from December 31, 2026 to February 28, 2027, and on Thursdays.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+34649034661"
         },
@@ -10837,7 +10482,7 @@
         "capacity": 70,
         "rooms": 3,
         "contact": {
-          "phone": "+34947560438"
+          "phone": "+34947569913"
         },
         "hours": "Mar-Oct: 13:00-22:00",
         "seasonalAvailability": {
@@ -10852,6 +10497,7 @@
             10
           ]
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 11,
         "kmFromStart": 255.6,
         "offRouteMeters": 20,
@@ -10879,8 +10525,8 @@
         "capacity": 10,
         "rooms": 5,
         "contact": {
-          "phone": "+34602446905",
-          "url": "https://www.alberguescaminosantiago.com/camino-frances/albergue-san-rafael-ages-burgos/"
+          "phone": "+34647312996",
+          "url": "https://alberguefagus.com/"
         },
         "hours": "12:00-22:00",
         "amenities": [
@@ -10889,6 +10535,7 @@
           "breakfast",
           "dinner"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 11,
         "kmFromStart": 259.1,
         "offRouteMeters": 10,
@@ -10915,7 +10562,7 @@
         "host": "private",
         "capacity": 24,
         "contact": {
-          "phone": "+34947400629",
+          "phone": "+34686273322",
           "url": "http://www.elpajardeages.es/"
         },
         "hours": "Mar-Nov: Mo-Su 08:30+",
@@ -10932,6 +10579,7 @@
             11
           ]
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 11,
         "kmFromStart": 259.2,
         "offRouteMeters": 10,
@@ -11005,16 +10653,16 @@
         "host": "private",
         "capacity": 36,
         "rooms": 1,
-        "contact": {
-          "phone": "+34602446905",
-          "url": "http://www.alberguedeages.com/"
-        },
         "hours": "11:00+",
         "amenities": [
           "wifi",
           "laundry",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34947293656"
+        },
         "stageIndex": 11,
         "kmFromStart": 259.2,
         "offRouteMeters": 60,
@@ -11151,13 +10799,14 @@
         "host": "private",
         "capacity": 14,
         "rooms": 1,
+        "contact": {
+          "phone": "+34947560052"
+        },
         "hours": "13:00-22:00",
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "phone": "+34947430320"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 11,
         "kmFromStart": 261.7,
         "offRouteMeters": 150,
@@ -11178,7 +10827,7 @@
         "routeId": "camino-frances",
         "name": "Hostal la Plazuela Verde",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/7089897469",
         "capacity": 16,
@@ -11267,6 +10916,10 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/5157750927",
+        "contact": {
+          "phone": "+34650482130"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 11,
         "kmFromStart": 266.4,
         "offRouteMeters": 190,
@@ -11377,7 +11030,9 @@
         "contact": {
           "phone": "+34646249597"
         },
-        "checkedOn": "2025-09-27",
+        "checkedOn": "2026-12-27",
+        "notice": "Two directories listed it as closed for now in December 2026, with no reopening date.",
+        "closed": true,
         "stageIndex": 11,
         "kmFromStart": 268,
         "offRouteMeters": 10,
@@ -11431,9 +11086,10 @@
         "routeId": "camino-frances",
         "name": "Albergue Municipal El Peregrino",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/1502257364",
+        "checkedOn": "2026-12-27",
         "stageIndex": 11,
         "kmFromStart": 270,
         "offRouteMeters": 20,
@@ -11477,7 +11133,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Iruñako",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/954713834",
         "host": "private",
@@ -11571,7 +11227,7 @@
         "routeId": "camino-frances",
         "name": "Pensión Numancia",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/745406262",
         "host": "private",
@@ -11634,7 +11290,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Arlanzón",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/656741327",
         "host": "private",
@@ -11693,7 +11349,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Hilton",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/2251290901",
         "host": "private",
@@ -11757,7 +11413,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Santiago 2",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/1330140574",
         "host": "private",
@@ -12092,7 +11748,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Acuarela",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/976888068",
         "host": "private",
@@ -12130,6 +11786,8 @@
         "osmId": "node/967202571",
         "host": "private",
         "rooms": 3,
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+34947221076"
         },
@@ -12315,7 +11973,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Lar",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/646660729",
         "host": "private",
@@ -12467,7 +12125,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Manjón",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/956396703",
         "host": "private",
@@ -12479,7 +12137,8 @@
         "amenities": [
           "wifi"
         ],
-        "checkedOn": "2024-06-16",
+        "checkedOn": "2026-12-27",
+        "notice": "It may have changed hands. Call before counting on it.",
         "stageIndex": 11,
         "kmFromStart": 281,
         "offRouteMeters": 160,
@@ -12589,7 +12248,7 @@
         "routeId": "camino-frances",
         "name": "La Pensión del Camino",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/2342594651",
         "contact": {
@@ -12720,7 +12379,7 @@
         "routeId": "camino-frances",
         "name": "Hostal García",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/954547831",
         "host": "private",
@@ -12744,6 +12403,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 11,
         "kmFromStart": 281.2,
         "offRouteMeters": 150,
@@ -12764,9 +12425,11 @@
         "routeId": "camino-frances",
         "name": "Hostal Hidalgo",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/1233594750",
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 11,
         "kmFromStart": 281.3,
         "offRouteMeters": 100,
@@ -13506,9 +13169,10 @@
         "source": "osm",
         "osmId": "node/9168442391",
         "contact": {
-          "phone": "+34689329982",
+          "phone": "+34681129097",
           "url": "https://www.monasteriodelashuelgas.org/hospederia-35298870/"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 12,
         "kmFromStart": 283.4,
         "offRouteMeters": 480,
@@ -13561,7 +13225,7 @@
         "routeId": "camino-frances",
         "name": "Hostel Trovadores",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/9658974456",
         "contact": {
@@ -13652,13 +13316,14 @@
         "routeId": "camino-frances",
         "name": "El Santo Hostel",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/13686290433",
         "contact": {
-          "phone": "+34609658158",
+          "phone": "+34609087826",
           "url": "https://elsantohostel.com/"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 12,
         "kmFromStart": 284.2,
         "offRouteMeters": 60,
@@ -13865,7 +13530,7 @@
         "host": "private",
         "capacity": 32,
         "contact": {
-          "phone": "+34646000908",
+          "phone": "+34620111939",
           "url": "http://www.alberguelafabrica.com/"
         },
         "hours": "12:30+",
@@ -13873,6 +13538,7 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 12,
         "kmFromStart": 292.1,
         "offRouteMeters": 310,
@@ -14077,6 +13743,8 @@
             10
           ]
         },
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 12,
         "kmFromStart": 295,
         "offRouteMeters": 20,
@@ -14302,9 +13970,11 @@
         "capacity": 32,
         "rooms": 3,
         "contact": {
-          "phone": "+34947411050"
+          "phone": "+34689784681"
         },
         "hours": "12:00-22:00",
+        "checkedOn": "2026-12-27",
+        "notice": "Closed on December 31, 2026 and all of January 2027. In winter it asks you to book.",
         "stageIndex": 13,
         "kmFromStart": 302.7,
         "offRouteMeters": 30,
@@ -14459,10 +14129,9 @@
           "phone": "+34947378597",
           "url": "http://www.puntido.com/"
         },
-        "hours": "Mar-Oct: 06:00-22:00",
+        "hours": "Apr 1-Oct 31",
         "seasonalAvailability": {
           "openMonths": [
-            3,
             4,
             5,
             6,
@@ -14476,6 +14145,7 @@
           "wifi",
           "dinner"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 13,
         "kmFromStart": 312.6,
         "offRouteMeters": 10,
@@ -14575,9 +14245,11 @@
         "host": "municipal",
         "capacity": 55,
         "contact": {
-          "phone": "+34628927317"
+          "phone": "+34653532647"
         },
         "hours": "13:00+",
+        "checkedOn": "2026-12-27",
+        "notice": "Closed from December 10, 2026 to January 2, 2027. In winter, book the day before.",
         "stageIndex": 13,
         "kmFromStart": 312.7,
         "offRouteMeters": 10,
@@ -14644,6 +14316,8 @@
             9
           ]
         },
+        "notice": "No electricity, hot water or phone, and reports of whether it opens conflict. Have a bed in Castrojeriz in mind.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 13,
         "kmFromStart": 318,
         "offRouteMeters": 10,
@@ -14761,58 +14435,20 @@
           "phone": "+34947377255",
           "url": "http://www.campingcamino.com/"
         },
-        "hours": "Mar 15-Nov 15",
+        "hours": "Aug 9-Aug 15",
         "seasonalAvailability": {
           "openMonths": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
+            8
           ]
         },
         "amenities": [
           "wifi"
         ],
+        "notice": "Its website says it opens only from August 9 to 15.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 13,
         "kmFromStart": 320.6,
         "offRouteMeters": 80,
-        "locality": "Castrojeriz"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node2432346102",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.1314542,
-          42.2913792
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Casa Rural El Camino",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/2432346102",
-        "host": "private",
-        "rooms": 4,
-        "contact": {
-          "phone": "+34947377255",
-          "url": "http://www.campingcamino.com/"
-        },
-        "amenities": [
-          "wifi"
-        ],
-        "stageIndex": 13,
-        "kmFromStart": 320.7,
-        "offRouteMeters": 70,
         "locality": "Castrojeriz"
       }
     },
@@ -14839,23 +14475,17 @@
           "phone": "+34947377255",
           "url": "http://www.campingcamino.com/"
         },
-        "hours": "Mar 15-Nov 15",
+        "hours": "Aug 9-Aug 15",
         "seasonalAvailability": {
           "openMonths": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
+            8
           ]
         },
         "amenities": [
           "wifi"
         ],
+        "notice": "Its website says it opens only from August 9 to 15.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 13,
         "kmFromStart": 320.7,
         "offRouteMeters": 70,
@@ -15375,6 +15005,8 @@
             10
           ]
         },
+        "notice": "Sources disagree on whether it is still open. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 14,
         "kmFromStart": 321.7,
         "offRouteMeters": 50,
@@ -15437,6 +15069,10 @@
             9
           ]
         },
+        "contact": {
+          "phone": "+393664496584"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 14,
         "kmFromStart": 330.5,
         "offRouteMeters": 0,
@@ -15523,7 +15159,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Puente Fitero",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/536615085",
         "host": "private",
@@ -15569,6 +15205,9 @@
           "wifi",
           "wheelchair"
         ],
+        "notice": "Closed for now, with no reopening date given.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
         "stageIndex": 14,
         "kmFromStart": 332.4,
         "offRouteMeters": 40,
@@ -15661,6 +15300,8 @@
         "contact": {
           "phone": "+34677225993"
         },
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 14,
         "kmFromStart": 340.2,
         "offRouteMeters": 40,
@@ -15702,6 +15343,9 @@
             10
           ]
         },
+        "notice": "Closed. In December 2024 the town hall was looking for help to reopen it.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
         "stageIndex": 14,
         "kmFromStart": 340.4,
         "offRouteMeters": 10,
@@ -15825,49 +15469,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node1505776281",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.4026258,
-          42.2645016
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Canal de Castilla",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/1505776281",
-        "host": "private",
-        "capacity": 48,
-        "hours": "Apr-Oct 13:00-22:00",
-        "seasonalAvailability": {
-          "openMonths": [
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ]
-        },
-        "amenities": [
-          "wifi"
-        ],
-        "contact": {
-          "phone": "+34979810193"
-        },
-        "stageIndex": 14,
-        "kmFromStart": 345.7,
-        "offRouteMeters": 190,
-        "locality": "Frómista"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node3817891906",
       "geometry": {
         "type": "Point",
@@ -15931,6 +15532,8 @@
             12
           ]
         },
+        "notice": "A house that takes in pilgrims in winter, with about seven beds. Call ahead, and expect it to be closed in summer.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 14,
         "kmFromStart": 346,
         "offRouteMeters": 350,
@@ -15951,7 +15554,7 @@
         "routeId": "camino-frances",
         "name": "Hotel Rural San Telmo",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "hotel",
         "source": "osm",
         "osmId": "node/3817891907",
         "host": "private",
@@ -15960,6 +15563,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+34979811028"
         },
@@ -16029,19 +15634,18 @@
         "routeId": "camino-frances",
         "name": "Hostal Camino de Santiago",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/3817891903",
         "host": "private",
         "capacity": 22,
         "rooms": 10,
-        "contact": {
-          "phone": "+34979810053",
-          "url": "http://www.hostalcaminodesantiago.es/"
-        },
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+34979810053"
+        },
         "stageIndex": 14,
         "kmFromStart": 346.1,
         "offRouteMeters": 340,
@@ -16095,7 +15699,7 @@
         "routeId": "camino-frances",
         "name": "Hostal San Pedro",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/3817891905",
         "host": "private",
@@ -16263,18 +15867,20 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue La Finca",
+        "name": "Albergue Finca de la Puebla",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/4575982361",
         "rooms": 20,
         "contact": {
-          "phone": "+34979067028"
+          "phone": "+34681378002",
+          "url": "https://fincadelapuebla.es/albergue/"
         },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 15,
         "kmFromStart": 349.1,
         "offRouteMeters": 70,
@@ -16301,13 +15907,14 @@
         "host": "municipal",
         "capacity": 18,
         "rooms": 1,
+        "contact": {
+          "phone": "+34613821136"
+        },
         "hours": "07:00+",
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "phone": "+34979811099"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 15,
         "kmFromStart": 349.5,
         "offRouteMeters": 10,
@@ -16397,6 +16004,10 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/337038880",
+        "contact": {
+          "phone": "+34639104547"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 15,
         "kmFromStart": 355.3,
         "offRouteMeters": 20,
@@ -16733,7 +16344,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Santiago",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/4850462432",
         "contact": {
@@ -16846,6 +16457,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "Closed from December 22, 2026 to February 5, 2027.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 16,
         "kmFromStart": 366,
         "offRouteMeters": 80,
@@ -16873,12 +16486,13 @@
         "host": "private",
         "capacity": 32,
         "contact": {
-          "phone": "+34603332421"
+          "phone": "+393396801968"
         },
         "hours": "12:00+",
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 16,
         "kmFromStart": 382,
         "offRouteMeters": 30,
@@ -16975,7 +16589,7 @@
         "host": "private",
         "capacity": 52,
         "contact": {
-          "phone": "+34979883614"
+          "phone": "+34665357210"
         },
         "hours": "Feb-Nov 10:30-23:00",
         "seasonalAvailability": {
@@ -16995,6 +16609,8 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
+        "notice": "Closed on Mondays and Tuesdays.",
         "stageIndex": 16,
         "kmFromStart": 388.1,
         "offRouteMeters": 40,
@@ -17024,7 +16640,7 @@
           "phone": "+34979065052",
           "url": "https://alberguelamorena.com/"
         },
-        "hours": "07:00-23:00",
+        "hours": "Jan-Dec",
         "amenities": [
           "wifi",
           "breakfast",
@@ -17032,6 +16648,23 @@
           "wheelchair"
         ],
         "reservable": true,
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 16,
         "kmFromStart": 388.2,
         "offRouteMeters": 20,
@@ -17102,7 +16735,7 @@
         "host": "private",
         "capacity": 46,
         "contact": {
-          "phone": "+34979883679"
+          "phone": "+34657165011"
         },
         "hours": "Feb 01-Dec 10: 07:00-23:00",
         "seasonalAvailability": {
@@ -17123,6 +16756,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 17,
         "kmFromStart": 391.4,
         "offRouteMeters": 20,
@@ -17141,7 +16775,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Hostal Moratinos",
+        "name": "Albergue-Hostal Moratinos",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -17157,6 +16791,24 @@
           "wifi",
           "laundry"
         ],
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 17,
         "kmFromStart": 394.4,
         "offRouteMeters": 10,
@@ -17183,10 +16835,6 @@
         "host": "private",
         "capacity": 22,
         "rooms": 5,
-        "contact": {
-          "phone": "+34979188142",
-          "url": "http://www.alberguelaganares.com/"
-        },
         "hours": "Mar-Oct: 07:30-22:00",
         "seasonalAvailability": {
           "openMonths": [
@@ -17203,6 +16851,9 @@
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+34979188142"
+        },
         "stageIndex": 17,
         "kmFromStart": 397.1,
         "offRouteMeters": 20,
@@ -17229,7 +16880,7 @@
         "host": "private",
         "capacity": 50,
         "contact": {
-          "phone": "+34987782141",
+          "phone": "+34987780975",
           "url": "http://www.domusviatoris.com/"
         },
         "hours": "Mar-Oct: 09:00-22:30",
@@ -17249,6 +16900,7 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 17,
         "kmFromStart": 404.2,
         "offRouteMeters": 80,
@@ -17304,8 +16956,9 @@
         "source": "osm",
         "osmId": "node/11741496893",
         "contact": {
-          "phone": "+34613486529"
+          "phone": "+34624072838"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 17,
         "kmFromStart": 404.3,
         "offRouteMeters": 10,
@@ -17332,12 +16985,29 @@
         "host": "municipal",
         "capacity": 64,
         "contact": {
-          "phone": "+34987782117"
+          "phone": "+34987781015"
         },
-        "hours": "10:00-22:00",
+        "hours": "Jan-Dec",
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
         "stageIndex": 17,
         "kmFromStart": 404.3,
         "offRouteMeters": 20,
@@ -17455,7 +17125,7 @@
         "host": "municipal",
         "capacity": 16,
         "contact": {
-          "phone": "+34978780001"
+          "phone": "+34987780001"
         },
         "hours": "Nov-Mar: 12:00-21:00",
         "seasonalAvailability": {
@@ -17471,6 +17141,7 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 17,
         "kmFromStart": 404.8,
         "offRouteMeters": 10,
@@ -17977,6 +17648,27 @@
           "kitchen",
           "laundry"
         ],
+        "contact": {
+          "phone": "+34987330023"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
         "stageIndex": 18,
         "kmFromStart": 421.8,
         "offRouteMeters": 160,
@@ -18044,9 +17736,9 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Piedras Blancas II",
+        "name": "La Cantina de Teddy",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/197976801",
         "rooms": 10,
@@ -18066,6 +17758,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+34987190627"
         },
@@ -18125,7 +17818,7 @@
         "host": "private",
         "capacity": 20,
         "contact": {
-          "phone": "+34691153010",
+          "phone": "+34602028061",
           "url": "https://alberguelashadas.com"
         },
         "hours": "Mar-Oct",
@@ -18145,6 +17838,7 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 18,
         "kmFromStart": 434.8,
         "offRouteMeters": 80,
@@ -18215,13 +17909,14 @@
         "host": "municipal",
         "capacity": 45,
         "contact": {
-          "phone": "+34987317801"
+          "phone": "+34622189781"
         },
         "hours": "13:00-22:00",
         "amenities": [
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 18,
         "kmFromStart": 435,
         "offRouteMeters": 10,
@@ -18247,10 +17942,6 @@
         "osmId": "node/839999819",
         "host": "private",
         "capacity": 40,
-        "contact": {
-          "phone": "+34987317880",
-          "url": "http://www.alberguelaparada.com/"
-        },
         "hours": "Apr 01-Nov 07 12:00-22:00",
         "seasonalAvailability": {
           "openMonths": [
@@ -18267,6 +17958,9 @@
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+34987317880"
+        },
         "stageIndex": 18,
         "kmFromStart": 435,
         "offRouteMeters": 10,
@@ -18368,10 +18062,27 @@
           "phone": "+34626003177",
           "url": "http://www.lapensiondeblanca.com/"
         },
-        "hours": "09:00-22:00",
+        "hours": "Jan-Dec",
         "amenities": [
           "wifi"
         ],
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 18,
         "kmFromStart": 440.8,
         "offRouteMeters": 60,
@@ -18559,11 +18270,13 @@
         "routeId": "camino-frances",
         "name": "Hospederia Filosofia (Hostal Casa Blanca)",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/1506244518",
         "host": "private",
         "capacity": 30,
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+34987312164"
         },
@@ -18638,7 +18351,7 @@
         "host": "private",
         "capacity": 66,
         "contact": {
-          "phone": "+34987312677",
+          "phone": "+34650918281",
           "url": "http://www.alberguesanpelayo.com/"
         },
         "hours": "12:00-22:00",
@@ -18646,6 +18359,7 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 19,
         "kmFromStart": 447.5,
         "offRouteMeters": 110,
@@ -18685,39 +18399,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node2456990151",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.4972291,
-          42.566402
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue La Torre",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/2456990151",
-        "host": "private",
-        "capacity": 31,
-        "contact": {
-          "phone": "+34987205896",
-          "url": "http://www.alberguetorre.es/"
-        },
-        "hours": "12:00-22:00",
-        "amenities": [
-          "wifi"
-        ],
-        "stageIndex": 19,
-        "kmFromStart": 451.7,
-        "offRouteMeters": 130,
-        "locality": "Arcahueja"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way160171774",
       "geometry": {
         "type": "Point",
@@ -18734,14 +18415,13 @@
         "source": "osm",
         "osmId": "way/160171774",
         "rooms": 44,
-        "contact": {
-          "phone": "+34987218134",
-          "url": "http://www.hotelcaminoreal.com/"
-        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
+        "contact": {
+          "phone": "+34987218134"
+        },
         "stageIndex": 19,
         "kmFromStart": 452.3,
         "offRouteMeters": 220,
@@ -18768,7 +18448,7 @@
         "host": "private",
         "capacity": 48,
         "contact": {
-          "phone": "+34987392626",
+          "phone": "+34634478574",
           "url": "http://www.alberguesantotomas.com/"
         },
         "hours": "Feb-Nov 10:00-22:00",
@@ -18790,6 +18470,7 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 19,
         "kmFromStart": 456.7,
         "offRouteMeters": 140,
@@ -18849,6 +18530,8 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/835301245",
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 19,
         "kmFromStart": 458.1,
         "offRouteMeters": 650,
@@ -18991,7 +18674,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Tranches",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/6897936875",
         "stageIndex": 19,
@@ -19442,7 +19125,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Bayón",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/708041497",
         "checkedOn": "2025-10-29",
@@ -19586,14 +19269,13 @@
         "host": "private",
         "capacity": 60,
         "rooms": 18,
-        "contact": {
-          "phone": "+34987177873",
-          "url": "http://www.alberguemurallaleonesa.com/"
-        },
         "hours": "12:00+",
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+34987177873"
+        },
         "stageIndex": 20,
         "kmFromStart": 459.8,
         "offRouteMeters": 280,
@@ -20071,7 +19753,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Quevedo",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/13180249578",
         "amenities": [
@@ -20114,32 +19796,6 @@
         "kmFromStart": 461.6,
         "offRouteMeters": 650,
         "locality": "León"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way801899410",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.5969048,
-          42.6009978
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Casa Simón",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "way/801899410",
-        "amenities": [
-          "wifi"
-        ],
-        "stageIndex": 20,
-        "kmFromStart": 462.6,
-        "offRouteMeters": 300,
-        "locality": "Trobajo del Camino"
       }
     },
     {
@@ -20465,13 +20121,14 @@
         "source": "osm",
         "osmId": "way/1380856099",
         "host": "municipal",
+        "contact": {
+          "phone": "+34987394624"
+        },
         "hours": "11:30-22:00",
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "phone": "+34664410385"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 20,
         "kmFromStart": 479.4,
         "offRouteMeters": 40,
@@ -20581,11 +20238,12 @@
         "host": "private",
         "capacity": 96,
         "contact": {
-          "phone": "+34987378653"
+          "phone": "+34654381646"
         },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 20,
         "kmFromStart": 483.5,
         "offRouteMeters": 0,
@@ -20827,6 +20485,9 @@
         "osmId": "way/1294933993",
         "capacity": 40,
         "rooms": 2,
+        "contact": {
+          "phone": "+34683598364"
+        },
         "hours": "Apr-Oct 11:30-22:30",
         "seasonalAvailability": {
           "openMonths": [
@@ -20842,9 +20503,7 @@
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "phone": "+34987388285"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 21,
         "kmFromStart": 491.4,
         "offRouteMeters": 20,
@@ -21021,6 +20680,8 @@
         "contact": {
           "phone": "+34622566468"
         },
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 21,
         "kmFromStart": 503.3,
         "offRouteMeters": 20,
@@ -21064,6 +20725,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 21,
         "kmFromStart": 506.3,
         "offRouteMeters": 10,
@@ -21118,13 +20781,30 @@
           "phone": "+34987616034",
           "url": "http://www.caminodesantiagoastorga.com/index.php?modulo=2"
         },
-        "hours": "10:00-23:00",
+        "hours": "Jan-Dec",
         "amenities": [
           "wifi",
           "kitchen",
           "laundry",
           "wheelchair"
         ],
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 21,
         "kmFromStart": 506.9,
         "offRouteMeters": 20,
@@ -21416,7 +21096,7 @@
         "routeId": "camino-frances",
         "name": "Hostal San Narciso",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/11934441054",
         "contact": {
@@ -21489,6 +21169,9 @@
             10
           ]
         },
+        "notice": "Two guides list it as closed for now, with no reopening date.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
         "stageIndex": 22,
         "kmFromStart": 509.9,
         "offRouteMeters": 130,
@@ -21562,6 +21245,8 @@
             10
           ]
         },
+        "notice": "We could not confirm that it is still open. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 22,
         "kmFromStart": 512.2,
         "offRouteMeters": 120,
@@ -21588,6 +21273,9 @@
         "host": "private",
         "capacity": 15,
         "rooms": 3,
+        "contact": {
+          "phone": "+34654012838"
+        },
         "hours": "Apr-Oct 11:00-22:30",
         "seasonalAvailability": {
           "openMonths": [
@@ -21604,9 +21292,7 @@
           "wifi",
           "wheelchair"
         ],
-        "contact": {
-          "phone": "+34987603148"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 22,
         "kmFromStart": 512.2,
         "offRouteMeters": 160,
@@ -21700,13 +21386,12 @@
         "osmId": "node/1672060248",
         "host": "private",
         "rooms": 8,
-        "contact": {
-          "phone": "+34987691984",
-          "url": "http://casacoscolo.com/"
-        },
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+34987691984"
+        },
         "stageIndex": 22,
         "kmFromStart": 513.7,
         "offRouteMeters": 980,
@@ -22056,7 +21741,7 @@
         "host": "municipal",
         "capacity": 32,
         "contact": {
-          "phone": "+34626385952"
+          "phone": "+34722612275"
         },
         "hours": "Mar-Dec: 11:00-22:30",
         "seasonalAvailability": {
@@ -22076,6 +21761,8 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
+        "notice": "We could not confirm that it is open this winter. Call before counting on it.",
         "stageIndex": 22,
         "kmFromStart": 527.8,
         "offRouteMeters": 160,
@@ -22137,12 +21824,13 @@
         "osmId": "node/5873517132",
         "rooms": 5,
         "contact": {
-          "phone": "+34615150113",
+          "phone": "+34625470392",
           "url": "https://casaindie.com/"
         },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 22,
         "kmFromStart": 527.8,
         "offRouteMeters": 120,
@@ -22287,7 +21975,7 @@
         "osmId": "node/419059182",
         "capacity": 46,
         "contact": {
-          "phone": "+34987691901",
+          "phone": "+34987631751",
           "url": "https://www.csj.org.uk/refugio-gaucelmo"
         },
         "hours": "Apr-Oct 12:00-22:30",
@@ -22305,6 +21993,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 22,
         "kmFromStart": 527.9,
         "offRouteMeters": 30,
@@ -22517,7 +22206,8 @@
         "stageIndex": 23,
         "kmFromStart": 533.4,
         "offRouteMeters": 20,
-        "locality": "Foncebadón"
+        "locality": "Foncebadón",
+        "nextBedCheckedOn": "2026-12-27"
       }
     },
     {
@@ -22612,44 +22302,18 @@
         "capacity": 40,
         "rooms": 2,
         "contact": {
-          "phone": "+34688714006"
+          "phone": "+34614825921"
         },
         "amenities": [
           "breakfast",
           "dinner"
         ],
+        "checkedOn": "2026-12-27",
+        "notice": "From November to March it opens only if you book first.",
         "stageIndex": 23,
         "kmFromStart": 533.4,
         "offRouteMeters": 50,
         "locality": "Foncebadón"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node1025630188",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.3869744,
-          42.490486
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue de Tomas",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/1025630188",
-        "host": "private",
-        "capacity": 35,
-        "amenities": [
-          "wheelchair"
-        ],
-        "stageIndex": 23,
-        "kmFromStart": 537.5,
-        "offRouteMeters": 10,
-        "locality": "Manjarin"
       }
     },
     {
@@ -22698,9 +22362,6 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/873098184",
-        "contact": {
-          "url": "https://www.lacasadelperegrino.es/"
-        },
         "stageIndex": 23,
         "kmFromStart": 544,
         "offRouteMeters": 10,
@@ -22875,14 +22536,14 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/379079950",
-        "contact": {
-          "phone": "+34987057875",
-          "url": "https://www.alberguelacasadelperegrino.es/"
-        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34987057793"
+        },
         "stageIndex": 23,
         "kmFromStart": 544.4,
         "offRouteMeters": 70,
@@ -23656,7 +23317,7 @@
         "routeId": "camino-frances",
         "name": "Hostal San Miguel II",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/5836074870",
         "stageIndex": 23,
@@ -23679,7 +23340,7 @@
         "routeId": "camino-frances",
         "name": "Hostal San Miguel I",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/5836074871",
         "stageIndex": 23,
@@ -23702,7 +23363,7 @@
         "routeId": "camino-frances",
         "name": "Hostal La Madrileña",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/6239476505",
         "stageIndex": 23,
@@ -23850,7 +23511,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Nirvana",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/4161020129",
         "host": "private",
@@ -23888,12 +23549,13 @@
         "host": "private",
         "rooms": 56,
         "contact": {
-          "phone": "+34987424441",
+          "phone": "+34987610630",
           "url": "http://www.hotelnovo.com/"
         },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 24,
         "kmFromStart": 563.3,
         "offRouteMeters": 20,
@@ -23955,37 +23617,6 @@
         "stageIndex": 24,
         "kmFromStart": 566.1,
         "offRouteMeters": 870
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node3218417368",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.6435059,
-          42.5695281
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Turístico El Camino",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/3218417368",
-        "host": "private",
-        "capacity": 16,
-        "contact": {
-          "phone": "+34672057061"
-        },
-        "amenities": [
-          "wifi"
-        ],
-        "stageIndex": 24,
-        "kmFromStart": 567.2,
-        "offRouteMeters": 870,
-        "locality": "Fuentesnuevas"
       }
     },
     {
@@ -24154,7 +23785,7 @@
         "routeId": "camino-frances",
         "name": "Hostal La Gallega",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/1895697548",
         "host": "private",
@@ -24255,7 +23886,7 @@
         "host": "municipal",
         "capacity": 74,
         "contact": {
-          "phone": "+34987547167"
+          "phone": "+34674323774"
         },
         "hours": "May-Oct: 12:30-22:30",
         "seasonalAvailability": {
@@ -24272,57 +23903,11 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 24,
         "kmFromStart": 575.5,
         "offRouteMeters": 30,
         "locality": "Cacabelos"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node2460667905",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.7491221,
-          42.6061047
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue El Serbal y la Luna",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/2460667905",
-        "host": "private",
-        "capacity": 19,
-        "rooms": 2,
-        "contact": {
-          "phone": "+34987546044"
-        },
-        "hours": "Mar-Nov: 13:00-22:00",
-        "seasonalAvailability": {
-          "openMonths": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-          ]
-        },
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
-        "stageIndex": 24,
-        "kmFromStart": 577.1,
-        "offRouteMeters": 50,
-        "locality": "Pieros"
       }
     },
     {
@@ -24389,10 +23974,6 @@
         "osmId": "way/43891781",
         "capacity": 80,
         "rooms": 5,
-        "contact": {
-          "phone": "+34987540229",
-          "url": "http://www.albergueavefenix.com/"
-        },
         "hours": "08:00-23:00",
         "amenities": [
           "wifi",
@@ -24401,6 +23982,9 @@
           "dinner",
           "wheelchair"
         ],
+        "contact": {
+          "phone": "+34987540229"
+        },
         "stageIndex": 24,
         "kmFromStart": 582.3,
         "offRouteMeters": 30,
@@ -24482,12 +24066,13 @@
         "capacity": 14,
         "rooms": 22,
         "contact": {
-          "phone": "+34622674676"
+          "phone": "+34634173593"
         },
         "amenities": [
           "wifi",
           "dinner"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 24,
         "kmFromStart": 582.5,
         "offRouteMeters": 90,
@@ -24796,7 +24381,7 @@
         "routeId": "camino-frances",
         "name": "Hostal El Cruce",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/2543537994",
         "host": "private",
@@ -24908,6 +24493,9 @@
           "phone": "+34987540138"
         },
         "hours": "12:30-22:30",
+        "notice": "Closed since 2020, with no reopening date given.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
         "stageIndex": 25,
         "kmFromStart": 588.1,
         "offRouteMeters": 10,
@@ -24997,11 +24585,12 @@
         "capacity": 12,
         "rooms": 1,
         "contact": {
-          "phone": "+34675242114"
+          "phone": "+34683278778"
         },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 25,
         "kmFromStart": 592.4,
         "offRouteMeters": 10,
@@ -25028,10 +24617,12 @@
         "host": "parish",
         "capacity": 22,
         "rooms": 4,
-        "hours": "11:00+",
         "contact": {
-          "phone": "+34630628130"
+          "phone": "+34624674904"
         },
+        "hours": "11:00+",
+        "checkedOn": "2026-12-27",
+        "notice": "From November to February it asks you to book the day before.",
         "stageIndex": 25,
         "kmFromStart": 592.5,
         "offRouteMeters": 40,
@@ -25104,6 +24695,9 @@
         "osmId": "node/3071928714",
         "host": "private",
         "capacity": 16,
+        "contact": {
+          "phone": "+34669228265"
+        },
         "hours": "Apr-Oct",
         "seasonalAvailability": {
           "openMonths": [
@@ -25119,9 +24713,7 @@
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "phone": "+34680822246"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 25,
         "kmFromStart": 592.6,
         "offRouteMeters": 10,
@@ -25153,6 +24745,8 @@
           "wifi",
           "wheelchair"
         ],
+        "notice": "Closed until March 2027.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 25,
         "kmFromStart": 594.7,
         "offRouteMeters": 600
@@ -25183,6 +24777,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "Closed until March 2027.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 25,
         "kmFromStart": 594.7,
         "offRouteMeters": 710
@@ -25425,6 +25021,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+34618568845"
         },
@@ -25525,17 +25123,31 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "El Rincón del Apóstol",
+        "name": "No Pasa Nada",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/4788484819",
         "contact": {
-          "phone": "+34987543099"
+          "phone": "+34987456498",
+          "url": "https://nopasanadaalbergue.com/"
         },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
         "stageIndex": 25,
         "kmFromStart": 598.1,
         "offRouteMeters": 0,
@@ -25556,45 +25168,12 @@
         "routeId": "camino-frances",
         "name": "Hostal El Recanto",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/9167450591",
         "stageIndex": 25,
         "kmFromStart": 599,
         "offRouteMeters": 10,
-        "locality": "Vega de Valcarce"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node2470716593",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.9414319,
-          42.6638563
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Sarracín",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/2470716593",
-        "host": "private",
-        "capacity": 20,
-        "contact": {
-          "phone": "+34987543275",
-          "url": "https://www.alberguescaminosantiago.com/albergues/albergue-sarracin-vega-de-valcarce-leon/"
-        },
-        "hours": "Mo-Su 06:30-23:00",
-        "amenities": [
-          "wifi"
-        ],
-        "stageIndex": 25,
-        "kmFromStart": 599.1,
-        "offRouteMeters": 20,
         "locality": "Vega de Valcarce"
       }
     },
@@ -25676,6 +25255,8 @@
           "wifi",
           "wheelchair"
         ],
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 25,
         "kmFromStart": 599.3,
         "offRouteMeters": 10,
@@ -25703,13 +25284,25 @@
         "capacity": 92,
         "rooms": 7,
         "contact": {
-          "phone": "+34987543006"
+          "phone": "+34685958981"
         },
-        "hours": "13:00+",
+        "hours": "Apr-Oct",
         "amenities": [
           "wifi",
           "kitchen"
         ],
+        "checkedOn": "2026-12-27",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
         "stageIndex": 25,
         "kmFromStart": 599.5,
         "offRouteMeters": 50,
@@ -25832,6 +25425,8 @@
         "nameLocalized": {
           "es": "Albergue San Froilán"
         },
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 25,
         "kmFromStart": 601.5,
         "offRouteMeters": 10,
@@ -26096,33 +25691,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node4787789711",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.0099936,
-          42.6852231
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "El Refugio",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/4787789711",
-        "rooms": 8,
-        "contact": {
-          "phone": "+34654911223"
-        },
-        "stageIndex": 25,
-        "kmFromStart": 606.7,
-        "offRouteMeters": 10,
-        "locality": "La Faba"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way505594374",
       "geometry": {
         "type": "Point",
@@ -26282,15 +25850,16 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Venta Celta",
+        "name": "Venta Celta",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/42856849",
         "rooms": 10,
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 26,
         "kmFromStart": 611.5,
         "offRouteMeters": 10,
@@ -26453,6 +26022,10 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/5321580216",
+        "contact": {
+          "phone": "+34629201330"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 26,
         "kmFromStart": 617,
         "offRouteMeters": 30,
@@ -26620,11 +26193,15 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Casa Rural Xata",
+        "name": "Casa Xato",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/6480676985",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34982189808"
+        },
         "stageIndex": 26,
         "kmFromStart": 625.4,
         "offRouteMeters": 10,
@@ -27168,13 +26745,12 @@
         "host": "private",
         "capacity": 16,
         "rooms": 7,
-        "contact": {
-          "phone": "+34982167939",
-          "url": "http://casacines.com/"
-        },
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+34982167939"
+        },
         "stageIndex": 27,
         "kmFromStart": 642.8,
         "offRouteMeters": 10,
@@ -27205,56 +26781,13 @@
           "phone": "+34982531266"
         },
         "hours": "13:00-22:00",
+        "notice": "Closed since spring 2024 in a dispute over building work, with no reopening date.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
         "stageIndex": 27,
         "kmFromStart": 644.1,
         "offRouteMeters": 20,
         "locality": "Perros"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node766652268",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.3703544,
-          42.7736224
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Paloma y Leña",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/766652268",
-        "host": "private",
-        "capacity": 32,
-        "hours": "Mar 01-Nov 15",
-        "seasonalAvailability": {
-          "openMonths": [
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-          ]
-        },
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
-        "contact": {
-          "phone": "+34982533248"
-        },
-        "stageIndex": 27,
-        "kmFromStart": 645.4,
-        "offRouteMeters": 40,
-        "locality": "Airexe"
       }
     },
     {
@@ -27442,11 +26975,15 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue dpCristal",
+        "name": "dpCristal",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12692642501",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34669799512"
+        },
         "stageIndex": 27,
         "kmFromStart": 648.4,
         "offRouteMeters": 10,
@@ -27490,13 +27027,17 @@
         "routeId": "camino-frances",
         "name": "Siete en el camino",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12797991179",
         "host": "private",
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34982044208"
+        },
         "stageIndex": 27,
         "kmFromStart": 648.4,
         "offRouteMeters": 20,
@@ -27875,7 +27416,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Pensión Escalinata",
+        "name": "Casa Peltre",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -27885,7 +27426,7 @@
         "rooms": 3,
         "contact": {
           "phone": "+34606226067",
-          "url": "http://www.casapeltre.es/"
+          "url": "https://www.alberguecasapeltre.es/"
         },
         "hours": "Mar-Nov: 11:00-22:30",
         "seasonalAvailability": {
@@ -27904,6 +27445,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 27,
         "kmFromStart": 649.4,
         "offRouteMeters": 0,
@@ -28046,9 +27588,13 @@
         "routeId": "camino-frances",
         "name": "casa solance",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12833768399",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34633595300"
+        },
         "stageIndex": 28,
         "kmFromStart": 649.5,
         "offRouteMeters": 10,
@@ -28092,12 +27638,13 @@
         "routeId": "camino-frances",
         "name": "Travesía Rooms",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12833773305",
         "amenities": [
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 27,
         "kmFromStart": 649.5,
         "offRouteMeters": 20,
@@ -28510,12 +28057,26 @@
         "host": "private",
         "capacity": 40,
         "contact": {
-          "phone": "+34982534285"
+          "phone": "+34982886112"
         },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
+        "hours": "Mar-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
         "stageIndex": 28,
         "kmFromStart": 649.7,
         "offRouteMeters": 10,
@@ -28534,11 +28095,28 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue dos Oito Marabedís",
+        "name": "Albergue El Castillo",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/515963493",
+        "contact": {
+          "phone": "+34697117069"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Mar-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
         "stageIndex": 28,
         "kmFromStart": 649.7,
         "offRouteMeters": 70,
@@ -28717,7 +28295,7 @@
         "osmId": "node/795679847",
         "rooms": 5,
         "contact": {
-          "phone": "+34629461770",
+          "phone": "+34982533568",
           "url": "http://www.alberguesdelcamino.com/sarria/albergue-monasterio-de-la-magdalena"
         },
         "hours": "May-Oct: Mo-Su 12:00-23:00",
@@ -28734,6 +28312,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 28,
         "kmFromStart": 650.1,
         "offRouteMeters": 40,
@@ -28819,39 +28398,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node2598386182",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.4442899,
-          42.7688254
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue 108 to Santiago",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/2598386182",
-        "host": "private",
-        "capacity": 14,
-        "rooms": 5,
-        "contact": {
-          "phone": "+34634894524"
-        },
-        "amenities": [
-          "wifi",
-          "breakfast"
-        ],
-        "stageIndex": 28,
-        "kmFromStart": 653.1,
-        "offRouteMeters": 10,
-        "locality": "Vilei"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node2418174460",
       "geometry": {
         "type": "Point",
@@ -28916,6 +28462,9 @@
           "phone": "+34982530412"
         },
         "hours": "13:00-22:00",
+        "notice": "Closed since spring 2024 in a dispute over building work, with no reopening date.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
         "stageIndex": 28,
         "kmFromStart": 653.8,
         "offRouteMeters": 10,
@@ -29236,7 +28785,7 @@
         "capacity": 6,
         "rooms": 1,
         "contact": {
-          "phone": "+34626970788",
+          "phone": "+34711717913",
           "url": "https://km100casadorego.com"
         },
         "hours": "Apr-Oct 11:00+",
@@ -29255,6 +28804,7 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 28,
         "kmFromStart": 663.6,
         "offRouteMeters": 10,
@@ -29328,7 +28878,7 @@
         "host": "private",
         "capacity": 10,
         "contact": {
-          "phone": "+34982545391",
+          "phone": "+34682179589",
           "url": "http://www.casabanderas.com/"
         },
         "hours": "Apr-Oct",
@@ -29346,6 +28896,9 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
+        "notice": "It did not open in 2025. The owners hope to reopen but give no date.",
+        "closed": true,
         "stageIndex": 28,
         "kmFromStart": 669.4,
         "offRouteMeters": 10,
@@ -29395,6 +28948,8 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "relation/16663585",
+        "notice": "A regional youth hostel, used mostly for summer camps. Do not count on a bed.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 28,
         "kmFromStart": 671.5,
         "offRouteMeters": 40,
@@ -29672,7 +29227,7 @@
         "host": "private",
         "capacity": 43,
         "contact": {
-          "phone": "+34982545176"
+          "phone": "+34674921319"
         },
         "hours": "Apr-Oct 12:00-24:00",
         "seasonalAvailability": {
@@ -29690,6 +29245,9 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
+        "notice": "Closed for building work until further notice, according to its own website.",
+        "closed": true,
         "stageIndex": 29,
         "kmFromStart": 671.7,
         "offRouteMeters": 110,
@@ -29717,25 +29275,28 @@
         "capacity": 22,
         "rooms": 1,
         "contact": {
-          "phone": "+34982545277",
+          "phone": "+34610436736",
           "url": "http://alberguenovoporto.com/"
         },
-        "hours": "Apr-Oct 10:00+",
+        "hours": "Mar 1-Nov 30",
         "seasonalAvailability": {
           "openMonths": [
+            3,
             4,
             5,
             6,
             7,
             8,
             9,
-            10
+            10,
+            11
           ]
         },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 29,
         "kmFromStart": 671.7,
         "offRouteMeters": 90,
@@ -29942,7 +29503,7 @@
         "routeId": "camino-frances",
         "name": "Pensión Manuel",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/796767724",
         "host": "private",
@@ -30070,9 +29631,10 @@
         "host": "private",
         "rooms": 17,
         "contact": {
-          "phone": "+34982547575",
+          "phone": "+34652985273",
           "url": "http://www.portomino.com/"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 29,
         "kmFromStart": 671.7,
         "offRouteMeters": 420,
@@ -30252,11 +29814,28 @@
           "phone": "+34982545166",
           "url": "http://alberguefolgueira.com/"
         },
-        "hours": "10:00+",
+        "hours": "Jan-Dec",
         "amenities": [
           "wifi",
           "wheelchair"
         ],
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 29,
         "kmFromStart": 671.9,
         "offRouteMeters": 10,
@@ -30385,9 +29964,10 @@
         "capacity": 28,
         "rooms": 1,
         "contact": {
-          "phone": "+34982157840"
+          "phone": "+34660396817"
         },
         "hours": "13:00-22:00",
+        "checkedOn": "2026-12-27",
         "stageIndex": 29,
         "kmFromStart": 679.7,
         "offRouteMeters": 10,
@@ -30439,7 +30019,7 @@
         "routeId": "camino-frances",
         "name": "Casa Maruja",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/801247781",
         "host": "private",
@@ -30447,6 +30027,7 @@
         "contact": {
           "phone": "+34982189054"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 29,
         "kmFromStart": 680.9,
         "offRouteMeters": 10,
@@ -30496,11 +30077,30 @@
         "capacity": 32,
         "rooms": 2,
         "contact": {
-          "url": "https://www.caminodesantiago.gal/es/recurso/280380566/albergue-de-peregrinos-de-hospital-da-cruz"
+          "url": "https://www.caminodesantiago.gal/es/recurso/280380566/albergue-de-peregrinos-de-hospital-da-cruz",
+          "phone": "+34982545232"
         },
         "amenities": [
           "kitchen"
         ],
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
         "stageIndex": 29,
         "kmFromStart": 683.7,
         "offRouteMeters": 70,
@@ -30585,13 +30185,30 @@
           "phone": "+34658064917",
           "url": "http://albergueocruceiro.blogspot.it/"
         },
-        "hours": "12:00-23:00",
+        "hours": "Jan-Dec",
         "amenities": [
           "wifi",
           "laundry",
           "breakfast",
           "dinner"
         ],
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 29,
         "kmFromStart": 684.9,
         "offRouteMeters": 40,
@@ -30667,6 +30284,9 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "Two guides list it as closed for now, with no reopening date.",
+        "checkedOn": "2026-12-27",
+        "closed": true,
         "stageIndex": 29,
         "kmFromStart": 688.4,
         "offRouteMeters": 10,
@@ -30786,6 +30406,8 @@
           "breakfast",
           "dinner"
         ],
+        "notice": "It may now run only as a café. Call before counting on a bed.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 29,
         "kmFromStart": 690.9,
         "offRouteMeters": 20,
@@ -30830,6 +30452,8 @@
           "breakfast",
           "dinner"
         ],
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 29,
         "kmFromStart": 691.1,
         "offRouteMeters": 20,
@@ -30856,12 +30480,14 @@
         "host": "private",
         "capacity": 14,
         "rooms": 8,
+        "contact": {
+          "phone": "+34982196563"
+        },
         "amenities": [
           "wheelchair"
         ],
-        "contact": {
-          "phone": "+34982153435"
-        },
+        "notice": "From November to February it is let as a whole house, for three nights or more.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 29,
         "kmFromStart": 691.7,
         "offRouteMeters": 20,
@@ -30915,9 +30541,13 @@
         "routeId": "camino-frances",
         "name": "Pensión Km 66",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/10945021609",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34982061224"
+        },
         "stageIndex": 29,
         "kmFromStart": 696.2,
         "offRouteMeters": 50,
@@ -31101,21 +30731,22 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Hostel O Castelo",
+        "name": "Pensión O Castelo",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/3604256493",
         "host": "private",
         "capacity": 10,
         "rooms": 4,
         "contact": {
-          "phone": "+34618401130",
+          "phone": "+34613237543",
           "url": "http://hostelocastelo.com/"
         },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 29,
         "kmFromStart": 696.2,
         "offRouteMeters": 20,
@@ -31226,9 +30857,6 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12745535243",
-        "contact": {
-          "url": "http://casacurropalas.com/"
-        },
         "stageIndex": 29,
         "kmFromStart": 696.4,
         "offRouteMeters": 10,
@@ -31417,9 +31045,27 @@
         "routeId": "camino-frances",
         "name": "Pensión A Fonte",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/1571995722",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34671231991"
+        },
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
         "stageIndex": 29,
         "kmFromStart": 696.5,
         "offRouteMeters": 20,
@@ -31527,7 +31173,7 @@
         "capacity": 17,
         "rooms": 3,
         "contact": {
-          "phone": "+34982374117",
+          "phone": "+34676596975",
           "url": "http://abrigadoiro.es.tl/"
         },
         "hours": "Apr-Oct 12:00-23:00",
@@ -31547,6 +31193,7 @@
           "breakfast",
           "dinner"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 30,
         "kmFromStart": 699.9,
         "offRouteMeters": 10,
@@ -31565,11 +31212,15 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue La Pallota de San Cristóbal",
+        "name": "La Pallota de San Cristóbal",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/7675060891",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34686715122"
+        },
         "stageIndex": 30,
         "kmFromStart": 700.3,
         "offRouteMeters": 10,
@@ -31645,11 +31296,28 @@
           "phone": "+34982173483",
           "url": "https://www.caminodesantiago.gal/es/recurso/-/recurso/280380569/"
         },
-        "hours": "13:00-22:00",
+        "hours": "Jan-Dec",
         "amenities": [
           "kitchen",
           "wheelchair"
         ],
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 30,
         "kmFromStart": 702.2,
         "offRouteMeters": 10,
@@ -31673,6 +31341,10 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/1368093904",
+        "contact": {
+          "phone": "+34603751640"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 30,
         "kmFromStart": 704.8,
         "offRouteMeters": 120,
@@ -31696,6 +31368,11 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12670137194",
+        "notice": "Closed from mid-November to late March.",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34645118958"
+        },
         "stageIndex": 30,
         "kmFromStart": 704.9,
         "offRouteMeters": 10,
@@ -31716,7 +31393,7 @@
         "routeId": "camino-frances",
         "name": "Casa de los Somoza",
         "type": "accommodation",
-        "subtype": "motel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/811060682",
         "host": "private",
@@ -31727,6 +31404,7 @@
         "amenities": [
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 30,
         "kmFromStart": 704.9,
         "offRouteMeters": 10,
@@ -32460,12 +32138,16 @@
         "routeId": "camino-frances",
         "name": "Casa Garea",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/11039916793",
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34981500400"
+        },
         "stageIndex": 30,
         "kmFromStart": 720.4,
         "offRouteMeters": 350,
@@ -32915,15 +32597,16 @@
         "host": "private",
         "capacity": 16,
         "rooms": 1,
+        "contact": {
+          "phone": "+34670385351"
+        },
         "amenities": [
           "wifi",
           "kitchen",
           "laundry",
           "wheelchair"
         ],
-        "contact": {
-          "phone": "+34687926604"
-        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 30,
         "kmFromStart": 724.3,
         "offRouteMeters": 530,
@@ -33060,7 +32743,9 @@
         },
         "amenities": [
           "wifi"
-        ]
+        ],
+        "notice": "Sources disagree on whether it is still open. Call before counting on it.",
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -33186,9 +32871,10 @@
         "routeId": "camino-frances",
         "name": "La Casona de Nené",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/7754920616",
+        "checkedOn": "2026-12-27",
         "stageIndex": 30,
         "kmFromStart": 724.7,
         "offRouteMeters": 80,
@@ -33216,6 +32902,8 @@
           "es": "Casa Paula",
           "gl": "Casa Paula"
         },
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 30,
         "kmFromStart": 724.9,
         "offRouteMeters": 10,
@@ -33234,16 +32922,15 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Casa do Peregrino",
+        "name": "Pensión Casa Blanca",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/5364555194",
         "capacity": 14,
         "rooms": 14,
-        "contact": {
-          "phone": "+34686708704"
-        },
+        "contact": {},
+        "checkedOn": "2026-12-27",
         "stageIndex": 30,
         "kmFromStart": 724.9,
         "offRouteMeters": 10,
@@ -33270,12 +32957,13 @@
         "host": "public",
         "capacity": 48,
         "contact": {
-          "phone": "+34981787509"
+          "phone": "+34660396824"
         },
         "hours": "13:00-22:00",
         "amenities": [
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 30,
         "kmFromStart": 724.9,
         "offRouteMeters": 10,
@@ -33355,13 +33043,14 @@
         "capacity": 60,
         "rooms": 5,
         "contact": {
-          "phone": "+34616759447",
+          "phone": "+34981500581",
           "url": "https://www.alberguevialactea.com/"
         },
         "hours": "10:00-23:00",
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 30,
         "kmFromStart": 725,
         "offRouteMeters": 90,
@@ -33382,7 +33071,7 @@
         "routeId": "camino-frances",
         "name": "Pensión del Peregrino",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/3590651040",
         "contact": {
@@ -33465,7 +33154,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue da Fonte",
+        "name": "Albergue Amodiño",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -33474,12 +33163,13 @@
         "capacity": 20,
         "rooms": 5,
         "contact": {
-          "phone": "+34659999496",
-          "url": "http://www.alberguedafonte.com/"
+          "phone": "+34697720759",
+          "url": "https://albergueamodino.com/"
         },
-        "hours": "Apr-Oct 12:00-23:00",
+        "hours": "Mar-Oct",
         "seasonalAvailability": {
           "openMonths": [
+            3,
             4,
             5,
             6,
@@ -33492,6 +33182,7 @@
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 30,
         "kmFromStart": 725,
         "offRouteMeters": 10,
@@ -33569,7 +33260,7 @@
         "capacity": 28,
         "rooms": 1,
         "contact": {
-          "phone": "+34981508127",
+          "phone": "+34647020600",
           "url": "http://arzua.albergueloscaminantes.com/"
         },
         "hours": "Apr-Oct 12:00-23:00",
@@ -33588,6 +33279,7 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 31,
         "kmFromStart": 725.1,
         "offRouteMeters": 90,
@@ -33634,6 +33326,10 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/11969295821",
+        "contact": {
+          "phone": "+34981815003"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 31,
         "kmFromStart": 728.4,
         "offRouteMeters": 280,
@@ -33824,14 +33520,14 @@
         "capacity": 30,
         "rooms": 6,
         "contact": {
-          "phone": "+34618965907",
+          "phone": "+34675149086",
           "url": "http://elalberguedeboni.blogspot.com.es/"
         },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
-        "checkedOn": "2023-08-20",
+        "checkedOn": "2026-12-27",
         "stageIndex": 31,
         "kmFromStart": 736.4,
         "offRouteMeters": 20,
@@ -33910,7 +33606,7 @@
         "routeId": "camino-frances",
         "name": "Mar De Frisia",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/1171768929",
         "capacity": 16,
@@ -33923,6 +33619,7 @@
           "wifi",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 31,
         "kmFromStart": 738.7,
         "offRouteMeters": 120,
@@ -33985,6 +33682,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 31,
         "kmFromStart": 739.4,
         "offRouteMeters": 130,
@@ -34015,6 +33714,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "We could not confirm that it is still open. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 31,
         "kmFromStart": 739.4,
         "offRouteMeters": 60,
@@ -34401,9 +34102,10 @@
         "routeId": "camino-frances",
         "name": "Pensión Pedrouzo",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/10945022305",
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 744.8,
         "offRouteMeters": 350,
@@ -34430,9 +34132,10 @@
         "host": "private",
         "capacity": 17,
         "contact": {
-          "phone": "+34981511437",
+          "phone": "+34608989100",
           "url": "https://www.pensionlo.com"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 744.8,
         "offRouteMeters": 80,
@@ -34453,9 +34156,13 @@
         "routeId": "camino-frances",
         "name": "Noja Rooms",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/11974628976",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34627127696"
+        },
         "stageIndex": 32,
         "kmFromStart": 744.8,
         "offRouteMeters": 320,
@@ -34785,29 +34492,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node4946059827",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.3628432,
-          42.9014516
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Santaia",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/4946059827",
-        "stageIndex": 32,
-        "kmFromStart": 744.8,
-        "offRouteMeters": 650,
-        "locality": "A Igrexa"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node822081698",
       "geometry": {
         "type": "Point",
@@ -34878,6 +34562,24 @@
         "amenities": [
           "wifi"
         ],
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 744.8,
         "offRouteMeters": 200,
@@ -34908,10 +34610,9 @@
           "phone": "+34660234995",
           "url": "https://www.albergue-edreira.com"
         },
-        "hours": "Mar-Oct: 12:00-23:00",
+        "hours": "Apr-Oct",
         "seasonalAvailability": {
           "openMonths": [
-            3,
             4,
             5,
             6,
@@ -34927,6 +34628,7 @@
           "laundry",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 744.8,
         "offRouteMeters": 480,
@@ -35040,6 +34742,10 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/822790770",
+        "contact": {
+          "phone": "+34981814367"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 748.5,
         "offRouteMeters": 280,
@@ -35064,14 +34770,13 @@
         "source": "osm",
         "osmId": "way/238909916",
         "rooms": 60,
-        "contact": {
-          "phone": "+34981888225",
-          "url": "http://www.garcashotel.com/"
-        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
+        "contact": {
+          "phone": "+34981888225"
+        },
         "stageIndex": 32,
         "kmFromStart": 753,
         "offRouteMeters": 280,
@@ -35145,9 +34850,13 @@
         "routeId": "camino-frances",
         "name": "Pensión Dorotea",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/10920575828",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34619424969"
+        },
         "stageIndex": 32,
         "kmFromStart": 753.7,
         "offRouteMeters": 60,
@@ -35764,11 +35473,28 @@
           "phone": "+34981580266",
           "url": "https://www.campingascancelas.com/"
         },
-        "hours": "24/7",
+        "hours": "Jan-Dec",
         "amenities": [
           "wifi",
           "wheelchair"
         ],
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 761.7,
         "offRouteMeters": 210,
@@ -35805,39 +35531,6 @@
         "stageIndex": 32,
         "kmFromStart": 761.8,
         "offRouteMeters": 20,
-        "locality": "O Cotaredo"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node2627367668",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.5259351,
-          42.8866935
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Acuario",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/2627367668",
-        "capacity": 70,
-        "hours": "09:00-24:00",
-        "amenities": [
-          "wifi",
-          "kitchen",
-          "laundry"
-        ],
-        "contact": {
-          "phone": "+34981575438"
-        },
-        "stageIndex": 32,
-        "kmFromStart": 761.9,
-        "offRouteMeters": 30,
         "locality": "O Cotaredo"
       }
     },
@@ -35910,36 +35603,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node4199546389",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.5286136,
-          42.8862993
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Monterrey",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/4199546389",
-        "rooms": 36,
-        "amenities": [
-          "wifi"
-        ],
-        "contact": {
-          "phone": "+34981587557"
-        },
-        "stageIndex": 32,
-        "kmFromStart": 762.1,
-        "offRouteMeters": 20,
-        "locality": "O Cotaredo"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node6709456958",
       "geometry": {
         "type": "Point",
@@ -35956,10 +35619,10 @@
         "source": "osm",
         "osmId": "node/6709456958",
         "contact": {
-          "phone": "+34981561921",
+          "phone": "+34981577437",
           "url": "http://www.hotelcapitaldegalicia.com/"
         },
-        "checkedOn": "2025-02-28",
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 762.1,
         "offRouteMeters": 160,
@@ -36048,7 +35711,7 @@
         "osmId": "node/6592082585",
         "rooms": 42,
         "contact": {
-          "phone": "+34881024195",
+          "phone": "+34881067936",
           "url": "https://www.alberguesixtos.com"
         },
         "amenities": [
@@ -36056,6 +35719,7 @@
           "wheelchair"
         ],
         "reservable": true,
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 762.5,
         "offRouteMeters": 10,
@@ -36080,43 +35744,11 @@
         "source": "osm",
         "osmId": "way/619250639",
         "contact": {
-          "phone": "+34981578067",
-          "url": "https://www.casalois.com/"
+          "phone": "+34981578067"
         },
         "stageIndex": 32,
         "kmFromStart": 762.5,
         "offRouteMeters": 760,
-        "locality": "Santiago de Compostela"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node4773459313",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.5393085,
-          42.887161
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Basquiños 45",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/4773459313",
-        "rooms": 10,
-        "contact": {
-          "phone": "+34661894536"
-        },
-        "amenities": [
-          "wifi"
-        ],
-        "checkedOn": "2025-02-28",
-        "stageIndex": 32,
-        "kmFromStart": 762.6,
-        "offRouteMeters": 540,
         "locality": "Santiago de Compostela"
       }
     },
@@ -36207,7 +35839,21 @@
         "amenities": [
           "wifi"
         ],
-        "checkedOn": "2024-05-20",
+        "checkedOn": "2026-12-27",
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
         "stageIndex": 32,
         "kmFromStart": 762.7,
         "offRouteMeters": 10,
@@ -36306,9 +35952,15 @@
         "routeId": "camino-frances",
         "name": "Stellae Luscofusco",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12626280090",
+        "notice": "A review site lists it as closed for now. Call before counting on it.",
+        "contact": {
+          "phone": "+34981309686",
+          "url": "https://www.luscofusco.es/"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 762.9,
         "offRouteMeters": 20,
@@ -36784,13 +36436,14 @@
         "host": "private",
         "capacity": 20,
         "contact": {
-          "phone": "+34981582920",
+          "phone": "+34881092981",
           "url": "http://www.fogarteodomiro.com/"
         },
         "hours": "10:00-23:00",
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 763.5,
         "offRouteMeters": 120,
@@ -36907,6 +36560,8 @@
           "wifi",
           "wheelchair"
         ],
+        "notice": "Closed for renovation until February 2027.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 763.5,
         "offRouteMeters": 110,
@@ -37524,6 +37179,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 763.6,
         "offRouteMeters": 20,
@@ -37652,13 +37309,13 @@
         "routeId": "camino-frances",
         "name": "Hospedería San Martín Pinario",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/10873286105",
         "contact": {
           "phone": "+34981560282"
         },
-        "checkedOn": "2025-02-28",
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 763.7,
         "offRouteMeters": 30,
@@ -37679,7 +37336,7 @@
         "routeId": "camino-frances",
         "name": "Pensión Santa Cruz",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/11234499939",
         "checkedOn": "2026-05-27",
@@ -37703,9 +37360,10 @@
         "routeId": "camino-frances",
         "name": "Hostal Costa Azul",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12090095469",
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 763.7,
         "offRouteMeters": 380,
@@ -37726,7 +37384,7 @@
         "routeId": "camino-frances",
         "name": "ArArAt",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/12097712312",
         "rooms": 6,
@@ -37737,7 +37395,7 @@
           "wifi"
         ],
         "reservable": true,
-        "checkedOn": "2024-08-08",
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 763.7,
         "offRouteMeters": 810,
@@ -37832,6 +37490,24 @@
         "amenities": [
           "wifi"
         ],
+        "contact": {
+          "phone": "+34881974992"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
         "stageIndex": 32,
         "kmFromStart": 763.7,
         "offRouteMeters": 190,
@@ -37977,16 +37653,21 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Roots & Boots",
+        "name": "Hotel Gaio 7",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "hotel",
         "source": "osm",
         "osmId": "node/2598587758",
         "host": "private",
         "capacity": 48,
+        "contact": {
+          "phone": "+34664190138",
+          "url": "https://hotelgaio7.es/"
+        },
         "amenities": [
           "wifi"
         ],
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 763.7,
         "offRouteMeters": 480,
@@ -38253,7 +37934,7 @@
         "routeId": "camino-frances",
         "name": "Guesthouse Hostel - run by Maria",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/5041666126",
         "nameLocalized": {
@@ -38285,7 +37966,7 @@
         "routeId": "camino-frances",
         "name": "Hostal Airas Nunes",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/5600720659",
         "contact": {
@@ -38340,33 +38021,6 @@
         "stageIndex": 32,
         "kmFromStart": 763.7,
         "offRouteMeters": 900,
-        "locality": "Santiago de Compostela"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node5775911316",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.5449122,
-          42.8841838
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue para Peregrinos e Xente sen Recursos Xoán XXIII",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/5775911316",
-        "nameLocalized": {
-          "es": "Albergue para Peregrinos y Personas sin Recursos Xoán XXIII",
-          "gl": "Albergue para Peregrinos e Xente sen Recursos Xoán XXIII"
-        },
-        "stageIndex": 32,
-        "kmFromStart": 763.7,
-        "offRouteMeters": 340,
         "locality": "Santiago de Compostela"
       }
     },
@@ -38570,9 +38224,14 @@
         "routeId": "camino-frances",
         "name": "Habitaciones Oxford",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/193117478",
+        "contact": {
+          "phone": "+34981194374",
+          "url": "https://www.hotelsantiagodecompostelaoxfordsuites.com/"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 763.7,
         "offRouteMeters": 120,
@@ -38725,9 +38384,27 @@
         "routeId": "camino-frances",
         "name": "O Códice",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/193319769",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34881183034"
+        },
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
         "stageIndex": 32,
         "kmFromStart": 763.7,
         "offRouteMeters": 260,
@@ -38802,9 +38479,14 @@
         "routeId": "camino-frances",
         "name": "O Patrón",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/542929715",
+        "contact": {
+          "phone": "+34981576487",
+          "url": "https://www.hostalparrilladaopatron.com/"
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 32,
         "kmFromStart": 763.7,
         "offRouteMeters": 200,

@@ -142,6 +142,14 @@ interface StageRangeInfo {
 }
 
 /**
+ * This script asks OSM for points only, so it could not bring back a bed that is mapped as a building:
+ * those come from the lodging list, by way of `build-lodging`.
+ */
+export function survivesRefresh({ source, type, osmId }: { source?: string; type?: string; osmId?: string }): boolean {
+  return source !== "osm" || (type === "accommodation" && !osmId?.startsWith("node/"));
+}
+
+/**
  * A section whose day stages are cut *from these very waypoints* has to be
  * enriched before it has any: Shikoku's day rule ends a day at the nearest
  * named accommodation or town wherever no temple falls in range, and it can
@@ -369,7 +377,7 @@ async function main() {
   }
   const bbox = meta.overview.bbox as [number, number, number, number];
 
-  const curated = existing.features.filter((f: any) => f.properties.source !== "osm");
+  const curated = existing.features.filter((f: any) => survivesRefresh(f.properties));
   const curatedPlaces: CuratedPlace[] = curated.map((f: any) => ({
     coord: f.geometry.coordinates as Coord,
     type: f.properties.type as string,

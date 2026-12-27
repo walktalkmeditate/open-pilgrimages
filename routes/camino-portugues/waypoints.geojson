@@ -494,28 +494,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node4925325406",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.609577,
-          41.14447
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Cats Hostel Porto",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 0,
-        "kmFromStart": 0.1,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/4925325406"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-food-node5640956822",
       "geometry": {
         "type": "Point",
@@ -579,28 +557,6 @@
         "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/6640306185"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node6640652577",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6090437,
-          41.1460603
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Loft by Gio Rodrigues",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 0,
-        "kmFromStart": 0.1,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/6640652577"
       }
     },
     {
@@ -1949,28 +1905,6 @@
         "icon": "restaurant",
         "source": "osm",
         "osmId": "node/3699879672"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node4454992891",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6167368,
-          41.143133
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 0,
-        "kmFromStart": 1.6,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/4454992891"
       }
     },
     {
@@ -4227,28 +4161,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node11432212462",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6179548,
-          41.1486944
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 0,
-        "kmFromStart": 4.1,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/11432212462"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-supply-node11432217590",
       "geometry": {
         "type": "Point",
@@ -4283,10 +4195,10 @@
         "routeId": "camino-portugues",
         "name": "Pensão Favorita",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 0,
         "kmFromStart": 4.1,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/11432217596"
       }
@@ -6198,7 +6110,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/4505098495",
-        "hours": "Mo-Su 14:00-22:00"
+        "hours": "Mo-Su 14:30-20:00"
       }
     },
     {
@@ -11631,12 +11543,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node12631508031",
+      "id": "wp-osm-accommodation-way1580299010",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.6810763,
-          41.3356675
+          -8.6810805,
+          41.3357075
         ]
       },
       "properties": {
@@ -11648,7 +11560,7 @@
         "kmFromStart": 25.8,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/12631508031"
+        "osmId": "way/1580299010"
       }
     },
     {
@@ -12697,7 +12609,7 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Albergue Palhuco",
+        "name": "Albergue de Peregrinos O Palhuço",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 1,
@@ -14994,7 +14906,7 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Aubergue Peregrinos a Recoleta",
+        "name": "Albergue Municipal de Peregrinos A Recoleta",
         "nameLocalized": {
           "pt": "Aubergue Peregrinos a Recoleta"
         },
@@ -17161,7 +17073,7 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Casa DAs Lavra",
+        "name": "Casa das Lages",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 3,
@@ -17494,10 +17406,10 @@
         "routeId": "camino-portugues",
         "name": "Albergue Quinta Estrada Romana",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "stageIndex": 4,
         "kmFromStart": 116.1,
-        "icon": "guesthouse",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/9761194758"
       }
@@ -18928,7 +18840,7 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "A torre do xudeu",
+        "name": "A Torre do Xudeu",
         "type": "accommodation",
         "subtype": "hotel",
         "stageIndex": 5,
@@ -19016,7 +18928,7 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Albergue Convento Del Camino",
+        "name": "Albergue Convento del Camino",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 5,
@@ -19024,28 +18936,6 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/11773166269"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node12620941042",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6432449,
-          42.0504793
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "stageIndex": 5,
-        "kmFromStart": 126.9,
-        "icon": "hotel",
-        "source": "osm",
-        "osmId": "node/12620941042"
       }
     },
     {
@@ -21037,24 +20927,24 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node4079299048",
+      "id": "wp-osm-accommodation-way405779324",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.6193785,
-          42.1840466
+          -8.6194275,
+          42.1840659
         ]
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Albergue de Peregrinos Santa Ana de Veigadaña",
+        "name": "Albergue de Santa Ana de Veigadaña",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 6,
         "kmFromStart": 148.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/4079299048"
+        "osmId": "way/405779324"
       }
     },
     {
@@ -22737,28 +22627,6 @@
         "icon": "bus_stop",
         "source": "osm",
         "osmId": "node/12608611789"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node6201429185",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6085771,
-          42.3252969
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Albergue O Recuncho do Peregrino",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 7,
-        "kmFromStart": 164.6,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/6201429185"
       }
     },
     {
@@ -25219,10 +25087,10 @@
         "routeId": "camino-portugues",
         "name": "Pensión Santa Clara",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 8,
         "kmFromStart": 180,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/12540016251"
       }
@@ -25662,10 +25530,10 @@
         "routeId": "camino-portugues",
         "name": "Acolá Hostel Sport",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "stageIndex": 8,
         "kmFromStart": 180.2,
-        "icon": "hotel",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/6646940086"
       }
@@ -26499,7 +26367,7 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Albergue de Peregrinos a Portela",
+        "name": "Albergue de Peregrinos A Portela",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 8,
@@ -26650,17 +26518,17 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node5894812585",
+      "id": "wp-osm-accommodation-way1496235218",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.6446506,
-          42.56315
+          -8.6448977,
+          42.5629065
         ]
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Albergue municipal",
+        "name": "Albergue de Peregrinos de Briallos",
         "nameLocalized": {
           "de": "Öffentliche Herberge",
           "es": "Albergue municipal"
@@ -26671,7 +26539,7 @@
         "kmFromStart": 194.8,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/5894812585"
+        "osmId": "way/1496235218"
       }
     },
     {
@@ -26803,7 +26671,8 @@
         "kmFromStart": 197.5,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/5894822985"
+        "osmId": "node/5894822985",
+        "hours": "Mar 1-Oct 31"
       }
     },
     {
@@ -28195,7 +28064,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/11231032337",
-        "hours": "Mo-Su 07:00-8:30,13:00-19:00"
+        "hours": "Mo-Su 07:00-08:30,13:00-19:00"
       }
     },
     {
@@ -28455,7 +28324,7 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Albergue D’Camino",
+        "name": "Albergue D'Camino",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 9,
@@ -28775,12 +28644,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node3741271707",
+      "id": "wp-osm-accommodation-way724698297",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.6519394,
-          42.7570568
+          -8.6520308,
+          42.7571928
         ]
       },
       "properties": {
@@ -28792,7 +28661,7 @@
         "kmFromStart": 220.1,
         "icon": "hotel",
         "source": "osm",
-        "osmId": "node/3741271707"
+        "osmId": "way/724698297"
       }
     },
     {
@@ -31380,28 +31249,6 @@
         "icon": "clinic",
         "source": "osm",
         "osmId": "node/10992043731"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node11030590108",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.5632426,
-          42.8695517
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "stageIndex": 10,
-        "kmFromStart": 240.8,
-        "icon": "hotel",
-        "source": "osm",
-        "osmId": "node/11030590108"
       }
     },
     {
@@ -35655,12 +35502,12 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Albergue Roots & Boots",
+        "name": "Hotel Gaio 7",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "hotel",
         "stageIndex": 10,
         "kmFromStart": 243,
-        "icon": "hostel",
+        "icon": "hotel",
         "source": "osm",
         "osmId": "node/2598587758"
       }
@@ -35893,32 +35740,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node5775911316",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.5449122,
-          42.8841838
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Albergue para Peregrinos e Xente sen Recursos Xoán XXIII",
-        "nameLocalized": {
-          "es": "Albergue para Peregrinos y Personas sin Recursos Xoán XXIII",
-          "gl": "Albergue para Peregrinos e Xente sen Recursos Xoán XXIII"
-        },
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 10,
-        "kmFromStart": 243,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/5775911316"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-food-node5784774406",
       "geometry": {
         "type": "Point",
@@ -36047,12 +35868,12 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Hospedería San Martin Pinario",
+        "name": "Hospedería San Martín Pinario",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 10,
         "kmFromStart": 243,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/10873286105"
       }
@@ -36159,10 +35980,10 @@
         "routeId": "camino-portugues",
         "name": "Hostal Costa Azul",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 10,
         "kmFromStart": 243,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/12090095469"
       }

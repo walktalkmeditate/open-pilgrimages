@@ -1413,6 +1413,17 @@
       "offLineMeters": 60.3
     },
     {
+      "id": "wp-osm-transport-node7589048601",
+      "kind": "transport",
+      "name": "Urazurrutia 29",
+      "at": {
+        "lat": 43.252034,
+        "lon": -2.92283
+      },
+      "frac": 0.0202490982023653,
+      "offLineMeters": 250.9
+    },
+    {
       "id": "wp-osm-water_source-node7230103776",
       "kind": "water",
       "name": "Unnamed",
@@ -1481,7 +1492,7 @@
     {
       "id": "wp-osm-accommodation-node4284690702",
       "kind": "bed",
-      "name": "Hotel Bilbi",
+      "name": "Bilbi",
       "at": {
         "lat": 43.254744,
         "lon": -2.925983
@@ -1961,17 +1972,6 @@
       },
       "frac": 0.07297143372857556,
       "offLineMeters": 52.8
-    },
-    {
-      "id": "wp-osm-accommodation-node11907017769",
-      "kind": "bed",
-      "name": "Unnamed",
-      "at": {
-        "lat": 43.25542,
-        "lon": -2.935273
-      },
-      "frac": 0.07356503035735247,
-      "offLineMeters": 213
     },
     {
       "id": "wp-osm-transport-node799322873",
@@ -2788,17 +2788,6 @@
       "offLineMeters": 93.9
     },
     {
-      "id": "wp-osm-accommodation-node11760350286",
-      "kind": "bed",
-      "name": "Hotel Ilunion San Mamés",
-      "at": {
-        "lat": 43.260973,
-        "lon": -2.950251
-      },
-      "frac": 0.1474083364291036,
-      "offLineMeters": 224.2
-    },
-    {
       "id": "wp-osm-water_source-node3853258903",
       "kind": "water",
       "name": "Unnamed",
@@ -3204,6 +3193,17 @@
       },
       "frac": 0.34161194780843945,
       "offLineMeters": 5.6
+    },
+    {
+      "id": "wp-osm-water_source-node8335838970",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.258417,
+        "lon": -2.973301
+      },
+      "frac": 0.36613176464720737,
+      "offLineMeters": 251.9
     },
     {
       "id": "wp-osm-supply-node8439384918",
@@ -3754,6 +3754,17 @@
       },
       "frac": 0.635968322018712,
       "offLineMeters": 97.4
+    },
+    {
+      "id": "wp-osm-supply-node5357545025",
+      "kind": "supply",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.287856,
+        "lon": -2.996457
+      },
+      "frac": 0.6368705714187075,
+      "offLineMeters": 248.3
     },
     {
       "id": "wp-osm-supply-node5357545024",
@@ -5393,17 +5404,6 @@
       },
       "frac": 0.9750340438043924,
       "offLineMeters": 11
-    },
-    {
-      "id": "wp-osm-accommodation-node5222520322",
-      "kind": "bed",
-      "name": "Unnamed",
-      "at": {
-        "lat": 43.317229,
-        "lon": -3.017448
-      },
-      "frac": 0.9758518467526817,
-      "offLineMeters": 181.5
     },
     {
       "id": "wp-osm-medical-node5393647526",

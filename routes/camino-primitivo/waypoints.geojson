@@ -394,7 +394,8 @@
         "kmFromStart": 0.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/839099174"
+        "osmId": "node/839099174",
+        "hours": "Jun-Sep: 16:00-22:00; Oct-May: 16:30-21:00"
       }
     },
     {
@@ -8357,7 +8358,8 @@
         "kmFromStart": 35.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/12093062601"
+        "osmId": "node/12093062601",
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -8380,28 +8382,6 @@
         "icon": "restaurant",
         "source": "osm",
         "osmId": "node/824369457"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node2855703232",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.1580188,
-          43.4122134
-        ]
-      },
-      "properties": {
-        "routeId": "camino-primitivo",
-        "name": "Hotel Cornellana",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "stageIndex": 1,
-        "kmFromStart": 35.7,
-        "icon": "hotel",
-        "source": "osm",
-        "osmId": "node/2855703232"
       }
     },
     {
@@ -9441,7 +9421,8 @@
         "kmFromStart": 83.5,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/826835262"
+        "osmId": "node/826835262",
+        "hours": "Mar-Oct"
       }
     },
     {
@@ -9468,28 +9449,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node5787904643",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.5260668,
-          43.3366607
-        ]
-      },
-      "properties": {
-        "routeId": "camino-primitivo",
-        "name": "Albergue Casa Herminia",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 3,
-        "kmFromStart": 83.6,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/5787904643"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-accommodation-node11966331469",
       "geometry": {
         "type": "Point",
@@ -9508,7 +9467,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/11966331469",
-        "hours": "Mo-Su 14:00-21:00"
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -9547,10 +9506,10 @@
         "routeId": "camino-primitivo",
         "name": "Albergue La Montera",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "stageIndex": 3,
         "kmFromStart": 86.7,
-        "icon": "guesthouse",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/11419976969"
       }
@@ -9640,7 +9599,8 @@
         "kmFromStart": 90.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/11306199049"
+        "osmId": "node/11306199049",
+        "hours": "Mar 15-Oct 20"
       }
     },
     {
@@ -10121,12 +10081,12 @@
       },
       "properties": {
         "routeId": "camino-primitivo",
-        "name": "Hostal-Restaurante A Reigada",
+        "name": "Hostal A Reigada",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "guesthouse",
         "stageIndex": 5,
         "kmFromStart": 132.8,
-        "icon": "hotel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/2870893317"
       }
@@ -12986,7 +12946,7 @@
       },
       "properties": {
         "routeId": "camino-primitivo",
-        "name": "Pilgrims Hostel",
+        "name": "Albergue de Peregrinos de Lugo",
         "nameLocalized": {
           "es": "Albergue de peregrinos Municipal de Lugo",
           "gl": "Albergue de pelegrins Municipal de Lugo"
@@ -15382,7 +15342,7 @@
       },
       "properties": {
         "routeId": "camino-primitivo",
-        "name": "O Cruco do Burgo",
+        "name": "O Cruce do Burgo",
         "type": "accommodation",
         "subtype": "hotel",
         "stageIndex": 10,
@@ -15530,12 +15490,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node2870961270",
+      "id": "wp-osm-accommodation-way1148691871",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.8202523,
-          42.9463747
+          -7.8202075,
+          42.9464157
         ]
       },
       "properties": {
@@ -15547,7 +15507,7 @@
         "kmFromStart": 244.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/2870961270",
+        "osmId": "way/1148691871",
         "hours": "Apr-Nov Mo-Su 13:00-22:00"
       }
     },
@@ -15598,12 +15558,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node2870961294",
+      "id": "wp-osm-accommodation-way1507657901",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.8833005,
-          42.9425281
+          -7.8833491,
+          42.9424048
         ]
       },
       "properties": {
@@ -15615,7 +15575,7 @@
         "kmFromStart": 249,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/2870961294"
+        "osmId": "way/1507657901"
       }
     },
     {
@@ -15637,7 +15597,8 @@
         "kmFromStart": 250.4,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/11074001021"
+        "osmId": "node/11074001021",
+        "hours": "Apr-Oct"
       }
     },
     {

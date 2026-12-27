@@ -84,6 +84,17 @@
           "laundry",
           "wheelchair"
         ],
+        "hours": "May 15-Sep 15",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 0.2,
         "offRouteMeters": 710,
@@ -1380,7 +1391,8 @@
         "amenities": [
           "wheelchair"
         ],
-        "checkedOn": "2025-07-12",
+        "checkedOn": "2026-12-27",
+        "notice": "Closed from December 13, 2026 to January 4, 2027.",
         "stageIndex": 1,
         "kmFromStart": 47.9,
         "offRouteMeters": 90,
@@ -1459,8 +1471,7 @@
         "source": "osm",
         "osmId": "way/1564373430",
         "contact": {
-          "phone": "+4732157333",
-          "url": "http://www.onsakervika.no"
+          "phone": "+4732157333"
         },
         "stageIndex": 2,
         "kmFromStart": 58.9,
@@ -1492,6 +1503,24 @@
         "amenities": [
           "wifi"
         ],
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 58.9,
         "offRouteMeters": 990,
@@ -1592,6 +1621,24 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/1259163400",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 3,
         "kmFromStart": 73.6,
         "offRouteMeters": 580,
@@ -2171,6 +2218,24 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/928625231",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 155.1,
         "offRouteMeters": 20,
@@ -2311,6 +2376,8 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/6808271311",
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 5,
         "kmFromStart": 177.6,
         "offRouteMeters": 140,
@@ -2529,6 +2596,24 @@
           "phone": "+4761181529",
           "url": "https://www.sveastranda.no/"
         },
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 6,
         "kmFromStart": 191.9,
         "offRouteMeters": 300,
@@ -2605,6 +2690,24 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/6808271312",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 6,
         "kmFromStart": 201,
         "offRouteMeters": 690,
@@ -2628,6 +2731,8 @@
         "subtype": "campsite",
         "source": "osm",
         "osmId": "way/1192395534",
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 7,
         "kmFromStart": 211,
         "offRouteMeters": 430,
@@ -2652,7 +2757,18 @@
         "source": "osm",
         "osmId": "way/1192395517",
         "contact": {
-          "phone": "+4761184821"
+          "phone": "+4790175124"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "May-Sep",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
         },
         "stageIndex": 7,
         "kmFromStart": 215,
@@ -2745,6 +2861,24 @@
         "amenities": [
           "wifi"
         ],
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 8,
         "kmFromStart": 227.6,
         "offRouteMeters": 780,
@@ -2799,6 +2933,24 @@
         "amenities": [
           "wheelchair"
         ],
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+4761260024"
         },
@@ -3019,6 +3171,24 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/472707691",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 8,
         "kmFromStart": 243.4,
         "offRouteMeters": 1000,
@@ -3043,9 +3213,10 @@
         "source": "osm",
         "osmId": "node/3663315347",
         "contact": {
-          "phone": "+4761277300",
+          "phone": "+4741222333",
           "url": "http://www.hunderfossen-camping.no"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 8,
         "kmFromStart": 243.7,
         "offRouteMeters": 990,
@@ -3236,6 +3407,8 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/1821221821",
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 9,
         "kmFromStart": 253,
         "offRouteMeters": 20,
@@ -3360,6 +3533,8 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/1004842071",
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 9,
         "kmFromStart": 263.6,
         "offRouteMeters": 430
@@ -3427,7 +3602,24 @@
           "phone": "+4761276322",
           "url": "https://www.magelicamping.no/"
         },
-        "checkedOn": "2024-08-23",
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
         "stageIndex": 9,
         "kmFromStart": 270.4,
         "offRouteMeters": 180,
@@ -3454,6 +3646,8 @@
         "contact": {
           "phone": "+4761281935"
         },
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 9,
         "kmFromStart": 276.6,
         "offRouteMeters": 360,
@@ -3510,6 +3704,18 @@
           "phone": "+4761280071",
           "url": "http://www.elstadcamping.no"
         },
+        "hours": "May 1-Oct 1",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 289.8,
         "offRouteMeters": 470,
@@ -3559,6 +3765,17 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/708001653",
+        "hours": "May-Sep",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 10,
         "kmFromStart": 290.5,
         "offRouteMeters": 180,
@@ -3669,6 +3886,8 @@
         "subtype": "campsite",
         "source": "osm",
         "osmId": "node/3663314596",
+        "notice": "The business was deregistered in 2024. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+4791766403"
         },
@@ -3695,12 +3914,24 @@
         "subtype": "campsite",
         "source": "osm",
         "osmId": "node/3663315296",
+        "contact": {
+          "phone": "+4795860365"
+        },
         "amenities": [
           "wifi",
           "kitchen"
         ],
-        "contact": {
-          "phone": "+4761296231"
+        "notice": "One camping guide lists it as closed for now. Call before counting on it.",
+        "checkedOn": "2026-12-27",
+        "hours": "May 15-Sep 15",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
         },
         "stageIndex": 10,
         "kmFromStart": 301,
@@ -3725,6 +3956,25 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/6808271341",
+        "notice": "Closed from December 23 to January 3. No dinner in autumn and winter.",
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
         "stageIndex": 11,
         "kmFromStart": 305.6,
         "offRouteMeters": 140,
@@ -3809,6 +4059,8 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/2687169421",
+        "notice": "Pilgrim hostel from June 1 to September 1, hotel from July 1 to August 9. Book ahead.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 11,
         "kmFromStart": 311.1,
         "offRouteMeters": 260,
@@ -3836,6 +4088,8 @@
           "phone": "+4799608339",
           "url": "https://heggerud.no/"
         },
+        "notice": "The campsite is closed for the winter.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 11,
         "kmFromStart": 312.9,
         "offRouteMeters": 770,
@@ -3910,6 +4164,8 @@
         "source": "osm",
         "osmId": "node/2248480444",
         "hours": "Mo-Sa 07:00-03:30",
+        "notice": "The pilgrim centers’ May 2025 list marks it as closed. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 12,
         "kmFromStart": 331.6,
         "offRouteMeters": 410,
@@ -3934,9 +4190,10 @@
         "source": "osm",
         "osmId": "node/3663315384",
         "contact": {
-          "phone": "+4761216090",
+          "phone": "+4794971539",
           "url": "https://kirketeigen.com/"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 12,
         "kmFromStart": 331.9,
         "offRouteMeters": 400,
@@ -3998,6 +4255,8 @@
         "contact": {
           "phone": "+4761235220"
         },
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 12,
         "kmFromStart": 344.2,
         "offRouteMeters": 30,
@@ -4022,9 +4281,10 @@
         "source": "osm",
         "osmId": "node/3663316378",
         "contact": {
-          "phone": "+4761230700",
+          "phone": "+4747660680",
           "url": "https://www.sjoaraftingsenter.no/"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 12,
         "kmFromStart": 344.3,
         "offRouteMeters": 60,
@@ -4078,6 +4338,8 @@
         "contact": {
           "phone": "+4741179525"
         },
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 12,
         "kmFromStart": 346.3,
         "offRouteMeters": 820,
@@ -4161,6 +4423,8 @@
         "subtype": "campsite",
         "source": "osm",
         "osmId": "node/3663316162",
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+4761230323"
         },
@@ -4265,6 +4529,24 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/203142757",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 13,
         "kmFromStart": 378,
         "offRouteMeters": 460
@@ -4288,9 +4570,10 @@
         "source": "osm",
         "osmId": "way/312329189",
         "contact": {
-          "phone": "+4793039516",
+          "phone": "+4790474282",
           "url": "https://www.vollheim.no/"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 13,
         "kmFromStart": 378.7,
         "offRouteMeters": 40,
@@ -4376,6 +4659,15 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/6808271323",
+        "hours": "Jun 21-Aug 15",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 14,
         "kmFromStart": 393.3,
         "offRouteMeters": 60,
@@ -4429,14 +4721,32 @@
       },
       "properties": {
         "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Furuhaugli Turisthytter",
+        "name": "Dovrefjell Lodge",
         "type": "accommodation",
         "subtype": "campsite",
         "source": "osm",
         "osmId": "node/3663314978",
         "contact": {
-          "phone": "+4761240000",
-          "url": "https://www.furuhaugli.no/"
+          "phone": "+4795905000",
+          "url": "https://www.dovrefjell-lodge.no/"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
         },
         "stageIndex": 15,
         "kmFromStart": 414.4,
@@ -4461,7 +4771,24 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/6542721068",
-        "checkedOn": "2024-07-28",
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
         "stageIndex": 15,
         "kmFromStart": 418.5,
         "offRouteMeters": 540,
@@ -4875,6 +5202,8 @@
         "subtype": "campsite",
         "source": "osm",
         "osmId": "node/3663315261",
+        "notice": "Reported to take mostly long-term tenants. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "contact": {
           "phone": "+4772421361"
         },
@@ -4901,6 +5230,8 @@
         "subtype": "motel",
         "source": "osm",
         "osmId": "node/944588936",
+        "notice": "The company that ran it went bankrupt in October 2026. Call to ask whether it has reopened.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 18,
         "kmFromStart": 505.5,
         "offRouteMeters": 940,
@@ -4984,6 +5315,24 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "way/945271281",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 18,
         "kmFromStart": 516.4,
         "offRouteMeters": 30
@@ -5032,10 +5381,27 @@
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
         "contact": {
           "url": "https://www.pilegrimsleden.no/interessepunkter/mjuklia-overnatting-i-rennebu"
         },
-        "checkedOn": "2026-12-26",
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
         "stageIndex": 19,
         "kmFromStart": 527.2,
         "offRouteMeters": 1520,
@@ -5117,6 +5483,17 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/9040020597",
+        "hours": "May 15-Sep 15",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 20,
         "kmFromStart": 547.9,
         "offRouteMeters": 20,
@@ -5262,11 +5639,29 @@
       },
       "properties": {
         "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Bergmannskroa",
+        "name": "Bergmannshuset",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/6817588285",
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
         "stageIndex": 20,
         "kmFromStart": 575.8,
         "offRouteMeters": 10,
@@ -5322,7 +5717,19 @@
         "stageIndex": 21,
         "kmFromStart": 583.6,
         "offRouteMeters": 70,
-        "locality": "Gumdalen"
+        "locality": "Gumdalen",
+        "hours": "May-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -5438,7 +5845,24 @@
         "amenities": [
           "wifi"
         ],
-        "checkedOn": "2026-07-21",
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
         "stageIndex": 22,
         "kmFromStart": 619.1,
         "offRouteMeters": 20,

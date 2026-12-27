@@ -130,7 +130,8 @@
       "set": {
         "host": "private",
         "notice": "Closed until further notice, according to its own website on December 26, 2026.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "closed": true
       },
       "sources": [
         "http://camin-antiguo.blogspot.com/"
@@ -140,7 +141,8 @@
       "set": {
         "host": "municipal",
         "notice": "Closed for renovation, with no reopening date announced as of December 26, 2026.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "closed": true
       },
       "sources": [
         "https://contratos.gobierto.es/licitaciones/4967077",
@@ -259,6 +261,406 @@
     "node/4418882489": {
       "hide": true,
       "note": "An unnamed apartment, with nothing to find or call it by"
+    },
+    "node/11306199049": {
+      "set": {
+        "hours": "Mar 15-Oct 20",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alojamientoloshospitales.com"
+      ]
+    },
+    "node/2727877958": {
+      "set": {
+        "notice": "Closed from December 12, 2026 to mid-March 2027.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://balneariodelugo.com/"
+      ]
+    },
+    "node/2855703216": {
+      "set": {
+        "contact": {
+          "phone": "+34660475632"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-primitivo/albergue-campa-salas/",
+        "https://www.salasturismo.es/alojamientos/albergue-la-campa",
+        "https://www.ayto-salas.es/albergues-de-peregrinos"
+      ]
+    },
+    "node/2941210902": {
+      "set": {
+        "contact": {
+          "phone": "+34602465316"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-primitivo/albergue-el-cruce-la-espina/",
+        "https://caminodesantiago.consumer.es/albergue/albergue-el-cruce",
+        "https://www.caminosantiago.org/cpperegrino/caminos/albficha.asp?AlbergueId=679&PoblacionId=695&CaminoId=2",
+        "https://www.ayto-salas.es/albergues-de-peregrinos"
+      ]
+    },
+    "node/2870961272": {
+      "set": {
+        "contact": {
+          "phone": "+34633574992",
+          "url": "http://www.alberguedecastro.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-primitivo/albergue-juvenil-castro/",
+        "https://alberguedecastro.com/",
+        "https://www.caminosantiago.org/cpperegrino/caminos/albficha.asp?AlbergueId=684&PoblacionId=714&CaminoId=2"
+      ]
+    },
+    "way/310298016": {
+      "hide": true,
+      "note": "Closed. The public hostel is now Casa de Pasarín in A Fonsagrada (https://www.caminodesantiago.gal/es/red-publica-de-albergues; https://caminoahora.com/albergues/a-fonsagrada; https://caminolife.com/stages-camino-primitivo/)"
+    },
+    "node/11684925561": {
+      "hide": true,
+      "note": "Not lodging for walkers"
+    },
+    "way/243569937": {
+      "hide": true,
+      "note": "Not lodging for walkers"
+    },
+    "node/6201655786": {
+      "set": {
+        "notice": "Sources disagree on whether it still takes pilgrims. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://davewhitson.com/guidebook-updates/",
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=2&kCamino=ES05a",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=/wp-content/uploads/2025/04/Voorzieningen-ES-CaminoPrimitivo-EN-20250421.pdf",
+        "https://lavozdeltrubia.es/2019/12/28/cierra-capacita-de-doriga-un-clasico-de-la-comarca/"
+      ]
+    },
+    "node/4494083603": {
+      "set": {
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34982229935"
+        }
+      },
+      "sources": [
+        "https://caminoahora.com/albergues/lugo/mint-hostel-cafe",
+        "https://wisepilgrim.com/en/accommodations/camino-primitivo/lugo/shiku-hostel",
+        "https://www.todosbiz.es/shiku-hostel"
+      ],
+      "name": "Mint Hostel Cafe"
+    },
+    "node/3726944725": {
+      "set": {
+        "notice": "Walkers report that it closes on Sundays.",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34984240224"
+        },
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      },
+      "sources": [
+        "https://www.tineo.es/albergues-de-peregrinos",
+        "https://turismotineo.es/informate/donde-dormir/",
+        "https://wisepilgrim.com/es/accommodations/camino-primitivo/campiello/albergue-casa-ricardo",
+        "https://docs.google.com/spreadsheets/d/1zT9wyucuGQ7QCU0nxa69P8MBb-Ryt5vQZIYuxtnhIaw/edit#gid=170872051"
+      ]
+    },
+    "node/12078804079": {
+      "set": {
+        "contact": {
+          "phone": "+34985213287"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.hostalfidalgo.es/es/contacto",
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/pensiones/fidalgo-oviedo"
+      ]
+    },
+    "node/13928705501": {
+      "set": {
+        "contact": {
+          "phone": "+34696415262"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      },
+      "sources": [
+        "https://siervasdesanjose.org/proyectos/albergue-nazaret-lugo/",
+        "https://www.diocesisdelugo.org/inauguracion-del-albergue-nazaret/",
+        "https://caminoahora.com/en/caminos/primitivo/albergues",
+        "https://www.alberguescaminosantiago.com/camino-primitivo/albergue-nazaret-lugo/"
+      ]
+    },
+    "node/11511970361": {
+      "set": {
+        "contact": {
+          "phone": "+34982150231"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://olardoalecrin.com/contacto/",
+        "https://docs.google.com/spreadsheets/d/1zT9wyucuGQ7QCU0nxa69P8MBb-Ryt5vQZIYuxtnhIaw/edit#gid=170872051",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=/wp-content/uploads/2025/04/Voorzieningen-ES-CaminoPrimitivo-EN-20250421.pdf"
+      ]
+    },
+    "way/1507657901": {
+      "set": {
+        "contact": {
+          "phone": "+34614436349"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://casagorinhos.com/contacto",
+        "https://casagorinhos.com/albergue-gorinhos-palas-de-rei",
+        "https://docs.google.com/spreadsheets/d/1zT9wyucuGQ7QCU0nxa69P8MBb-Ryt5vQZIYuxtnhIaw/edit#gid=170872051",
+        "https://caminoahora.com/en/caminos/primitivo/albergues"
+      ]
+    },
+    "node/12093062601": {
+      "set": {
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-primitivo/albergue-roca-madre-la-rodriga/",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=/wp-content/uploads/2025/04/Voorzieningen-ES-CaminoPrimitivo-EN-20250421.pdf",
+        "https://docs.google.com/spreadsheets/d/1zT9wyucuGQ7QCU0nxa69P8MBb-Ryt5vQZIYuxtnhIaw/edit#gid=170872051",
+        "https://ultreia.me/albergues/casa-roca-madre"
+      ]
+    },
+    "node/826835262": {
+      "set": {
+        "hours": "Mar-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.casaherminiatineo.com/",
+        "https://www.tineo.es/albergues-de-peregrinos",
+        "https://www.alberguescaminosantiago.com/camino-primitivo/albergue-casa-herminia-campiello/",
+        "https://docs.google.com/spreadsheets/d/1zT9wyucuGQ7QCU0nxa69P8MBb-Ryt5vQZIYuxtnhIaw/edit#gid=170872051"
+      ]
+    },
+    "node/11966331469": {
+      "set": {
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://turismotineo.es/informate/donde-dormir/",
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=2&kCamino=ES05a",
+        "https://docs.google.com/spreadsheets/d/1zT9wyucuGQ7QCU0nxa69P8MBb-Ryt5vQZIYuxtnhIaw/edit#gid=170872051"
+      ]
+    },
+    "node/11074001021": {
+      "set": {
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://casacamino.es/contacto/",
+        "https://docs.google.com/spreadsheets/d/1zT9wyucuGQ7QCU0nxa69P8MBb-Ryt5vQZIYuxtnhIaw/edit#gid=170872051"
+      ]
+    },
+    "node/13070267540": {
+      "hide": true,
+      "note": "A whole house let to groups by the weekend or the week (https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/viviendas-vacacionales/penanora)"
+    },
+    "node/2855703232": {
+      "hide": true,
+      "note": "Closed (https://www.caminodesantiago.me/community/threads/cornellana.47855/; https://www.salasturismo.es/alojamientos)"
+    },
+    "node/5863676389": {
+      "set": {
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34639756199",
+          "url": "https://ocrucedoburgo.com/"
+        }
+      },
+      "sources": [
+        "https://ocrucedoburgo.com/",
+        "https://www.paxinasgalegas.es/o-cruce-do-burgo-688813em.html",
+        "https://www.mycaminobed.com/hotel/hotel-rural-o-cruce-do-burgo/"
+      ],
+      "name": "O Cruce do Burgo"
+    },
+    "way/446433379": {
+      "set": {
+        "notice": "Closed from about November to early April.",
+        "checkedOn": "2026-12-27",
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      },
+      "sources": [
+        "https://lasgrandashotel.com/contacto/",
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/turismo-rural/hoteles-rurales/las-grandas",
+        "https://quesacoelijo.com/guia/camino-primitivo-etapas",
+        "https://wisepilgrim.com/es/accommodations/camino-del-norte/embalse-de-salime/albergue-hotel-las-grandas"
+      ]
+    },
+    "way/1076064633": {
+      "set": {
+        "subtype": "hostel",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.salasturismo.es/alojamientos/albergue-fontenonaya",
+        "https://www.salasturismo.es/camino/albergues"
+      ]
+    },
+    "node/9437748627": {
+      "set": {
+        "contact": {
+          "phone": "+34621154187",
+          "url": "https://alberguehostelgascona.es/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-primitivo/albergue-la-peregrina-oviedo/",
+        "https://alberguehostelgascona.es/"
+      ],
+      "name": "Albergue-Hostel Gascona"
+    },
+    "way/261332666": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-juvenil-san-andres-de-cornellana-gijon/",
+        "https://www.ayto-salas.es/en/albergues-de-peregrinos",
+        "https://www.alberguescaminosantiago.com/camino-primitivo/albergue-peregrinos-cornellana/"
+      ]
+    },
+    "node/10860604300": {
+      "set": {
+        "contact": {
+          "phone": "+34689954243"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "The website on file now shows unrelated content (checked December 27, 2026)"
+      ]
     }
   },
   "added": [
@@ -447,6 +849,9 @@
     "http://www.labarrahotel.com/",
     "http://www.pensionlaposada.com/",
     "https://www.ayrehoteles.com/",
-    "https://www.bookalbergue.com/en/albergue/cantina-albergue-a-toqueira"
+    "https://www.bookalbergue.com/en/albergue/cantina-albergue-a-toqueira",
+    "http://www.hotelovetense.es",
+    "http://www.castillovaldesalas.com/hotel-overview.html",
+    "https://alberguecasacuartel.com/"
   ]
 }

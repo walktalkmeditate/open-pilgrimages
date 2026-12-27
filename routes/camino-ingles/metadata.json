@@ -320,6 +320,14 @@
   "provenance": {
     "sources": [
       {
+        "name": "Federación Española de Asociaciones de Amigos del Camino de Santiago",
+        "url": "https://www.caminosantiago.org/",
+        "license": "CC-BY-4.0",
+        "dataTypes": ["lodging"],
+        "accessDate": "2026-12-27",
+        "notes": "Details of the albergue whose page is cited in lodging.curated.json."
+      },
+      {
         "name": "OpenStreetMap",
         "url": "https://www.openstreetmap.org/relation/1102966",
         "license": "ODbL-1.0",

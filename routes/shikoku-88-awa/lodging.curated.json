@@ -136,7 +136,17 @@
       "name": "Morimotoya"
     },
     "way/312011190": {
-      "name": "Okudaya"
+      "name": "Okudaya",
+      "set": {
+        "contact": {
+          "phone": "+81886604301"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.okudaya.com/contact_jp.php",
+        "https://min88.jp/inn/251/"
+      ]
     },
     "node/14520154685": {
       "name": "Art Village Hostel"
@@ -148,7 +158,27 @@
       "name": "Uemura Ryokan"
     },
     "way/312717959": {
-      "name": "Karuizawa Leisureland"
+      "name": "Karuizawa Leisureland",
+      "set": {
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://www.karuizawa-camp.com/"
+      ]
     },
     "way/310305536": {
       "name": "Kadoya Ryokan"
@@ -166,7 +196,15 @@
       "name": "Onyado Matsumotoya"
     },
     "way/310191895": {
-      "name": "Taishōrō"
+      "name": "Taishōrō",
+      "set": {
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://tokushima-tour.jp/mente/wp-content/themes/tokushima-tour/pdf/hotel-list.pdf",
+        "https://www.tabiwaza.jp/facilities/33336"
+      ]
     },
     "way/309855504": {
       "name": "Business Hotel Eigetsu"
@@ -205,7 +243,17 @@
       "name": "Hotel Astoria"
     },
     "way/295387352": {
-      "name": "Business Ryokan Sakurasō"
+      "name": "Business Ryokan Sakurasō",
+      "set": {
+        "contact": {
+          "phone": "+81886529575"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://funfun-tokushima.jp/introduce/%e3%81%95%e3%81%8f%e3%82%89%e8%8d%98/",
+        "https://tokushima-tour.jp/mente/wp-content/themes/tokushima-tour/pdf/hotel-list.pdf"
+      ]
     },
     "way/309864260": {
       "name": "Tokushima Station Hotel"
@@ -301,7 +349,8 @@
       "name": "Minshuku Chiba"
     },
     "way/311201001": {
-      "name": "Ryūzansō"
+      "hide": true,
+      "note": "Closed for good by 2017 (https://www.yushodo.com/hiroba/shikoku/henromichi19-3.html; https://4travel.jp/travelogue/11321819)"
     },
     "way/311211831": {
       "name": "Sazanka"
@@ -319,7 +368,14 @@
       "name": "Hotel Shiroi Tōdai"
     },
     "node/11544133470": {
-      "name": "Ichi The Hostel"
+      "name": "Ichi The Hostel",
+      "set": {
+        "notice": "It announced a winter closure on November 28, 2026. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://ichithehostel.com/"
+      ]
     },
     "way/286692854": {
       "name": "Funatsuki Ryokan"
@@ -336,6 +392,37 @@
     "way/311054111": {
       "hide": true,
       "note": "Minshuku Tsushimaya (way/311054110) again, 11 m away"
+    },
+    "node/11535055773": {
+      "set": {
+        "notice": "Closed until February 28, 2027.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://henroyado-nishimura.wixsite.com/home"
+      ]
+    },
+    "node/11332477269": {
+      "set": {
+        "notice": "Closed since May 30, 2026 for renovation, with no reopening date given.",
+        "checkedOn": "2026-12-27",
+        "closed": true
+      },
+      "sources": [
+        "https://www.moja-house.com/"
+      ]
+    },
+    "node/11535058669": {
+      "set": {
+        "contact": {
+          "phone": "+81883253699",
+          "url": "https://awarakuya.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://awarakuya.com/"
+      ]
     }
   },
   "added": [
@@ -525,6 +612,69 @@
       "sources": [
         "https://blog.iyohenro.jp/%e5%b9%b3%e7%ad%89%e5%af%ba%e3%82%88%e3%82%8a%e7%b4%8420%e5%88%86%e3%80%80%e3%81%84%e3%82%8d%e3%81%84%e3%82%8d%e6%a5%bd%e3%81%97%e3%81%84%e4%bd%93%e9%a8%93%e6%b0%91%e6%b3%8a%e3%81%a8%e3%81%be%e3%81%93/"
       ]
+    },
+    {
+      "id": "hotaru-no-yado-anan",
+      "name": "Minshuku Hotaru no Yado",
+      "native": "民宿ほたるの宿",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.546595,
+        33.884464
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+819045064506"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://min88.jp/inn/11899/",
+        "https://henroyado.com/inns"
+      ]
+    },
+    {
+      "id": "hinomaru-shoten-aratano",
+      "name": "Minpaku Hinomaru Shōten",
+      "native": "民泊 日の丸商店",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.585112,
+        33.847118
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81884362017"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://min88.jp/inn/579/",
+        "https://henroyado.com/inns"
+      ]
+    },
+    {
+      "id": "pandaya-aratano",
+      "name": "Minpaku Pandaya",
+      "native": "民泊パンダヤ",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.576269,
+        33.847397
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+819015736581"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://min88.jp/inn/575/",
+        "https://henroyado.com/inns"
+      ]
     }
   ],
   "deadWebsites": [
@@ -543,6 +693,9 @@
     "https://www.restayhotels.com/detail/270",
     "https://www.sunroute.jp/HotelInfo/shikoku/tokushima/index.html",
     "https://www.tk2.nmt.ne.jp/~3met/",
-    "https://www.toyoko-inn.com/hotel/00192/index.html"
+    "https://www.toyoko-inn.com/hotel/00192/index.html",
+    "http://ohenro.jp",
+    "http://www.myouzai.burari.biz/",
+    "http://www.hotel-cairns.net/"
   ]
 }

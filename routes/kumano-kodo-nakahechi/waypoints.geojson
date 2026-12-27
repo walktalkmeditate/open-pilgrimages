@@ -801,7 +801,7 @@
       },
       "properties": {
         "routeId": "kumano-kodo-nakahechi",
-        "name": "Hitotoki",
+        "name": "Guest House Hiyodori",
         "type": "accommodation",
         "subtype": "guesthouse",
         "stageIndex": 2,
@@ -2459,9 +2459,9 @@
       },
       "properties": {
         "routeId": "kumano-kodo-nakahechi",
-        "name": "j hoppers",
+        "name": "J-Hoppers Kumano Yunomine",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "stageIndex": 3,
         "kmFromStart": 33.8,
         "icon": "hotel",
@@ -2514,28 +2514,6 @@
         "icon": "vending_machine",
         "source": "osm",
         "osmId": "node/5106434843"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node7366087985",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.771961,
-          33.8364622
-        ]
-      },
-      "properties": {
-        "routeId": "kumano-kodo-nakahechi",
-        "name": "Lemon guest house",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 3,
-        "kmFromStart": 33.9,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/7366087985"
       }
     },
     {

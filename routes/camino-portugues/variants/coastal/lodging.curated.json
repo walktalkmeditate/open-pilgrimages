@@ -63,7 +63,8 @@
         "host": "municipal",
         "capacity": 25,
         "notice": "Closed since spring 2026. The town has not said when, or whether, it will reopen.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "closed": true
       },
       "sources": [
         "https://www.visitviladoconde.pt/pages/825/?geo_article_id=2668",
@@ -189,12 +190,341 @@
     "node/9988600717": {
       "set": {
         "host": "private",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27",
+        "notice": "In December and January it opens only for groups of six or more."
       },
       "sources": [
         "https://albergueopeirao.com"
       ],
       "name": "Albergue O Peirao"
+    },
+    "way/266654329": {
+      "set": {
+        "contact": {
+          "phone": "+351229769300",
+          "url": "https://www.ocahotels.com/hoteles/oca-flores-hotel-boutique"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.ocahotels.com/hoteles/oca-flores-hotel-boutique"
+      ]
+    },
+    "node/14014672202": {
+      "set": {
+        "contact": {
+          "phone": "+351960478216",
+          "url": "https://www.casinhasnocarolinaporto.com"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.casinhasnocarolinaporto.com"
+      ]
+    },
+    "node/9921321861": {
+      "set": {
+        "contact": {
+          "phone": "+351934324426",
+          "url": "https://spot-hostel-ofir.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://spot-hostel-ofir.com/"
+      ]
+    },
+    "node/12816764052": {
+      "set": {
+        "notice": "Closed until March 20, 2027.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://hotelsanbenito.es/"
+      ]
+    },
+    "way/185322862": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.cccbarcelos.com/"
+      ]
+    },
+    "node/6640652577": {
+      "hide": true,
+      "note": "Not on the register: another business is at its address (https://www.frommers.com/destinations/porto-santo/hotels/loft-by-gio-rodrigues/; https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=59428)"
+    },
+    "way/372196853": {
+      "hide": true,
+      "note": "A love hotel (http://www.havaymotel.pt; https://rnt.turismodeportugal.pt/rnt/RNET.aspx?nr=2915)"
+    },
+    "node/5416698621": {
+      "hide": true,
+      "note": "Now a villa let whole for two nights or more (https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=104340; https://www.portugalactive.com/es/homes/stone-by-the-sea-mountain-beach-retreat-w-pool-7437cd)"
+    },
+    "node/6647823985": {
+      "hide": true,
+      "note": "Tourist apartments (https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=29719)"
+    },
+    "node/9895792870": {
+      "hide": true,
+      "note": "Tourist apartments (https://www.oportoriverside.com/oporto-riverside-apartments/; https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=103961)"
+    },
+    "node/12505592123": {
+      "hide": true,
+      "note": "Tourist apartments (https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=5599; https://www.allaboutportugal.pt/en/porto/hotels/sao-domingos-by-oporto-tourist-apartments)"
+    },
+    "node/12453706949": {
+      "hide": true,
+      "note": "Tourist apartments (https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=28458)"
+    },
+    "way/365208782": {
+      "hide": true,
+      "note": "Tourist apartments (https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=14913)"
+    },
+    "node/9826718819": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests. Its website is gone.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://maps24.net/portugal/povoa-de-varzim/lodging/7414259",
+        "https://www.caminoninja.com/towns/agucadoura-210",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-PT-EN-20260517.pdf"
+      ]
+    },
+    "node/4811164910": {
+      "set": {
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=102162"
+      ],
+      "name": "Change The World Hostels Porto Santa Catarina"
+    },
+    "node/11422651742": {
+      "set": {
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=6312"
+      ],
+      "name": "Pilot Hostel"
+    },
+    "way/657625845": {
+      "set": {
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.pousadasjuventude.pt/pt/pousadas/pousada-de-ofir/",
+        "https://www.pousadasjuventude.pt/media/CatalogoPousadasJuventude2026.pdf"
+      ],
+      "name": "Pousada de Juventude de Ofir"
+    },
+    "node/13162359846": {
+      "set": {
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+351965226360"
+        }
+      },
+      "sources": [
+        "https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=172771",
+        "https://caminosantiagoportugues.com/pt/lo/guest-house-d-avenida-vila-praia-de-ancora/"
+      ],
+      "name": "Guest House D'Avenida"
+    },
+    "node/5781602310": {
+      "set": {
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+351968718091"
+        }
+      },
+      "sources": [
+        "https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=11285",
+        "https://www.cm-pvarzim.pt/territorio/visite-povoa-de-varzim/ponto-de-interesse/alojamento-tapa/"
+      ],
+      "name": "Alojamento Tapa"
+    },
+    "node/6473273388": {
+      "set": {
+        "notice": "A whole house for eight people.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=29015"
+      ]
+    },
+    "way/365587089": {
+      "set": {
+        "contact": {
+          "phone": "+351225099120"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://rnt.turismodeportugal.pt/rnt/RNET.aspx?nr=1034"
+      ]
+    },
+    "node/2729082522": {
+      "set": {
+        "contact": {
+          "phone": "+351222088603"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://www.residencialcaldeira.com/formularios/contactos/1"
+      ]
+    },
+    "node/10567307345": {
+      "set": {
+        "contact": {
+          "phone": "+351222081050"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=33462",
+        "https://ahcmp.org/index.php/contactos"
+      ]
+    },
+    "node/9932134763": {
+      "set": {
+        "contact": {
+          "phone": "+351252631894"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=13082",
+        "https://www.visitviladoconde.pt/saborear/restauracao/geo_artigo/patarata-83"
+      ]
+    },
+    "way/1192499433": {
+      "set": {
+        "contact": {
+          "phone": "+351252298670"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://rnt.turismodeportugal.pt/rnt/RNET.aspx?nr=192",
+        "https://www.hoteltorremar.pt"
+      ]
+    },
+    "node/3667841058": {
+      "set": {
+        "contact": {
+          "phone": "+351252615666"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.hotelsantoandre.com",
+        "https://rnt.turismodeportugal.pt/rnt/RNET.aspx?nr=1667"
+      ]
+    },
+    "node/1227315572": {
+      "set": {
+        "contact": {
+          "phone": "+351253873214"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.reguenga.com.pt/index-4.html",
+        "https://rnt.turismodeportugal.pt/rnt/RNET.aspx?nr=3701",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-PT-EN-20260517.pdf"
+      ]
+    },
+    "way/328788120": {
+      "set": {
+        "contact": {
+          "phone": "+351258871134"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.quintamonteverde.com/hotel-contacts.html",
+        "https://rnt.turismodeportugal.pt/rnt/RNET.aspx?nr=3885"
+      ]
+    },
+    "node/2781289918": {
+      "set": {
+        "contact": {
+          "phone": "+351258331031"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://rnt.turismodeportugal.pt/rnt/RNET.aspx?nr=4176",
+        "http://portoenorte.pt/pt/onde-ficar/hotel-do-cais/"
+      ]
+    },
+    "node/653050998": {
+      "set": {
+        "contact": {
+          "phone": "+351258835835"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://rnt.turismodeportugal.pt/rnt/RNET.aspx?nr=7377",
+        "https://www.cm-viana-castelo.pt/visite-viana/planear-a-visita/onde-dormir/poi-51/quinta-da-boa-viagem-ter-agroturismo"
+      ]
+    },
+    "node/3548498804": {
+      "set": {
+        "contact": {
+          "phone": "+351258834041"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://rnt.turismodeportugal.pt/rnt/RNET.aspx?nr=1005",
+        "http://www.casadonato.com"
+      ]
+    },
+    "way/226923692": {
+      "hide": true,
+      "note": "Tourist apartments"
+    },
+    "node/11228689137": {
+      "hide": true,
+      "note": "Oporto Invictus (node/11417832607) again, 13 m away"
+    },
+    "node/655308592": {
+      "set": {
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://pedrasrubrascity.com/negocios/opohotel-porto-aeroporto.html"
+      ],
+      "name": "AP Aeroporto Porto"
+    },
+    "node/6647823995": {
+      "hide": true,
+      "note": "Cats Hostel Porto (node/3301096984) again, about 80 m from where it stands"
     }
   },
   "added": [
@@ -256,7 +586,24 @@
           "phone": "+351229270571",
           "url": "https://www.orbitur.pt/pt/destinos/regiao-norte/orbitur-angeiras"
         },
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27",
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
       },
       "sources": [
         "https://www.orbitur.pt/pt/destinos/regiao-norte/orbitur-angeiras"
@@ -367,6 +714,10 @@
     "https://www.legendaryportohotel.com/EN/hotel.html",
     "https://www.nayaporto.pt/pt/",
     "https://www.orbitur.pt/destinations/region-north/orbitur-caminha",
-    "https://www.premiumportodowntown.com/"
+    "https://www.premiumportodowntown.com/",
+    "https://rosalmahostel.com/",
+    "https://bofernandestomas.com/",
+    "http://www.meloalvimhouse.com",
+    "http://www.designwinehotel.com/"
   ]
 }

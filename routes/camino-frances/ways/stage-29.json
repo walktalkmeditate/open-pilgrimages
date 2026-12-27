@@ -952,20 +952,9 @@
   ],
   "marks": [
     {
-      "id": "wp-osm-accommodation-node2475704570",
-      "kind": "bed",
-      "name": "Albergue El Caminante",
-      "at": {
-        "lat": 42.807453,
-        "lon": -7.616618
-      },
-      "frac": 0,
-      "offLineMeters": 113.2
-    },
-    {
       "id": "wp-osm-accommodation-node797461349",
       "kind": "bed",
-      "name": "Albergue PortoSantiago",
+      "name": "PortoSantiago",
       "at": {
         "lat": 42.808063,
         "lon": -7.616717
@@ -1040,6 +1029,17 @@
       "offLineMeters": 119.2
     },
     {
+      "id": "wp-osm-accommodation-node2467480868",
+      "kind": "bed",
+      "name": "Pensión Casa Pérez",
+      "at": {
+        "lat": 42.807423,
+        "lon": -7.617853
+      },
+      "frac": 0.0007290440931930004,
+      "offLineMeters": 122.2
+    },
+    {
       "id": "wp-osm-food-node797461244",
       "kind": "food",
       "name": "Restaurante O´Mirador",
@@ -1060,17 +1060,6 @@
       },
       "frac": 0.006220259496878796,
       "offLineMeters": 161
-    },
-    {
-      "id": "wp-osm-accommodation-node6480667185",
-      "kind": "bed",
-      "name": "Pension Pérez",
-      "at": {
-        "lat": 42.807602,
-        "lon": -7.618982
-      },
-      "frac": 0.008324700610826371,
-      "offLineMeters": 128.2
     },
     {
       "id": "wp-osm-accommodation-node3072039015",
@@ -1095,15 +1084,15 @@
       "offLineMeters": 13.5
     },
     {
-      "id": "wp-osm-accommodation-node10178896163",
+      "id": "wp-osm-accommodation-way737141638",
       "kind": "bed",
       "name": "Hostería de Gonzar",
       "at": {
-        "lat": 42.825273,
-        "lon": -7.693265
+        "lat": 42.825204,
+        "lon": -7.693047
       },
-      "frac": 0.30995598392508755,
-      "offLineMeters": 16.4
+      "frac": 0.3091769208834165,
+      "offLineMeters": 16.5
     },
     {
       "id": "wp-osm-accommodation-node799260747",
@@ -1152,7 +1141,7 @@
     {
       "id": "wp-osm-accommodation-node801248626",
       "kind": "bed",
-      "name": "Albergue-Restaurante Labrador",
+      "name": "Hostal O Labrador",
       "at": {
         "lat": 42.840821,
         "lon": -7.734939
@@ -1194,20 +1183,9 @@
       "offLineMeters": 21.6
     },
     {
-      "id": "wp-osm-accommodation-node801247765",
-      "kind": "bed",
-      "name": "Albergue de Peregrinos Escuela de Ligonde",
-      "at": {
-        "lat": 42.861484,
-        "lon": -7.782539
-      },
-      "frac": 0.6727651504092703,
-      "offLineMeters": 11.1
-    },
-    {
       "id": "wp-osm-accommodation-node802218055",
       "kind": "bed",
-      "name": "Albergue Privado de Airexe",
+      "name": "Pensión Eirexe",
       "at": {
         "lat": 42.865671,
         "lon": -7.787393
@@ -1337,17 +1315,6 @@
       "offLineMeters": 118.9
     },
     {
-      "id": "wp-osm-accommodation-node3072081842",
-      "kind": "bed",
-      "name": "Albergue Outeiro",
-      "at": {
-        "lat": 42.873799,
-        "lon": -7.867256
-      },
-      "frac": 0.9874814867904287,
-      "offLineMeters": 107.1
-    },
-    {
       "id": "wp-osm-accommodation-node2463891255",
       "kind": "bed",
       "name": "Albergue Meson de Benito",
@@ -1434,6 +1401,17 @@
       },
       "frac": 0.9977728348481067,
       "offLineMeters": 77.6
+    },
+    {
+      "id": "wp-osm-accommodation-node14028494704",
+      "kind": "bed",
+      "name": "Albergue Outeiro",
+      "at": {
+        "lat": 42.873465,
+        "lon": -7.869856
+      },
+      "frac": 0.9997290271186506,
+      "offLineMeters": 25
     }
   ],
   "stage": {
