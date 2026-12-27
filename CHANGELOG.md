@@ -6,6 +6,24 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [1.16.1] — 2026-12-27
+
+Phone numbers that connect, and Kumano inns checked against the villages' own lists.
+
+### Added
+
+- **Nine more inns on the Nakahechi**, each published by its host or by the village tourism association.
+- **Phone numbers for the Nakahechi**, from the village tourism association, the chamber of commerce and the hosts. 43 of its 47 inns now have one, up from 18 of 38.
+- **Closures the hosts announce**: Kakidaira's weekends, August and winter, the main house of Sakura no Sono, and Ryokan Tabanakan's Sundays.
+
+### Fixed
+
+- **Factual corrections: two phone numbers were missing a digit**, one in Logroño and one in Rubiães. They came that way from OpenStreetMap. A number that is the wrong length for its country is now left out, or gives way to the place's next one.
+- **Factual corrections: Guesthouse MUI's phone number was out of date**, and Hitotoki in Nonaka is now Guest House Hiyodori.
+- **Factual corrections: five Kumano inns had an approximate position** and now have their real one. The last bed before Hosshinmon-ōji is Guesthouse MUI, not Inn Hagi, and the last one before Obako pass is Kawarabi-sō.
+- **Factual corrections: Casa das Lages** in Rubiães was misspelled, and a link that led to a cookie consent page is gone.
+- **Pipeline:** Japanese mobile numbers written without a country code are no longer thrown away.
+
 ## [1.16.0] — 2026-12-27
 
 Every mapped route now lists its places to stay, with prices, closures, and the long stretches that truly have no bed.
@@ -1234,6 +1252,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.16.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.16.0...v1.16.1
 [1.16.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.15.2...v1.16.0
 [1.15.2]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.15.1...v1.15.2
 [1.15.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.15.0...v1.15.1
