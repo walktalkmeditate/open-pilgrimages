@@ -88,6 +88,10 @@ test("a place with no name, and a tourist apartment, are not listed", () => {
   assert.equal(toLodging(element({ tourism: "apartment" }), "test-route"), null);
 });
 
+test("a place OSM gives two names is listed under the first", () => {
+  assert.equal(lodging({ name: "Albergue Peregrinos;Casa del Santo" }).properties.name, "Albergue Peregrinos");
+});
+
 test("a plain season gives the months the place is open on any day of", () => {
   assert.deepEqual(openMonths("Mar-Oct"), [3, 4, 5, 6, 7, 8, 9, 10]);
   assert.deepEqual(openMonths("Apr 15-Jun 15 14:30-22:00"), [4, 5, 6]);

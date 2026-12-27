@@ -170,7 +170,7 @@ function amenitiesOf(tags: Record<string, string>): string[] {
 export function toLodging(element: OsmElement, routeId: string): Lodging | null {
   const tags = element.tags ?? {};
   const subtype = SUBTYPES[tags.tourism];
-  const name = resolveName(tags);
+  const name = resolveName(tags)?.split(";")[0].trim();
   const coordinates = positionOf(element);
   if (!subtype || !name || !coordinates) return null;
 
