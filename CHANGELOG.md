@@ -6,6 +6,37 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [1.16.0] — 2026-12-27
+
+Every mapped route now lists its places to stay, with prices, closures, and the long stretches that truly have no bed.
+
+### Added
+
+- **`lodging.geojson` for twelve more routes.** The Norte, Primitivo, Inglés, Portugués (central and coastal), the four Shikoku sections, the Nakahechi and Kohechi, and the Gudbrandsdalsleden join the Camino Francés: 4,514 listings, about 3,900 different places, since some routes share a town.
+- **What OpenStreetMap lacked or had wrong**, kept in each `lodging.curated.json` with its source: 241 places added and 111 hidden because they have closed, are listed twice, or are not lodging. Names in Japanese script have a Latin spelling beside them.
+- **Notices.** `notice` on a place to stay says what a walker must know before counting on it, such as a winter closure. 62 places have one.
+- **Long stretches with no bed.** `nextBedCheckedOn` on the last bed before a stretch says someone looked along it and found nothing open before the next one listed. 31 stretches carry it. Where it is absent, a long gap may only mean the map is missing a place.
+- **Prices on every route.** `logistics.accommodationPrices` now names its `currency`, and has kinds for temple lodging, inns, guesthouses, pilgrim hostels and cabins.
+- **`npm run check-lodging-links <route-id>`** visits every host's website and records the ones that no longer work.
+
+### Fixed
+
+- **Factual corrections: there is no bed at Gondán.** Stage 28 of the Camino del Norte ended at an albergue that has been closed for years. It now says so, and gives the nearest beds: 2.5 km earlier, or 7 km on.
+- **Factual corrections: there is no albergue at Olatz**, on stage 4 of the Norte. After Izarbide there is no bed for 18 km.
+- **Factual corrections: six long days do have places to stay.** Awa stage 4, Sanuki stage 4, and Gudbrandsdalsleden stages 5, 17, 21 and 23 warned that there was nowhere to sleep on the way. The warnings now say where to split the day.
+- **Factual corrections: the public albergue at Hospital de Bruma takes no bookings.** The Camino Inglés told walkers to book it.
+- **Factual corrections: the Caminha car ferry stopped in 2021.** The coastal Portugués now describes the small boats that replaced it, which sail for one hour a day in winter.
+- **Pipeline: lines with branches.** Four routes have no `route.main.geojson`, and distances along `route.geojson` would count every branch. `build-lodging` finds the walk through the stage towns instead.
+
+### Changed
+
+- The app's stage packages carry the corrected texts for eight stages. Route geometry and `waypoints.geojson` are unchanged.
+- The catalog's release pin is `v1.16.0`.
+
+### Documentation
+
+- `docs/data-sources.md` says where lodging facts come from, what may not be copied, and who is owed credit.
+
 ## [1.15.2] — 2026-12-26
 
 Itzandegia, in Roncesvalles, is no longer listed as a place to stay.
@@ -1203,6 +1234,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.16.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.15.2...v1.16.0
 [1.15.2]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.15.1...v1.15.2
 [1.15.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.15.0...v1.15.1
 [1.15.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.14.0...v1.15.0
