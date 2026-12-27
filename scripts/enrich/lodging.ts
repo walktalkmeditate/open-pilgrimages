@@ -212,7 +212,7 @@ function wholeNumber(value: string | undefined): number | undefined {
 
 const NATIONAL_NUMBERS: Record<string, { code: string; pattern: RegExp }> = {
   ES: { code: "+34", pattern: /^[6-9]\d{8}$/ },
-  PT: { code: "+351", pattern: /^[29]\d{8}$/ },
+  PT: { code: "+351", pattern: /^[239]\d{8}$/ },
   NO: { code: "+47", pattern: /^[2-9]\d{7}$/ },
   JP: { code: "+81", pattern: /^0(?!120|800)(?:[5789]0\d{8}|[1-9]\d{8})$/ },
 };

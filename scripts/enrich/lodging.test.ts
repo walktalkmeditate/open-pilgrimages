@@ -67,6 +67,7 @@ test("an international number that is the wrong length for its country gives way
   const phone = (tags: Record<string, string>) => lodging(tags).properties.contact?.phone;
   assert.equal(phone({ phone: "+34 663 644 95", "contact:mobile": "+34 600904703" }), "+34600904703");
   assert.equal(phone({ phone: "+35196436366" }), undefined);
+  assert.equal(phone({ phone: "+351 309 750 135" }), "+351309750135");
   assert.equal(phone({ phone: "+81 88 689 0012" }), "+81886890012");
   assert.equal(phone({ phone: "+81 90 1234 5678" }), "+819012345678");
   assert.equal(phone({ phone: "+33 5 59 37 28 21" }), "+33559372821");
