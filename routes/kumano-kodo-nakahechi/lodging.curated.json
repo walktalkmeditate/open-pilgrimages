@@ -3,13 +3,193 @@
   "routeId": "kumano-kodo-nakahechi",
   "places": {
     "way/1271816629": {
-      "name": "Happiness Chikatsuyu"
+      "name": "Happiness Chikatsuyu",
+      "set": {
+        "contact": {
+          "url": "https://www.kumano-travel.com/en/accommodations/happiness-chikatsuyu"
+        },
+        "notice": "The whole house is let to one group.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.kumano-travel.com/ja/accommodations/happiness-chikatsuyu"
+      ]
     },
     "way/706603276": {
-      "name": "Minshuku Chikatsuyu"
+      "name": "Minshuku Chikatsuyu",
+      "set": {
+        "contact": {
+          "phone": "+81739650617",
+          "url": "https://www.kumano-travel.com/en/accommodations/minshuku-chikatsuyu"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.nakahechi.jp/lodging/",
+        "https://www2.w-shokokai.or.jp/nakahechi/tomarutaberu.html"
+      ]
     },
     "way/1244071326": {
-      "name": "Iris Park"
+      "name": "Iris Park",
+      "set": {
+        "contact": {
+          "phone": "+81739650410",
+          "url": "https://irispark.jp"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://irispark.jp"
+      ]
+    },
+    "node/11299746633": {
+      "set": {
+        "contact": {
+          "phone": "+81739650028",
+          "url": "http://www.manmaru.in/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.nakahechi.jp/lodging/",
+        "http://www.manmaru.in/"
+      ]
+    },
+    "node/11810297548": {
+      "set": {
+        "contact": {
+          "phone": "+819096250402",
+          "url": "https://www.sakuranosono.online/"
+        },
+        "notice": "The main house is closed for now. The annex takes one group a night.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.sakuranosono.online/",
+        "https://www.kumano-travel.com/ja/accommodations/chikatsuyu-cherry-garden-sakura-no-sono"
+      ]
+    },
+    "node/11810297553": {
+      "set": {
+        "contact": {
+          "phone": "+81739650710",
+          "url": "https://chikatsuyu-sora.jp/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.nakahechi.jp/lodging/",
+        "https://www2.w-shokokai.or.jp/nakahechi/tomarutaberu.html"
+      ]
+    },
+    "node/11808165743": {
+      "set": {
+        "contact": {
+          "phone": "+815071247084"
+        },
+        "notice": "The whole house is let to one group.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.nakahechi.jp/lodging/",
+        "https://www2.w-shokokai.or.jp/nakahechi/tomarutaberu.html"
+      ]
+    },
+    "node/12381162101": {
+      "set": {
+        "contact": {
+          "phone": "+819081466823",
+          "url": "https://r.goope.jp/wagou/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.nakahechi.jp/lodging/",
+        "https://r.goope.jp/wagou/"
+      ]
+    },
+    "node/11809392249": {
+      "set": {
+        "contact": {
+          "phone": "+81739650705",
+          "url": "https://www.kumano-travel.com/en/accommodations/kodo-no-yado-kakidaira"
+        },
+        "notice": "Not taking new bookings in December 2026. It takes one group a night, and closes on weekends, in August and from mid-December to mid-March.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.kumano-travel.com/ja/accommodations/kodo-no-yado-kakidaira"
+      ]
+    },
+    "node/11810297552": {
+      "set": {
+        "contact": {
+          "phone": "+819056532944",
+          "url": "https://www.kumano-travel.com/en/accommodations/minshuku-momiji-no-sato"
+        },
+        "notice": "The whole house is let to one group.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.kumano-travel.com/ja/accommodations/minshuku-momiji-no-sato"
+      ]
+    },
+    "way/1217359921": {
+      "set": {
+        "contact": {
+          "phone": "+81739650009"
+        },
+        "notice": "The tourism bureau stopped taking bookings for it, then took its page down. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.nakahechi.jp/lodging/",
+        "https://www.kumano-travel.com/ja/accommodations/minshuku-tsugizakura"
+      ]
+    },
+    "node/3207304715": {
+      "set": {
+        "contact": {
+          "phone": "+81739650105"
+        },
+        "notice": "No longer on the tourism bureau’s booking site. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www2.w-shokokai.or.jp/nakahechi/tomarutaberu.html"
+      ]
+    },
+    "node/6683250886": {
+      "set": {
+        "contact": {
+          "phone": "+818056822192",
+          "url": "https://www.guesthousemui.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.guesthousemui.com/",
+        "https://www2.w-shokokai.or.jp/nakahechi/tomarutaberu.html"
+      ]
+    },
+    "node/11290719891": {
+      "name": "Guest House Hiyodori",
+      "set": {
+        "rooms": 4,
+        "nameLocalized": {
+          "ja": "古道の宿 ひよどり"
+        },
+        "contact": {
+          "phone": "+818097589751",
+          "url": "https://guesthousehiyodori.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://guesthousehiyodori.com/",
+        "https://www.nakahechi.jp/lodging/",
+        "https://www.kumano-travel.com/en/accommodations/hitotoki"
+      ]
     }
   },
   "added": [
@@ -45,13 +225,15 @@
       ],
       "facts": {
         "contact": {
+          "phone": "+81739640556",
           "url": "https://sen-retreat.com/stay/takahara/"
         },
         "rooms": 3,
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://sen-retreat.com/stay/takahara/"
+        "https://sen-retreat.com/stay/takahara/",
+        "https://www.nakahechi.jp/lodging/"
       ]
     },
     {
@@ -68,7 +250,7 @@
           "phone": "+81739641317",
           "url": "https://www.hoshizoranoyado.com/"
         },
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27"
       },
       "sources": [
         "https://www.hoshizoranoyado.com/access.html",
@@ -86,12 +268,14 @@
       ],
       "facts": {
         "contact": {
+          "phone": "+81739641661",
           "url": "https://www.kumano-travel.com/en/accommodations/hatago-masara"
         },
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://www.kumano-travel.com/ja/accommodations/hatago-masara"
+        "https://www.kumano-travel.com/ja/accommodations/hatago-masara",
+        "https://www2.w-shokokai.or.jp/nakahechi/tomarutaberu.html"
       ]
     },
     {
@@ -100,8 +284,8 @@
       "native": "霧の郷たかはら",
       "subtype": "hotel",
       "coordinates": [
-        135.534775,
-        33.788452
+        135.532042,
+        33.795736
       ],
       "facts": {
         "contact": {
@@ -109,12 +293,12 @@
           "url": "https://kirinosato-takahara.com/"
         },
         "capacity": 28,
-        "notice": "Its place on the route is approximate, so ask the host for directions.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27"
       },
       "sources": [
         "https://kirinosato-takahara.com/",
-        "https://www.nakahechi.jp/lodging/"
+        "https://www.nakahechi.jp/lodging/",
+        "https://www.kumano-travel.com/ja/accommodations/kiri-no-sato-takahara"
       ]
     },
     {
@@ -131,11 +315,13 @@
           "phone": "+818037318959",
           "url": "https://3rdplace-kumanokodo.com/"
         },
-        "checkedOn": "2026-12-26"
+        "notice": "The tourism bureau takes no bookings for one person here from March to May or from September to November.",
+        "checkedOn": "2026-12-27"
       },
       "sources": [
         "https://3rdplace-kumanokodo.com/access/",
-        "https://www.nakahechi.jp/lodging/"
+        "https://www.nakahechi.jp/lodging/",
+        "https://www.kumano-travel.com/ja/accommodations/minshuku-3rd-place-kumano-kodo"
       ]
     },
     {
@@ -144,18 +330,20 @@
       "native": "熊野古道 古民家宿 HAGI",
       "subtype": "guesthouse",
       "coordinates": [
-        135.637283,
-        33.83551
+        135.629278,
+        33.824611
       ],
       "facts": {
         "contact": {
+          "phone": "+81739650686",
           "url": "https://www.kumano-travel.com/en/accommodations/kumano-kodo-inn-hagi"
         },
-        "notice": "Its place on the route is approximate, so ask the host for directions.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://www.nakahechi.jp/lodging/"
+        "https://www.nakahechi.jp/lodging/",
+        "https://www.kumano-travel.com/ja/accommodations/kumano-kodo-inn-hagi",
+        "https://www2.w-shokokai.or.jp/nakahechi/tomarutaberu.html"
       ]
     },
     {
@@ -422,12 +610,214 @@
         "https://www.hongu.jp/stay/wataze/",
         "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
       ]
+    },
+    {
+      "id": "keyaki-takahara",
+      "name": "Guesthouse Keyaki",
+      "native": "けやき",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.533153,
+        33.795181
+      ],
+      "facts": {
+        "contact": {
+          "url": "https://keyaki-kumanokodo.jimdofree.com/"
+        },
+        "rooms": 2,
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://keyaki-kumanokodo.jimdofree.com/",
+        "https://www.nakahechi.jp/lodging/",
+        "https://www.kumano-travel.com/ja/accommodations/keyaki"
+      ]
+    },
+    {
+      "id": "suzushiro-takahara",
+      "name": "Suzushiro",
+      "native": "すずしろ",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.531208,
+        33.796569
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+819082014867",
+          "url": "https://suzushiro-takahara.jimdofree.com/"
+        },
+        "notice": "The whole house is let to one group.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://suzushiro-takahara.jimdofree.com/",
+        "https://www2.w-shokokai.or.jp/nakahechi/tomarutaberu.html",
+        "https://www.kumano-travel.com/ja/accommodations/suzushiro-rental-house"
+      ]
+    },
+    {
+      "id": "minshuku-takahara-kameya",
+      "name": "Minshuku Takahara Kameya",
+      "native": "民宿 高原 かめや",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.531208,
+        33.795458
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+818024886929",
+          "url": "https://www.kumano-travel.com/en/accommodations/minshuku-takahara-kameya"
+        },
+        "capacity": 4,
+        "notice": "The whole house is let, to one group of two to four people.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.nakahechi.jp/lodging/",
+        "https://www.kumano-travel.com/ja/accommodations/minshuku-takahara-kameya"
+      ]
+    },
+    {
+      "id": "nonagase-guest-house",
+      "name": "Nonagase Guest House",
+      "native": "野長瀬家ゲストハウス",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.607009,
+        33.814641
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+818049255759",
+          "url": "https://www.kumanostay.com/nonagase-guest-house"
+        },
+        "capacity": 5,
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.nakahechi.jp/lodging/",
+        "https://www.kumanostay.com/nonagase-guest-house"
+      ]
+    },
+    {
+      "id": "sen-retreat-chikatsuyu",
+      "name": "SEN.RETREAT Chikatsuyu",
+      "native": "SEN.RETREAT CHIKATSUYU",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.610097,
+        33.809625
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81739650227",
+          "url": "https://sen-retreat.com/stay/chikatsuyu/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://sen-retreat.com/stay/chikatsuyu/",
+        "https://www.nakahechi.jp/lodging/",
+        "https://www.kumano-travel.com/ja/accommodations/sen-retreat-chikatsuyu"
+      ]
+    },
+    {
+      "id": "kumano-kodo-yado-g-chikatsuyu",
+      "name": "Kumano Kodo Yado G Chikatsuyu",
+      "native": "熊野古道宿 G近露",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.608664,
+        33.814374
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+818053272587",
+          "url": "https://www.koba0013.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.koba0013.com/",
+        "https://www.nakahechi.jp/lodging/"
+      ]
+    },
+    {
+      "id": "guesthouse-cozy",
+      "name": "Guesthouse COZY",
+      "native": "ゲストハウス COZY",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.610653,
+        33.818236
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+815088938540",
+          "url": "https://guesthouse-cozy.com/"
+        },
+        "capacity": 5,
+        "rooms": 3,
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://guesthouse-cozy.com/contact/",
+        "https://www.nakahechi.jp/lodging/",
+        "https://www.kumano-travel.com/ja/accommodations/guesthouse-cozy"
+      ]
+    },
+    {
+      "id": "guesthouse-housen",
+      "name": "Guesthouse Housen",
+      "native": "ゲストハウス豊舟",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.616486,
+        33.817958
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+819083401800",
+          "url": "https://housen.nscafe.jp/"
+        },
+        "notice": "It takes one group a night.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://housen.nscafe.jp/",
+        "https://www.nakahechi.jp/lodging/",
+        "https://www.kumano-travel.com/ja/accommodations/guesthouse-housen"
+      ]
+    },
+    {
+      "id": "old-trail-guesthouse",
+      "name": "Old Trail Guesthouse & Restaurant",
+      "native": "オールドトレイルゲストハウス＆レストラン",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.633444,
+        33.827944
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+818024700078",
+          "url": "https://www.kumano-travel.com/en/accommodations/old-trail-guesthouse-and-restaurant"
+        },
+        "notice": "It takes one group a night.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.nakahechi.jp/lodging/",
+        "https://www.kumano-travel.com/ja/accommodations/old-trail-guesthouse-and-restaurant"
+      ]
     }
   ],
   "stretches": [
     {
-      "after": "kumano-kodo-inn-hagi",
-      "checkedOn": "2026-12-26",
+      "after": "node/6683250886",
+      "checkedOn": "2026-12-27",
       "note": "Nonaka to Fushiogami: the Kumano tourism bureau says there is nowhere to stay at Hosshinmon-ōji.",
       "sources": [
         "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/tsugizakura-oji-to-kumano-hongu-taisha/tsugizakura-oji-to-hosshinmon-oji/"

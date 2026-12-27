@@ -37,6 +37,20 @@
     },
     "node/5162319335": {
       "name": "Minshuku Yamatoya"
+    },
+    "node/5517964451": {
+      "set": {
+        "contact": {
+          "phone": "+81746670476",
+          "url": "https://www.kumano-travel.com/en/accommodations/minshuku-mandokoro"
+        },
+        "notice": "The tourism bureau takes no winter bookings for it, because snow can make this trail dangerous.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://totsukawa.info/joho/kyokaiin_itiran/9noukaminsyuku_itiran.html",
+        "https://www.kumano-travel.com/ja/accommodations/minshuku-mandokoro"
+      ]
     }
   },
   "added": [
@@ -46,16 +60,15 @@
       "native": "民宿かわらび荘",
       "subtype": "guesthouse",
       "coordinates": [
-        135.615982,
-        34.117901
+        135.622903,
+        34.109958
       ],
       "facts": {
         "contact": {
           "phone": "+81747380157",
           "url": "https://www.kumano-travel.com/en/accommodations/minshuku-kawarabi-so"
         },
-        "notice": "Its place on the route is approximate, so ask the host for directions.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27"
       },
       "sources": [
         "https://www.kumano-travel.com/ja/accommodations/minshuku-kawarabi-so",
@@ -68,8 +81,8 @@
       "native": "民宿山本",
       "subtype": "guesthouse",
       "coordinates": [
-        135.720245,
-        34.044949
+        135.710944,
+        34.042944
       ],
       "facts": {
         "contact": {
@@ -78,8 +91,7 @@
         },
         "capacity": 6,
         "hours": "Mar-Nov",
-        "notice": "Its place on the route is approximate, so ask the host for directions.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27"
       },
       "sources": [
         "https://www.kumano-travel.com/ja/accommodations/minshuku-yamamoto",
@@ -135,8 +147,8 @@
       "native": "田花館",
       "subtype": "hotel",
       "coordinates": [
-        135.761414,
-        33.940746
+        135.768722,
+        33.940444
       ],
       "facts": {
         "contact": {
@@ -144,8 +156,8 @@
           "url": "https://www.kumano-travel.com/en/accommodations/ryokan-tabanakan"
         },
         "capacity": 25,
-        "notice": "Its place on the route is approximate, so ask the host for directions.",
-        "checkedOn": "2026-12-26"
+        "notice": "Closed on Sundays.",
+        "checkedOn": "2026-12-27"
       },
       "sources": [
         "https://www.vill.totsukawa.lg.jp/traveling_guide/inn_list/",
@@ -452,8 +464,8 @@
       ]
     },
     {
-      "after": "node/4432308137",
-      "checkedOn": "2026-12-26",
+      "after": "minshuku-kawarabi-so",
+      "checkedOn": "2026-12-27",
       "note": "Ōmata to Miura-guchi over Obako pass, a full day: the village's guide names lodging only at the end of it.",
       "sources": [
         "https://www.vill.totsukawa.lg.jp/traveling_guide/aruku/"
