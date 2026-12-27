@@ -6,6 +6,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [1.15.0] — 2026-12-26
+
+The Camino Francés now lists every place to stay we could find along the route: 1,195, with prices that carry a date and their sources.
+
+### Added
+
+- **`lodging.geojson` for the Camino Francés.** 1,195 hotels, hostels, guesthouses, campsites and huts within 1 km of the walked line, with stage, distance, town, beds, rooms, phone, website, season and host where known. `waypoints.geojson` lists 532 and is unchanged. Places OpenStreetMap marks as closed, abandoned or disused are left out, unknown facts are absent, and no email address is published.
+- **`lodging.curated.json`.** What was checked by hand, kept apart from OpenStreetMap so that a refresh never erases it: two albergues OpenStreetMap lacks (Lorca and Columbrianos), nine duplicates hidden, and 126 websites that no longer work.
+- **`npm run build-lodging <route-id>`.** Builds the file from points, buildings and areas along the walked line. One failed section of the route fails the whole run.
+- **Lodging prices with a date and sources.** `logistics.accommodationPrices` gives a range by kind of lodging: public albergues 5–15 EUR or a donation, a bunk in a private albergue 13–23 EUR, a double room in a pension or small hotel 45–65 EUR.
+
+### Changed
+
+- The Camino Francés `accommodationNotes` match the checked prices, and name the longest stretch without a listed bed: 16 km after Carrión de los Condes.
+- `validate` checks lodging files: each place must sit on a real stage of its own route, and each hand-checked fact needs a date and a source.
+- The catalog's release pin is `v1.15.0`.
+
 ## [1.14.0] — 2026-12-19
 
 Open Pilgrimages adds the Cammino Storico di Sant’Agostino, a 90 km pilgrimage across Lombardy inaugurated in December 2026.
@@ -1161,6 +1178,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.15.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.14.0...v1.15.0
 [1.14.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.13.1...v1.14.0
 [1.13.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.13.0...v1.13.1
 [1.13.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.12.0...v1.13.0
