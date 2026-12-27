@@ -231,6 +231,7 @@
       {
         "kind": "public-albergue",
         "per": "person",
+        "currency": "EUR",
         "min": 5,
         "max": 15,
         "notes": {
@@ -246,6 +247,7 @@
       {
         "kind": "private-albergue",
         "per": "person",
+        "currency": "EUR",
         "min": 13,
         "max": 23,
         "notes": {
@@ -267,6 +269,7 @@
       {
         "kind": "double-room",
         "per": "room",
+        "currency": "EUR",
         "min": 45,
         "max": 65,
         "notes": {

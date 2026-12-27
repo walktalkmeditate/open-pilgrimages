@@ -1,0 +1,1008 @@
+{
+  "schemaVersion": "1.0.0",
+  "routeId": "shikoku-88-tosa",
+  "places": {
+    "way/313515267": {
+      "hide": true,
+      "note": "Closed for good: 閉店, Henro association, 2025-01-22. (https://blog.iyohenro.jp/%e3%80%90%e5%ae%bf%e6%83%85%e5%a0%b1%e3%80%91%e6%b0%91%e5%ae%bf%e5%bc%98%e9%99%bd%e8%8d%98%e5%9c%b0%e5%9b%b3%e7%b7%a8p22-a%ef%bc%89%ef%bc%88%e9%96%89%e5%ba%97%ef%bc%89/)"
+    },
+    "way/286616156": {
+      "hide": true,
+      "note": "Closed for good: 平繁旅館 閉店, Henro association, 2021-03-19 (same inn, other spelling). (https://blog.iyohenro.jp/%e3%80%90%e5%ae%bf%e6%83%85%e5%a0%b1%e3%80%91%ef%bc%88%e9%96%89%e5%ba%97%ef%bc%89%e5%b9%b3%e7%b9%81%e6%97%85%e9%a4%a8/)"
+    },
+    "node/7618162986": {
+      "hide": true,
+      "note": "A shrine, not a campsite. The town guide names two campsites, Funatsu and Maze-no-oka, and no shrine. (https://www.town.kaiyo.lg.jp/bunkamura/docs/2025103000038/file_contents/kaiyo-maruwakari-kankou.pdf)"
+    },
+    "node/5549153732": {
+      "hide": true,
+      "note": "Closed for good: ホテル明星 閉店, Henro association, 2024-02-05; not in Muroto City's July 2026 lodging table. (https://blog.iyohenro.jp/%e3%80%90%e5%ae%bf%e6%83%85%e5%a0%b1%e3%80%91%e3%83%9b%e3%83%86%e3%83%ab%e6%98%8e%e6%98%9f/)"
+    },
+    "node/599495993": {
+      "hide": true,
+      "note": "Closed. Not in Muroto City's July 2026 lodging table, and the tourism page our list links to is gone (404). A community list also marks it closed. (https://www.city.muroto.kochi.jp/pbfile/m000328/pbf20260626144428_jF9JH7NZvhaa.pdf)"
+    },
+    "way/391968480": {
+      "hide": true,
+      "note": "Closed for good: 閉店, Henro association, 2018-01-10. (https://blog.iyohenro.jp/post-169/)"
+    },
+    "way/1124329624": {
+      "hide": true,
+      "note": "Love hotel (adults only). (https://couples.jp/hotel-details/2237)"
+    },
+    "way/1122204093": {
+      "hide": true,
+      "note": "Love hotel (its own page is on a love-hotel portal, over-18s only). (https://www.hotenavi.com/luana/)"
+    },
+    "way/1120352280": {
+      "hide": true,
+      "note": "Love hotel. (https://couples.jp/hotel-details/21356)"
+    },
+    "way/658664594": {
+      "hide": true,
+      "note": "Love hotel. (https://stay-lovely.jp/hotels/2238)"
+    },
+    "way/1120352286": {
+      "hide": true,
+      "note": "Love hotel: the owner's site calls it 高知市種﨑のラブホテル. (https://hotel-myth.jp/k2/index.html)"
+    },
+    "way/1120384359": {
+      "hide": true,
+      "note": "Love hotel. (https://couples.jp/hotel-details/21353)"
+    },
+    "way/1121177322": {
+      "hide": true,
+      "note": "Love hotel (listed under ラブホテル / ファッションホテル). (https://www.mapion.co.jp/phonebook/M05001/39201/23930031896/)"
+    },
+    "node/4734251031": {
+      "hide": true,
+      "note": "Nothing official says a walker may camp here overnight."
+    },
+    "node/13628868701": {
+      "hide": true,
+      "note": "Nothing official says a walker may camp here overnight."
+    },
+    "node/13649940801": {
+      "hide": true,
+      "note": "Nothing official says a walker may camp here overnight."
+    },
+    "node/11544133470": {
+      "name": "Ichi The Hostel"
+    },
+    "way/286692854": {
+      "name": "Funatsuki Ryokan"
+    },
+    "way/286692945": {
+      "name": "Kiyomi Ryokan"
+    },
+    "way/286616228": {
+      "name": "Business Hotel Cairns"
+    },
+    "way/313514339": {
+      "name": "Murakami Ryokan"
+    },
+    "way/313355657": {
+      "name": "Azuma Minshuku"
+    },
+    "way/313356762": {
+      "name": "Sugimoto Minshuku"
+    },
+    "way/313501988": {
+      "name": "Yasaka Minshuku"
+    },
+    "way/313503475": {
+      "name": "Surfing Uchizuma"
+    },
+    "way/313504933": {
+      "name": "Shirakiya"
+    },
+    "way/313501213": {
+      "name": "Uchizumasō"
+    },
+    "way/313646569": {
+      "name": "Minshuku Ōzunasō"
+    },
+    "way/313645776": {
+      "name": "Minshuku Yoshida"
+    },
+    "way/313768611": {
+      "name": "Murakami Ryokan"
+    },
+    "way/313631653": {
+      "name": "Hotel Kaifu"
+    },
+    "way/313632027": {
+      "name": "Ryokan Minami"
+    },
+    "way/313632353": {
+      "name": "Ikumoto Ryokan"
+    },
+    "way/313631552": {
+      "name": "Fureai no Yado Yūyū NASA"
+    },
+    "way/313643927": {
+      "name": "Hotel Nasa"
+    },
+    "way/313639097": {
+      "name": "Shiosaisō"
+    },
+    "way/313636599": {
+      "name": "Bentenya Ryokan"
+    },
+    "way/313634527": {
+      "name": "Atago Ryokan"
+    },
+    "way/313636868": {
+      "name": "Minshuku Nushima"
+    },
+    "way/313637591": {
+      "name": "Minshuku Ebisu"
+    },
+    "way/1250299942": {
+      "name": "Tōyō Shirahama Resort Hotel"
+    },
+    "way/1252324377": {
+      "name": "Minshuku Taniguchi"
+    },
+    "way/1252324381": {
+      "name": "Minshuku Ikumi"
+    },
+    "way/1391529799": {
+      "name": "Minamika"
+    },
+    "way/1252324397": {
+      "name": "Michishio"
+    },
+    "way/1252371485": {
+      "name": "Minshuku Surf Point"
+    },
+    "way/1252371488": {
+      "name": "Minshuku Muroto"
+    },
+    "way/1255608867": {
+      "name": "Minshuku Tosa"
+    },
+    "way/1255625128": {
+      "name": "Minshuku Nangokuen"
+    },
+    "way/1255625140": {
+      "name": "Minshuku Nakao"
+    },
+    "way/372253770": {
+      "name": "Murotosō"
+    },
+    "node/5552357722": {
+      "name": "Maze no Yado"
+    },
+    "node/14157497101": {
+      "name": "Hotel Fuji"
+    },
+    "way/655417334": {
+      "name": "Family Lodge Hatagoya Muroto"
+    },
+    "node/5552567223": {
+      "name": "Minshuku Urashima"
+    },
+    "node/5558320721": {
+      "name": "Wa no Yado Kadoya"
+    },
+    "way/406772851": {
+      "name": "Mercure Kochi Tosa Resort & Spa"
+    },
+    "node/1762646861": {
+      "name": "Kuroshio Onsen Hotel"
+    },
+    "node/10810976849": {
+      "name": "Guesthouse Suisen"
+    },
+    "way/654102223": {
+      "name": "Hotel CHRES"
+    },
+    "node/12895661763": {
+      "name": "Ebishō"
+    },
+    "way/1541037742": {
+      "name": "Eikō Ryokan"
+    },
+    "node/12897978736": {
+      "name": "Minpaku Shiokaze"
+    },
+    "way/710681742": {
+      "name": "Hotel Bandaga"
+    },
+    "way/1481642665": {
+      "name": "Business Hotel Marutomi"
+    },
+    "node/12898846612": {
+      "name": "Minshuku Awa no Sato"
+    },
+    "node/6140762427": {
+      "name": "Family Lodge Hatagoya Shimanto"
+    },
+    "node/6905122286": {
+      "name": "Maruka Ryokan"
+    },
+    "node/12901241596": {
+      "name": "Ki no Hotel"
+    },
+    "way/297158470": {
+      "name": "Nest West Garden Tosa"
+    },
+    "node/12908978212": {
+      "name": "Minshuku Isaribi"
+    },
+    "node/12911869507": {
+      "name": "Minshuku Kumomo"
+    },
+    "node/1404095643": {
+      "name": "Kaiyu-Inn"
+    },
+    "node/10819478832": {
+      "name": "Ōki Marine"
+    },
+    "node/9444928782": {
+      "name": "Kongōfukuji Shukubō"
+    },
+    "node/13172201001": {
+      "name": "Mihara Campsite"
+    }
+  },
+  "added": [
+    {
+      "id": "mugi-henro-yado-nanten",
+      "name": "Mugi Henro-yado Nanten",
+      "native": "牟岐へんろ宿 南天",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.427343,
+        33.689152
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+819040265889",
+          "url": "https://yadonanten.com/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://yadonanten.com/",
+        "https://mugi-kankou.com/stay/",
+        "https://www.town.tokushima-mugi.lg.jp/doc/2024111400038/"
+      ]
+    },
+    {
+      "id": "minshuku-marutaya",
+      "name": "Minshuku Marutaya",
+      "native": "民宿まるたや",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.268642,
+        33.504351
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81887239665",
+          "url": "https://r.goope.jp/marutaya/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://higashi-kochi.jp/hotel/detail.php?id=114",
+        "https://blog.iyohenro.jp/%e3%80%90%e5%ae%bf%e6%83%85%e5%a0%b1%e3%80%91%e6%b0%91%e5%ae%bf%e3%81%be%e3%82%8b%e3%81%9f%e3%82%84%ef%bc%88%e5%9c%b0%e5%9b%b3%e7%b7%a824-4%ef%bc%89/"
+      ]
+    },
+    {
+      "id": "minpaku-tachibana",
+      "name": "Minpaku Tachibana",
+      "native": "民泊橘",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.20805,
+        33.39432
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+819063530239"
+        },
+        "capacity": 3,
+        "rooms": 3,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.city.muroto.kochi.jp/pbfile/m000328/pbf20260626144428_jF9JH7NZvhaa.pdf"
+      ]
+    },
+    {
+      "id": "lodge-ozaki",
+      "name": "Lodge Ozaki",
+      "native": "ロッジ尾崎",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.206116,
+        33.370672
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81887272065"
+        },
+        "capacity": 10,
+        "rooms": 6,
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.city.muroto.kochi.jp/pbfile/m000328/pbf20260626144428_jF9JH7NZvhaa.pdf",
+        "https://www.muroto-kankou.com/search_spot/yado_henro/y_1/"
+      ]
+    },
+    {
+      "id": "sky-and-sea-muroto",
+      "name": "Sky and Sea Muroto",
+      "native": "スカイ アンド シー・ムロト",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.184211,
+        33.286207
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81887987017",
+          "url": "https://skyandsea.jp"
+        },
+        "capacity": 10,
+        "rooms": 4,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.city.muroto.kochi.jp/pbfile/m000328/pbf20260626144428_jF9JH7NZvhaa.pdf",
+        "https://skyandsea.jp"
+      ]
+    },
+    {
+      "id": "hotsumisakiji-henro-center",
+      "name": "Hotsumisakiji Henro Center (temple 24)",
+      "native": "最御崎寺へんろセンター",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.17613,
+        33.24906
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81887230024"
+        },
+        "capacity": 20,
+        "rooms": 11,
+        "notice": "Takes two or more guests, unless others are already booked.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.city.muroto.kochi.jp/pbfile/m000328/pbf20260626144428_jF9JH7NZvhaa.pdf",
+        "https://www.city.muroto.kochi.jp/pbfile/m003718/pbf20260904135658_3QBHjCdtdrL1.pdf"
+      ]
+    },
+    {
+      "id": "muroto-no-yado-takenoi",
+      "name": "Muroto no Yado Takenoi",
+      "native": "室戸の宿 竹乃井",
+      "subtype": "hotel",
+      "coordinates": [
+        134.15363,
+        33.28572
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81887221624"
+        },
+        "capacity": 30,
+        "rooms": 13,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.city.muroto.kochi.jp/pbfile/m000328/pbf20260626144428_jF9JH7NZvhaa.pdf"
+      ]
+    },
+    {
+      "id": "ota-ryokan-muroto",
+      "name": "Ōta Ryokan",
+      "native": "太田旅館",
+      "subtype": "hotel",
+      "coordinates": [
+        134.14833,
+        33.28799
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81887220004"
+        },
+        "capacity": 32,
+        "rooms": 14,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.city.muroto.kochi.jp/pbfile/m000328/pbf20260626144428_jF9JH7NZvhaa.pdf"
+      ]
+    },
+    {
+      "id": "smart-henro-inn",
+      "name": "Smart Henro Inn",
+      "native": "スマート遍路宿",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.037021,
+        33.388732
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+817024498423"
+        },
+        "capacity": 4,
+        "rooms": 2,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://higashi-kochi.jp/hotel/detail.php?id=123"
+      ]
+    },
+    {
+      "id": "hotel-nahari",
+      "name": "Hotel Nahari",
+      "native": "ホテルなはり",
+      "subtype": "hotel",
+      "coordinates": [
+        134.026773,
+        33.421545
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81887385111",
+          "url": "https://www.hotel-nahari.com/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://higashi-kochi.jp/hotel/detail.php?id=60",
+        "https://www.hotel-nahari.com/"
+      ]
+    },
+    {
+      "id": "junos-nahari",
+      "name": "junos",
+      "native": "junos（ユノス）",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.02341,
+        33.42739
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+818017595607",
+          "url": "https://www.junos-junos.jp/"
+        },
+        "capacity": 13,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.junos-junos.jp/",
+        "https://blog.iyohenro.jp/%e3%80%90%e5%ae%bf%e6%83%85%e5%a0%b1%e3%80%9126%e7%95%aa%e3%81%a827%e7%95%aa%e7%a5%9e%e5%b3%af%e5%af%ba%e3%81%ae%e9%96%93%e3%80%81%e9%ab%98%e7%9f%a5%e7%9c%8c%e5%a5%88%e5%8d%8a%e5%88%a9%e7%94%ba/"
+      ]
+    },
+    {
+      "id": "minshuku-tonohama",
+      "name": "Minshuku Tōnohama",
+      "native": "民宿とうの浜",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.97194,
+        33.4405
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81887388827",
+          "url": "https://m-tounohama.com/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://higashi-kochi.jp/hotel/detail.php?id=69",
+        "https://m-tounohama.com/"
+      ]
+    },
+    {
+      "id": "guesthouse-yadoya-haru",
+      "name": "Guesthouse Yadoya Haru",
+      "native": "宿や晴",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.92737,
+        33.49177
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+819097796899"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.city.aki.kochi.jp/life/dtl.php?hdnKey=8539"
+      ]
+    },
+    {
+      "id": "chiisana-oyado-yuan",
+      "name": "Chiisana Oyado Yūan",
+      "native": "小さなお宿 遊庵",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.70699,
+        33.5818
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81887564408"
+        },
+        "notice": "For pilgrims only.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://kounan-navi.com/sightseeing/category3/yuan/",
+        "https://kounan-navi.com/members/category2/"
+      ]
+    },
+    {
+      "id": "nankoku-business-hotel",
+      "name": "Nankoku Business Hotel",
+      "native": "南国ビジネスホテル",
+      "subtype": "hotel",
+      "coordinates": [
+        133.633286,
+        33.57716
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81888634611"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.nankoku-kankou.jp/life/dtl.php?hdnKey=560"
+      ]
+    },
+    {
+      "id": "minshuku-nazuna",
+      "name": "Minshuku Nazuna",
+      "native": "民宿なずな",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.41715,
+        33.448063
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81888792047",
+          "url": "https://minsyuku-nazuna.com/"
+        },
+        "rooms": 4,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://minsyuku-nazuna.com/",
+        "https://okushimanto.jp/tourism/%E6%B0%91%E5%AE%BF%E3%81%AA%E3%81%9A%E3%81%AA"
+      ]
+    },
+    {
+      "id": "hotel-az-kochi-susaki",
+      "name": "Hotel AZ Kōchi Susaki",
+      "native": "HOTEL AZ 高知須崎店",
+      "subtype": "hotel",
+      "coordinates": [
+        133.316238,
+        33.418541
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81889423301"
+        },
+        "rooms": 158,
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://okushimanto.jp/tourism/0535"
+      ]
+    },
+    {
+      "id": "fukuya-ryokan-kure",
+      "name": "Fukuya Ryokan",
+      "native": "福屋旅館",
+      "subtype": "hotel",
+      "coordinates": [
+        133.22903,
+        33.33117
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81889522958"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.nakatosa.com/tourism/tourism/%E7%A6%8F%E5%B1%8B%E6%97%85%E9%A4%A8/"
+      ]
+    },
+    {
+      "id": "guesthouse-kei-kure",
+      "name": "Guesthouse Kei",
+      "native": "ゲストハウス恵",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.22922,
+        33.32881
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81889522658"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.nakatosa.com/tourism/tourism/%E3%82%B2%E3%82%B9%E3%83%88%E3%83%8F%E3%82%A6%E3%82%B9%E6%81%B5/"
+      ]
+    },
+    {
+      "id": "kuroshio-honjin",
+      "name": "Kuroshio Honjin",
+      "native": "黒潮本陣",
+      "subtype": "hotel",
+      "coordinates": [
+        133.23567,
+        33.3214
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81889523500",
+          "url": "http://honjin.or.jp/"
+        },
+        "rooms": 17,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://okushimanto.jp/tourism/0519",
+        "https://www.nakatosa.com/tourism/genre_tomaru/"
+      ]
+    },
+    {
+      "id": "iwamotoji-shukubo",
+      "name": "Iwamotoji Shukubo (temple 37)",
+      "native": "岩本寺宿坊",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.135,
+        33.208
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81880220376",
+          "url": "https://iwamotoji.or.jp/lodging"
+        },
+        "rooms": 11,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://iwamotoji.or.jp/lodging",
+        "https://okushimanto.jp/tourism/0520",
+        "https://blog.iyohenro.jp/%e3%80%90%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91%e9%81%8d%e8%b7%af%e9%81%93%e3%81%ae%e3%81%8a%e3%81%97%e3%82%89%e3%81%9b%e5%9c%b0%e5%9b%b3%e3%81%ae%e4%bf%ae%e6%ad%a3%e3%80%80%e6%9c%80%e6%96%b0/"
+      ]
+    },
+    {
+      "id": "minshuku-new-shirahama",
+      "name": "Minshuku New Shirahama",
+      "native": "民宿 ニュー白浜",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.097399,
+        33.0542
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81880552571"
+        },
+        "rooms": 5,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://kuroshio-kanko.net/info/minsyuku-newshirahama/"
+      ]
+    },
+    {
+      "id": "henro-house-ohana",
+      "name": "Ohana",
+      "native": "Ohana",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.076086,
+        33.033649
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+818014553219",
+          "url": "https://henrohouse.jp/en/houses/94"
+        },
+        "rooms": 3,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://henrohouse.jp/en/houses/94",
+        "https://kuroshio-kanko.net/info/ohana/",
+        "https://blog.iyohenro.jp/%e3%80%90%e5%ae%bf%e6%83%85%e5%a0%b1%e3%83%bb%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91%e9%ab%98%e7%9f%a5%e7%9c%8c%e9%bb%92%e6%bd%ae%e7%94%ba%e3%81%ab%e3%82%b2%e3%82%b9%e3%83%88%e3%83%8f%e3%82%a6/",
+        "https://blog.iyohenro.jp/%e3%80%90%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91%e9%81%8d%e8%b7%af%e9%81%93%e3%81%ae%e3%81%8a%e3%81%97%e3%82%89%e3%81%9b%e5%9c%b0%e5%9b%b3%e3%81%ae%e4%bf%ae%e6%ad%a3%e3%80%80%e6%9c%80%e6%96%b0/"
+      ]
+    },
+    {
+      "id": "henro-house-takahama",
+      "name": "Takahama Guest House",
+      "native": "うみと暮らす宿 たかはま",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.07255,
+        33.03777
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81880441046",
+          "url": "https://takahama-kochi.com/"
+        },
+        "rooms": 4,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://takahama-kochi.com/",
+        "https://kuroshio-kanko.net/info/minsyuku-takahama/",
+        "https://henrohouse.jp/en/houses/45"
+      ]
+    },
+    {
+      "id": "henro-house-on-the-way",
+      "name": "On the Way",
+      "native": "旅の途中 On The Way",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.058534,
+        33.041447
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+819089717997",
+          "url": "https://henrohouse.jp/en/houses/95"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://henrohouse.jp/en/houses/95",
+        "https://kuroshio-kanko.net/info/tabinotochu/"
+      ]
+    },
+    {
+      "id": "minshuku-kissa-miyako",
+      "name": "Minshuku Miyako",
+      "native": "民宿・喫茶 みやこ",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.042751,
+        33.038988
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81880441485"
+        },
+        "rooms": 12,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://kuroshio-kanko.net/info/minsyuku-kissa-miyako/"
+      ]
+    },
+    {
+      "id": "shimanto-no-yado",
+      "name": "Shimanto no Yado",
+      "native": "四万十の宿",
+      "subtype": "hotel",
+      "coordinates": [
+        132.989731,
+        32.94426
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81880331600",
+          "url": "https://www.shimantonoyado.co.jp/"
+        },
+        "rooms": 30,
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.shimanto-kankou.com/stay/",
+        "https://www.shimantonoyado.co.jp/%E5%9B%9B%E4%B8%87%E5%8D%81%E3%81%AE%E5%AE%BF%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/"
+      ]
+    },
+    {
+      "id": "inn-hotori-shimanto",
+      "name": "Inn Hotori Shimanto",
+      "native": "貸切宿ほとり",
+      "subtype": "guesthouse",
+      "coordinates": [
+        132.972565,
+        32.943291
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+817037725612",
+          "url": "https://hotori-kouchi.com/"
+        },
+        "notice": "The whole house is let, to two or more guests. Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.shimanto-kankou.com/stay/"
+      ]
+    },
+    {
+      "id": "anjuku-shimonokae",
+      "name": "Anjuku",
+      "native": "安宿",
+      "subtype": "guesthouse",
+      "coordinates": [
+        132.953644,
+        32.867134
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81880840567"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.city.tosashimizu.kochi.jp/kanko/genre_stay.html"
+      ]
+    },
+    {
+      "id": "minshuku-tabiji",
+      "name": "Minshuku Tabiji",
+      "native": "民宿 旅路",
+      "subtype": "guesthouse",
+      "coordinates": [
+        132.9581,
+        32.80213
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81880828428"
+        },
+        "rooms": 4,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.shimizu-kankou.com/stay/minsyukutabiji/",
+        "https://www.city.tosashimizu.kochi.jp/kanko/genre_stay.html"
+      ]
+    },
+    {
+      "id": "henro-house-yurutto",
+      "name": "Tabibito-yado Yurutto",
+      "native": "旅人宿ゆるっと",
+      "subtype": "hostel",
+      "coordinates": [
+        132.96395,
+        32.799008
+      ],
+      "facts": {
+        "contact": {
+          "url": "https://henrohouse.jp/en/houses/96"
+        },
+        "notice": "Open in spring and autumn only. Book online.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://henrohouse.jp/en/houses/96",
+        "https://blog.iyohenro.jp/%e3%80%90%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91%e9%81%8d%e8%b7%af%e9%81%93%e3%81%ae%e3%81%8a%e3%81%97%e3%82%89%e3%81%9b%e5%9c%b0%e5%9b%b3%e3%81%ae%e4%bf%ae%e6%ad%a3%e3%80%80%e6%9c%80%e6%96%b0/"
+      ]
+    },
+    {
+      "id": "satoyado-kubotsu",
+      "name": "satoyado Kubotsu",
+      "native": "satoyadoくぼつ",
+      "subtype": "guesthouse",
+      "coordinates": [
+        132.997101,
+        32.785599
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+819077896934"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.shimizu-kankou.com/stay/satoyado%E3%81%8F%E3%81%BC%E3%81%A4/"
+      ]
+    },
+    {
+      "id": "henro-house-taishotei",
+      "name": "Taishō-tei",
+      "native": "大正亭",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.013236,
+        32.725645
+      ],
+      "facts": {
+        "contact": {
+          "url": "https://henrohouse.jp/en/houses/81"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://henrohouse.jp/en/houses/81"
+      ]
+    },
+    {
+      "id": "tsurunoya-ryokan-hirata",
+      "name": "Tsurunoya Ryokan",
+      "native": "鶴の家旅館",
+      "subtype": "hotel",
+      "coordinates": [
+        132.785233,
+        32.946892
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81880660007",
+          "url": "https://turunoya007.sakura.ne.jp/"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://turunoya007.sakura.ne.jp/",
+        "https://sukumo-darumayuhi.jp/gourmet_rest/%E3%81%94%E5%AE%BF%E6%B3%8A"
+      ]
+    }
+  ],
+  "localities": {
+    "西分": "Nishibun",
+    "一宮東町五丁目": "Ikku-Higashimachi",
+    "高須砂地": "Takasu-Sunaji",
+    "仁井田": "Niida",
+    "種崎": "Tanezaki",
+    "長浜": "Nagahama"
+  },
+  "stretches": [
+    {
+      "after": "minshuku-marutaya",
+      "checkedOn": "2026-12-26",
+      "note": "Coast road from None (野根) to Sakihama: Muroto City's lodging table of July 2026 has nothing before Minpaku Tachibana.",
+      "sources": [
+        "https://www.city.muroto.kochi.jp/pbfile/m000328/pbf20260626144428_jF9JH7NZvhaa.pdf"
+      ]
+    },
+    {
+      "after": "kuroshio-honjin",
+      "checkedOn": "2026-12-26",
+      "note": "Kure to Kubokawa over the pass: the town's tourism site lists eight places, and none is on this road.",
+      "sources": [
+        "https://www.nakatosa.com/tourism/genre_tomaru/"
+      ]
+    }
+  ],
+  "deadWebsites": [
+    "http://guesthouse.haryugetu.net/",
+    "http://iwk.ne.jp",
+    "http://www13.ocn.ne.jp/~tukimi-y/field/field.htm",
+    "https://henrohouse.jp/houses/56",
+    "https://higashi-kochi.jp/stay/post-82.html",
+    "https://kurashinonekko.com/",
+    "https://oceanrivermountain-retreat.business.site/",
+    "https://www.muroto-kadoya.com/about_kadoya.html"
+  ]
+}

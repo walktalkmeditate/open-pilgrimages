@@ -1,0 +1,429 @@
+{
+  "schemaVersion": "1.0.0",
+  "routeId": "shikoku-88-sanuki",
+  "places": {
+    "way/663058480": {
+      "hide": true,
+      "note": "A love hotel, as places mapped as motels in Japan nearly always are: not somewhere to send a pilgrim"
+    },
+    "way/311047630": {
+      "hide": true,
+      "note": "Closed for good. Same place as in the Awa list (阿波椿). (https://blog.iyohenro.jp/%e3%80%90%e5%ae%bf%e6%83%85%e5%a0%b1%e3%80%91%e4%b8%80%e8%88%ac%e7%a4%be%e5%9b%a3%e6%b3%95%e4%ba%ba%e9%98%bf%e6%b3%a2%e6%a4%bf%ef%bc%88%e9%96%89%e5%ba%97%ef%bc%89/)"
+    },
+    "node/11413648269": {
+      "hide": true,
+      "note": "Closed. No longer among the houses on Henro House's site (December 2026); a community list marks it closed. (https://henrohouse.jp/en)"
+    },
+    "way/565669103": {
+      "hide": true,
+      "note": "Closed on 30 November 2023, according to pilgrims' tributes and a community list. No official notice found. (https://min88.jp/inn/1437/)"
+    },
+    "node/9988256217": {
+      "hide": true,
+      "note": "Duplicate of node/9491429062 (Zentsūji temple lodging, Iroha Kaikan); this copy has the name misspelled. (https://zentsuji.com/shukubou/yoyaku/)"
+    },
+    "way/655412839": {
+      "name": "Family Lodge Hatagoya Sanuki Kan'onji"
+    },
+    "way/626430016": {
+      "name": "Hotel Sunny Inn"
+    },
+    "way/656969003": {
+      "name": "Wakamatsuya Honkan"
+    },
+    "node/11266223120": {
+      "name": "Base-Setouchi"
+    },
+    "node/11427798269": {
+      "name": "BED N CHILL Shippoya"
+    },
+    "node/9491429062": {
+      "name": "Zentsūji Shukubō Iroha Kaikan"
+    },
+    "way/672579672": {
+      "name": "Zentsūji Grand Hotel"
+    },
+    "way/1085543036": {
+      "name": "Zentsūji Station Hotel SAKURA"
+    },
+    "way/1083767777": {
+      "name": "Kaze no Kuguru"
+    },
+    "way/1247622736": {
+      "name": "Hotel Toyota"
+    },
+    "node/11037397934": {
+      "name": "Business Hotel Fukushima"
+    },
+    "way/300592966": {
+      "name": "Marugame Plaza Hotel"
+    },
+    "way/1186231152": {
+      "name": "Business Hotel Aoyama"
+    },
+    "node/11422327703": {
+      "name": "Hotel Anesis Seto Ōhashi"
+    },
+    "node/13429879448": {
+      "name": "Hotel New Century Sakaide"
+    },
+    "way/577606313": {
+      "name": "Sanuki Takamatsu Guesthouse Soraumi"
+    },
+    "way/655411458": {
+      "name": "Family Lodge Hatagoya Takamatsu"
+    },
+    "node/4352179571": {
+      "name": "Business Hotel Prince"
+    },
+    "node/12468399773": {
+      "name": "Hotel Route Inn"
+    },
+    "node/2000655100": {
+      "name": "Yashima Royal Hotel"
+    },
+    "node/12291399308": {
+      "name": "Hirose Ryokan"
+    },
+    "way/422958603": {
+      "name": "Ryokan Momotarō"
+    },
+    "way/1126844994": {
+      "name": "Taiya Ryokan"
+    },
+    "way/311053899": {
+      "name": "Minshuku Kanbaien"
+    },
+    "way/311049421": {
+      "name": "Ōtoriien"
+    },
+    "way/311048677": {
+      "name": "Ichiban-monzen-dori"
+    },
+    "way/311054110": {
+      "name": "Minshuku Tsushimaya"
+    },
+    "way/311054467": {
+      "name": "Minshuku Awa"
+    },
+    "way/311054111": {
+      "hide": true,
+      "note": "Minshuku Tsushimaya (way/311054110) again, 11 m away"
+    }
+  },
+  "added": [
+    {
+      "id": "ichinoya-ryokan-kanbun",
+      "name": "Ichinoya Ryokan",
+      "native": "一野屋旅館",
+      "subtype": "hotel",
+      "coordinates": [
+        133.588501,
+        33.989086
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81896563179"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "http://www.shikochu-kankou.jp/%E6%B3%8A%E3%81%BE%E3%82%8B/%E5%AE%BF%E6%B3%8A%E6%A1%88%E5%86%85/"
+      ]
+    },
+    {
+      "id": "minshuku-okada",
+      "name": "Minshuku Okada",
+      "native": "民宿岡田",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.692812,
+        34.01325
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81883741001"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://miyoshi-city.jp/spot/%E6%B0%91%E5%AE%BF%E5%B2%A1%E7%94%B0/"
+      ]
+    },
+    {
+      "id": "ohanefu-no-yado",
+      "name": "Ohanefu no Yado (sleeper-train inn)",
+      "native": "四国遍路の駅 オハネフの宿",
+      "subtype": "hostel",
+      "coordinates": [
+        133.7131,
+        34.05105
+      ],
+      "facts": {
+        "contact": {
+          "url": "https://shikokuhenronoeki.jimdofree.com/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://shikokuhenronoeki.jimdofree.com/"
+      ]
+    },
+    {
+      "id": "henro-minshuku-tsurukichi",
+      "name": "Henro Minshuku Tsurukichi",
+      "native": "民宿鶴吉",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.75441,
+        34.23956
+      ],
+      "facts": {
+        "contact": {
+          "url": "https://henrohouse.jp/en/houses/66"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://henrohouse.jp/en/houses/66"
+      ]
+    },
+    {
+      "id": "ryokan-miki-sakaide",
+      "name": "Ryokan Miki",
+      "native": "旅館 みき",
+      "subtype": "hotel",
+      "coordinates": [
+        133.85175,
+        34.31724
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81877465441"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://sakaide-kankou.com/spots/807/"
+      ]
+    },
+    {
+      "id": "henro-house-yasoba",
+      "name": "Yasoba",
+      "native": "八十場",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.883683,
+        34.310333
+      ],
+      "facts": {
+        "contact": {
+          "url": "https://henrohouse.jp/en/houses/49"
+        },
+        "notice": "Open in spring and autumn only.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://henrohouse.jp/en/houses/49"
+      ]
+    },
+    {
+      "id": "guesthouse-amane",
+      "name": "Guesthouse Amane",
+      "native": "ゲストハウスあまね",
+      "subtype": "hostel",
+      "coordinates": [
+        133.94202,
+        34.30116
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81878848167",
+          "url": "https://guesthouse-amane.com/"
+        },
+        "capacity": 14,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://guesthouse-amane.com/",
+        "https://blog.iyohenro.jp/%e3%80%90%e5%ae%bf%e6%83%85%e5%a0%b1%e3%80%9180%e7%95%aa%e8%ae%83%e5%b2%90%e5%9c%8b%e5%88%86%e5%af%ba%e8%bf%91%e3%81%8f%e5%9b%bd%e5%88%86%e9%a7%85%e5%89%8d%e3%81%ab%e3%82%b2%e3%82%b9%e3%83%88%e3%83%8f/"
+      ]
+    },
+    {
+      "id": "ebisuya-ryokan-kokubu",
+      "name": "Ebisuya Ryokan",
+      "native": "えびすや旅館",
+      "subtype": "hotel",
+      "coordinates": [
+        133.94481,
+        34.30278
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81878740567"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://blog.iyohenro.jp/%e3%80%90%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91%e9%81%8d%e8%b7%af%e9%81%93%e3%81%ae%e3%81%8a%e3%81%97%e3%82%89%e3%81%9b%e5%9c%b0%e5%9b%b3%e3%81%ae%e4%bf%ae%e6%ad%a3%e3%80%80%e6%9c%80%e6%96%b0/"
+      ]
+    },
+    {
+      "id": "henro-house-kappa-dojo",
+      "name": "Kappa Dōjō",
+      "native": "かっぱ道場",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.95453,
+        34.34273
+      ],
+      "facts": {
+        "contact": {
+          "url": "https://henrohouse.jp/en/houses/24"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://henrohouse.jp/en/houses/24"
+      ]
+    },
+    {
+      "id": "henro-house-kaeru",
+      "name": "Kaeru Guest House",
+      "native": "かえるゲストハウス",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.98027,
+        34.30644
+      ],
+      "facts": {
+        "contact": {
+          "url": "https://henrohouse.jp/en/houses/42"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://henrohouse.jp/en/houses/42"
+      ]
+    },
+    {
+      "id": "farm-inn-kawanishien",
+      "name": "Farm Inn Kawanishien",
+      "native": "農家民宿 河西園",
+      "subtype": "guesthouse",
+      "coordinates": [
+        133.99585,
+        34.29659
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+818059517227",
+          "url": "https://kawanishien.hp.peraichi.com/"
+        },
+        "capacity": 2,
+        "notice": "Open on Saturday and Sunday nights only for now.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://kawanishien.hp.peraichi.com/",
+        "https://blog.iyohenro.jp/%e3%80%90%e5%ae%bf%e6%83%85%e5%a0%b1%e3%80%9182%e7%95%aa%e6%a0%b9%e9%a6%99%e5%af%ba%e3%81%8b%e3%82%8983%e7%95%aa%e4%b8%80%e5%ae%ae%e5%af%ba%e3%81%ae%e9%96%93%e3%80%81%e6%b2%b3%e8%a5%bf%e5%9c%92/"
+      ]
+    },
+    {
+      "id": "henro-house-60-guest-house",
+      "name": "60 Guest House",
+      "native": "60 Guest House",
+      "subtype": "hostel",
+      "coordinates": [
+        134.126137,
+        34.356476
+      ],
+      "facts": {
+        "contact": {
+          "url": "https://henrohouse.jp/en/houses/97"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://henrohouse.jp/en/houses/97"
+      ]
+    },
+    {
+      "id": "takeyashiki-tawa",
+      "name": "Ryokan Takeyashiki",
+      "native": "旅館 竹屋敷",
+      "subtype": "hotel",
+      "coordinates": [
+        134.185262,
+        34.176023
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81879562288",
+          "url": "https://takeyashiki.com/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://takeyashiki.com/"
+      ]
+    },
+    {
+      "id": "gomyo-life-hotel",
+      "name": "Gomyo Life Hotel",
+      "native": "GOMYO LIFE HOTEL",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.226852,
+        34.188131
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+818050395340"
+        },
+        "notice": "Let as a whole house.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://higashikagawa.net/stay/gomyo-life-hotel"
+      ]
+    },
+    {
+      "id": "villa-aioi",
+      "name": "The Villa Aioi",
+      "native": "The Villa AIOI",
+      "subtype": "guesthouse",
+      "coordinates": [
+        134.4109,
+        34.21265
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81879491737"
+        },
+        "capacity": 4,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://higashikagawa.net/stay/villa-aioi"
+      ]
+    }
+  ],
+  "stretches": [
+    {
+      "after": "gomyo-life-hotel",
+      "checkedOn": "2026-12-26",
+      "note": "Gomyō to Hiketa: the city's tourism list shows nothing on the road, and Shirotori Onsen has closed.",
+      "sources": [
+        "https://higashikagawa.net/stay/"
+      ]
+    }
+  ],
+  "deadWebsites": [
+    "http://55web.jp/ootoriien/",
+    "http://www.kadoya-tubakiso.ecweb.jp/index.htm.htm",
+    "http://www.tv-naruto.ne.jp/kanbaien/"
+  ]
+}

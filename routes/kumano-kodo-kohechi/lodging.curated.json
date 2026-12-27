@@ -1,0 +1,474 @@
+{
+  "schemaVersion": "1.0.0",
+  "routeId": "kumano-kodo-kohechi",
+  "places": {
+    "way/514883211": {
+      "hide": true,
+      "note": "Duplicate of node/4795891626 (Koyasan Saizenin), 5 meters away. If you keep one, copy the phone from this copy (+81736562411). (https://www.openstreetmap.org/way/514883211)"
+    },
+    "node/4795891626": {
+      "set": {
+        "contact": {
+          "phone": "+81736562411"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.openstreetmap.org/way/514883211"
+      ]
+    },
+    "way/1367669894": {
+      "name": "Kōmyōin"
+    },
+    "way/1217445336": {
+      "name": "Hotel Nosegawa"
+    },
+    "node/4432308138": {
+      "name": "Miya no Mukai Campsite"
+    },
+    "node/4432308137": {
+      "name": "Kitaimanishi Campsite"
+    },
+    "way/454894832": {
+      "name": "Hotel Subaru"
+    },
+    "node/5162307704": {
+      "name": "Sansui"
+    },
+    "node/5162319335": {
+      "name": "Minshuku Yamatoya"
+    }
+  },
+  "added": [
+    {
+      "id": "minshuku-kawarabi-so",
+      "name": "Minshuku Kawarabi-sō",
+      "native": "民宿かわらび荘",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.615982,
+        34.117901
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81747380157",
+          "url": "https://www.kumano-travel.com/en/accommodations/minshuku-kawarabi-so"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.kumano-travel.com/ja/accommodations/minshuku-kawarabi-so",
+        "https://www.vill.nosegawa.nara.jp/top/soshiki/sangyou/tourism/178.html"
+      ]
+    },
+    {
+      "id": "minshuku-yamamoto-miura",
+      "name": "Minshuku Yamamoto",
+      "native": "民宿山本",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.720245,
+        34.044949
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81746670076",
+          "url": "https://www.kumano-travel.com/en/accommodations/minshuku-yamamoto"
+        },
+        "capacity": 6,
+        "hours": "Mar-Nov",
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.kumano-travel.com/ja/accommodations/minshuku-yamamoto",
+        "http://totsukawa.info/joho/kyokaiin_itiran/9noukaminsyuku_itiran.html"
+      ]
+    },
+    {
+      "id": "gyoja-minshuku-taiyo-no-yu",
+      "name": "Gyōja Minshuku Taiyō-no-Yu",
+      "native": "行者民宿 太陽の湯",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.76252,
+        33.938635
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81746640048",
+          "url": "https://www.taiyo-ace-kk.com/"
+        },
+        "rooms": 10,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.taiyo-ace-kk.com/",
+        "https://www.vill.totsukawa.lg.jp/traveling_guide/inn_list/"
+      ]
+    },
+    {
+      "id": "minshuku-matsunoya-totsukawa",
+      "name": "Minshuku Matsunoya",
+      "native": "民宿 松乃家",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.762816,
+        33.938651
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81746640111",
+          "url": "https://www.yado-matsunoya.com/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.yado-matsunoya.com/",
+        "https://www.vill.totsukawa.lg.jp/traveling_guide/inn_list/"
+      ]
+    },
+    {
+      "id": "ryokan-tabanakan",
+      "name": "Ryokan Tabanakan",
+      "native": "田花館",
+      "subtype": "hotel",
+      "coordinates": [
+        135.761414,
+        33.940746
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81746640014",
+          "url": "https://www.kumano-travel.com/en/accommodations/ryokan-tabanakan"
+        },
+        "capacity": 25,
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.vill.totsukawa.lg.jp/traveling_guide/inn_list/",
+        "https://www.kumano-travel.com/en/accommodations/ryokan-tabanakan"
+      ]
+    },
+    {
+      "id": "yakiohouse-kirihata",
+      "name": "YAKIOHOUSE",
+      "native": "YAKIOHOUSE",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.758219,
+        33.876194
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+818034809879"
+        },
+        "capacity": 8,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/other/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    },
+    {
+      "id": "kumano-hagi-matsumiya",
+      "name": "Kumano Hagi Matsumiya",
+      "native": "熊野萩まつみや",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.758642,
+        33.867481
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81735430002"
+        },
+        "capacity": 10,
+        "rooms": 7,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/other/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    },
+    {
+      "id": "blue-sky-guesthouse-hongu-kohechi",
+      "name": "Blue Sky Guesthouse",
+      "native": "蒼空げすとはうす",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.770453,
+        33.834594
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81735420800"
+        },
+        "capacity": 16,
+        "rooms": 4,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/other/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    },
+    {
+      "id": "ryokan-adumaya-yunomine-kohechi",
+      "name": "Ryokan Adumaya",
+      "native": "旅館あづまや",
+      "subtype": "hotel",
+      "coordinates": [
+        135.757349,
+        33.828825
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81735420012"
+        },
+        "capacity": 50,
+        "rooms": 22,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/yunomine/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    },
+    {
+      "id": "yoshinoya-ryokan-yunomine-kohechi",
+      "name": "Yoshinoya Ryokan",
+      "native": "よしのや",
+      "subtype": "hotel",
+      "coordinates": [
+        135.757852,
+        33.829479
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81735420101"
+        },
+        "capacity": 20,
+        "rooms": 8,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/yunomine/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    },
+    {
+      "id": "minshuku-yamane-yunomine-kohechi",
+      "name": "Minshuku Yamane",
+      "native": "やまね",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.757974,
+        33.829793
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81735420113"
+        },
+        "capacity": 13,
+        "rooms": 5,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/yunomine/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    },
+    {
+      "id": "j-hoppers-kumano-yunomine-kohechi",
+      "name": "J-Hoppers Kumano Yunomine",
+      "native": "ジェイホッパーズ熊野湯峰ゲストハウス",
+      "subtype": "hostel",
+      "coordinates": [
+        135.758215,
+        33.829714
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81735297666"
+        },
+        "capacity": 30,
+        "rooms": 8,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/yunomine/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    },
+    {
+      "id": "watarase-onsen-hotel-yamayuri-kohechi",
+      "name": "Watarase Onsen Hotel Yamayuri",
+      "native": "ホテルやまゆり",
+      "subtype": "hotel",
+      "coordinates": [
+        135.765085,
+        33.817775
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81735421185"
+        },
+        "capacity": 67,
+        "rooms": 19,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/wataze/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    },
+    {
+      "id": "fujiya-ryokan-kawayu-kohechi",
+      "name": "Fujiya Ryokan",
+      "native": "川湯温泉 冨士屋",
+      "subtype": "hotel",
+      "coordinates": [
+        135.775182,
+        33.81292
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81735420007"
+        },
+        "capacity": 146,
+        "rooms": 31,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/kawayu/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    },
+    {
+      "id": "kawayu-midoriya-kohechi",
+      "name": "Kawayu Midoriya",
+      "native": "山水館 川湯みどりや",
+      "subtype": "hotel",
+      "coordinates": [
+        135.770032,
+        33.813064
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81735421011"
+        },
+        "capacity": 390,
+        "rooms": 90,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/kawayu/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    },
+    {
+      "id": "minshuku-omuraya-kawayu-kohechi",
+      "name": "Minshuku Omuraya",
+      "native": "大村屋",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.771633,
+        33.813348
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81735421066"
+        },
+        "capacity": 24,
+        "rooms": 8,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/kawayu/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    },
+    {
+      "id": "minshuku-sumiya-kawayu-kohechi",
+      "name": "Minshuku Sumiya",
+      "native": "民宿すみ家",
+      "subtype": "guesthouse",
+      "coordinates": [
+        135.773247,
+        33.812934
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81735420097"
+        },
+        "capacity": 15,
+        "rooms": 5,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/kawayu/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    },
+    {
+      "id": "watarase-onsen-hotel-sasayuri-kohechi",
+      "name": "Watarase Onsen Hotel Sasayuri",
+      "native": "ホテルささゆり",
+      "subtype": "hotel",
+      "coordinates": [
+        135.766133,
+        33.818335
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81735421185"
+        },
+        "capacity": 169,
+        "rooms": 30,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hongu.jp/stay/wataze/",
+        "https://www.hongu.jp/wp-content/uploads/2026/11/DOC261115-20261115155557.pdf"
+      ]
+    }
+  ],
+  "localities": {
+    "真砂瀬": "Totsukawa Onsen",
+    "八木尾": "Yakio"
+  },
+  "stretches": [
+    {
+      "after": "node/5046470106",
+      "checkedOn": "2026-12-26",
+      "note": "Kōyasan to Ōmata, a full day: the village's guide names lodging only at the end of it.",
+      "sources": [
+        "https://www.vill.totsukawa.lg.jp/traveling_guide/aruku/"
+      ]
+    },
+    {
+      "after": "node/4432308137",
+      "checkedOn": "2026-12-26",
+      "note": "Ōmata to Miura-guchi over Obako pass, a full day: the village's guide names lodging only at the end of it.",
+      "sources": [
+        "https://www.vill.totsukawa.lg.jp/traveling_guide/aruku/"
+      ]
+    },
+    {
+      "after": "minshuku-yamamoto-miura",
+      "checkedOn": "2026-12-26",
+      "note": "Miura-guchi to Totsukawa Onsen over Miura pass, a full day: the village's guide names lodging only at the end of it.",
+      "sources": [
+        "https://www.vill.totsukawa.lg.jp/traveling_guide/aruku/"
+      ]
+    }
+  ],
+  "deadWebsites": [
+    "https://abnb.me/3V2YADTow6"
+  ]
+}

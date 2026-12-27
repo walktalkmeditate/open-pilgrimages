@@ -1,0 +1,1105 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "lodging-kodo-no-mori-anchan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.503971,
+          33.775371
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Kodō-no-Mori Anchan",
+        "nameLocalized": {
+          "ja": "民宿 古道の杜あんちゃん"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81739640929",
+          "url": "https://www.kumano-travel.com/en/accommodations/kodo-no-mori-anchan"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 30,
+        "locality": "Nakahechicho-Kurisugawa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-hoshizora-no-yado-takahara",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.524136,
+          33.793002
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Hoshizora-no-Yado",
+        "nameLocalized": {
+          "ja": "星空の宿"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81739641317",
+          "url": "https://www.hoshizoranoyado.com/"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 0,
+        "kmFromStart": 3.2,
+        "offRouteMeters": 140,
+        "locality": "Nakahechicho-Takahara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-sen-retreat-takahara",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.526324,
+          33.79273
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "SEN.RETREAT Takahara",
+        "nameLocalized": {
+          "ja": "SEN.RETREAT TAKAHARA"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "url": "https://sen-retreat.com/stay/takahara/"
+        },
+        "rooms": 3,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 0,
+        "kmFromStart": 3.2,
+        "offRouteMeters": 50,
+        "locality": "Nakahechicho-Takahara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-hatago-masara",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.529028,
+          33.794361
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Hatago MaSaRa",
+        "nameLocalized": {
+          "ja": "旅籠まさら"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "url": "https://www.kumano-travel.com/en/accommodations/hatago-masara"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 0,
+        "kmFromStart": 3.6,
+        "offRouteMeters": 0,
+        "locality": "Nakahechicho-Takahara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-kiri-no-sato-takahara",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.534775,
+          33.788452
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Kiri-no-Sato Takahara",
+        "nameLocalized": {
+          "ja": "霧の郷たかはら"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81739641900",
+          "url": "https://kirinosato-takahara.com/"
+        },
+        "capacity": 28,
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 1,
+        "kmFromStart": 4.1,
+        "offRouteMeters": 740,
+        "locality": "Nakahechicho-Takahara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11809392249",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6057622,
+          33.8102354
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Kodo-no-Yado Kakidaira",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11809392249",
+        "nameLocalized": {
+          "ja": "古道の宿柿平"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 12.1,
+        "offRouteMeters": 300,
+        "locality": "Nakahechicho-Chikatsuyu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4847297824",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6083988,
+          33.8071805
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Minshuku Nakano",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/4847297824",
+        "nameLocalized": {
+          "ja": "民宿 なかの"
+        },
+        "contact": {
+          "phone": "+81739650317"
+        },
+        "amenities": [
+          "wifi"
+        ],
+        "stageIndex": 1,
+        "kmFromStart": 12.1,
+        "offRouteMeters": 700,
+        "locality": "Nakahechicho-Chikatsuyu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11810297548",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.603945,
+          33.8139364
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Cherry Garden",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11810297548",
+        "nameLocalized": {
+          "ja": "近露桜の園",
+          "ja-Latn": "Chikatsuyu sakura no sono"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 12.4,
+        "offRouteMeters": 10,
+        "locality": "Nakahechicho-Chikatsuyu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11810297553",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6035762,
+          33.8165995
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "SORA Chikatsuyu",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11810297553",
+        "nameLocalized": {
+          "ja": "近露そら"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 12.5,
+        "offRouteMeters": 290,
+        "locality": "Nakahechicho-Chikatsuyu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1271816629",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6040143,
+          33.8160632
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Happiness Chikatsuyu",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/1271816629",
+        "nameLocalized": {
+          "ja": "ハピネス近露"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 12.5,
+        "offRouteMeters": 220,
+        "locality": "Nakahechicho-Chikatsuyu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node12381162101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6064871,
+          33.8143292
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Minshuku Wago",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/12381162101",
+        "nameLocalized": {
+          "ja": "民宿和合"
+        },
+        "amenities": [
+          "wifi"
+        ],
+        "stageIndex": 2,
+        "kmFromStart": 12.7,
+        "offRouteMeters": 10,
+        "locality": "Nakahechicho-Chikatsuyu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way706603276",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6058015,
+          33.8168089
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Minshuku Chikatsuyu",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/706603276",
+        "nameLocalized": {
+          "ja": "民宿近露"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 12.7,
+        "offRouteMeters": 270,
+        "locality": "Nakahechicho-Chikatsuyu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11808165743",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6088963,
+          33.8105741
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Guesthouse Agae",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11808165743",
+        "nameLocalized": {
+          "ja": "民宿 あがえ"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 12.8,
+        "offRouteMeters": 480,
+        "locality": "Nakahechicho-Chikatsuyu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11299746633",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6052059,
+          33.821931
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Kumanokodo no oyado Manmaru",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/11299746633",
+        "nameLocalized": {
+          "ja": "熊野古道のお宿まんまる"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 12.9,
+        "offRouteMeters": 800,
+        "locality": "Nakahechicho-Chikatsuyu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11810297552",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6092497,
+          33.8152769
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Minshuku Momiji no sato",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11810297552",
+        "nameLocalized": {
+          "ja": "民宿もみじの里"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 13,
+        "offRouteMeters": 10,
+        "locality": "Nakahechicho-Chikatsuyu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1244071326",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6126561,
+          33.8207207
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Iris Park",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/1244071326",
+        "nameLocalized": {
+          "ja": "アイリスパーク"
+        },
+        "contact": {
+          "url": "https://irispark.jp"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 13.8,
+        "offRouteMeters": 440,
+        "locality": "Nakahechicho-Chikatsuyu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-third-place-kumano-kodo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.620485,
+          33.821277
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Minshuku 3rd Place Kumano Kodo",
+        "nameLocalized": {
+          "ja": "農家民宿さーどぷれいす熊野古道"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+818037318959",
+          "url": "https://3rdplace-kumanokodo.com/"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 2,
+        "kmFromStart": 14.3,
+        "offRouteMeters": 40,
+        "locality": "Nakahechicho-Nonaka"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3207304715",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6223186,
+          33.821451
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Irorian Minshuku",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/3207304715",
+        "stageIndex": 2,
+        "kmFromStart": 14.5,
+        "offRouteMeters": 10,
+        "locality": "Nakahechicho-Nonaka"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11290719891",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6257735,
+          33.8227039
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Hitotoki",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11290719891",
+        "stageIndex": 2,
+        "kmFromStart": 14.8,
+        "offRouteMeters": 10,
+        "locality": "Nakahechicho-Nonaka"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1217359921",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6348632,
+          33.8278691
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Minshuku Tsugizakura",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1217359921",
+        "nameLocalized": {
+          "ja": "民宿つぎざくら"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 16.1,
+        "offRouteMeters": 40,
+        "locality": "Nakahechicho-Nonaka"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6683250886",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.64033,
+          33.8299568
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Guesthouse MUI",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/6683250886",
+        "nameLocalized": {
+          "ja": "ゲストハウスムイ"
+        },
+        "contact": {
+          "url": "https://guesthousemui.jimdo.com"
+        },
+        "amenities": [
+          "wifi"
+        ],
+        "stageIndex": 2,
+        "kmFromStart": 16.7,
+        "offRouteMeters": 20,
+        "locality": "Nakahechicho-Nonaka"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-kumano-kodo-inn-hagi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.637283,
+          33.83551
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Kumano Kodo Inn Hagi",
+        "nameLocalized": {
+          "ja": "熊野古道 古民家宿 HAGI"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "url": "https://www.kumano-travel.com/en/accommodations/kumano-kodo-inn-hagi"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 2,
+        "kmFromStart": 16.8,
+        "offRouteMeters": 610,
+        "locality": "Nakahechicho-Nonaka",
+        "nextBedCheckedOn": "2026-12-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-nouka-minshuku-haru",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.748806,
+          33.860083
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Farm Inn Haru",
+        "nameLocalized": {
+          "ja": "農家民宿はる"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735430161"
+        },
+        "capacity": 4,
+        "rooms": 2,
+        "notice": "Book at least a week ahead.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 31.8,
+        "offRouteMeters": 140,
+        "locality": "Hongucho-Fushiogami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-blue-sky-guesthouse-hongu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.770453,
+          33.834594
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Blue Sky Guesthouse",
+        "nameLocalized": {
+          "ja": "蒼空げすとはうす"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735420800"
+        },
+        "capacity": 16,
+        "rooms": 4,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 35.9,
+        "offRouteMeters": 650,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-j-hoppers-kumano-yunomine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.758215,
+          33.829714
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "J-Hoppers Kumano Yunomine",
+        "nameLocalized": {
+          "ja": "ジェイホッパーズ熊野湯峰ゲストハウス"
+        },
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735297666"
+        },
+        "capacity": 30,
+        "rooms": 8,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 35.9,
+        "offRouteMeters": 1810,
+        "locality": "Hongucho-Yunomine"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-minshuku-yamane-yunomine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.757974,
+          33.829793
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Minshuku Yamane",
+        "nameLocalized": {
+          "ja": "やまね"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735420113"
+        },
+        "capacity": 13,
+        "rooms": 5,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 35.9,
+        "offRouteMeters": 1820,
+        "locality": "Hongucho-Yunomine"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node13143056108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7717997,
+          33.83659
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Guesthouse Yui",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/13143056108",
+        "nameLocalized": {
+          "ja": "ゲストハウス結"
+        },
+        "contact": {
+          "phone": "+819025981284",
+          "url": "http://yuihouse.net/"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 35.9,
+        "offRouteMeters": 400,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-ryokan-adumaya-yunomine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.757349,
+          33.828825
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Ryokan Adumaya",
+        "nameLocalized": {
+          "ja": "旅館あづまや"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735420012"
+        },
+        "capacity": 50,
+        "rooms": 22,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 35.9,
+        "offRouteMeters": 1930,
+        "locality": "Hongucho-Yunomine"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-watarase-onsen-hotel-yamayuri",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.765085,
+          33.817775
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Watarase Onsen Hotel Yamayuri",
+        "nameLocalized": {
+          "ja": "ホテルやまゆり"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735421185"
+        },
+        "capacity": 67,
+        "rooms": 19,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 35.9,
+        "offRouteMeters": 2580,
+        "locality": "Hongucho-Wataze"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-yoshinoya-ryokan-yunomine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.757852,
+          33.829479
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Yoshinoya Ryokan",
+        "nameLocalized": {
+          "ja": "よしのや"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735420101"
+        },
+        "capacity": 20,
+        "rooms": 8,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 35.9,
+        "offRouteMeters": 1850,
+        "locality": "Hongucho-Yunomine"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-fujiya-ryokan-kawayu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.775182,
+          33.81292
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Fujiya Ryokan",
+        "nameLocalized": {
+          "ja": "川湯温泉 冨士屋"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735420007"
+        },
+        "capacity": 146,
+        "rooms": 31,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 36,
+        "offRouteMeters": 3000,
+        "locality": "Hongucho-Kawayu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-kawayu-midoriya",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.770032,
+          33.813064
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Kawayu Midoriya",
+        "nameLocalized": {
+          "ja": "山水館 川湯みどりや"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735421011"
+        },
+        "capacity": 390,
+        "rooms": 90,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 36,
+        "offRouteMeters": 3000,
+        "locality": "Hongucho-Kawayu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-minshuku-omuraya-kawayu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.771633,
+          33.813348
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Minshuku Omuraya",
+        "nameLocalized": {
+          "ja": "大村屋"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735421066"
+        },
+        "capacity": 24,
+        "rooms": 8,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 36,
+        "offRouteMeters": 2960,
+        "locality": "Hongucho-Kawayu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-minshuku-sumiya-kawayu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.773247,
+          33.812934
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Minshuku Sumiya",
+        "nameLocalized": {
+          "ja": "民宿すみ家"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735420097"
+        },
+        "capacity": 15,
+        "rooms": 5,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 36,
+        "offRouteMeters": 3000,
+        "locality": "Hongucho-Kawayu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11807104108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7752508,
+          33.8396414
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Kumano Backpackers",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/11807104108",
+        "contact": {
+          "url": "https://kumano-experience.com/bb/"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 36,
+        "offRouteMeters": 130,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node14007548801",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.773036,
+          33.8373761
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Guesthouse Trailhead",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/14007548801",
+        "contact": {
+          "url": "https://trailhead590hongu.wixsite.com/home"
+        },
+        "checkedOn": "2026-07-13",
+        "stageIndex": 3,
+        "kmFromStart": 36,
+        "offRouteMeters": 280,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node7595302589",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7720702,
+          33.8358923
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Lemon guest house",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/7595302589",
+        "stageIndex": 3,
+        "kmFromStart": 36,
+        "offRouteMeters": 470,
+        "locality": "Hongucho-Hongu",
+        "nameLocalized": {
+          "ja": "宿屋れもん"
+        },
+        "amenities": [
+          "wifi"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-watarase-onsen-hotel-sasayuri",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.766133,
+          33.818335
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Watarase Onsen Hotel Sasayuri",
+        "nameLocalized": {
+          "ja": "ホテルささゆり"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735421185"
+        },
+        "capacity": 169,
+        "rooms": 30,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 36,
+        "offRouteMeters": 2490,
+        "locality": "Hongucho-Wataze"
+      }
+    }
+  ]
+}

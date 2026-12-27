@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import type { Position } from "../ways/types.js";
 import {
   addedLodging, applyCurated, buildLodgingQuery, cacheKey, fetchLodging, fetchSettlements, hostOf, listLodging,
-  mergeDuplicates, openMonths, placeLodging, sectionBoxes, toLodging, type Lodging, type OsmElement,
+  mergeDuplicates, openMonths, placeLodging, sectionBoxes, sectionsFor, toLodging, walkBetween, type Lodging, type OsmElement,
 } from "./lodging.js";
 
 const LINE: Position[] = [[0, 42], [0.05, 42], [0.1, 42]];
@@ -22,9 +22,9 @@ function lodging(tags: Record<string, string>, over: Partial<OsmElement> = {}): 
   return found;
 }
 
-test("the query asks for points, buildings and areas", () => {
-  const query = buildLodgingQuery([0, 42, 0.1, 42.1]);
-  assert.match(query, /nwr\["tourism"~/);
+test("one query asks for points, buildings and areas in every section", () => {
+  const query = buildLodgingQuery([[0, 42, 0.1, 42.1], [0.1, 42, 0.2, 42.1]]);
+  assert.equal(query.match(/nwr\["tourism"~/g)?.length, 2);
   assert.match(query, /out center tags;/);
 });
 
@@ -35,19 +35,31 @@ test("the section boxes together cover the whole line with the margin around it"
   assert.ok(boxes[0][2] >= boxes[1][0]);
 });
 
-test("one failed section fails the whole fetch", async () => {
-  let calls = 0;
-  const query = async () => {
-    calls++;
-    if (calls === 2) throw new Error("Overpass API 504");
-    return { elements: [] };
-  };
-  await assert.rejects(fetchLodging(LINE, "test-route", 2, query), /504/);
+test("a longer line is asked about in more sections", () => {
+  assert.equal(sectionsFor(764_000), 24);
+  assert.equal(sectionsFor(36_000), 2);
+  assert.equal(sectionsFor(5_000), 1);
 });
 
-test("an element two sections both return is kept once", async () => {
-  const query = async () => ({ elements: [element({})] });
-  assert.equal((await fetchLodging(LINE, "test-route", 2, query)).length, 1);
+test("a failed fetch is not swallowed", async () => {
+  await assert.rejects(fetchLodging(LINE, "test-route", async () => { throw new Error("Overpass API 504"); }), /504/);
+});
+
+test("a national phone number gets its country's code when the route has one country", () => {
+  const phone = (countries: string[], number: string) =>
+    toLodging(element({ phone: number }), "test-route", countries)?.properties.contact?.phone;
+  assert.equal(phone(["JP"], "088-689-0012"), "+81886890012");
+  assert.equal(phone(["ES"], "942 86 01 52"), "+34942860152");
+  assert.equal(phone(["NO"], "61 26 46 50"), "+4761264650");
+  assert.equal(phone(["PT", "ES"], "258 821 482"), undefined);
+});
+
+test("a Japanese toll-free number is left out, since it cannot be dialed from abroad", () => {
+  assert.equal(toLodging(element({ phone: "0120-123-456" }), "test-route", ["JP"])?.properties.contact, undefined);
+});
+
+test("a number that is the wrong length for its country is left out", () => {
+  assert.equal(toLodging(element({ phone: "942 86 01" }), "test-route", ["ES"])?.properties.contact, undefined);
 });
 
 test("contact details carry the first phone and the website, and never an email", () => {
@@ -177,6 +189,21 @@ test("a hand-checked entry whose place has left OSM is reported", () => {
   assert.deepEqual(applyCurated([lodging({})], { places: { "node/9": { set: { capacity: 4 } } } }).unmatched, ["node/9"]);
 });
 
+test("a website mapped with accented letters is written as a valid address", () => {
+  assert.equal(lodging({ website: "http://www.halsetløkka.no/" }).properties.contact?.url, "http://www.xn--halsetlkka-6cb.no/");
+  assert.equal(lodging({ website: "https://aviles.es/pedro-solís" }).properties.contact?.url, "https://aviles.es/pedro-sol%C3%ADs");
+});
+
+test("the first of several websites is the one given", () => {
+  assert.equal(lodging({ website: "https://ut.no/hytte/10792;https://frich.no/" }).properties.contact?.url, "https://ut.no/hytte/10792");
+  assert.equal(lodging({ website: "https://example.org/room?lang=es;id=42" }).properties.contact?.url, "https://example.org/room?lang=es;id=42");
+  assert.equal(lodging({ website: "frich.no; https://frich.no/" }).properties.contact?.url, "https://frich.no/");
+});
+
+test("a website that is already valid stays as it was mapped", () => {
+  assert.equal(lodging({ website: "https://example.org" }).properties.contact?.url, "https://example.org");
+});
+
 test("a website that no longer works is left out and the phone stays", () => {
   const place = lodging({ phone: "+34948760031", website: "http://gone.example/" });
   const { places } = applyCurated([place], { deadWebsites: ["http://gone.example/"] });
@@ -223,6 +250,8 @@ test("the host is also read from who operates an albergue", () => {
   assert.equal(host("Junta Vecinal de El Acebo"), "municipal");
   assert.equal(host("Parroquia de San Miguel"), "parish");
   assert.equal(host("Xunta de Galicia", "Albergue Municipal de Arzúa"), "public");
+  assert.equal(host("Junta de Freguesia de Rubiães"), "municipal");
+  assert.equal(host("", "Albergue Paroquial São João da Cruz dos Caminhos"), "parish");
 });
 
 test("an albergue and a hostal sharing a name are both kept when OSM calls both hostels", () => {
@@ -276,4 +305,126 @@ test("towns are looked for as far out as their names reach", async () => {
 test("a changed query is never answered from the old one's cache", () => {
   assert.notEqual(cacheKey("lodging-test-1of2", "a"), cacheKey("lodging-test-1of2", "b"));
   assert.equal(cacheKey("lodging-test-1of2", "a"), cacheKey("lodging-test-1of2", "a"));
+});
+
+test("the walk between stage towns leaves out side branches stitched into the same line", () => {
+  const east: Position[] = [[0, 42], [0.004, 42], [0.008, 42], [0.012, 42]];
+  const branch: Position[] = [[0.004, 42.05], [0.004, 42.045], [0.004, 42.04]];
+  const { line } = walkBetween([...branch, ...east], [[0, 42], [0.012, 42]]);
+  assert.deepEqual(line, east);
+});
+
+test("a stage the line does not connect is refused", () => {
+  assert.throws(() => walkBetween([[0, 42], [0.004, 42], [1, 42], [1.004, 42]], [[0, 42], [1.004, 42]]), /no connected path/);
+});
+
+test("a mountain hut nobody can call or book is a shelter, not lodging", () => {
+  assert.equal(toLodging(element({ tourism: "alpine_hut" }), "test-route"), null);
+  assert.ok(toLodging(element({ tourism: "alpine_hut", website: "https://example.org/" }), "test-route"));
+  assert.ok(toLodging(element({ tourism: "alpine_hut", beds: "12" }), "test-route"));
+});
+
+test("one place mapped twice under exactly the same name is one place, whatever each record calls it", () => {
+  const pair = [
+    lodging({ name: "Txiki Polit", tourism: "hotel" }),
+    lodging({ name: "Txiki Polit", phone: "+34943835357" }, { id: 2 }),
+  ];
+  assert.equal(mergeDuplicates(pair).length, 1);
+});
+
+test("a campsite and the hostel on it are both kept", () => {
+  const pair = [lodging({ name: "Gran Camping Zarautz", tourism: "camp_site" }), lodging({ name: "Gran Camping Zarautz" }, { id: 2 })];
+  assert.equal(mergeDuplicates(pair).length, 2);
+});
+
+test("a place outside every town's reach takes the name of the quarter it stands in", () => {
+  const settlements = [
+    { name: "Chikatsuyu", kind: "quarter", coordinates: [0.03, 42.003] as Position },
+    { name: "Tanabe", kind: "city", coordinates: [0.09, 42] as Position },
+  ];
+  const localityAt = (lon: number) => placeLodging([lodging({}, { lon })], LINE, STAGES, settlements)[0].properties.locality;
+  assert.equal(localityAt(0.03), "Chikatsuyu");
+  assert.equal(localityAt(0.05), "Tanabe");
+});
+
+test("a Japanese name is given in Latin letters where OSM has them", () => {
+  assert.equal(lodging({ name: "ホテル昴", "name:ja-Latn": "Hotel Subaru" }).properties.name, "Hotel Subaru");
+  assert.equal(lodging({ name: "ホテル昴", "name:ja_rm": "Hoteru Subaru" }).properties.name, "Hoteru Subaru");
+  assert.equal(lodging({ name: "ホテル昴", "name:ja-Latn": "Hoteru", "name:en": "Hotel Subaru" }).properties.name, "Hotel Subaru");
+});
+
+test("a place added by hand keeps its place in the list however far off the road it stands", () => {
+  const curated = { added: [{ id: "yunomine", name: "Yunomine Inn", subtype: "guesthouse", coordinates: [0.05, 42.025] as Position, facts: {}, sources: [] }] };
+  const { places } = listLodging([], [], LINE, STAGES, curated, "test-route");
+  assert.equal(places.length, 1);
+  assert.equal(places[0].properties.offRouteMeters, 2780);
+});
+
+test("a place added by hand gives way to the same one once OSM has it, and keeps its checked facts", () => {
+  const curated = { added: [{ id: "uno", name: "Albergue Uno", subtype: "hostel", coordinates: [0.01, 42] as Position, facts: { capacity: 14 }, sources: [] }] };
+  const { places } = listLodging([element({ beds: "20", phone: "+34948760031" })], [], LINE, STAGES, curated, "test-route");
+  assert.equal(places.length, 1);
+  assert.equal(places[0].properties.capacity, 14);
+  assert.equal(places[0].properties.contact?.phone, "+34948760031");
+});
+
+test("a hand-given name replaces one in a script the reader may not know, which stays beside it", () => {
+  const place = lodging({ name: "ホテル昴" });
+  const { places } = applyCurated([place], { places: { "node/1": { name: "Hotel Subaru" } } });
+  assert.equal(places[0].properties.name, "Hotel Subaru");
+  assert.deepEqual(places[0].properties.nameLocalized, { ja: "ホテル昴" });
+});
+
+test("a season given by hand becomes months like any other", () => {
+  const [place] = addedLodging({
+    added: [{ id: "a", name: "A", subtype: "hostel", coordinates: [0, 42], facts: { hours: "Jun-Sep" }, sources: [] }],
+  }, "test-route");
+  assert.deepEqual(place.properties.seasonalAvailability, { openMonths: [6, 7, 8, 9] });
+});
+
+test("the last bed before a hand-checked stretch says when it was checked", () => {
+  const stretches = [
+    { after: "node/1", checkedOn: "2026-12-26", note: "Nothing until Dos", sources: ["https://example.org/"] },
+    { after: "tres", checkedOn: "2026-12-25", note: "Nothing after Tres", sources: ["https://example.org/"] },
+  ];
+  const added = [{ id: "tres", name: "Albergue Tres", subtype: "hostel", coordinates: [0.05, 42] as Position, facts: {}, sources: [] }];
+  const found = [element({}), element({ name: "Albergue Dos" }, { id: 2, lon: 0.03 })];
+  const { places } = listLodging(found, [], LINE, STAGES, { stretches, added }, "test-route");
+  assert.deepEqual(places.map(({ properties }) => properties.nextBedCheckedOn), ["2026-12-26", undefined, "2026-12-25"]);
+});
+
+test("a checked stretch whose last bed is no longer listed is reported", () => {
+  const stretches = [{ after: "node/9", checkedOn: "2026-12-26", note: "Nothing until Dos", sources: ["https://example.org/"] }];
+  assert.deepEqual(listLodging([element({})], [], LINE, STAGES, { stretches }, "test-route").unmatched, ["node/9"]);
+});
+
+test("a dead website goes even where a person had written it in", () => {
+  const curated = {
+    deadWebsites: ["http://gone.example/"],
+    places: { "node/1": { set: { contact: { phone: "+34948760031", url: "http://gone.example/" }, checkedOn: "2026-12-26" } } },
+    added: [{ id: "dos", name: "Albergue Dos", subtype: "hostel", coordinates: [0.03, 42] as Position, facts: { contact: { url: "http://gone.example/" } }, sources: [] }],
+  };
+  const { places } = listLodging([element({})], [], LINE, STAGES, curated, "test-route");
+  assert.deepEqual(places.map(({ properties }) => properties.contact), [{ phone: "+34948760031" }, undefined]);
+});
+
+test("a walk that ends across a ferry reaches its last town", () => {
+  const quay: Position = [0.012, 42];
+  const { line, legs } = walkBetween([[0, 42], [0.006, 42], quay], [[0, 42], [0.006, 42], [0.06, 42]]);
+  assert.deepEqual(line.slice(-2), [quay, [0.06, 42]]);
+  assert.equal(Math.round(legs[1] / 100), 45);
+});
+
+test("a walk whose mapped path ends far short of its last town stops the build", () => {
+  assert.throws(() => walkBetween([[0, 42], [0.006, 42], [0.012, 42]], [[0, 42], [0.2, 42]]), /15\.\d km from any mapped path/);
+});
+
+test("a stage town with no path near it stops the build", () => {
+  assert.throws(() => walkBetween([[0, 42], [0.006, 42], [0.012, 42]], [[0, 42], [0.006, 42.05], [0.012, 42]]), /5\.6 km from any mapped path/);
+});
+
+test("a town whose name OSM has only in its own script can be given one a visitor can read", () => {
+  const settlements = [{ name: "長浜", kind: "town", coordinates: [0.01, 42] as Position }];
+  const { places } = listLodging([element({})], settlements, LINE, STAGES, { localities: { 長浜: "Nagahama" } }, "test-route");
+  assert.equal(places[0].properties.locality, "Nagahama");
 });

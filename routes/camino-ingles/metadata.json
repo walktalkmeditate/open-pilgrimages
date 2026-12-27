@@ -198,6 +198,58 @@
   },
 
   "logistics": {
+    "accommodationPrices": [
+      {
+        "kind": "public-albergue",
+        "per": "person",
+        "currency": "EUR",
+        "min": 10,
+        "max": 10,
+        "notes": {
+          "en": "Every Xunta albergue. The town albergues in Pontedeume and Presedo set their own price."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos"
+        ]
+      },
+      {
+        "kind": "private-albergue",
+        "per": "person",
+        "currency": "EUR",
+        "min": 17,
+        "max": 30,
+        "notes": {
+          "en": "For a bunk in a shared room."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://alberguedefene.com/es",
+          "https://alberguerioeume.es/rooms-suites/",
+          "https://alberguesegueocamino.com/",
+          "https://mundoalbergue.es/tarifas/",
+          "https://alberguelaestacion.com/reserva-on-line/litera/"
+        ]
+      },
+      {
+        "kind": "double-room",
+        "per": "room",
+        "currency": "EUR",
+        "min": 50,
+        "max": 80,
+        "notes": {
+          "en": "In pensions, guesthouses and small hotels."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.caminoingles.gal/experiencias-stelares",
+          "https://hostalportico.com/product/habitacion-doble-reembolsable-201/",
+          "https://www.casaruralantonveiras.es/habitaciones-2/",
+          "https://alberguesegueocamino.com/",
+          "https://www.acasadoperegrino.com/habitaciones/"
+        ]
+      }
+    ],
     "seasonalAvailability": {
       "openMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
       "notes": {
@@ -206,7 +258,7 @@
     },
     "accommodationTypes": ["albergue", "hotel", "pension", "casa_rural", "hostel"],
     "accommodationNotes": {
-      "en": "The Camino Inglés has significantly fewer beds than Frances or Portugués. Public albergues exist in Pontedeume, Betanzos, Hospital de Bruma, and Sigüeiro. Private pensiones and casas rurais fill gaps. In peak season (July-August) booking ahead is strongly recommended — especially Hospital de Bruma which has only ~22 beds and is the only accommodation at that altitude."
+      "en": "The Camino Inglés has significantly fewer beds than Frances or Portugués. There are public albergues in Ferrol, Neda, Pontedeume, Miño, Betanzos, Presedo, Hospital de Bruma and Poulo. Private pensiones and casas rurais fill gaps. In peak season (July-August) booking ahead is strongly recommended in private places. The public albergues take no bookings, and the one at Hospital de Bruma has only 19 beds. Public albergues: 10 EUR. Private albergues: 17-30 EUR for a bunk. Double rooms in pensions, guesthouses and small hotels: 50-80 EUR."
     },
     "currency": "EUR",
     "languages": ["gl", "es", "en"],

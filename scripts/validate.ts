@@ -270,6 +270,7 @@ export function validateLodging(ajv: Ajv, routeDir: string, errors: ValidationEr
   const checked = [
     ...Object.entries<any>(curated?.places ?? {}).filter(([, { set }]) => set).map(([id, { set, sources }]) => ({ id, facts: set, sources })),
     ...(curated?.added ?? []),
+    ...(curated?.stretches ?? []).map(({ after, checkedOn, sources }: any) => ({ id: after, facts: { checkedOn }, sources })),
   ];
   for (const { id, facts, sources } of checked) {
     if (!facts?.checkedOn || !sources?.length) {

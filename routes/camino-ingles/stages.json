@@ -156,14 +156,14 @@
       "difficulty": "hard",
       "terrainTypes": ["dirt", "forest", "cobblestone", "mountain"],
       "terrainNotes": {
-        "en": "The longest and toughest day of the Camino Inglés. Sustained climb out of Betanzos through small villages and forest, gaining ~400 m to the highland of Bruma. Limited services between Betanzos and Hospital de Bruma — carry water and food. Hospital de Bruma's albergue has only ~22 beds; book ahead in peak season."
+        "en": "The toughest day of the Camino Inglés. Sustained climb out of Betanzos through small villages and forest, gaining ~400 m to the highland of Bruma. Limited services between Betanzos and Hospital de Bruma — carry water and food. The public albergue at Hospital de Bruma has 19 beds and takes no bookings."
       },
       "accommodationDensity": "very_low",
       "waterSources": 3,
       "services": { "atm": false, "pharmacy": false, "grocery": false, "restaurant": false },
       "warnings": [
-        { "en": "Longest stage of the route at 24 km. Limited services between Betanzos and Bruma. Carry water and food, start early." },
-        { "en": "The Hospital de Bruma albergue has limited beds (~22). In peak season book ahead — there is no nearby alternative lodging." }
+        { "en": "24 km, and the steepest day of the route. Limited services between Betanzos and Bruma. Carry water and food, start early." },
+        { "en": "The public albergue at Hospital de Bruma has 19 beds and takes no bookings. The only other place there rents private rooms, so in peak season book one of those ahead." }
       ],
       "interior": {
         "theme": { "en": "Climb" },

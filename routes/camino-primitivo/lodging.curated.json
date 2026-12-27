@@ -1,0 +1,452 @@
+{
+  "schemaVersion": "1.0.0",
+  "routeId": "camino-primitivo",
+  "places": {
+    "node/839099174": {
+      "set": {
+        "host": "municipal",
+        "capacity": 65,
+        "hours": "Jun-Sep: 16:00-22:00; Oct-May: 16:30-21:00",
+        "reservable": false,
+        "contact": {
+          "phone": "+34985228525",
+          "url": "https://caminosantiagoastur.com/albergue-de-peregrinos-de-oviedo/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://caminosantiagoastur.com/albergue-de-peregrinos-de-oviedo/"
+      ]
+    },
+    "node/2258342540": {
+      "set": {
+        "host": "municipal",
+        "capacity": 16,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.lasregueras.es/camino-de-santiago"
+      ]
+    },
+    "node/4380487992": {
+      "set": {
+        "host": "municipal",
+        "capacity": 16,
+        "reservable": false,
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "notice": "Closed from November through February. The town council says it opens in March; the association that runs it says April 1.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.ayto-grado.es/donde-dormir",
+        "https://ficscaminodesantiago.com/albergue-grado/"
+      ]
+    },
+    "way/428636626": {
+      "set": {
+        "host": "municipal",
+        "capacity": 20,
+        "reservable": false,
+        "contact": {
+          "phone": "+34670596854",
+          "url": "https://www.ayto-grado.es/donde-dormir"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.ayto-grado.es/donde-dormir"
+      ]
+    },
+    "node/839158820": {
+      "set": {
+        "host": "municipal",
+        "capacity": 16,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.ayto-salas.es/albergues-de-peregrinos"
+      ]
+    },
+    "node/826805568": {
+      "set": {
+        "host": "municipal",
+        "capacity": 24,
+        "reservable": false,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.tineo.es/albergues-de-peregrinos"
+      ]
+    },
+    "node/2855703219": {
+      "set": {
+        "host": "municipal",
+        "capacity": 18,
+        "reservable": false,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.tineo.es/albergues-de-peregrinos"
+      ]
+    },
+    "node/2923444043": {
+      "set": {
+        "host": "municipal",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.allande.es/alberguesmunicipales"
+      ]
+    },
+    "node/2941186787": {
+      "set": {
+        "host": "municipal",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.allande.es/alberguesmunicipales"
+      ]
+    },
+    "way/446196909": {
+      "set": {
+        "host": "municipal",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.allande.es/alberguesmunicipales"
+      ]
+    },
+    "way/446433376": {
+      "set": {
+        "host": "private",
+        "notice": "Closed until further notice, according to its own website on December 26, 2026.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "http://camin-antiguo.blogspot.com/"
+      ]
+    },
+    "way/309990579": {
+      "set": {
+        "host": "municipal",
+        "notice": "Closed for renovation, with no reopening date announced as of December 26, 2026.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://contratos.gobierto.es/licitaciones/4967077",
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=2&kCamino=ES05a"
+      ]
+    },
+    "node/2870893318": {
+      "set": {
+        "host": "municipal",
+        "capacity": 28,
+        "contact": {
+          "url": "https://grandasdesalime.es/index.php?M1=3&M2=62"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://grandasdesalime.es/index.php?M1=3&M2=62"
+      ]
+    },
+    "node/5214950126": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 42,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/170907000127/albergue-casa-de-pasarin",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ],
+      "name": "Albergue de Peregrinos Casa de Pasarín"
+    },
+    "way/310291643": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 21,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380574/albergue-de-peregrinos-do-cadavo",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ]
+    },
+    "way/310291642": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 33,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380570/albergue-de-peregrinos-de-castroverde",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ]
+    },
+    "node/820616577": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 41,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380565/albergue-de-peregrinos-de-lugo",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ],
+      "name": "Albergue de Peregrinos de Lugo"
+    },
+    "way/589592740": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 12,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380606/albergue-de-peregrinos-san-romao-da-retorta",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ]
+    },
+    "node/2870961271": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 35,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380545/albergue-de-peregrinos-de-as-seixas",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ]
+    },
+    "node/476505169": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 138,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380548/albergue-de-peregrinos-de-melide",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ]
+    },
+    "way/984058192": {
+      "name": "Hotel Castro Chao Samartín"
+    },
+    "node/4418882489": {
+      "hide": true,
+      "note": "An unnamed apartment, with nothing to find or call it by"
+    }
+  },
+  "added": [
+    {
+      "id": "albergue-villa-palatina",
+      "name": "Albergue Villa Palatina",
+      "subtype": "hostel",
+      "coordinates": [
+        -6.014132,
+        43.399648
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 30,
+        "hours": "13:00-17:00",
+        "reservable": true,
+        "contact": {
+          "phone": "+34985058097",
+          "url": "https://alberguevillapalatina.com/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://alberguevillapalatina.com/",
+        "https://alberguevillapalatina.com/alojamiento/",
+        "https://alberguevillapalatina.com/contacto/",
+        "https://www.caminosantiago.org/cpperegrino/caminos/albficha.asp?AlbergueId=3355&PoblacionId=1192&CaminoId=2"
+      ]
+    },
+    {
+      "id": "rectoral-de-romean",
+      "name": "Albergue Rectoral de Romeán",
+      "subtype": "hostel",
+      "coordinates": [
+        -7.431472,
+        43.007583
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 20,
+        "reservable": true,
+        "contact": {
+          "phone": "+34982199872",
+          "url": "https://www.rectoralderomean.com/"
+        },
+        "notice": "In San Pedro de Romeán, 1.3 km off the route by a signposted detour.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.rectoralderomean.com/",
+        "https://www.turismo.gal/recurso/-/detalle/277255769/rectoral-de-romean?ctre=1000120&langId=es_ES&tp=1000100",
+        "https://www.turismo.gal/osdam/filestore/1/9/3/7/2_81d086d0379690b/19372_6059596ec26ec2e.pdf"
+      ]
+    },
+    {
+      "id": "ecocamp-san-roman",
+      "name": "EcoCamp San Román",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -7.739056,
+        42.954833
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 20,
+        "reservable": true,
+        "contact": {
+          "phone": "+34982147212",
+          "url": "https://suitesnature.com/ecocamps/san-roman/"
+        },
+        "notice": "Cabins with their own bathrooms; no tent pitches are offered.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://suitesnature.com/ecocamps/san-roman/",
+        "https://www.turismo.gal/recurso/-/detalle/240906000075/suitesnature-ecocamp-san-roman/?langId=es_ES",
+        "https://www.elprogreso.es/articulo/comarca-lugo/descanso-pie-camino-primitivo/202603220500001955845.html"
+      ]
+    },
+    {
+      "id": "albergue-cabrunana",
+      "name": "Albergue de Peregrinos de Cabruñana",
+      "subtype": "hostel",
+      "coordinates": [
+        -6.121997,
+        43.39823
+      ],
+      "facts": {
+        "host": "municipal",
+        "capacity": 18,
+        "reservable": true,
+        "contact": {
+          "phone": "+34672026177"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/albergues/albergues-de-peregrinos/albergue-de-peregrinos-de-cabrunana",
+        "https://www.ayto-grado.es/donde-dormir"
+      ]
+    },
+    {
+      "id": "pension-casa-vicente",
+      "name": "Pensión Casa Vicente",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -6.475591,
+        43.31784
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 14,
+        "contact": {
+          "phone": "+34985901109"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.tineo.es/pensiones/-/asset_publisher/b6346824b169/content/turismo-donde-dormir-pension-casa-vicente"
+      ]
+    }
+  ],
+  "stretches": [
+    {
+      "after": "node/2941186787",
+      "checkedOn": "2026-12-26",
+      "note": "Peñaseita to Berducedo over the pass: nothing on the federation's or the Allande council's lists but an unstaffed mountain refuge.",
+      "sources": [
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=2&kCamino=ES05a",
+        "https://www.allande.es/alberguesmunicipales"
+      ]
+    },
+    {
+      "after": "way/643421203",
+      "checkedOn": "2026-12-26",
+      "note": "La Mesa to the Salime reservoir: nothing on the federation's or the Grandas council's lists.",
+      "sources": [
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=2&kCamino=ES05a",
+        "https://grandasdesalime.es/index.php?M1=3&M2=62"
+      ]
+    },
+    {
+      "after": "way/984058192",
+      "checkedOn": "2026-12-26",
+      "note": "Castro to A Fonsagrada: nothing certain on the way. A town albergue is being built at Penafonte, so check again in spring 2027.",
+      "sources": [
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=2&kCamino=ES05a",
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
+        "https://grandasdesalime.es/index.php?M1=3&M2=62"
+      ]
+    },
+    {
+      "after": "node/11778706277",
+      "checkedOn": "2026-12-26",
+      "note": "A Fonsagrada to O Cádavo: nothing in Galicia's lodging register within 3 km of the route.",
+      "sources": [
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+      ]
+    },
+    {
+      "after": "rectoral-de-romean",
+      "checkedOn": "2026-12-26",
+      "note": "Romeán to Lugo: nothing sure in Galicia's lodging register but one house with no phone or website.",
+      "sources": [
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+      ]
+    },
+    {
+      "after": "way/228530557",
+      "checkedOn": "2026-12-26",
+      "note": "Lugo to San Román: nothing in Galicia's lodging register within 3 km of the route.",
+      "sources": [
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+      ]
+    }
+  ],
+  "deadWebsites": [
+    "http://hotelozano.wordpress.com/",
+    "http://lugohotelmetropol.com/",
+    "http://www.albergueoschaos.com/",
+    "http://www.ayrehoteles.com/hotel-alfonso/",
+    "http://www.barcelo.com/BarceloHotels/es_ES/hoteles/Espana/Oviedo/hotel-barcelo-oviedo-cervantes/descripcion-general.aspx",
+    "http://www.hotelencornellana.com/v_portal/apartados/apartado.asp",
+    "http://www.hoteles-silken.com/hoteles/monumental-naranco-oviedo/hotel/",
+    "http://www.hotelmuralla.es/",
+    "http://www.labarrahotel.com/",
+    "http://www.pensionlaposada.com/",
+    "https://www.ayrehoteles.com/",
+    "https://www.bookalbergue.com/en/albergue/cantina-albergue-a-toqueira"
+  ]
+}

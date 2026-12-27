@@ -2352,3 +2352,7 @@ test("an added place with no date or source is an error", () => {
   const added = [{ id: "albergue-nuevo", name: "Albergue Nuevo", facts: { capacity: 4 } }];
   assert.match(lodgingErrors({}, { added }).join(), /albergue-nuevo.*checkedOn and sources/);
 });
+
+test("a checked stretch with no date or source is an error", () => {
+  assert.match(lodgingErrors({}, { stretches: [{ after: "node/1", checkedOn: "2026-12-26" }] }).join(), /node\/1.*checkedOn and sources/);
+});

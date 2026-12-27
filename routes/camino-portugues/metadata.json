@@ -216,6 +216,70 @@
   },
 
   "logistics": {
+    "accommodationPrices": [
+      {
+        "kind": "public-albergue",
+        "per": "person",
+        "currency": "EUR",
+        "min": 10,
+        "max": 10,
+        "notes": {
+          "en": "Every Xunta albergue in Galicia. In Portugal some public and parish albergues ask for a donation instead."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos",
+          "https://diariodarepublica.pt/dr/detalhe/regulamento/1511-2026-1189982504",
+          "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf?version=1.6"
+        ]
+      },
+      {
+        "kind": "private-albergue",
+        "per": "person",
+        "currency": "EUR",
+        "min": 15,
+        "max": 30,
+        "notes": {
+          "en": "For a bunk in a shared room."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://albergueperegrinosporto.pt/pt/albergue-peregrinos-porto-portugues",
+          "https://pilgerpause.com/es/services/",
+          "https://www.quintaestradaromana.com/english/bedrooms",
+          "https://valencaguesthouse.com/shared-room-groups/",
+          "https://ideas-peregrinas.com/albergue/",
+          "https://alberguepallanes.com/tarifas/",
+          "https://hostelalberguepontesampaio.com/",
+          "https://hostelpontevedra.es/tarifas/",
+          "https://alberguetimonel.es/albergue-timonel/",
+          "https://www.caminodosar.com/tarifas-reservas.php",
+          "https://www.alberguecorredoiras.es/tarifas/",
+          "https://caminodavieira.com/tarifas/",
+          "https://mundoalbergue.es/tarifas/"
+        ]
+      },
+      {
+        "kind": "double-room",
+        "per": "room",
+        "currency": "EUR",
+        "min": 50,
+        "max": 86,
+        "notes": {
+          "en": "In pensions, guesthouses and small hotels. July and August can cost more."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.quintalabruja.pt/our-rooms/",
+          "https://valencaguesthouse.com/double-room/",
+          "https://hostalbocamino.com/hostal-bo-camino/",
+          "https://rubin21hostel.com/en/",
+          "https://amarismahostal.com/hostal/",
+          "https://hotelantolin.com/",
+          "https://www.pensionjardin.com/tarifas/"
+        ]
+      }
+    ],
     "seasonalAvailability": {
       "openMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
       "notes": {
@@ -224,7 +288,7 @@
     },
     "accommodationTypes": ["albergue", "hotel", "pension", "casa_rural", "hostel"],
     "accommodationNotes": {
-      "en": "Municipal and parish albergues: 5-12 EUR in Portugal, 8-15 EUR in Spain. Private albergues and hostels: 15-25 EUR. Pensões and casas rurais: 25-50 EUR. Hotels: 40-100 EUR. Portugal has significantly fewer dedicated pilgrim albergues than Spain — most Portuguese stages rely on a mix of hostels, pensões, and private rooms. Once across the border at Tui, Spanish albergue density rises dramatically and the logistics resemble the Francés."
+      "en": "Public albergues: 10 EUR in Galicia; in Portugal some ask for a donation instead. Private albergues and hostels: 15-30 EUR for a bunk. Double rooms in pensions, guesthouses and small hotels: 50-86 EUR, and more in July and August. Portugal has fewer pilgrim albergues than Spain, so most Portuguese stages rely on a mix of hostels, guesthouses and private rooms."
     },
     "currency": "EUR",
     "languages": ["pt", "gl", "es", "en"],

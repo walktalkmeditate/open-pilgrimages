@@ -254,6 +254,75 @@
     }
   },
   "logistics": {
+    "accommodationPrices": [
+      {
+        "kind": "pilgrim-hostel",
+        "per": "person",
+        "currency": "NOK",
+        "min": 300,
+        "max": 600,
+        "notes": {
+          "en": "With your own sleeping bag. Linen is extra where it is offered, and a few very simple places cost less."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.pilegrimsleden.no/interessepunkter/audenhus-pilegrimsherberge-pa-vingrom",
+          "https://www.pilegrimsleden.no/interessepunkter/gildesvollen-pilegrimsherberge",
+          "https://www.pilegrimsleden.no/interessepunkter/pilegrimssenter-dale-gudbrands-gard",
+          "https://www.pilegrimsleden.no/interessepunkter/sygard-grytting-middelalderloft",
+          "https://www.pilegrimsleden.no/interessepunkter/kirketeigen-rom-og-camping",
+          "https://www.pilegrimsleden.no/interessepunkter/fokstugu-fjellstue",
+          "https://www.pilegrimsleden.no/interessepunkter/hageseter-turisthytte",
+          "https://www.pilegrimsleden.no/interessepunkter/hestaggan-pilegrimsherberge",
+          "https://www.pilegrimsleden.no/interessepunkter/meslo-herberge",
+          "https://www.pilegrimsleden.no/interessepunkter/segard-hoel",
+          "https://www.pilegrimsleden.no/interessepunkter/skogheim-pilegrimsherberge",
+          "https://www.pilegrimsleden.no/interessepunkter/skaun-menighetshus"
+        ]
+      },
+      {
+        "kind": "cabin",
+        "per": "cabin",
+        "currency": "NOK",
+        "min": 500,
+        "max": 850,
+        "notes": {
+          "en": "The simplest cabins, usually with a shared bathroom and no linen."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.dnt.no/hytter/betjente/seteren-gard/priser/",
+          "https://www.pilegrimsleden.no/interessepunkter/mageli-camping-og-hytter",
+          "https://elstadcamp.no/priser/",
+          "https://www.pilegrimsleden.no/interessepunkter/kirketeigen-rom-og-camping",
+          "https://www.pilegrimsleden.no/interessepunkter/vollheim-camping-og-hytter",
+          "https://dovreskogencamping.no/hyttene",
+          "https://www.toftemo.no/no/priser",
+          "https://www.pilegrimsleden.no/interessepunkter/furuhaugli-turisthytter",
+          "https://oysandcamping.no/pilgrimshytta/"
+        ]
+      },
+      {
+        "kind": "double-room",
+        "per": "room",
+        "currency": "NOK",
+        "min": 990,
+        "max": 1790,
+        "notes": {
+          "en": "In guesthouses, farm stays and modest hotels, often with breakfast."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.pilegrimsleden.no/interessepunkter/sundvolden-hotell",
+          "https://www.pilegrimsleden.no/interessepunkter/dovreskogen-gjestegard",
+          "https://www.toftemo.no/no/priser",
+          "https://www.pilegrimsleden.no/interessepunkter/furuhaugli-turisthytter",
+          "https://www.pilegrimsleden.no/interessepunkter/hageseter-turisthytte",
+          "https://www.pilegrimsleden.no/interessepunkter/havdal-gjesteheim",
+          "https://www.lokkenverk.no/hovedtjenester/pilegrim"
+        ]
+      }
+    ],
     "accommodationTypes": [
       "hostel",
       "hotel",
@@ -448,10 +517,11 @@
           "season",
           "cultural",
           "stats",
-          "checks"
+          "checks",
+          "lodging"
         ],
         "accessDate": "2026-10-26",
-        "notes": "Facts only, restated in this dataset's own words; no text from the site is reproduced. Taken from https://www.pilegrimsleden.no/pilegrimsledene/gudbrandsdalsleden, /pilegrimspass-og-olavsbrevet, /artikler/flere-pilegrimer and the 2024 statistics report. Everything that rests on this source, so it can be refreshed or credited together: tradition.credentialSystem; cultural.practices, cultural.etiquette and cultural.historicalSignificance; logistics.seasonalAvailability and overview.bestMonths; the last sentence of logistics.accommodationNotes and of logistics.transportNotes; the Dovrefjell warnings on stages 14, 15, 16 in stages.json; pilgrimage.stats; routes/st-olav-ways-gudbrandsdalsleden/stats.json; and the cross-checks in overview.distanceNote and overview.estimatedDays.note, which set no figure. The two-branch fact in distanceNote is also theirs."
+        "notes": "Facts only, restated in this dataset's own words; no text from the site is reproduced. Taken from https://www.pilegrimsleden.no/pilegrimsledene/gudbrandsdalsleden, /pilegrimspass-og-olavsbrevet, /artikler/flere-pilegrimer and the 2024 statistics report. Everything that rests on this source, so it can be refreshed or credited together: tradition.credentialSystem; cultural.practices, cultural.etiquette and cultural.historicalSignificance; logistics.seasonalAvailability and overview.bestMonths; the last sentence of logistics.accommodationNotes and of logistics.transportNotes; the Dovrefjell warnings on stages 14, 15, 16 in stages.json; pilgrimage.stats; routes/st-olav-ways-gudbrandsdalsleden/stats.json; and the cross-checks in overview.distanceNote and overview.estimatedDays.note, which set no figure. The two-branch fact in distanceNote is also theirs. Read on 2026-12-26 for lodging: the places added in lodging.curated.json, each of which names its own page on the site, and the pilgrim hostel, cabin and room prices in logistics.accommodationPrices that cite it."
       }
     ],
     "contributors": [

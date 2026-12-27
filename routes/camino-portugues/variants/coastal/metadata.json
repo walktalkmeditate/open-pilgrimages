@@ -52,7 +52,7 @@
       {
         "name": { "en": "Caminha Ferry Crossing", "pt": "Travessia do ferry de Caminha" },
         "description": {
-          "en": "At Caminha, the Coastal Camino crosses the Minho/Miño river to A Guarda in Spain — the equivalent of the Central route's Ponte Internacional crossing at Tui/Valença. The original municipal ferry (Santa Rita de Cássia) has been out of service since 2020; the current crossing is operated by two private small-boat services — Xacobeo Transfer and Taxi Boat Peregrinos — running in the peak April-October season. The crossing takes about 10 minutes and costs roughly €6 per pilgrim (more for cyclists). Pilgrims who miss the last crossing overnight in Caminha or detour inland ~30 km to cross the Minho at the Tui international bridge."
+          "en": "At Caminha, the Coastal Camino crosses the Minho/Miño river to A Guarda in Spain — the equivalent of the Central route's Ponte Internacional crossing at Tui/Valença. The car ferry (Santa Rita de Cássia) has not run since October 2021. Two small private boats take walkers across instead, in about 10 minutes for 7 to 9 EUR. In winter there is only one hour of sailings, in the early morning. Without a boat, the nearest bridge is at Vila Nova de Cerveira, about 10 km upriver from Caminha."
         },
         "location": { "coordinates": [-8.838, 41.873], "stageIndex": 4 }
       },
@@ -84,6 +84,26 @@
     }
   },
   "logistics": {
+    "accommodationPrices": [
+      {
+        "kind": "double-room",
+        "per": "room",
+        "currency": "EUR",
+        "min": 45,
+        "max": 98,
+        "notes": {
+          "en": "In guesthouses and small hotels. August can cost more."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://hotellusobrasileiro.pt/",
+          "https://www.seasoulesposende.com/rooms",
+          "https://www.antasguesthouse.pt/rooms.en",
+          "https://www.sereiadagelfa.pt/pt/alojamentos/quarto-com-cama-de-casal-e-casa-de-banho-privativa",
+          "https://hotelsanbenito.es/tarifas"
+        ]
+      }
+    ],
     "seasonalAvailability": {
       "openMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
       "notes": {
@@ -114,7 +134,7 @@
         "name": { "en": "Caminha ↔ A Guarda crossing (Xacobeo Transfer / Taxi Boat Peregrinos)" },
         "nearStage": 4,
         "notes": {
-          "en": "Small passenger boat across the Minho/Miño river border. The original municipal ferry Santa Rita de Cássia has been out of service since 2020; current crossings are operated by two private small-boat services — Xacobeo Transfer (~07:30-15:30) and Taxi Boat Peregrinos (~07:00-17:00 every 30 minutes) — in peak April-October season. Reduced winter service (1-2 morning crossings). ~€6 per pilgrim, ~10 minute crossing. The signature crossing of the Coastal Camino — pilgrims who miss the last boat overnight in Caminha or detour ~30 km inland to cross at the Tui international bridge."
+          "en": "Small passenger boat across the Minho/Miño river border. The car ferry Santa Rita de Cássia has not run since October 2021. Two small private boats run the crossing: Xacobeo Transfer (9 EUR on foot, 10 EUR with a bicycle) all year, and Taxi Boat Peregrinos (7 EUR) from March to October. From November to March the only sailings are Xacobeo Transfer's, between 8:00 and 9:00 Portuguese time, so book ahead. The crossing takes about 10 minutes. Without a boat, the nearest bridge is at Vila Nova de Cerveira, about 10 km upriver from Caminha."
         }
       },
       {
@@ -142,6 +162,14 @@
         "license": "reference",
         "dataTypes": ["statistics"],
         "accessDate": "2026-04-10"
+      },
+      {
+        "name": "Turismo A Guarda and the two boat operators (Xacobeo Transfer, Taxi Boat Peregrinos)",
+        "url": "https://www.turismoaguarda.es/como-llegar-en-barco/",
+        "license": "reference",
+        "dataTypes": ["transport"],
+        "accessDate": "2026-12-26",
+        "notes": "The Minho crossing: the car ferry's status and the nearest bridge from the town, times and prices from https://xacobeotransfer.com/pt/ferry-caminha-a-guarda-pt/ and https://taxiboatperegrinos.com/ferry-caminha-a-guarda."
       }
     ],
     "contributors": [
