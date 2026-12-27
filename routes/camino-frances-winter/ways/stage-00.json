@@ -1446,17 +1446,6 @@
       "offLineMeters": 119.5
     },
     {
-      "id": "lodging-node4507848851",
-      "kind": "bed",
-      "name": "Central Hotel",
-      "at": {
-        "lat": 43.16279,
-        "lon": -1.238341
-      },
-      "frac": 0,
-      "offLineMeters": 101.9
-    },
-    {
       "id": "lodging-node5209301918",
       "kind": "bed",
       "name": "Villa Esponda",
@@ -1479,39 +1468,6 @@
       "offLineMeters": 178
     },
     {
-      "id": "lodging-node5209321422",
-      "kind": "bed",
-      "name": "Sur le Chemin Au Chant du Coq",
-      "at": {
-        "lat": 43.163261,
-        "lon": -1.235946
-      },
-      "frac": 0,
-      "offLineMeters": 140.9
-    },
-    {
-      "id": "lodging-node5209321423",
-      "kind": "bed",
-      "name": "Beilari (formerly Esprit du Chemin)",
-      "at": {
-        "lat": 43.163298,
-        "lon": -1.235808
-      },
-      "frac": 0,
-      "offLineMeters": 151.9
-    },
-    {
-      "id": "lodging-node5209321425",
-      "kind": "bed",
-      "name": "Maison E. Bernat",
-      "at": {
-        "lat": 43.162947,
-        "lon": -1.236525
-      },
-      "frac": 0,
-      "offLineMeters": 83.1
-    },
-    {
       "id": "lodging-node5209321428",
       "kind": "bed",
       "name": "Gîte Izaxulo",
@@ -1532,17 +1488,6 @@
       },
       "frac": 0,
       "offLineMeters": 151.1
-    },
-    {
-      "id": "lodging-node5209321430",
-      "kind": "bed",
-      "name": "Auberge du Pèlerin",
-      "at": {
-        "lat": 43.163242,
-        "lon": -1.23627
-      },
-      "frac": 0,
-      "offLineMeters": 121.4
     },
     {
       "id": "lodging-node5342868693",
@@ -1576,28 +1521,6 @@
       },
       "frac": 0,
       "offLineMeters": 98.7
-    },
-    {
-      "id": "lodging-node9237756877",
-      "kind": "bed",
-      "name": "Refuge Municipal \"Ospitalia\"",
-      "at": {
-        "lat": 43.163724,
-        "lon": -1.234701
-      },
-      "frac": 0,
-      "offLineMeters": 251.7
-    },
-    {
-      "id": "lodging-node9237756878",
-      "kind": "bed",
-      "name": "Gîte Azkorria",
-      "at": {
-        "lat": 43.16354,
-        "lon": -1.235302
-      },
-      "frac": 0,
-      "offLineMeters": 200.6
     },
     {
       "id": "lodging-node9237756879",
@@ -1886,17 +1809,6 @@
       "offLineMeters": 296.4
     },
     {
-      "id": "lodging-node3335642213",
-      "kind": "bed",
-      "name": "Gîte Compostella",
-      "at": {
-        "lat": 43.163156,
-        "lon": -1.240553
-      },
-      "frac": 0.001240811,
-      "offLineMeters": 282.7
-    },
-    {
       "id": "service-node6618672847",
       "kind": "supply",
       "name": "Aguerria",
@@ -2007,28 +1919,6 @@
       "offLineMeters": 113.2
     },
     {
-      "id": "lodging-node2417775370",
-      "kind": "bed",
-      "name": "Gîte Le Chemin Vers L'Etoile",
-      "at": {
-        "lat": 43.161648,
-        "lon": -1.237542
-      },
-      "frac": 0.003733439,
-      "offLineMeters": 7.9
-    },
-    {
-      "id": "lodging-way117421067",
-      "kind": "bed",
-      "name": "Camping Municipal Plaza Berri",
-      "at": {
-        "lat": 43.161095,
-        "lon": -1.235974
-      },
-      "frac": 0.004006226,
-      "offLineMeters": 149
-    },
-    {
       "id": "service-node2950581892",
       "kind": "supply",
       "name": "Le Relais des Mousquetaires",
@@ -2128,17 +2018,6 @@
       "offLineMeters": 145.5
     },
     {
-      "id": "lodging-node2417759212",
-      "kind": "bed",
-      "name": "Maison Kaserna",
-      "at": {
-        "lat": 43.160862,
-        "lon": -1.238048
-      },
-      "frac": 0.007885838,
-      "offLineMeters": 4.6
-    },
-    {
       "id": "service-node7232636987",
       "kind": "supply",
       "name": "Eztika",
@@ -2170,17 +2049,6 @@
       },
       "frac": 0.008286132,
       "offLineMeters": 74.5
-    },
-    {
-      "id": "lodging-node4507874008",
-      "kind": "bed",
-      "name": "Zuharpeta",
-      "at": {
-        "lat": 43.16101,
-        "lon": -1.238835
-      },
-      "frac": 0.008322686,
-      "offLineMeters": 60.5
     },
     {
       "id": "service-node4530847127",
@@ -2612,6 +2480,17 @@
       "offLineMeters": 260.1
     },
     {
+      "id": "wp-osm-food-node4883632854",
+      "kind": "food",
+      "name": "Casa Sabina",
+      "at": {
+        "lat": 43.009359,
+        "lon": -1.320694
+      },
+      "frac": 1,
+      "offLineMeters": 155.4
+    },
+    {
       "id": "wp-osm-supply-node535186424",
       "kind": "supply",
       "name": "Unnamed",
@@ -2621,6 +2500,17 @@
       },
       "frac": 1,
       "offLineMeters": 73.2
+    },
+    {
+      "id": "wp-osm-transport-node7196784514",
+      "kind": "transport",
+      "name": "Orreaga / Roncesvalles",
+      "at": {
+        "lat": 43.008659,
+        "lon": -1.319933
+      },
+      "frac": 1,
+      "offLineMeters": 162
     }
   ],
   "stage": {

@@ -291,24 +291,31 @@ function withServices({ waypoints, services = [] }: RouteParts): WaypointFeature
     ["food", "supply", "medical"].includes(type) && offRouteMeters <= MOMENT_DROP_METERS && !known.has(osmId))];
 }
 
+/** Open for most of those months, or saying nothing about its season. The app's marks have no season to warn with. */
+function opensIn({ properties: { seasonalAvailability } }: WaypointFeature, months: number[]): boolean {
+  const open = seasonalAvailability?.openMonths;
+  return !open || months.filter((month) => open.includes(month)).length > months.length / 2;
+}
+
 /**
  * One walk out of two: all of `first`, then `rest` without its first `replaced` stages. The app holds one route at a
  * time, so a winter road that covers a single day is only useful there with the other weeks behind it.
  */
-export function joinRoutes(first: RouteParts, rest: RouteParts, replaced: number) {
+export function joinRoutes(first: RouteParts, rest: RouteParts, replaced: number, months?: number[]) {
   const cut = boundariesForStages(rest.line, cumulativeMeters(rest.line), rest.stages)[replaced].index;
   const shift = first.stages.length - replaced;
   const later = (places: WaypointFeature[] = []) =>
     places.filter(({ properties: { stageIndex = -1 } }) => stageIndex >= replaced)
       .map((place) => ({ ...place, properties: { ...place.properties, stageIndex: place.properties.stageIndex! + shift } }));
+  // Where the two meet, a bed or a tap listed under the later day is shown on both, so one copy is enough.
   const both = (own: WaypointFeature[] = [], others: WaypointFeature[] = []) => {
     const known = new Set(others.map(({ id }) => id));
     return [...own.filter(({ id }) => !known.has(id)), ...others];
   };
   return {
     stages: [...first.stages, ...rest.stages.slice(replaced)].map((stage, index) => ({ ...stage, index })),
-    waypoints: both(withServices(first), later(rest.waypoints)),
-    lodging: both(first.lodging, later(rest.lodging)),
+    waypoints: [...withServices(first), ...later(rest.waypoints)],
+    lodging: both(first.lodging, later(rest.lodging)).filter((bed) => !months || opensIn(bed, months)),
     services: both(first.services, later(rest.services)),
     routeGeoJson: { features: [{ geometry: { type: "LineString", coordinates: [...first.line, ...rest.line.slice(cut)] } }] },
   };
@@ -393,7 +400,7 @@ function readWholeRoute(variantDir: string): RouteWaysInput | undefined {
 
   const parts = (input: RouteWaysInput): RouteParts => ({ ...input, line: walkedLine(input.routeGeoJson) });
   return {
-    ...joinRoutes(parts(variant), parts(parent), whole.replacesFirstStages),
+    ...joinRoutes(parts(variant), parts(parent), whole.replacesFirstStages, whole.months),
     routeId: whole.id,
     metadata: {
       ...parent.metadata, name: whole.name, description: whole.description,

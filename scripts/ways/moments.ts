@@ -25,6 +25,7 @@ export interface WaypointProperties {
   hours?: string;
   bangaiNumber?: number;
   osmId?: string;
+  seasonalAvailability?: { openMonths?: number[] };
 }
 
 export interface WaypointFeature {

@@ -703,3 +703,25 @@ test("a variant that names a whole route gets that package too, and loses it wit
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test("both days show the bus stop of the town where the side road ends", () => {
+  const bus = (stageIndex: number) => place("bus", "transport", stageIndex, [0.01, 0.0002]);
+  const { waypoints } = joinRoutes(
+    { stages: [detourStage()], line: [[0, 0], [0.01, 0]], waypoints: [bus(0)] },
+    { stages: passingStages(), line: [[0, 0], [0.01, 0], [0.02, 0], [0.02, 0.01], [0.02, 0.02]], waypoints: [bus(1)] },
+    1,
+  );
+  assert.deepEqual(waypoints.map(({ id, properties }) => [id, properties.stageIndex]), [["bus", 0], ["bus", 1]]);
+});
+
+test("a route for the winter leaves out a bed that is shut for most of it", () => {
+  const bed = (id: string, openMonths?: number[]): WaypointFeature => {
+    const feature = place(id, "accommodation", 0, [0.005, 0]);
+    return { ...feature, properties: { ...feature.properties, ...(openMonths && { seasonalAvailability: { openMonths } }) } };
+  };
+  const beds = [bed("all-year", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]), bed("says-nothing"), bed("closed-in-january", [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]), bed("easter-to-october", [3, 4, 5, 6, 7, 8, 9, 10])];
+  const parts = { stages: passingStages(), line: [[0, 0], [0.01, 0], [0.02, 0], [0.02, 0.01], [0.02, 0.02]] as [number, number][], waypoints: [] };
+  const listed = (months?: number[]) => joinRoutes({ ...parts, stages: [detourStage()], lodging: beds }, parts, 1, months).lodging.map(({ id }) => id);
+  assert.deepEqual(listed([11, 12, 1, 2, 3]), ["all-year", "says-nothing", "closed-in-january"]);
+  assert.equal(listed().length, 4);
+});

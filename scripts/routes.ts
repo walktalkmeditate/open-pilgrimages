@@ -38,6 +38,8 @@ export interface WholeRoute {
   name: Record<string, string>;
   description: Record<string, string>;
   replacesFirstStages: number;
+  /** The months the route is for, when it is not for the whole year. */
+  months?: number[];
 }
 
 /** Every whole route a variant names. Its directory holds a `ways/` package for the app and nothing else. */
