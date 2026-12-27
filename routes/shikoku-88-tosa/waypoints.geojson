@@ -1809,31 +1809,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node1393141616",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.1825796,
-          33.2577178
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Hoshino Resort Utoco Auberge and Spa",
-        "nameLocalized": {
-          "ja": "星野リゾート ウトコ オーベルジュ＆スパ"
-        },
-        "type": "accommodation",
-        "subtype": "hotel",
-        "stageIndex": 2,
-        "kmFromStart": 75.5,
-        "icon": "hotel",
-        "source": "osm",
-        "osmId": "node/1393141616"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-transport-node599495994",
       "geometry": {
         "type": "Point",
@@ -2833,7 +2808,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-tosa",
-        "name": "Minshuku Ueashima Muroto",
+        "name": "Minshuku Urashima",
         "type": "accommodation",
         "subtype": "hotel",
         "stageIndex": 2,

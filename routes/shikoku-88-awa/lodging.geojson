@@ -374,8 +374,9 @@
           "ja": "へんろ宿越久田屋"
         },
         "contact": {
-          "phone": "+81886955322"
+          "phone": "+81886604301"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 0,
         "kmFromStart": 19.5,
         "offRouteMeters": 300,
@@ -425,7 +426,7 @@
         "routeId": "shikoku-88-awa",
         "name": "Art Village Hostel",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "source": "osm",
         "osmId": "node/14520154685",
         "nameLocalized": {
@@ -491,8 +492,9 @@
         },
         "contact": {
           "phone": "+81883253699",
-          "url": "http://wwwe.pikara.ne.jp/awarakuya"
+          "url": "https://awarakuya.com/"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 1,
         "kmFromStart": 34,
         "offRouteMeters": 190,
@@ -578,8 +580,7 @@
           "ja": "合同会社遍路"
         },
         "contact": {
-          "phone": "+818029898070",
-          "url": "http://ohenro.jp"
+          "phone": "+818029898070"
         },
         "stageIndex": 1,
         "kmFromStart": 37.9,
@@ -643,6 +644,8 @@
         "amenities": [
           "wifi"
         ],
+        "notice": "Closed since May 30, 2026 for renovation, with no reopening date given.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 56.1,
         "offRouteMeters": 800
@@ -700,6 +703,21 @@
           "phone": "+81886780981",
           "url": "http://www.karuizawa-camp.com/"
         },
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
         "kmFromStart": 64.7,
         "offRouteMeters": 40,
@@ -756,8 +774,7 @@
           "ja": "名西旅館"
         },
         "contact": {
-          "phone": "+81886440025",
-          "url": "http://www.myouzai.burari.biz/"
+          "phone": "+81886440025"
         },
         "stageIndex": 2,
         "kmFromStart": 71.4,
@@ -870,6 +887,8 @@
         "nameLocalized": {
           "ja": "大正楼"
         },
+        "notice": "We could not confirm that it still takes guests. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 3,
         "kmFromStart": 83.3,
         "offRouteMeters": 60,
@@ -1478,8 +1497,9 @@
           "ja": "ビジネス旅館 さくら荘"
         },
         "contact": {
-          "phone": "+81886237859"
+          "phone": "+81886529575"
         },
+        "checkedOn": "2026-12-27",
         "stageIndex": 3,
         "kmFromStart": 86.3,
         "offRouteMeters": 750,
@@ -2633,6 +2653,8 @@
           "phone": "+819089732318",
           "url": "https://henroyado-nishimura.wixsite.com/home"
         },
+        "notice": "Closed until February 28, 2027.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 3,
         "kmFromStart": 106.1,
         "offRouteMeters": 640,
@@ -2706,30 +2728,61 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way311201001",
+      "id": "lodging-hotaru-no-yado-anan",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          134.5433453,
-          33.8846421
+          134.546595,
+          33.884464
         ]
       },
       "properties": {
         "routeId": "shikoku-88-awa",
-        "name": "Ryūzansō",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "way/311201001",
+        "name": "Minshuku Hotaru no Yado",
         "nameLocalized": {
-          "ja": "龍山荘"
+          "ja": "民宿ほたるの宿"
         },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
         "contact": {
-          "phone": "+81884250658"
+          "phone": "+819045064506"
         },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 3,
-        "kmFromStart": 124.3,
-        "offRouteMeters": 10
+        "kmFromStart": 124.8,
+        "offRouteMeters": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-pandaya-aratano",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.576269,
+          33.847397
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-awa",
+        "name": "Minpaku Pandaya",
+        "nameLocalized": {
+          "ja": "民泊パンダヤ"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+819015736581"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-27",
+        "stageIndex": 3,
+        "kmFromStart": 131,
+        "offRouteMeters": 0,
+        "locality": "Aratanocho"
       }
     },
     {
@@ -2758,6 +2811,36 @@
         "stageIndex": 3,
         "kmFromStart": 131.8,
         "offRouteMeters": 40,
+        "locality": "Aratanocho"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-hinomaru-shoten-aratano",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.585112,
+          33.847118
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-awa",
+        "name": "Minpaku Hinomaru Shōten",
+        "nameLocalized": {
+          "ja": "民泊 日の丸商店"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81884362017"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-27",
+        "stageIndex": 4,
+        "kmFromStart": 132.4,
+        "offRouteMeters": 0,
         "locality": "Aratanocho"
       }
     },
@@ -3133,6 +3216,8 @@
           "phone": "+817044125317",
           "url": "https://ichithehostel.com/"
         },
+        "notice": "It announced a winter closure on November 28, 2026. Call before counting on it.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 4,
         "kmFromStart": 154.1,
         "offRouteMeters": 30,
@@ -3276,8 +3361,7 @@
           "ja": "ビジネスホテル．ケアンズ"
         },
         "contact": {
-          "phone": "+81884771211",
-          "url": "http://www.hotel-cairns.net/"
+          "phone": "+81884771211"
         },
         "stageIndex": 4,
         "kmFromStart": 154.2,

@@ -218,7 +218,8 @@
         "kmFromStart": 0,
         "icon": "hotel",
         "source": "osm",
-        "osmId": "node/4507848851"
+        "osmId": "node/4507848851",
+        "hours": "Apr-Nov"
       }
     },
     {
@@ -278,7 +279,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Esponda",
+        "name": "Villa Esponda",
         "nameLocalized": {
           "fr": "Villa Esponda"
         },
@@ -288,7 +289,8 @@
         "kmFromStart": 0,
         "icon": "hotel",
         "source": "osm",
-        "osmId": "node/5209301918"
+        "osmId": "node/5209301918",
+        "hours": "Jan-Dec"
       }
     },
     {
@@ -423,7 +425,8 @@
         "kmFromStart": 0.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/3335642213"
+        "osmId": "node/3335642213",
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -490,7 +493,8 @@
         "kmFromStart": 0.2,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/2417759212"
+        "osmId": "node/2417759212",
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -512,7 +516,8 @@
         "kmFromStart": 0.2,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/2417775370"
+        "osmId": "node/2417775370",
+        "hours": "Mar 16-Oct 20"
       }
     },
     {
@@ -534,7 +539,8 @@
         "kmFromStart": 0.2,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/4507874008"
+        "osmId": "node/4507874008",
+        "hours": "Mar-Oct"
       }
     },
     {
@@ -600,7 +606,8 @@
         "kmFromStart": 0.5,
         "icon": "guesthouse",
         "source": "osm",
-        "osmId": "node/3352713679"
+        "osmId": "node/3352713679",
+        "hours": "Jan-Dec"
       }
     },
     {
@@ -644,7 +651,8 @@
         "kmFromStart": 1.3,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/4566631677"
+        "osmId": "node/4566631677",
+        "hours": "Mar-Oct"
       }
     },
     {
@@ -1227,10 +1235,10 @@
         "routeId": "camino-frances",
         "name": "Hostal Juandeaburre",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 1,
         "kmFromStart": 26.2,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/2214612832"
       }
@@ -1358,7 +1366,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Hostal Haizea",
+        "name": "Albergue-Hostal Haizea",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 1,
@@ -1366,7 +1374,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/2418091631",
-        "hours": "8:00-23:00"
+        "hours": "08:00-23:00"
       }
     },
     {
@@ -1738,12 +1746,12 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "El Camino",
+        "name": "Posada El Camino",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 1,
         "kmFromStart": 36.4,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/5131166542"
       }
@@ -2287,29 +2295,6 @@
         "icon": "fountain",
         "source": "osm",
         "osmId": "node/2700266677"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node2966144935",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.5413075,
-          42.9014908
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Bide Ederra",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 2,
-        "kmFromStart": 50.5,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/2966144935",
-        "hours": "Mar-Oct"
       }
     },
     {
@@ -4681,10 +4666,10 @@
         "routeId": "camino-frances",
         "name": "Albergue Casa Ibarrola",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "stageIndex": 2,
         "kmFromStart": 65.6,
-        "icon": "hotel",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/2432631873"
       }
@@ -6027,10 +6012,10 @@
         "routeId": "camino-frances",
         "name": "Pensión Sarasate",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 3,
         "kmFromStart": 66.2,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/6161003887"
       }
@@ -9204,29 +9189,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node1914162024",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.722546,
-          42.7478057
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue de Zariquiegui",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 3,
-        "kmFromStart": 75.8,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/1914162024",
-        "hours": "14:00-22:00"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-water_source-node11260217614",
       "geometry": {
         "type": "Point",
@@ -9394,29 +9356,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node3519381058",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.7678539,
-          42.6922806
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue El Jardín de Muruzábal",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 3,
-        "kmFromStart": 85.3,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/3519381058",
-        "hours": "Apr-Oct 12:00-22:00"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-food-node3461184764",
       "geometry": {
         "type": "Point",
@@ -9457,29 +9396,6 @@
         "icon": "bus_stop",
         "source": "osm",
         "osmId": "node/1670384519"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node3519399193",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.7702718,
-          42.6886418
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Mendizabal",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 3,
-        "kmFromStart": 85.5,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/3519399193",
-        "hours": "Mar 01-Nov 15: 12:00+"
       }
     },
     {
@@ -10508,29 +10424,6 @@
         "icon": "toilet",
         "source": "osm",
         "osmId": "node/13159965000"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node1336896122",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.992831,
-          42.6591952
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue de Villatuerta (La Casa Mágica)",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 4,
-        "kmFromStart": 107.2,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/1336896122",
-        "hours": "Apr-Oct 12:00-22:00"
       }
     },
     {
@@ -11899,28 +11792,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node3033284343",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.055807,
-          42.646557
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Hotel Lurgorri",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "stageIndex": 5,
-        "kmFromStart": 116.5,
-        "icon": "hotel",
-        "source": "osm",
-        "osmId": "node/3033284343"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-transport-node5636865123",
       "geometry": {
         "type": "Point",
@@ -12555,14 +12426,15 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Restaurante Codés",
+        "name": "La Vespa Hostel",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 6,
         "kmFromStart": 135.7,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/4979758596"
+        "osmId": "node/4979758596",
+        "hours": "May-Oct"
       }
     },
     {
@@ -12629,29 +12501,6 @@
         "icon": "bus_stop",
         "source": "osm",
         "osmId": "node/6743007564"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node1341737881",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.2671292,
-          42.5534279
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Hospital de Peregrinos Sansol",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 6,
-        "kmFromStart": 136.6,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/1341737881",
-        "hours": "Mar-Oct: 15:00-23:00"
       }
     },
     {
@@ -12915,10 +12764,10 @@
         "routeId": "camino-frances",
         "name": "Pensión San Pedro",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 6,
         "kmFromStart": 151.7,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/2429922078"
       }
@@ -12987,7 +12836,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/2429922076",
-        "hours": "12:00-22:00"
+        "hours": "Jan-Dec"
       }
     },
     {
@@ -13702,7 +13551,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/485884999",
-        "hours": "16:00-20:00"
+        "hours": "Jan-Dec"
       }
     },
     {
@@ -13747,29 +13596,6 @@
         "icon": "bus_stop",
         "source": "osm",
         "osmId": "node/1936107384"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node2438981263",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.4425823,
-          42.4674362
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Check-in Rioja",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 7,
-        "kmFromStart": 160.4,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/2438981263",
-        "hours": "Mar 01-Oct 15 13:00-22:30"
       }
     },
     {
@@ -17299,7 +17125,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/2428203770",
-        "hours": "Mar-Oct: 13:30-22:00"
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -17561,7 +17387,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Pilgrim's",
+        "name": "El Refugio Navarrete",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 7,
@@ -18787,7 +18613,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Peregrinos;Casa del Santo",
+        "name": "Albergue Peregrinos",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 8,
@@ -19112,10 +18938,10 @@
         "routeId": "camino-frances",
         "name": "Hostal El Molino de Floren",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 9,
         "kmFromStart": 209.7,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/1271975248"
       }
@@ -19651,28 +19477,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node9180204923",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.0829546,
-          42.4369298
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Bideluze",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 9,
-        "kmFromStart": 220.3,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/9180204923"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-accommodation-node1069467864",
       "geometry": {
         "type": "Point",
@@ -19685,10 +19489,10 @@
         "routeId": "camino-frances",
         "name": "Hostal El Chocolatero",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 9,
         "kmFromStart": 220.4,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/1069467864",
         "hours": "06:00-24:00"
@@ -19780,7 +19584,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/3174034161",
-        "hours": "Feb 1-Dec 8"
+        "hours": "Feb 01-Dec 08"
       }
     },
     {
@@ -21134,7 +20938,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue San Rafael",
+        "name": "Albergue Fagus",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 11,
@@ -21695,10 +21499,10 @@
         "routeId": "camino-frances",
         "name": "Albergue Municipal El Peregrino",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "stageIndex": 11,
         "kmFromStart": 267.1,
-        "icon": "guesthouse",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/1502257364"
       }
@@ -21937,10 +21741,10 @@
         "routeId": "camino-frances",
         "name": "Hostal Iruñako",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 11,
         "kmFromStart": 271,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/954713834"
       }
@@ -22862,10 +22666,10 @@
         "routeId": "camino-frances",
         "name": "Hostal Arlanzón",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 11,
         "kmFromStart": 275.5,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/656741327"
       }
@@ -24318,10 +24122,10 @@
         "routeId": "camino-frances",
         "name": "Hostal Hilton",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 11,
         "kmFromStart": 276.7,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/2251290901"
       }
@@ -27381,7 +27185,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Hotel Mercure Rice",
+        "name": "Hotel Rice Avenida Reyes Católicos",
         "type": "accommodation",
         "subtype": "hotel",
         "stageIndex": 11,
@@ -29083,10 +28887,10 @@
         "routeId": "camino-frances",
         "name": "Hostal Manjón",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 11,
         "kmFromStart": 280.9,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/956396703"
       }
@@ -33458,10 +33262,10 @@
         "routeId": "camino-frances",
         "name": "El Santo Hostel",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "stageIndex": 12,
         "kmFromStart": 285.7,
-        "icon": "hotel",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/13686290433"
       }
@@ -34796,7 +34600,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/536544907",
-        "hours": "Mar-Oct: 06:00-22:00"
+        "hours": "Apr 1-Oct 31"
       }
     },
     {
@@ -34912,24 +34716,25 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node2432346102",
+      "id": "wp-osm-accommodation-way218873806",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.1314542,
-          42.2913792
+          -4.131165,
+          42.2915203
         ]
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Casa Rural El Camino",
+        "name": "Camino de Santiago",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "campsite",
         "stageIndex": 13,
-        "kmFromStart": 320,
-        "icon": "hostel",
+        "kmFromStart": 320.6,
+        "icon": "campsite",
         "source": "osm",
-        "osmId": "node/2432346102"
+        "osmId": "way/218873806",
+        "hours": "Aug 9-Aug 15"
       }
     },
     {
@@ -35357,29 +35162,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node2435775927",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.1426381,
-          42.2890848
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Refugio de peregrinos de San Juan",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 14,
-        "kmFromStart": 322.1,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/2435775927",
-        "hours": "Apr-Oct 15:00-22:30"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-water_source-node2713190817",
       "geometry": {
         "type": "Point",
@@ -35481,10 +35263,10 @@
         "routeId": "camino-frances",
         "name": "Hostal Puente Fitero",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 14,
         "kmFromStart": 335.9,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/536615085"
       }
@@ -35883,10 +35665,10 @@
         "routeId": "camino-frances",
         "name": "Hostal Camino de Santiago",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 14,
         "kmFromStart": 346.1,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/3817891903"
       }
@@ -35905,10 +35687,10 @@
         "routeId": "camino-frances",
         "name": "Hostal San Pedro",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 14,
         "kmFromStart": 346.1,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/3817891905"
       }
@@ -35927,10 +35709,10 @@
         "routeId": "camino-frances",
         "name": "Hotel Rural San Telmo",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "hotel",
         "stageIndex": 14,
         "kmFromStart": 346.1,
-        "icon": "hostel",
+        "icon": "hotel",
         "source": "osm",
         "osmId": "node/3817891907"
       }
@@ -36040,7 +35822,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue La Finca",
+        "name": "Albergue Finca de la Puebla",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 15,
@@ -36597,7 +36379,7 @@
         "name": "Carrión de los Condes",
         "type": "town",
         "stageIndex": 15,
-        "kmFromStart": 365.0,
+        "kmFromStart": 365,
         "icon": "town",
         "elevation": 830,
         "credentialStamp": true,
@@ -36670,34 +36452,12 @@
         "routeId": "camino-frances",
         "name": "Hostal Santiago",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 16,
         "kmFromStart": 365.6,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/4850462432"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node10126258439",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.6026153,
-          42.3381588
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Hostal Santiago",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "stageIndex": 16,
-        "kmFromStart": 365.6,
-        "icon": "hotel",
-        "source": "osm",
-        "osmId": "node/10126258439"
       }
     },
     {
@@ -37271,14 +37031,15 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Hostal Moratinos",
+        "name": "Albergue-Hostal Moratinos",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 17,
         "kmFromStart": 396.8,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/1506398165"
+        "osmId": "node/1506398165",
+        "hours": "Jan-Dec"
       }
     },
     {
@@ -37573,7 +37334,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/832714399",
-        "hours": "10:00-22:00"
+        "hours": "Jan-Dec"
       }
     },
     {
@@ -38303,7 +38064,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "El Albergue de Ada",
+        "name": "Las Hadas Albergue",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 18,
@@ -38708,10 +38469,10 @@
         "routeId": "camino-frances",
         "name": "Hospederia Filosofia (Hostal Casa Blanca)",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 19,
         "kmFromStart": 444.6,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/1506244518"
       }
@@ -38936,29 +38697,6 @@
         "icon": "fountain",
         "source": "osm",
         "osmId": "node/5619590022"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node2456990151",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.4972291,
-          42.566402
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue La Torre",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 19,
-        "kmFromStart": 450.3,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/2456990151",
-        "hours": "12:00-22:00"
       }
     },
     {
@@ -40907,7 +40645,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/2462109920",
-        "hours": "9:00-00:30"
+        "hours": "09:00-00:30"
       }
     },
     {
@@ -45156,12 +44894,12 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Unnamed",
+        "name": "Hostal Central",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "hotel",
         "stageIndex": 20,
         "kmFromStart": 470.6,
-        "icon": "hostel",
+        "icon": "hotel",
         "source": "osm",
         "osmId": "node/6735387311"
       }
@@ -46251,7 +45989,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/1023855128",
-        "hours": "10:00-23:00"
+        "hours": "Jan-Dec"
       }
     },
     {
@@ -46968,10 +46706,10 @@
         "routeId": "camino-frances",
         "name": "Hostal San Narciso",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 22,
         "kmFromStart": 508.9,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/11934441054"
       }
@@ -47699,28 +47437,6 @@
           "mountain"
         ],
         "osmId": "node/349248487"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node1025630188",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.3869744,
-          42.490486
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue de Tomas",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 23,
-        "kmFromStart": 534,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/1025630188"
       }
     },
     {
@@ -50026,10 +49742,10 @@
         "routeId": "camino-frances",
         "name": "Hostal Nirvana",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 24,
         "kmFromStart": 560.2,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/4161020129"
       }
@@ -51268,7 +50984,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/3071810987",
-        "hours": "7:00- 22:00"
+        "hours": "07:00-22:00"
       }
     },
     {
@@ -51452,7 +51168,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/3805230344",
-        "hours": "7:00-23:00"
+        "hours": "07:00-23:00"
       }
     },
     {
@@ -52016,29 +51732,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node2460667905",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.7491221,
-          42.6061047
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue El Serbal y la Luna",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 24,
-        "kmFromStart": 577.2,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/2460667905",
-        "hours": "Mar-Nov: 13:00-22:00"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-water_source-node2719886620",
       "geometry": {
         "type": "Point",
@@ -52545,10 +52238,10 @@
         "routeId": "camino-frances",
         "name": "Hostal El Cruce",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 24,
         "kmFromStart": 583.1,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/2543537994",
         "hours": "07:00+"
@@ -53051,14 +52744,15 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "El Rincón del Apóstol",
+        "name": "No Pasa Nada",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 25,
         "kmFromStart": 597,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/4788484819"
+        "osmId": "node/4788484819",
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -53075,35 +52769,12 @@
         "routeId": "camino-frances",
         "name": "Hostal El Recanto",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 25,
         "kmFromStart": 597.7,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/9167450591"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node2470716593",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.9414319,
-          42.6638563
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Sarracín",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 25,
-        "kmFromStart": 597.8,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/2470716593",
-        "hours": "Mo-Su 06:30-23:00"
       }
     },
     {
@@ -53148,7 +52819,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/850043598",
-        "hours": "13:00+"
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -54066,12 +53737,12 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Casa Rural Xata",
+        "name": "Casa Xato",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 26,
         "kmFromStart": 625.8,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/6480676985"
       }
@@ -54380,7 +54051,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Ecologico el Beso",
+        "name": "Albergue Ecológico El Beso",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 27,
@@ -54544,29 +54215,6 @@
         "icon": "restaurant",
         "source": "osm",
         "osmId": "node/4602517464"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node766652268",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.3703544,
-          42.7736224
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Paloma y Leña",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 27,
-        "kmFromStart": 644.5,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/766652268",
-        "hours": "Mar 01-Nov 15"
       }
     },
     {
@@ -55180,12 +54828,12 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Pensión Escalinata",
+        "name": "Casa Peltre",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 27,
         "kmFromStart": 649,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/2463740652",
         "hours": "Mar-Nov: 11:00-22:30"
@@ -55321,7 +54969,8 @@
         "kmFromStart": 649.2,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/3218422962"
+        "osmId": "node/3218422962",
+        "hours": "Mar-Oct"
       }
     },
     {
@@ -55863,7 +55512,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/791804548",
-        "hours": "Apr-Oct 13:00-23:00"
+        "hours": "Apr-Oct 14:00-21:00"
       }
     },
     {
@@ -56056,7 +55705,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Casa Cruceiro",
+        "name": "Albergue Casa Cruceiro de Ferreiros",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 28,
@@ -56131,7 +55780,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/3071984769",
-        "hours": "Apr-Oct 11:00-"
+        "hours": "Apr-Oct 11:00+"
       }
     },
     {
@@ -56325,10 +55974,10 @@
         "routeId": "camino-frances",
         "name": "Pensión Manuel",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 29,
         "kmFromStart": 671.7,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/796767724",
         "hours": "Apr-Oct 12:00-22:30"
@@ -56368,12 +56017,12 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue PortoSantiago",
+        "name": "PortoSantiago",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 29,
         "kmFromStart": 671.7,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/797461349",
         "hours": "Feb-Nov 11:00-23:00"
@@ -56627,29 +56276,29 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/3072039015",
-        "hours": "10:00+"
+        "hours": "Jan-Dec"
       }
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node6480667185",
+      "id": "wp-osm-accommodation-node2467480868",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.6189822,
-          42.8076022
+          -7.6178532,
+          42.8074229
         ]
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Pension Pérez",
+        "name": "Pensión Casa Pérez",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "guesthouse",
         "stageIndex": 29,
-        "kmFromStart": 672.2,
-        "icon": "hotel",
+        "kmFromStart": 671.7,
+        "icon": "guesthouse",
         "source": "osm",
-        "osmId": "node/6480667185"
+        "osmId": "node/2467480868"
       }
     },
     {
@@ -56799,10 +56448,10 @@
         "routeId": "camino-frances",
         "name": "Casa Maruja",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 29,
         "kmFromStart": 679.7,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/801247781"
       }
@@ -56819,12 +56468,12 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue-Restaurante Labrador",
+        "name": "Hostal O Labrador",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 29,
         "kmFromStart": 682.7,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/801248626"
       }
@@ -56953,12 +56602,12 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Privado de Airexe",
+        "name": "Pensión Eirexe",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 29,
         "kmFromStart": 690,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/802218055",
         "hours": "Apr-Oct 08:00-23:00"
@@ -57211,12 +56860,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node3072081842",
+      "id": "wp-osm-accommodation-node14028494704",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.8672562,
-          42.8737988
+          -7.8698559,
+          42.8734646
         ]
       },
       "properties": {
@@ -57224,12 +56873,11 @@
         "name": "Albergue Outeiro",
         "type": "accommodation",
         "subtype": "hostel",
-        "stageIndex": 29,
-        "kmFromStart": 695.9,
+        "stageIndex": 30,
+        "kmFromStart": 696.5,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/3072081842",
-        "hours": "Mar-Oct: 11:30+"
+        "osmId": "node/14028494704"
       }
     },
     {
@@ -57385,7 +57033,7 @@
         "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/12830063853",
-        "hours": "lunes a domingo : 13:15 – 20:00"
+        "hours": "Mo-Su 13:15-20:00"
       }
     },
     {
@@ -57561,12 +57209,12 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue La Pallota de San Cristóbal",
+        "name": "La Pallota de San Cristóbal",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 30,
         "kmFromStart": 700.9,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/7675060891"
       }
@@ -57636,7 +57284,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/810070755",
-        "hours": "13:00-22:00"
+        "hours": "Jan-Dec"
       }
     },
     {
@@ -58626,10 +58274,10 @@
         "routeId": "camino-frances",
         "name": "Casa Garea",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 30,
         "kmFromStart": 720.8,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/11039916793"
       }
@@ -58668,7 +58316,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue de Ribadiso da Baixo",
+        "name": "Albergue de Ribadiso",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 30,
@@ -59009,10 +58657,10 @@
         "routeId": "camino-frances",
         "name": "La Casona de Nené",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 30,
         "kmFromStart": 724.7,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/7754920616"
       }
@@ -59215,10 +58863,10 @@
         "routeId": "camino-frances",
         "name": "Pensión del Peregrino",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 31,
         "kmFromStart": 725,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/3590651040"
       }
@@ -59261,7 +58909,7 @@
         "name": "Arzúa",
         "type": "town",
         "stageIndex": 30,
-        "kmFromStart": 725.0,
+        "kmFromStart": 725,
         "icon": "town",
         "elevation": 380,
         "credentialStamp": true,
@@ -60142,7 +59790,8 @@
         "kmFromStart": 744.9,
         "icon": "guesthouse",
         "source": "osm",
-        "osmId": "node/822081986"
+        "osmId": "node/822081986",
+        "hours": "Jan-Dec"
       }
     },
     {
@@ -60165,7 +59814,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/822082039",
-        "hours": "Mar-Oct: 12:00-23:00"
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -60226,7 +59875,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Cruceiro de Pedrouzo",
+        "name": "Albergue Cruceiro do Pedrouzo",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 32,
@@ -60318,7 +59967,7 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "REM hostel",
+        "name": "REM Hostel",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 32,
@@ -60432,10 +60081,10 @@
         "routeId": "camino-frances",
         "name": "Pensión Pedrouzo",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 32,
         "kmFromStart": 744.9,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/10945022305"
       }
@@ -60476,10 +60125,10 @@
         "routeId": "camino-frances",
         "name": "Noja Rooms",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 32,
         "kmFromStart": 744.9,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/11974628976"
       }
@@ -60763,10 +60412,10 @@
         "routeId": "camino-frances",
         "name": "Pensión Dorotea",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 32,
         "kmFromStart": 752.2,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/10920575828"
       }
@@ -61802,7 +61451,7 @@
         },
         "type": "viewpoint",
         "stageIndex": 32,
-        "kmFromStart": 760.0,
+        "kmFromStart": 760,
         "icon": "viewpoint",
         "description": "First viewpoint of Santiago's cathedral spires.",
         "elevation": 370,
@@ -62099,30 +61748,29 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/2465490360",
-        "hours": "9:00-23:30"
+        "hours": "09:00-23:30"
       }
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node2627367668",
+      "id": "wp-osm-accommodation-node9959453317",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.5259351,
-          42.8866935
+          -8.5260769,
+          42.8866668
         ]
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Albergue Acuario",
+        "name": "A Fonte de Compostela",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 32,
-        "kmFromStart": 760.3,
+        "kmFromStart": 761.9,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/2627367668",
-        "hours": "09:00-24:00"
+        "osmId": "node/9959453317"
       }
     },
     {
@@ -63363,7 +63011,8 @@
         "kmFromStart": 761.9,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/2598616020"
+        "osmId": "node/2598616020",
+        "hours": "Mar-Nov"
       }
     },
     {
@@ -64839,32 +64488,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node5775911316",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.5449122,
-          42.8841838
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue para Peregrinos e Xente sen Recursos Xoán XXIII",
-        "nameLocalized": {
-          "es": "Albergue para Peregrinos y Personas sin Recursos Xoán XXIII",
-          "gl": "Albergue para Peregrinos e Xente sen Recursos Xoán XXIII"
-        },
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 32,
-        "kmFromStart": 763.2,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/5775911316"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-food-node11461272191",
       "geometry": {
         "type": "Point",
@@ -64919,12 +64542,12 @@
       },
       "properties": {
         "routeId": "camino-frances",
-        "name": "Hospedería San Martin Pinario",
+        "name": "Hospedería San Martín Pinario",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 32,
         "kmFromStart": 763.3,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/10873286105"
       }
@@ -65768,10 +65391,10 @@
         "routeId": "camino-frances",
         "name": "Hostal Costa Azul",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 32,
         "kmFromStart": 763.6,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/12090095469"
       }

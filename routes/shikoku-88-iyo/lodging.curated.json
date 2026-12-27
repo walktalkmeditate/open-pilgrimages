@@ -40,7 +40,15 @@
       "name": "Hotel Matsuya"
     },
     "node/13904553783": {
-      "name": "Tomiya"
+      "name": "Tomiya",
+      "set": {
+        "notice": "We found no recent sign of it, and it is missing from the prefecture’s December 2025 list of licensed inns.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.pref.ehime.jp/opendata-catalog/dataset/2312.html",
+        "https://ainantriathlon.jp/accommodations/"
+      ]
     },
     "node/12090000167": {
       "name": "Uwajima Youth Hostel Mori no Yado"
@@ -79,7 +87,16 @@
       "name": "Henro-yado OHESO"
     },
     "node/8374601817": {
-      "name": "Kokumin Shukusha Furuiwayasō"
+      "name": "Kokumin Shukusha Furuiwayasō",
+      "set": {
+        "notice": "It may close in snow, so call first in winter.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://furuiwaya.com/hotspring",
+        "https://www.iyokannet.jp/spot/441",
+        "https://ohenrocompass.com/ja/%e5%ae%bf%e6%b3%8a%e3%82%ac%e3%82%a4%e3%83%89/%e5%ae%bf%e6%a4%9c%e7%b4%a2/"
+      ]
     },
     "node/9858244046": {
       "name": "Eco-yado Mikan"
@@ -169,13 +186,57 @@
       "name": "Kyūkamura Setouchi-Tōyo"
     },
     "node/12944733844": {
-      "name": "Guesthouse BEKKU"
+      "name": "Guesthouse BEKKU",
+      "set": {
+        "notice": "Closed from February 27 to March 6, 2027.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://r.goope.jp/3820612311/info",
+        "https://www.pref.ehime.jp/uploaded/attachment/195977.pdf"
+      ]
     },
     "node/12948927058": {
       "name": "Hotel AZ Ehime Doi Inter"
     },
     "way/410319886": {
       "name": "Hotel Grand Forêt"
+    },
+    "node/11535055770": {
+      "set": {
+        "notice": "Its website says it is closed for now.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://tabiyado-maruichi.wixsite.com/mysite"
+      ]
+    },
+    "node/4758834167": {
+      "hide": true,
+      "note": "Closed: its owners moved to Shodoshima in 2018 (https://www.senguesthouse.com/blog; https://guesthouse-hostel.com/guesthouse/senguesthouse-matsuyama/)"
+    },
+    "node/11402656769": {
+      "hide": true,
+      "note": "Closed for good in autumn 2026 (https://blog.iyohenro.jp/%E3%80%90%E5%AE%BF%E6%83%85%E5%A0%B1%E3%83%BB%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91%E5%AE%BF%E6%B3%8A%E6%96%BD%E8%A8%AD%E3%80%80%E9%96%89%E5%BA%97%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/; https://henro88map.com/wp-content/uploads/2026/10/Shikoku-Japan-88-Route-Guide-2025-Update-November-2026.pdf)"
+    },
+    "node/11564088770": {
+      "hide": true,
+      "note": "An unnamed campsite with no operator or rules to be found (https://soravan.jp/ja/camps/n11564088770)"
+    },
+    "node/5923663885": {
+      "set": {
+        "notice": "We found no recent sign of it, and it is missing from the prefecture’s December 2025 list of licensed inns.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://ameblo.jp/kayou-s/entry-12001985753.html",
+        "https://www.pref.ehime.jp/opendata-catalog/dataset/2312.html",
+        "https://www.we-love-uchiko.jp/stay/?sort=newer"
+      ]
+    },
+    "node/8323941448": {
+      "hide": true,
+      "note": "Missing from the prefecture’s December 2025 list of licensed inns (https://www.pref.ehime.jp/opendata-catalog/dataset/2312.html; https://www.pref.ehime.jp/uploaded/attachment/195977.pdf)"
     }
   },
   "added": [
@@ -234,10 +295,12 @@
           "url": "http://www.yamashiroyaryokan.jp/"
         },
         "capacity": 25,
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27",
+        "notice": "Closed from December 25, 2026 to January 4, 2027."
       },
       "sources": [
-        "https://ainan-marugoto.jp/stay/misyo/"
+        "https://ainan-marugoto.jp/stay/misyo/",
+        "http://www.yamashiroyaryokan.jp/"
       ]
     },
     {
@@ -1059,6 +1122,27 @@
       "sources": [
         "http://www.shikochu-kankou.jp/%E6%B3%8A%E3%81%BE%E3%82%8B/%E3%81%A4%E3%82%8B%E3%82%84%E6%97%85%E9%A4%A8/"
       ]
+    },
+    {
+      "id": "tobeya-mima",
+      "name": "Minshuku Tōbeya",
+      "native": "民宿とうべや",
+      "subtype": "guesthouse",
+      "coordinates": [
+        132.578189,
+        33.312596
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+81895582382"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://min88.jp/inn/959/",
+        "https://www.foodbus.jp/data/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82/3/"
+      ]
     }
   ],
   "localities": {
@@ -1092,6 +1176,8 @@
     "http://hotel-lunapark.com/index.php",
     "http://www.hotel-katuragi.jp/index.shtml",
     "https://dear-u-uwajima-ghc.studio.site/",
-    "https://www.kuma-furusato.com/"
+    "https://www.kuma-furusato.com/",
+    "https://tokiwasou.sakura.ne.jp/",
+    "https://hojosuigun.com/"
   ]
 }

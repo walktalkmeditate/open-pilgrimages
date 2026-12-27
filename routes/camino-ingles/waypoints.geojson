@@ -4330,7 +4330,7 @@
       },
       "properties": {
         "routeId": "camino-ingles",
-        "name": "Albergue Casa de acogida San José",
+        "name": "Albergue Casa de Acogida San José",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 1,
@@ -4820,10 +4820,10 @@
         "routeId": "camino-ingles",
         "name": "Albergue Río Eume",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "stageIndex": 2,
         "kmFromStart": 27.9,
-        "icon": "guesthouse",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/9788339017"
       }
@@ -6902,7 +6902,7 @@
       },
       "properties": {
         "routeId": "camino-ingles",
-        "name": "Casa Rural",
+        "name": "Casa Rural Dona María",
         "type": "accommodation",
         "subtype": "guesthouse",
         "stageIndex": 4,
@@ -6931,7 +6931,8 @@
         "kmFromStart": 79.2,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/6600806573"
+        "osmId": "node/6600806573",
+        "hours": "13:00-22:00"
       }
     },
     {
@@ -7144,7 +7145,7 @@
       },
       "properties": {
         "routeId": "camino-ingles",
-        "name": "Albergue turistico Fogar da Chisca",
+        "name": "Albergue Ultreia et Suseia",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 5,
@@ -7210,7 +7211,7 @@
       },
       "properties": {
         "routeId": "camino-ingles",
-        "name": "Hospedaxe Miras",
+        "name": "Hospedaxe Mirás",
         "type": "accommodation",
         "subtype": "hotel",
         "stageIndex": 5,
@@ -7256,10 +7257,10 @@
         "routeId": "camino-ingles",
         "name": "Hostel Sigüeiro",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "stageIndex": 5,
         "kmFromStart": 96.9,
-        "icon": "hotel",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/5102184421",
         "hours": "24/7"
@@ -9758,32 +9759,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node5775911316",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.5449122,
-          42.8841838
-        ]
-      },
-      "properties": {
-        "routeId": "camino-ingles",
-        "name": "Albergue para Peregrinos e Xente sen Recursos Xoán XXIII",
-        "nameLocalized": {
-          "es": "Albergue para Peregrinos y Personas sin Recursos Xoán XXIII",
-          "gl": "Albergue para Peregrinos e Xente sen Recursos Xoán XXIII"
-        },
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 5,
-        "kmFromStart": 110.5,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/5775911316"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-food-node1849980594",
       "geometry": {
         "type": "Point",
@@ -10463,12 +10438,12 @@
       },
       "properties": {
         "routeId": "camino-ingles",
-        "name": "Hospedería San Martin Pinario",
+        "name": "Hospedería San Martín Pinario",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 5,
         "kmFromStart": 111.3,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/10873286105"
       }
@@ -10619,10 +10594,10 @@
         "routeId": "camino-ingles",
         "name": "Hostal Costa Azul",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 5,
         "kmFromStart": 111.5,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/12090095469"
       }

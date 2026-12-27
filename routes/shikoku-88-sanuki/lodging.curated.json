@@ -80,7 +80,22 @@
       "name": "Hotel Route Inn"
     },
     "node/2000655100": {
-      "name": "Yashima Royal Hotel"
+      "name": "Hotel Taiyo Noen Yashima",
+      "set": {
+        "nameLocalized": {
+          "ja": "ホテルたいよう農園 屋島"
+        },
+        "contact": {
+          "phone": "+81878135100",
+          "url": "https://hotel.taiyo-noen.com/yashima/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://hotel.taiyo-noen.com/yashima/",
+        "https://min88.jp/inn/5775/",
+        "https://henro88map.com/wp-content/uploads/2026/10/Shikoku-Japan-88-Route-Guide-2025-Update-November-2026.pdf"
+      ]
     },
     "node/12291399308": {
       "name": "Hirose Ryokan"
@@ -109,6 +124,42 @@
     "way/311054111": {
       "hide": true,
       "note": "Minshuku Tsushimaya (way/311054110) again, 11 m away"
+    },
+    "node/11416744269": {
+      "set": {
+        "notice": "Closed from December 26, 2026 to January 3, 2027, and on some weekends. Its website lists the days.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://yasokubo.com"
+      ]
+    },
+    "node/11483146769": {
+      "set": {
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://min88.jp/inn/26140/",
+        "https://ohenrocompass.com/ja/%e5%ae%bf%e6%b3%8a%e3%82%ac%e3%82%a4%e3%83%89/%e5%ae%bf%e6%a4%9c%e7%b4%a2/"
+      ],
+      "name": "Oyado & Cafe Bar Moka"
+    },
+    "node/5980700786": {
+      "set": {
+        "nameLocalized": {
+          "ja": "本大ビジネスホテル"
+        },
+        "contact": {
+          "phone": "+81875241384"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://tabist.co.jp/h/B37HKNJ",
+        "https://min88.jp/inn/6277/",
+        "https://ohenrocompass.com/ja/%e5%ae%bf%e6%b3%8a%e3%82%ac%e3%82%a4%e3%83%89/%e5%ae%bf%e6%a4%9c%e7%b4%a2/"
+      ],
+      "name": "Hondai Business Hotel"
     }
   },
   "added": [

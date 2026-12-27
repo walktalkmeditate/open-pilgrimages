@@ -11364,10 +11364,10 @@
         "routeId": "camino-norte",
         "name": "Albergue Augusto & Daughter",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "stageIndex": 4,
         "kmFromStart": 92.2,
-        "icon": "guesthouse",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/6746285680"
       }
@@ -11496,7 +11496,8 @@
         "kmFromStart": 92.5,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/4358935591"
+        "osmId": "node/4358935591",
+        "hours": "Mar 13-Oct 18: 15:00-22:00"
       }
     },
     {
@@ -13569,10 +13570,10 @@
           "eu": "Pozueta baserria"
         },
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "stageIndex": 5,
         "kmFromStart": 123.2,
-        "icon": "guesthouse",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/7589779710"
       }
@@ -16158,28 +16159,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node4847061832",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9190096,
-          43.2593563
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Albergue de Peregrinos Santa Cruz de Begoña",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 6,
-        "kmFromStart": 146.9,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/4847061832"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-water_source-node6435505541",
       "geometry": {
         "type": "Point",
@@ -17784,7 +17763,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Hotel Bilbi",
+        "name": "Bilbi",
         "type": "accommodation",
         "subtype": "hotel",
         "stageIndex": 7,
@@ -18784,10 +18763,10 @@
         "routeId": "camino-norte",
         "name": "Bilbao Central Hostel",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "stageIndex": 7,
         "kmFromStart": 149.3,
-        "icon": "guesthouse",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/4746883712"
       }
@@ -20969,24 +20948,25 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node11760350286",
+      "id": "wp-osm-accommodation-way53753545",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.9502515,
-          43.2609731
+          -2.9482034,
+          43.2605235
         ]
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Hotel Ilunion San Mamés",
+        "name": "Hotel ILUNION San Mamés",
         "type": "accommodation",
         "subtype": "hotel",
         "stageIndex": 7,
         "kmFromStart": 150.5,
         "icon": "hotel",
         "source": "osm",
-        "osmId": "node/11760350286"
+        "osmId": "way/53753545",
+        "hours": "24/7"
       }
     },
     {
@@ -22636,7 +22616,8 @@
         "kmFromStart": 158.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/6612955137"
+        "osmId": "node/6612955137",
+        "hours": "Jun 1-Sep 30: 15:00-21:30"
       }
     },
     {
@@ -27856,28 +27837,6 @@
         "icon": "fountain",
         "source": "osm",
         "osmId": "node/1416888145"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node3390892932",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.0202189,
-          43.3165317
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Hostal La Guía",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 8,
-        "kmFromStart": 167.6,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/3390892932"
       }
     },
     {
@@ -33723,10 +33682,10 @@
         "routeId": "camino-norte",
         "name": "Hostal El Cantal",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 10,
         "kmFromStart": 233.4,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/8849868115"
       }
@@ -34119,10 +34078,10 @@
         "routeId": "camino-norte",
         "name": "Albergue",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "stageIndex": 10,
         "kmFromStart": 240.7,
-        "icon": "guesthouse",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/3614817963"
       }
@@ -37039,7 +36998,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Hoster B&B&B",
+        "name": "Hostel Royalty",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 12,
@@ -37063,10 +37022,10 @@
         "routeId": "camino-norte",
         "name": "Hostal Cabo Mayor",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 12,
         "kmFromStart": 277.3,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/1438188790"
       }
@@ -37223,10 +37182,10 @@
         "routeId": "camino-norte",
         "name": "Hostal La Mexicana",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 12,
         "kmFromStart": 277.3,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/4124214049"
       }
@@ -38954,10 +38913,10 @@
         "routeId": "camino-norte",
         "name": "Hostal Mimosa",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 12,
         "kmFromStart": 278.9,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/4124214053"
       }
@@ -42526,7 +42485,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue juvenil Gargantía",
+        "name": "Albergue juvenil Ruiloba",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 13,
@@ -44454,7 +44413,8 @@
         "kmFromStart": 364.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/11220658653"
+        "osmId": "node/11220658653",
+        "hours": "Apr-Oct: from 14:30, closed Saturdays and all of August"
       }
     },
     {
@@ -46978,28 +46938,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node3676328244",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.9884401,
-          43.4468767
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Casa Belen",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 16,
-        "kmFromStart": 411.2,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/3676328244"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-food-node5339704812",
       "geometry": {
         "type": "Point",
@@ -48765,7 +48703,8 @@
         "kmFromStart": 444.8,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/5310299923"
+        "osmId": "node/5310299923",
+        "hours": "May-Oct"
       }
     },
     {
@@ -49410,28 +49349,6 @@
         "icon": "church",
         "source": "osm",
         "osmId": "node/3677474616"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node4847209267",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.4450507,
-          43.4655277
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Albergue de Peregrinos La Ferreria",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 19,
-        "kmFromStart": 456.7,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/4847209267"
       }
     },
     {
@@ -55828,7 +55745,8 @@
         "kmFromStart": 509,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/3111132782"
+        "osmId": "node/3111132782",
+        "hours": "Apr-Oct: 13:00-22:00; Nov-Mar: from 16:00"
       }
     },
     {
@@ -57558,7 +57476,8 @@
         "kmFromStart": 515.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/13159369505"
+        "osmId": "node/13159369505",
+        "hours": "Jan-Dec"
       }
     },
     {
@@ -57851,7 +57770,8 @@
         "kmFromStart": 516.7,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/4957191527"
+        "osmId": "node/4957191527",
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -58225,7 +58145,8 @@
         "kmFromStart": 531.2,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/9826438394"
+        "osmId": "node/9826438394",
+        "hours": "Mar-Oct"
       }
     },
     {
@@ -58247,7 +58168,8 @@
         "kmFromStart": 531.4,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/3105749152"
+        "osmId": "node/3105749152",
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -58485,10 +58407,10 @@
         "routeId": "camino-norte",
         "name": "Hotel Álvaro",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "hotel",
         "stageIndex": 22,
         "kmFromStart": 536.5,
-        "icon": "hostel",
+        "icon": "hotel",
         "source": "osm",
         "osmId": "node/3777327947"
       }
@@ -59503,7 +59425,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "La Casona",
+        "name": "Albergue Via Vitae",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 25,
@@ -60287,7 +60209,8 @@
         "kmFromStart": 611,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/3807994761"
+        "osmId": "node/3807994761",
+        "hours": "Apr-Nov"
       }
     },
     {
@@ -60331,7 +60254,8 @@
         "kmFromStart": 611.2,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/4908638114"
+        "osmId": "node/4908638114",
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -62566,10 +62490,10 @@
         "routeId": "camino-norte",
         "name": "Albergue O Bisonte",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "stageIndex": 29,
         "kmFromStart": 672.5,
-        "icon": "guesthouse",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/3812269767"
       }
@@ -63031,14 +62955,15 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue Municipal de Vilaba",
+        "name": "Albergue de Peregrinos de Vilalba",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 30,
         "kmFromStart": 702,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/1414379561"
+        "osmId": "node/1414379561",
+        "hours": "13:00-22:00"
       }
     },
     {
@@ -63854,7 +63779,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue de Peregrinos",
+        "name": "Albergue de Peregrinos de Miraz",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 32,
@@ -63862,7 +63787,7 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/495679296",
-        "hours": "Mo-Su 15:00-22:30"
+        "hours": "Apr-Oct: from 14:00"
       }
     },
     {
@@ -63987,14 +63912,15 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue",
+        "name": "Albergue de Peregrinos de A Cabana",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 32,
         "kmFromStart": 752.5,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/6201643685"
+        "osmId": "node/6201643685",
+        "hours": "13:00-22:00"
       }
     },
     {
@@ -64192,7 +64118,8 @@
         "kmFromStart": 765.5,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/3158593831"
+        "osmId": "node/3158593831",
+        "hours": "13:00-22:00"
       }
     },
     {
@@ -64341,14 +64268,15 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue Boimorto",
+        "name": "Albergue de Peregrinos de Boimorto",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 33,
         "kmFromStart": 776.2,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/3782603309"
+        "osmId": "node/3782603309",
+        "hours": "13:00-22:00"
       }
     },
     {
@@ -64858,10 +64786,10 @@
         "routeId": "camino-norte",
         "name": "Pensión del Peregrino",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 33,
         "kmFromStart": 787.3,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/3590651040"
       }
@@ -64902,10 +64830,10 @@
         "routeId": "camino-norte",
         "name": "La Casona de Nené",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 33,
         "kmFromStart": 787.3,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/7754920616"
       }
@@ -64945,7 +64873,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue Municipal de Arzúa",
+        "name": "Albergue de Peregrinos de Arzúa",
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 33,

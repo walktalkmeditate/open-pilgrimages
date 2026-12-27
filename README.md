@@ -2,7 +2,7 @@
 
 A canonical, open-source dataset of pilgrimage routes worldwide.
 
-191,891 GPS points. 11,831 waypoints. 167 stages. 15 routes across 3 traditions. All structured as JSON and GeoJSON.
+191,891 GPS points. 11,800 waypoints. 167 stages. 15 routes across 3 traditions. All structured as JSON and GeoJSON.
 
 ## What's In the Box
 
@@ -12,12 +12,12 @@ The Route Points column counts `route.geojson` only. `route.main.geojson`, where
 
 | Route | Distance | Topology | Tradition | Route Points | Waypoints | Stats |
 |-------|----------|----------|-----------|-------------|-----------|-------|
-| [Camino Frances](routes/camino-frances/) | 764 km | Linear | Christian | 33,192 | 2,957 | 41 years (1985-2025) |
-| [Camino del Norte](routes/camino-norte/) | 788 km | Linear | Christian | 38,640 | 2,928 | 23 years (2003-2025) |
-| [Camino Primitivo](routes/camino-primitivo/) | 263 km | Linear | Christian | 13,303 | 732 | 23 years (2003-2025) |
-| [Camino Portugués (Central)](routes/camino-portugues/) | 243 km | Linear | Christian | 13,722 | 1,634 | 23 years (2003-2025) |
+| [Camino Frances](routes/camino-frances/) | 764 km | Linear | Christian | 33,192 | 2,940 | 41 years (1985-2025) |
+| [Camino del Norte](routes/camino-norte/) | 788 km | Linear | Christian | 38,640 | 2,924 | 23 years (2003-2025) |
+| [Camino Primitivo](routes/camino-primitivo/) | 263 km | Linear | Christian | 13,303 | 731 | 23 years (2003-2025) |
+| [Camino Portugués (Central)](routes/camino-portugues/) | 243 km | Linear | Christian | 13,722 | 1,631 | 23 years (2003-2025) |
 | [Camino Portugués da Costa (Coastal)](routes/camino-portugues/variants/coastal/) | 110 km | Linear | Christian | 5,546 | 1,043 | 23 years (2003-2025) |
-| [Camino Inglés](routes/camino-ingles/) | 112 km | Linear | Christian | 4,823 | 482 | 23 years (2003-2025) |
+| [Camino Inglés](routes/camino-ingles/) | 112 km | Linear | Christian | 4,823 | 481 | 23 years (2003-2025) |
 
 The Camino Portugués da Costa entry above covers the Portuguese section (Porto → Caminha ferry → A Guarda); the Spanish continuation through Oia/Baiona/Vigo/Redondela is planned for a future release. The Camino Inglés also ships an A Coruña start variant stub, and the Camino Portugués ships Espiritual and Lisboa variant stubs — each with metadata only, full geometry/stages planned for future releases.
 
@@ -49,9 +49,9 @@ pilgrimage.
 | Route | Distance | Topology | Tradition | Route Points | Waypoints | Stats |
 |-------|----------|----------|-----------|-------------|-----------|-------|
 | [Awa (Temples 1-23)](routes/shikoku-88-awa/) | 154.5 km | Linear | Buddhist | 7,660 | 195 | — |
-| [Tosa (Temples 23-39)](routes/shikoku-88-tosa/) | 418.5 km | Linear | Buddhist | 16,190 | 369 | — |
-| [Iyo (Temples 39-65)](routes/shikoku-88-iyo/) | 365.7 km | Linear | Buddhist | 14,893 | 938 | — |
-| [Sanuki (Temples 65-88, and the return to Temple 1)](routes/shikoku-88-sanuki/) | 202.2 km | Linear | Buddhist | 9,678 | 385 | — |
+| [Tosa (Temples 23-39)](routes/shikoku-88-tosa/) | 418.5 km | Linear | Buddhist | 16,190 | 368 | — |
+| [Iyo (Temples 39-65)](routes/shikoku-88-iyo/) | 365.7 km | Linear | Buddhist | 14,893 | 935 | — |
+| [Sanuki (Temples 65-88, and the return to Temple 1)](routes/shikoku-88-sanuki/) | 202.2 km | Linear | Buddhist | 9,678 | 384 | — |
 
 The Stats column is empty on purpose: what the bureaus publish is measured over the
 whole circuit, not per province, so the 21-year completion series lives in the
@@ -96,7 +96,7 @@ and the gap between the Binasco tracks are documented in the [route guide](docs/
 
 **Layer 1 — Geometry:** Full-resolution GPS trails from OpenStreetMap. Not simplified stage endpoints — actual trail paths with 3k-39k coordinate points per route.
 
-**Layer 2 — Logistics:** 11,831 waypoints including water sources, pharmacies, hospitals, accommodation, restaurants, convenience stores, bus stops, and train stations. All but three carry a `stageIndex` and all but six a `kmFromStart`, for route-aware queries. All six exceptions are Kumano Kodō (Nakahechi) waypoints that its walked line does not reach.
+**Layer 2 — Logistics:** 11,800 waypoints including water sources, pharmacies, hospitals, accommodation, restaurants, convenience stores, bus stops, and train stations. All but three carry a `stageIndex` and all but six a `kmFromStart`, for route-aware queries. All six exceptions are Kumano Kodō (Nakahechi) waypoints that its walked line does not reach.
 
 **Layer 3 — Cultural & Spiritual:** Credential systems (Compostela, nokyocho, Dual Pilgrim), sacred site protocols, cultural practices, associated literature, and interior journey narratives per stage.
 

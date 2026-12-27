@@ -148,6 +148,357 @@
         "https://www.caminodesantiago.gal/es/recurso/190621000388/albergue-de-peregrinos-de-poulo",
         "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
       ]
+    },
+    "node/6709456958": {
+      "set": {
+        "contact": {
+          "phone": "+34981577437",
+          "url": "http://www.hotelcapitaldegalicia.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://www.hotelcapitaldegalicia.com/"
+      ]
+    },
+    "node/836776252": {
+      "set": {
+        "contact": {
+          "phone": "+34629565362",
+          "url": "http://www.hotelsanvicente.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://www.hotelsanvicente.com/"
+      ]
+    },
+    "way/193327496": {
+      "set": {
+        "notice": "Closed for renovation until February 2027.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://sanmiguelsantiago.com/"
+      ]
+    },
+    "way/189084164": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.campingascancelas.com/"
+      ]
+    },
+    "way/25722151": {
+      "set": {
+        "contact": {
+          "phone": "+34981430270"
+        },
+        "checkedOn": "2026-12-27",
+        "notice": "To get in, register at the tourist office during its opening hours. Closed from December 25, 2026 to January 1, 2027."
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-ingles/albergue-peregrinos-pontedeume/",
+        "https://www.pontedeume.gal/es/project/albergue-de-peregrinos/",
+        "https://pontedeumeturismo.es/albergue-de-peregrinos/"
+      ]
+    },
+    "node/2954966077": {
+      "set": {
+        "contact": {
+          "phone": "+34638177894"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-ingles/albergue-ultreia-et-suseia-sigueiro/",
+        "https://albergueultreiaetsuseia.es/"
+      ]
+    },
+    "way/375706430": {
+      "hide": true,
+      "note": "A love hotel, though it also sells rooms for the night (https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx; https://motelpuntacana.com/)"
+    },
+    "node/3010889027": {
+      "set": {
+        "notice": "For pilgrims only. Call when you arrive to get the door code.",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34644035292"
+        }
+      },
+      "sources": [
+        "https://turismo.marinasbetanzos.gal/puntos-de-interes/albergue-de-peregrinos-de-presedo/",
+        "https://caminodesantiago.consumer.es/albergue/albergue-de-peregrinos-de-presedo",
+        "https://guiarutas.es/caminos/ingles/etapa-3-betanzos-bruma/"
+      ]
+    },
+    "node/4285801589": {
+      "set": {
+        "contact": {
+          "phone": "+34608581296"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
+        "https://www.turismo.gal/recurso/-/detalle/33664/el-ferrol?ctre=135&langId=en_US&tp=67",
+        "https://hospedajeferrol.com/"
+      ]
+    },
+    "way/886278622": {
+      "set": {
+        "contact": {
+          "phone": "+34633923525"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.peregrino.online/en/english-way/alojamientos/casa-san-pedro-ordes-ordes/",
+        "https://www.backpackersbible.com/spain/en/hostels/camino-de-santiago"
+      ]
+    },
+    "node/4773459313": {
+      "hide": true,
+      "note": "Closed (https://www.alberguescaminosantiago.com/camino-frances/guia-albergues/albergue-basquinos-45-santiago-compostela/; https://www.rayyrosa.com/albergue-basquinos-45; https://www.caminoguide.net/guide/santiago-de-compostela; https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv)"
+    },
+    "node/2598587758": {
+      "set": {
+        "subtype": "hotel",
+        "contact": {
+          "phone": "+34664190138",
+          "url": "https://hotelgaio7.es/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-frances/guia-albergues/albergue-roots-boots-santiago-de-compostela-la-coruna/",
+        "https://www.hotelgaio7.es/en/",
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv",
+        "https://www.rayyrosa.com/albergue-roots-boots"
+      ],
+      "name": "Hotel Gaio 7"
+    },
+    "way/457328040": {
+      "set": {
+        "contact": {
+          "phone": "+34981330226"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "The website on file now shows unrelated content (checked December 27, 2026)"
+      ]
+    },
+    "node/4199546389": {
+      "hide": true,
+      "note": "Closed (https://www.alberguescaminosantiago.com/albergue-monterrey-santiago/; http://www.alberguemonterrey.es; https://pilgrim8.com/camino-frances/santiago-de-compostela/albergue-monterrey)"
+    },
+    "node/2627367668": {
+      "hide": true,
+      "note": "Now A Fonte de Compostela (node/9959453317), 12 m away (https://www.alberguescaminosantiago.com/2023/06/albergues-cerrados/; https://pilgrim8.com/camino-frances/santiago-de-compostela/a-fonte-de-compostela)"
+    },
+    "node/5775911316": {
+      "hide": true,
+      "note": "A shelter for people without means, not for walkers. Its own site asks travelers who can pay not to use it. (https://www.centrojuanxxiii.org/gl/albergue-juan-xxiii)"
+    },
+    "way/193133652": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "Searched December 27, 2026: no current source names it"
+      ]
+    },
+    "node/12626280090": {
+      "set": {
+        "subtype": "guesthouse",
+        "notice": "A review site lists it as closed for now. Call before counting on it.",
+        "contact": {
+          "phone": "+34981309686",
+          "url": "https://www.luscofusco.es/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.luscofusco.es/"
+      ]
+    },
+    "way/193117478": {
+      "set": {
+        "subtype": "guesthouse",
+        "contact": {
+          "phone": "+34981194374",
+          "url": "https://www.hotelsantiagodecompostelaoxfordsuites.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.hotelsantiagodecompostelaoxfordsuites.com/"
+      ]
+    },
+    "way/542929715": {
+      "set": {
+        "subtype": "guesthouse",
+        "contact": {
+          "phone": "+34981576487",
+          "url": "https://www.hostalparrilladaopatron.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.paxinasgalegas.es/o-patron-225605em.html",
+        "https://www.hostalparrilladaopatron.com/es/habitaciones"
+      ]
+    },
+    "node/10873286105": {
+      "set": {
+        "subtype": "guesthouse",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.caminosleeps.com/en/properties/hospederia-san-martin-pinario.html"
+      ]
+    },
+    "node/12090095469": {
+      "set": {
+        "subtype": "guesthouse",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.hoteldiario.com/hostal-costa-azul/"
+      ]
+    },
+    "node/12097712312": {
+      "set": {
+        "subtype": "guesthouse",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.paxinasgalegas.es/ararat-603419em.html"
+      ]
+    },
+    "way/193319769": {
+      "set": {
+        "subtype": "guesthouse",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34881183034"
+        },
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      },
+      "sources": [
+        "https://pensioncodice.com/",
+        "https://www.paxinasgalegas.es/o-codice-623933em.html"
+      ]
+    },
+    "node/6592082585": {
+      "set": {
+        "contact": {
+          "phone": "+34881067936",
+          "url": "https://www.alberguesixtos.com"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://pilgrim8.com/camino-frances/santiago-de-compostela/sixtos-no-caminho",
+        "https://www.alberguescaminosantiago.com/albergue-sixtos-no-caminho-santiago/"
+      ]
+    },
+    "node/2465494569": {
+      "set": {
+        "contact": {
+          "phone": "+34881092981",
+          "url": "http://www.fogarteodomiro.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://pilgrim8.com/camino-frances/santiago-de-compostela/o-fogar-de-teodomiro",
+        "https://www.alberguescaminosantiago.com/albergue-o-fogar-de-teodomiro-santiago/"
+      ]
+    },
+    "node/13361073301": {
+      "set": {
+        "contact": {
+          "phone": "+34881974992"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      },
+      "sources": [
+        "https://santiagokm0.es/",
+        "https://pilgrim8.com/camino-frances/santiago-de-compostela/albergue-santiago-km0",
+        "https://www.caminosleeps.com/en/properties/albergue-santiago-km-0.html"
+      ]
+    },
+    "node/2598616020": {
+      "set": {
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.laestrelladesantiago.es/",
+        "https://pilgrim8.com/camino-frances/santiago-de-compostela/la-estrella-de-santiago"
+      ]
     }
   },
   "added": [
@@ -293,6 +644,8 @@
     "https://residenciaportanova.com/",
     "https://www.alberguemonterrey.es/",
     "https://www.compostelawelcome.com/mafer/es/",
-    "https://www.meiga-backpackers.es/welcome"
+    "https://www.meiga-backpackers.es/welcome",
+    "https://www.casalois.com/",
+    "https://alberguescaminosantiago.com/"
   ]
 }

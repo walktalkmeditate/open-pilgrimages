@@ -75,28 +75,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node11413648269",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.6289346,
-          33.9863036
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "Ohenro House Moriso",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 0,
-        "kmFromStart": 5.8,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/11413648269"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-transport-node3152606489",
       "geometry": {
         "type": "Point",
@@ -784,7 +762,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "本木ビジネスホテル",
+        "name": "Hondai Business Hotel",
         "type": "accommodation",
         "subtype": "hotel",
         "stageIndex": 1,

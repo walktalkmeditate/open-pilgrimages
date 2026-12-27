@@ -4254,10 +4254,10 @@
         "icon": "hotel",
         "source": "osm",
         "osmId": "node/5583293623",
-        "hours": "24/7",
         "nameLocalized": {
           "ja": "宇和島オリエンタルホテル"
-        }
+        },
+        "hours": "24/7"
       }
     },
     {
@@ -6520,28 +6520,6 @@
         "source": "osm",
         "osmId": "node/5108247621",
         "hours": "Mo-Su 09:00-22:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node5920323187",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.5144225,
-          33.3631997
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Matsuya Ryokan",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "stageIndex": 3,
-        "kmFromStart": 92,
-        "icon": "hotel",
-        "source": "osm",
-        "osmId": "node/5920323187"
       }
     },
     {
@@ -10231,7 +10209,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-iyo",
-        "name": "Yurano no mori",
+        "name": "Tentsuki Place Yurano no Mori",
         "type": "accommodation",
         "subtype": "guesthouse",
         "stageIndex": 5,
@@ -13549,28 +13527,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node4758834167",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.7828995,
-          33.8534807
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Sen Guesthouse",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 8,
-        "kmFromStart": 211.9,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/4758834167"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-food-node5603129031",
       "geometry": {
         "type": "Point",
@@ -15677,10 +15633,10 @@
         "routeId": "shikoku-88-iyo",
         "name": "Hōjō Suigun Youth Hostel",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hostel",
         "stageIndex": 9,
         "kmFromStart": 234.3,
-        "icon": "guesthouse",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/11535058569"
       }
@@ -19825,28 +19781,6 @@
         "nameLocalized": {
           "ja": "氷見"
         }
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node11402656769",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.1295083,
-          33.8953248
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Guesthouse Himi",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 11,
-        "kmFromStart": 316.6,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/11402656769"
       }
     },
     {

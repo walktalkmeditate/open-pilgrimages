@@ -1481,7 +1481,7 @@
     {
       "id": "wp-osm-accommodation-node4284690702",
       "kind": "bed",
-      "name": "Hotel Bilbi",
+      "name": "Bilbi",
       "at": {
         "lat": 43.254744,
         "lon": -2.925983
@@ -2788,17 +2788,6 @@
       "offLineMeters": 93.9
     },
     {
-      "id": "wp-osm-accommodation-node11760350286",
-      "kind": "bed",
-      "name": "Hotel Ilunion San Mamés",
-      "at": {
-        "lat": 43.260973,
-        "lon": -2.950251
-      },
-      "frac": 0.1474083364291036,
-      "offLineMeters": 224.2
-    },
-    {
       "id": "wp-osm-water_source-node3853258903",
       "kind": "water",
       "name": "Unnamed",
@@ -3754,6 +3743,17 @@
       },
       "frac": 0.635968322018712,
       "offLineMeters": 97.4
+    },
+    {
+      "id": "wp-osm-supply-node5357545025",
+      "kind": "supply",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.287856,
+        "lon": -2.996457
+      },
+      "frac": 0.6368705714187075,
+      "offLineMeters": 248.3
     },
     {
       "id": "wp-osm-supply-node5357545024",

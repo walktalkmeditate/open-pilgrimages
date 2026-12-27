@@ -609,13 +609,1442 @@
         "reservable": false,
         "hours": "13:00-22:00",
         "capacity": 54,
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34660396824"
+        }
       },
       "sources": [
         "https://www.caminodesantiago.gal/es/recurso/280380541/albergue-de-peregrinos-de-arzua",
-        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf",
+        "https://www.alberguescaminosantiago.com/camino-frances/albergue-de-peregrinos-de-arzua/",
+        "https://www.caminodesantiago.gal/es/red-publica-de-albergues"
       ],
       "name": "Albergue de Peregrinos de Arzúa"
+    },
+    "node/2464063712": {
+      "set": {
+        "contact": {
+          "phone": "+34981500581",
+          "url": "https://www.alberguevialactea.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguevialactea.com/"
+      ]
+    },
+    "node/2465135511": {
+      "set": {
+        "contact": {
+          "phone": "+34647020600",
+          "url": "http://arzua.albergueloscaminantes.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://arzua.albergueloscaminantes.com/"
+      ]
+    },
+    "node/620115518": {
+      "set": {
+        "contact": {
+          "phone": "+34647355455",
+          "url": "https://www.pensiondonostiarra.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.pensiondonostiarra.com/"
+      ]
+    },
+    "way/230824405": {
+      "set": {
+        "contact": {
+          "phone": "+34626335565",
+          "url": "https://www.campingderbymola.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.campingderbymola.com/"
+      ]
+    },
+    "node/4124214479": {
+      "set": {
+        "contact": {
+          "phone": "+34628919635",
+          "url": "https://urbansuitesantander.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://urbansuitesantander.com/"
+      ]
+    },
+    "node/4124214053": {
+      "set": {
+        "contact": {
+          "phone": "+34655778661",
+          "url": "http://www.hostalmimosa.com"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://www.hostalmimosa.com"
+      ]
+    },
+    "way/366099644": {
+      "set": {
+        "contact": {
+          "phone": "+34667822214",
+          "url": "https://www.rolisas.es/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.rolisas.es/"
+      ]
+    },
+    "node/13164840554": {
+      "set": {
+        "contact": {
+          "phone": "+34620788690",
+          "url": "https://www.casaconsuelo.es/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.casaconsuelo.es/"
+      ]
+    },
+    "way/219527786": {
+      "set": {
+        "contact": {
+          "phone": "+34982521751",
+          "url": "https://hrmontero.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://hrmontero.com/"
+      ]
+    },
+    "node/6485056371": {
+      "set": {
+        "contact": {
+          "phone": "+34625043654",
+          "url": "https://lamagiadelcamino.es"
+        },
+        "checkedOn": "2026-12-27",
+        "notice": "Closed for the season. The host takes bookings for 2027 from January 10."
+      },
+      "sources": [
+        "https://lamagiadelcamino.es"
+      ]
+    },
+    "way/53187371": {
+      "set": {
+        "notice": "Closed from November 9, 2026 to March 1, 2027.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.campingjaizkibel.com/"
+      ]
+    },
+    "way/45290812": {
+      "set": {
+        "hours": "Mar 1-Nov 15",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://oriokanpina.com"
+      ]
+    },
+    "way/75484112": {
+      "set": {
+        "notice": "Closed from December 20, 2026 to January 21, 2027.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.hotelalameda.net/es/zarautz/"
+      ]
+    },
+    "way/274736364": {
+      "set": {
+        "notice": "Closed from December 8, 2026 to February 12, 2027.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.campingzumaia.com"
+      ]
+    },
+    "node/651276085": {
+      "set": {
+        "hours": "Mar 19-Sep 18",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.campingitxaspe.com/"
+      ]
+    },
+    "way/221323402": {
+      "set": {
+        "notice": "Closed until Easter 2027.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.campingelrosal.com/"
+      ]
+    },
+    "way/183345523": {
+      "set": {
+        "notice": "Closed for the season.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://campinglapaz.com/"
+      ]
+    },
+    "way/234581934": {
+      "set": {
+        "hours": "Apr 22-Oct 18",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.campingtroenzo.com"
+      ]
+    },
+    "way/299039528": {
+      "set": {
+        "notice": "Closed until April 26, 2027.",
+        "contact": {
+          "url": "https://www.holacamp.net/destinos/camping-asturias/camping-luarca",
+          "phone": "+34930478966"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.holacamp.net/destinos/camping-asturias/camping-luarca"
+      ],
+      "name": "HolaCamp Luarca"
+    },
+    "way/1156157227": {
+      "set": {
+        "notice": "Closed for the season.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.campingotur.com"
+      ]
+    },
+    "way/36932542": {
+      "set": {
+        "hours": "Mar 23-Sep 19",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://camping-ribadesella.es/"
+      ]
+    },
+    "node/13159369505": {
+      "set": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://surfcampsalinas.com/"
+      ]
+    },
+    "way/316431922": {
+      "set": {
+        "contact": {
+          "phone": "+34942718180"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.hostalbaviera.com/"
+      ]
+    },
+    "node/4398968808": {
+      "hide": true,
+      "note": "The Beverly Park is on Gran Canaria, and its phone number is too (https://www.relaxia.net/de/contacto)"
+    },
+    "node/620138093": {
+      "set": {
+        "contact": {
+          "phone": "+34943830887",
+          "url": "https://www.itsasoa.eus/portfolio/txurruka-albergue-de-orio-2/?lang=es"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://orio.eus/informazioa/telefonoak/"
+      ]
+    },
+    "node/1796206192": {
+      "set": {
+        "contact": {
+          "phone": "+34684661467"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-peregrinos-la-isla/",
+        "https://www.turismocolunga.es/recurso/29-albergue-peregrinos-isla/",
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/albergues/albergues-de-peregrinos/albergue-de-peregrinos-de-la-isla"
+      ]
+    },
+    "node/4737897756": {
+      "hide": true,
+      "note": "Closed according to a map listing, and missing from the Basque register (https://www.euskadi.eus/web01-a2turism/es/ab63aAppWar/actividad/datos/BBI00008?locale=es)"
+    },
+    "node/817796748": {
+      "set": {
+        "hours": "Mar-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "contact": {
+          "phone": "+34697720759",
+          "url": "https://albergueamodino.com/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://albergueamodino.com/",
+        "https://caminoahora.com/albergues/arzua"
+      ],
+      "name": "Albergue Amodiño"
+    },
+    "node/3519700992": {
+      "set": {
+        "notice": "Sources disagree on whether it is still open. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://caminoahora.com/albergues/arzua",
+        "https://www.peregrino.online/camino-frances/alojamientos/albergue-pension-arzua/"
+      ]
+    },
+    "node/9024638259": {
+      "hide": true,
+      "note": "Jakobi (way/306879186) again, misplaced by 900 m: Irún has one pilgrim hostel (https://irunsantiago.com/albergue/; https://www.irun.org/es/entidades-servicios/25-albergue-de-peregrinos-de-la-asociacion-jacobea-irun-bidasoa-jakobi?iden=4303; https://www.caminodesantiago.me/community/threads/albergues-in-irun-and-san-sebastian.97738/)"
+    },
+    "way/171118116": {
+      "hide": true,
+      "note": "Closed since late 2022 (https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a; https://caminodesantiago.consumer.es/albergue/albergue-de-peregrinos-san-martin; https://www.caminodesantiago.me/community/threads/anyone-know-if-albergue-san-martin-in-orio-will-be-open-soon.79242/; https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628)"
+    },
+    "node/3390892932": {
+      "hide": true,
+      "note": "Closed (https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628; https://www.todosbiz.es/pensi%C3%B3n-la-gu%C3%ADa; https://www.portugalete.org/es-ES/PortugaleteComercial/paralaciudadania/GuiaComercial/Paginas/PensionLaGuia.aspx)"
+    },
+    "node/3676328244": {
+      "hide": true,
+      "note": "Closed: its owners stopped at the end of 2021 (https://kosmallasteinigamjakobsweg.wordpress.com/; https://www.caminodesantiago.me/community/threads/norte-accommodations-covid-updates.70255/; https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628)"
+    },
+    "node/4847209267": {
+      "hide": true,
+      "note": "Closed at the end of 2023 (https://davewhitson.com/donativo-based-albergues-on-the-norte-primitivo/; https://www.alberguescaminosantiago.com/2023/06/albergues-cerrados/; https://www.alberguescaminosantiago.com/camino-del-norte/albergue-la-ferreria-amandi/; https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628)"
+    },
+    "node/4847114758": {
+      "set": {
+        "notice": "Closed for years, with no reopening date given.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-peregrinos-santillana-del-mar/",
+        "https://www.cantabriatv.es/cultura/avi-hace-publica-perdida-ayuntamiento-santillana-mar-subvencion-24374-euros-rehabilitar-albergue-peregrinos/20231108121154041082.html",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "way/964566265": {
+      "set": {
+        "notice": "Closed until further notice, according to the abbey’s website.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.monasterioviaceli.com/hospeder%C3%ADa",
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-abadia-cisterciense-viaceli-cobreces/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/3674103049": {
+      "set": {
+        "notice": "Out of regular service since 2020. The town hall awarded a contract for building work in May 2026.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://contratos.gobierto.es/licitaciones/5121774",
+        "https://www.eldiariomontanes.es/region/occidental/ruiloba-sacara-licitacion-20211224204919-ntvo.html",
+        "https://contratos.gobierto.es/licitaciones/2547388"
+      ]
+    },
+    "node/5222972022": {
+      "set": {
+        "notice": "Sources disagree on whether it still takes pilgrims. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://irunsantiago.com/datos-y-normas/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/2158186481": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "Searched December 27, 2026: no current source names it"
+      ]
+    },
+    "node/1890577801": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://aytoruiloba.es/turismo/hosteleria-alojamientos-bares-y-restaurantes/",
+        "https://www.etapasdelcamino.es/localidad/pando/"
+      ]
+    },
+    "node/2688084990": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://alberguesasturjoven.com/",
+        "https://www.archivoespana.com/albergue-la-casona_19",
+        "https://alberguesasturjoven.com/albergue-para-asociaciones-de-diversidad-funcional-barato/"
+      ]
+    },
+    "way/1540978359": {
+      "set": {
+        "notice": "A farm estate that seems to rent holiday apartments. Call before counting on one night.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://turismodecantabria.com/alojamiento/finca-maria-luisa/",
+        "https://fincamarialuisacomillas.com/"
+      ]
+    },
+    "node/5310297723": {
+      "set": {
+        "notice": "Only its self-catering apartments are confirmed, not hostel beds. Call before counting on it.",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34671692095"
+        }
+      },
+      "sources": [
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a",
+        "https://www.turismoasturias.es/es/organiza-tu-viaje/donde-dormir/turismo-rural/apartamentos-rurales/punta-pestana-de-villahormes",
+        "https://www.llanes.es/es/content/descansa-apartamento-rural/apartamentos-punta-pestana",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-villahormes-hostel-villahormes/",
+        "https://www.puntapestana.es/"
+      ]
+    },
+    "node/2160061684": {
+      "set": {
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34722289194"
+        }
+      },
+      "sources": [
+        "https://turismo.euskadi.eus/es/alojamientos/urgull/webtur00-content/es/"
+      ],
+      "name": "Beach Break"
+    },
+    "node/2160061571": {
+      "set": {
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34943558939"
+        }
+      },
+      "sources": [
+        "https://turismo.euskadi.eus/es/alojamientos/pension-gran-bahia-bernardo/webtur00-content/es/"
+      ],
+      "name": "Amona Teresa"
+    },
+    "node/1387193868": {
+      "set": {
+        "contact": {},
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://turismo.santander.es/sites/default/files/2024-08/GuiaAlojamientosSantander2024_2.pdf",
+        "https://www.archivoespana.com/hostel-b-b-b_1Q"
+      ],
+      "name": "Hostel Royalty"
+    },
+    "way/165633667": {
+      "set": {
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-la-casa-verde-poo-de-llanes/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ],
+      "name": "La Casa Verde"
+    },
+    "node/4957191527": {
+      "set": {
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34611570284"
+        },
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      },
+      "sources": [
+        "https://casinasanmartin.com/",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-peregrinos-san-martin-de-laspra/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ],
+      "name": "Casina San Martín"
+    },
+    "node/10024311084": {
+      "set": {
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34623039270"
+        }
+      },
+      "sources": [
+        "https://www.viavitaealberguedeperegrinosdeotur.com/",
+        "https://wisepilgrim.com/es/accommodations/camino-del-norte/otur/albergue-via-vitae",
+        "https://localitybiz.es/23200311/la-casona-outur",
+        "https://peregrinia.com/rutas/camino-del-norte/albergues",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ],
+      "name": "Albergue Via Vitae"
+    },
+    "node/4847132934": {
+      "set": {
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34644815180"
+        },
+        "hours": "Apr-Sep",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      },
+      "sources": [
+        "https://wisepilgrim.com/en/accommodations/camino-del-norte/cadavedo/albergue-de-peregrinos-de-cadavedo",
+        "https://www.google.com.pr/travel/hotels/entity/CgsIn-fOl8z7zNaIARAB",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-peregrinos-cadavedo/",
+        "https://www.alberguescaminosantiago.com/2025/11/nuevas-inversiones-para-mas-confort-en-dos-albergues-de-asturias/",
+        "https://www.turismoluarcavaldes.es/camino-de-santiago/"
+      ],
+      "name": "Albergue de Peregrinos de Cadavedo"
+    },
+    "way/377429937": {
+      "set": {
+        "notice": "Usually opens only when the hostel in A Caridá is full. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/albergues/albergues-de-peregrinos/albergue-de-peregrinos-de-arboces-particular",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-peregrinos-la-caridad/",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-ES-CaminoDelNorte-EN-20260528.pdf",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/12172501206": {
+      "set": {
+        "notice": "Opens reliably only at Easter and in August and September. Call at other times.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://llanesinternationalhostel.com/",
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/albergues/albergues-turisticos/llanes-international-hostel",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-llanes-international-hostel-poo/"
+      ]
+    },
+    "node/4103579461": {
+      "set": {
+        "notice": "Many of its rooms go to students from September to June, so call first.",
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34985344450"
+        }
+      },
+      "sources": [
+        "https://www.hostaldonpelayo.com/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "way/179218764": {
+      "set": {
+        "notice": "There is no shop or bar in the village, so bring food. Closed from December to February.",
+        "checkedOn": "2026-12-27",
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/albergues/albergues-de-peregrinos/albergue-de-peregrinos-de-sebrayu",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-peregrinos-sebrayo/",
+        "https://caminodesantiago.asturias.es/albergues",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628",
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a"
+      ]
+    },
+    "node/4918982509": {
+      "set": {
+        "contact": {
+          "phone": "+34676519309"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      },
+      "sources": [
+        "https://www.diariovasco.com/oarsoaldea/pasaia/escala-magica-peregrinos-20260324204743-nt.html",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-peregrinos-santa-ana-pasajes-san-juan/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628",
+        "http://www.caminosnorte.org/cnalbtabla.html"
+      ]
+    },
+    "way/194288248": {
+      "set": {
+        "contact": {
+          "phone": "+34943327983"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-ES-CaminoDelNorte-EN-20260528.pdf",
+        "https://www.caminoninja.com/es/alojamientos/acogida-comunidad-doce-tribus-31097",
+        "http://caminosnorte.org/cnalbergues.html",
+        "https://www.caminodesantiago.me/community/threads/albergues-in-irun-and-san-sebastian.97738/"
+      ]
+    },
+    "way/59711239": {
+      "set": {
+        "contact": {
+          "phone": "+34943833701"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.asadorlagunak.com/asador-restaurante/",
+        "https://turismo.euskadi.eus/es/restaurantes/asador-lagunak/webtur00-content/es/",
+        "https://caminodesantiagodelnorte.com/en/lo/pension-lagunak-zarautz/"
+      ]
+    },
+    "way/604550906": {
+      "set": {
+        "contact": {
+          "phone": "+34946253150"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.andiketxe.com/",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-andiketxe-mendata/",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-ES-CaminoDelNorte-EN-20260528.pdf",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/6616044410": {
+      "set": {
+        "contact": {
+          "phone": "+34623005267"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Mar-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      },
+      "sources": [
+        "https://www.casaloopez.com/",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-casa-loopez-laredo/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628",
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a"
+      ]
+    },
+    "node/8849868115": {
+      "set": {
+        "contact": {
+          "phone": "+34616649670"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alojamientoelcantal.es/contacto",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/11987787669": {
+      "set": {
+        "contact": {
+          "phone": "+34942361139"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://hostel.elhostelandco.com/",
+        "https://caminomaps.org/accommodation/chijrsp9hgblsq0rbj0kworubla/"
+      ]
+    },
+    "node/4124214048": {
+      "set": {
+        "contact": {
+          "phone": "+34942409335"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://alojamientospuertoprincipe.com/",
+        "https://turycity.es/negocios/alojamientos-puerto-principe"
+      ]
+    },
+    "node/5293718424": {
+      "set": {
+        "contact": {
+          "phone": "+34627944523"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      },
+      "sources": [
+        "https://www.surfhousegerra.com/contacto/",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/hostel-surf-house-gerra-la-revilla/"
+      ]
+    },
+    "node/12725033401": {
+      "set": {
+        "contact": {
+          "phone": "+34942718566"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://turismodecantabria.com/alojamiento/hosteria-el-corralucu-2/",
+        "https://caminolebaniego.es/alojamiento/hosteria-el-corralucu/",
+        "https://caminodesantiagodelnorte.com/en/lo/hosteria-el-corralucu-serdio/"
+      ]
+    },
+    "way/363399039": {
+      "set": {
+        "contact": {
+          "phone": "+34639881604"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-castiellu-pendueles/",
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/5663429968": {
+      "set": {
+        "contact": {
+          "phone": "+34985417045"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://llaneshostaleuropa.com/",
+        "https://www.llanes.es/es/content/descansa-hotel/hostal-europa"
+      ]
+    },
+    "node/9975492512": {
+      "set": {
+        "contact": {
+          "phone": "+34675695969"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      },
+      "sources": [
+        "https://www.theoldseaman.com/",
+        "https://www.llanes.es/en/content/have-rest-pensions/pension-old-seaman-bed-breakfast",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/13828520401": {
+      "set": {
+        "contact": {
+          "phone": "+34660797733"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-casa-rectoral-pineres-de-pria/",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-ES-CaminoDelNorte-EN-20260528.pdf",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "way/429543893": {
+      "set": {
+        "contact": {
+          "phone": "+34619327020"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.surfcampribadesella.com/",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-roberto-frasinelli-ribadesella/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/5218646422": {
+      "set": {
+        "contact": {
+          "phone": "+34985856335"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.turismocolunga.es/recurso/55-meson/",
+        "https://wisepilgrim.com/en/accommodations/camino-del-norte/colunga/hostal-el-meson"
+      ]
+    },
+    "node/5310299923": {
+      "set": {
+        "contact": {
+          "phone": "+34636056520"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "May-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/albergues/albergues-de-peregrinos/albergue-de-peregrinos-la-rectoral-de-priesca",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-la-rectoral-de-priesca/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/13819246201": {
+      "set": {
+        "contact": {
+          "phone": "+34627042107"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-la-llamarga-muslera/",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-ES-CaminoDelNorte-EN-20260528.pdf",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/13819248902": {
+      "set": {
+        "contact": {
+          "phone": "+34651068840"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-la-casa-de-montse-carda/",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-ES-CaminoDelNorte-EN-20260528.pdf",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/5901624386": {
+      "set": {
+        "contact": {
+          "phone": "+34985891130"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/pensiones/sol",
+        "https://www.turismovillaviciosa.es/turismo/pensiones/pension-hostal-cafe-sol_287_335_1876_0_1_aloj.html",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/11877081269": {
+      "set": {
+        "contact": {
+          "phone": "+34985566132"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/pensiones/la-fruta",
+        "https://avilescomarca.info/donde-dormir/pensiones/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/6593106570": {
+      "set": {
+        "contact": {
+          "phone": "+34633532946"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "http://elpezescorpion.com/",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-beach-hostel-el-pez-escorpion-salinas/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/9826438394": {
+      "set": {
+        "contact": {
+          "phone": "+34685245111"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Mar-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-la-naranja-peregrina-muros-de-nalon/",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-ES-CaminoDelNorte-EN-20260528.pdf",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628",
+        "https://www.turismoasturias.es/documents/39908/15422261/camino-santiago.pdf/a00fd846-a3e7-1241-7525-4a7647241707",
+        "https://www.turismoasturias.es/donde-dormir/alojamiento/albergues/albergues-de-peregrinos/albergue-de-peregrinos-la-naranja-peregrina"
+      ]
+    },
+    "node/3105749152": {
+      "set": {
+        "contact": {
+          "phone": "+34985583137"
+        },
+        "checkedOn": "2026-12-27",
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      },
+      "sources": [
+        "https://www.casacarminahostel.com/",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-casa-carmina-muros-de-nalon/",
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/albergues/albergues-turisticos/casa-carmina",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "way/1220153887": {
+      "set": {
+        "contact": {
+          "phone": "+34628055744"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a",
+        "https://wisepilgrim.com/es/accommodations/camino-del-norte/soto-de-luina/la-reguera",
+        "https://caminodesantiagodelnorte.com/en/lo/albergue-la-reguera-soto-de-luina/"
+      ]
+    },
+    "node/9826425748": {
+      "set": {
+        "contact": {
+          "phone": "+34985475036"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://hotelcanero.com/el-albergue/",
+        "https://wisepilgrim.com/es/accommodations/camino-del-norte/canero/albergue-playa-de-cueva",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-ES-CaminoDelNorte-EN-20260528.pdf",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/3699710151": {
+      "set": {
+        "contact": {
+          "phone": "+34684053054"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://wisepilgrim.com/de/accommodations/camino-del-norte/pinera/albergue-de-peregrinos-de-pinera",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-peregrinos-pinera/",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-ES-CaminoDelNorte-EN-20260528.pdf",
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "node/12541218139": {
+      "set": {
+        "contact": {
+          "phone": "+34667879987"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://caminoahora.com/caminos/norte/albergues",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-el-olivo-ribadeo/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "way/1567684252": {
+      "set": {
+        "contact": {
+          "phone": "+34982141819"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-pension-o-pedregal-lourenza/",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-ES-CaminoDelNorte-EN-20260528.pdf",
+        "https://caminoahora.com/caminos/norte/albergues",
+        "https://hosteleriarego.com/"
+      ]
+    },
+    "node/3450991893": {
+      "set": {
+        "contact": {
+          "phone": "+34982521008"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.turismo.gal/osdam/filestore/1/9/3/7/2_81d086d0379690b/19372_6059596ec26ec2e.pdf",
+        "https://www.paxinasgalegas.es/tropicana-157166em.html"
+      ]
+    },
+    "way/1526246115": {
+      "set": {
+        "contact": {
+          "phone": "+34611014324"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://casabracamonte.es/",
+        "https://www.turismo.gal/recurso/-/detalle/270334560/casa-bracamonte?ctre=135&langId=es_ES&tp=67",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "way/423226094": {
+      "set": {
+        "contact": {
+          "phone": "+34659756791"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-o-abrigo-miraz/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-ES-CaminoDelNorte-EN-20260528.pdf",
+        "https://caminoahora.com/caminos/norte/albergues"
+      ]
+    },
+    "node/3024472778": {
+      "set": {
+        "contact": {
+          "phone": "+34627609911"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://caminoahora.com/caminos/norte/albergues",
+        "https://stardusthouse.es/a-coruna/sobrado/albergue-lecer-apartments-lecer-sobrado/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-lecer-sobrado-dos-monxes/"
+      ]
+    },
+    "node/3807994761": {
+      "set": {
+        "hours": "Apr-Nov",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-peregrinos-la-caridad/",
+        "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=%2Fwp-content%2Fuploads%2F2026%2F05%2FVoorzieningen-ES-CaminoDelNorte-EN-20260528.pdf",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628",
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/albergues/albergues-de-peregrinos/albergue-de-peregrinos-de-a-carida"
+      ]
+    },
+    "node/4908638114": {
+      "set": {
+        "hours": "Apr-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://alberguelaxana.com/",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-la-xana-la-caridad/",
+        "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
+      ]
+    },
+    "way/184924154": {
+      "hide": true,
+      "note": "Closed: the building is now a city social center (https://www.alberguescaminosantiago.com/camino-del-norte/albergue-juvenil-ondarreta-la-sirena-san-sebastian/; https://www.gipuzkoagaur.com/2026/02/17/donostia-transforma-el-albergue-de-la-sirena-en-un-centro-permanente-de-insercion-social/)"
+    },
+    "way/363048230": {
+      "hide": true,
+      "note": "Closed (https://www.alberguescaminosantiago.com/camino-del-norte/albergue-nimon-santa-cruz-de-bezana/; https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/la-santa-cruz; https://www.alberguescaminosantiago.com/camino-del-norte/albergue-la-santa-cruz-santa-cruz-de-bezana/)"
+    },
+    "node/12109882601": {
+      "set": {
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-hostel-a-un-paso-portugalete/",
+        "https://www.hostelaunpaso.com/",
+        "Basque hostel register"
+      ]
+    },
+    "way/501146296": {
+      "set": {
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-la-bilbaina-santona/",
+        "https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/la-bilbaina"
+      ]
+    },
+    "way/363258720": {
+      "set": {
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-renacer-la-franca/",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-triskel-la-franca/",
+        "https://www.alojamientosasturias.es/albergues-turisticos/c/1"
+      ]
+    },
+    "node/9826436852": {
+      "set": {
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-camino-de-la-costa-muros-de-nalon/",
+        "https://vivecamino.com/en/muros-de-nalon/where-to-sleep/",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-casa-carmina-muros-de-nalon/",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-la-naranja-peregrina-muros-de-nalon/"
+      ]
+    },
+    "node/12182686870": {
+      "set": {
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-la-concha-cudillero/"
+      ]
+    },
+    "node/6746285680": {
+      "set": {
+        "notice": "A guide lists it as closed for now. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-augusto-daughter-markina/",
+        "https://www.caminosantiago.org/cpperegrino/caminos/albficha.asp?AlbergueId=1791&PoblacionId=454&CaminoId=3",
+        "Basque hostel register"
+      ]
+    },
+    "way/964566272": {
+      "set": {
+        "notice": "A large house for groups. Call first, as it may not take people walking alone.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-abadia-cisterciense-viaceli-cobreces/",
+        "https://alberguedecobreces.com/",
+        "http://abancay.cpimarketingintegral.com/surfcamp-cobreces/",
+        "https://alberguedecobreces.com/tarifas/"
+      ]
+    },
+    "node/5364555194": {
+      "set": {
+        "subtype": "guesthouse",
+        "contact": {},
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-frances/guia-albergues/albergue-casa-del-peregrino-arzua-la-coruna/",
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv",
+        "https://www.caminoguide.net/guide/arzua",
+        "https://pilgrim8.com/camino-frances/arzua"
+      ],
+      "name": "Pensión Casa Blanca"
+    },
+    "node/3105676706": {
+      "set": {
+        "contact": {
+          "phone": "+34942662008"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-la-bilbaina-santona/",
+        "https://alberguedesantona.com/",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-juvenil-santona/"
+      ]
+    },
+    "way/1300457246": {
+      "set": {
+        "contact": {},
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "The website on file now shows unrelated content (checked December 27, 2026)"
+      ]
+    },
+    "node/2367535593": {
+      "set": {
+        "contact": {
+          "phone": "+34985856699"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "The website on file now shows unrelated content (checked December 27, 2026)"
+      ]
+    },
+    "way/789295543": {
+      "set": {
+        "contact": {
+          "phone": "+34660534541"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "The website on file now shows unrelated content (checked December 27, 2026)"
+      ]
+    },
+    "node/4944521823": {
+      "set": {
+        "notice": "We could not confirm that it still takes guests.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "Searched December 27, 2026: no current source names it"
+      ]
+    },
+    "node/7754920616": {
+      "set": {
+        "subtype": "guesthouse",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.paxinasgalegas.es/la-casona-de-nene-684966em.html"
+      ]
+    },
+    "node/2479725398": {
+      "set": {
+        "contact": {
+          "phone": "+34670385351"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.peregrino.online/en/french-way/alojamientos/albergue-a-conda-pension-vilarino-arzua/",
+        "https://www.paxinasgalegas.es/a-conda-263192em.html",
+        "https://www.caminosleeps.com/en/properties/albergue-a-conda.html"
+      ]
+    },
+    "node/10819075309": {
+      "set": {
+        "notice": "A guide lists it as closed for now. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergues-galicia/"
+      ]
     }
   },
   "added": [
@@ -973,6 +2402,13 @@
     "https://www.pensionurumea.com/",
     "https://www.posadasantirso.com/",
     "https://www.quartierbilbao.com/en/home.html",
-    "https://www.t5donostiasuites.com/"
+    "https://www.t5donostiasuites.com/",
+    "https://enjoyeu.com/",
+    "http://www.hotellopezdeharo.com",
+    "https://www.casalosolivos.com/",
+    "https://www.labiesca.com/",
+    "http://www.hotelcasaespana.es",
+    "http://www.hoteldonmanuel.com",
+    "http://hotelruralenasturias.com/"
   ]
 }
