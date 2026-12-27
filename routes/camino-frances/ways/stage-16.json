@@ -762,6 +762,39 @@
       },
       "frac": 0.979935025,
       "offLineMeters": 47.9
+    },
+    {
+      "id": "lodging-node536686386",
+      "kind": "bed",
+      "name": "Albergue Jacques de Molay",
+      "at": {
+        "lat": 42.362565,
+        "lon": -4.890555
+      },
+      "frac": 1,
+      "offLineMeters": 50.7
+    },
+    {
+      "id": "service-node1506398253",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.362587,
+        "lon": -4.891582
+      },
+      "frac": 1,
+      "offLineMeters": 112.3
+    },
+    {
+      "id": "service-node536686384",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.362178,
+        "lon": -4.890793
+      },
+      "frac": 1,
+      "offLineMeters": 97.9
     }
   ],
   "stage": {

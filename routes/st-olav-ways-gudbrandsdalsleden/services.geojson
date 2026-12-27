@@ -16809,31 +16809,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node14335656501",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.6366667,
-          59.9189366
-        ]
-      },
-      "properties": {
-        "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Lilleaker Spesialistlegesenter",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/14335656501",
-        "contact": {
-          "phone": "+4723007090"
-        },
-        "stageIndex": 0,
-        "kmFromStart": 13.3,
-        "offRouteMeters": 30
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node485597054",
       "geometry": {
         "type": "Point",
@@ -19192,29 +19167,6 @@
         "stageIndex": 5,
         "kmFromStart": 178.4,
         "offRouteMeters": 310,
-        "locality": "Gjøvik"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node7342715093",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.6892118,
-          60.7958048
-        ]
-      },
-      "properties": {
-        "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Gjøvik Hudlegesenter",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/7342715093",
-        "stageIndex": 5,
-        "kmFromStart": 178.4,
-        "offRouteMeters": 230,
         "locality": "Gjøvik"
       }
     },
@@ -25407,29 +25359,6 @@
         "stageIndex": 23,
         "kmFromStart": 641.9,
         "offRouteMeters": 760,
-        "locality": "Trondheim"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node3052352019",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.3915223,
-          63.4335063
-        ]
-      },
-      "properties": {
-        "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Trondheim Øyelegesenter",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/3052352019",
-        "stageIndex": 23,
-        "kmFromStart": 641.9,
-        "offRouteMeters": 650,
         "locality": "Trondheim"
       }
     },

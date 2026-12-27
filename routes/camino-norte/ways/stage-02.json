@@ -2607,6 +2607,17 @@
       "offLineMeters": 32.3
     },
     {
+      "id": "service-node5173468909",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.293075,
+        "lon": -2.355898
+      },
+      "frac": 0.990580171,
+      "offLineMeters": 140.2
+    },
+    {
       "id": "wp-osm-medical-node5393688787",
       "kind": "medical",
       "name": "Hiart Burgoa Zuazo",
@@ -2627,6 +2638,28 @@
       },
       "frac": 0.994723959,
       "offLineMeters": 96.5
+    },
+    {
+      "id": "lodging-node2062801948",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos Geltokia",
+      "at": {
+        "lat": 43.293546,
+        "lon": -2.355447
+      },
+      "frac": 0.996322037,
+      "offLineMeters": 100.9
+    },
+    {
+      "id": "service-node2178918450",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.293592,
+        "lon": -2.355167
+      },
+      "frac": 0.996322037,
+      "offLineMeters": 77.8
     },
     {
       "id": "wp-osm-food-node4460225734",
@@ -2693,6 +2726,17 @@
       },
       "frac": 0.998700011,
       "offLineMeters": 98.4
+    },
+    {
+      "id": "service-node4460225304",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.295707,
+        "lon": -2.353891
+      },
+      "frac": 0.999900014,
+      "offLineMeters": 165.1
     }
   ],
   "stage": {

@@ -1038,64 +1038,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423740454",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.614449,
-          32.967718
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Michikura Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423740454",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Michikura",
-          "ja": "満倉簡易郵便局",
-          "ja-Hira": "みちくら かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 0,
-        "kmFromStart": 21.6,
-        "offRouteMeters": 20,
-        "locality": "Uwaodo"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423744275",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.5958387,
-          32.9682883
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Toyota Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423744275",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Toyota",
-          "ja": "豊田簡易郵便局",
-          "ja-Hira": "とよた かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 0,
-        "kmFromStart": 23.5,
-        "offRouteMeters": 10,
-        "locality": "Johen-ko"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node13904553800",
       "geometry": {
         "type": "Point",
@@ -1434,29 +1376,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-way888793928",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.5640836,
-          32.9596592
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Unnamed",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "way/888793928",
-        "stageIndex": 0,
-        "kmFromStart": 26.8,
-        "offRouteMeters": 190,
-        "locality": "Ainan"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1423737501",
       "geometry": {
         "type": "Point",
@@ -1630,64 +1549,6 @@
         "kmFromStart": 28.5,
         "offRouteMeters": 20,
         "locality": "Ainan"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423744669",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.546805,
-          32.9656628
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Nagasaki Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423744669",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Nagasaki",
-          "ja": "長崎簡易郵便局",
-          "ja-Hira": "ながさき かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 1,
-        "kmFromStart": 29,
-        "offRouteMeters": 80,
-        "locality": "Ainan"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423743573",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.517891,
-          32.990514
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Kikukawa Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423743573",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Kikukawa",
-          "ja": "菊川簡易郵便局",
-          "ja-Hira": "きくかわ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 1,
-        "kmFromStart": 33.3,
-        "offRouteMeters": 70,
-        "locality": "Misho-Kikugawa"
       }
     },
     {
@@ -2425,32 +2286,6 @@
         "stageIndex": 2,
         "kmFromStart": 62.7,
         "offRouteMeters": 10,
-        "locality": "Uwajima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node12245691260",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.5448963,
-          33.1999443
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "ヤマト運輸 宇和島寄松営業所",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/12245691260",
-        "nameLocalized": {
-          "ja": "ヤマト運輸 宇和島寄松営業所"
-        },
-        "stageIndex": 2,
-        "kmFromStart": 63.1,
-        "offRouteMeters": 190,
         "locality": "Uwajima"
       }
     },
@@ -6583,35 +6418,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423733334",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.587069,
-          33.524929
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Ozu Tokunomori Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423733334",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Ozu Tokunomori",
-          "ja": "大洲徳ノ森簡易郵便局",
-          "ja-Hira": "おおず とくのもり かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 4,
-        "kmFromStart": 117.6,
-        "offRouteMeters": 980,
-        "locality": "Tokunomori"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1423738175",
       "geometry": {
         "type": "Point",
@@ -7007,32 +6813,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423729765",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.698418,
-          33.567593
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "五城簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423729765",
-        "nameLocalized": {
-          "ja": "五城簡易郵便局"
-        },
-        "stageIndex": 4,
-        "kmFromStart": 132.1,
-        "offRouteMeters": 20,
-        "locality": "Iyoki"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1423733429",
       "geometry": {
         "type": "Point",
@@ -7115,35 +6895,6 @@
         "kmFromStart": 147.5,
         "offRouteMeters": 970,
         "locality": "Sōzu"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423707319",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.85529,
-          33.639451
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Kuma Nimyo Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423707319",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Kuma Nimyo",
-          "ja": "久万二名簡易郵便局",
-          "ja-Hira": "くま にみょう かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 5,
-        "kmFromStart": 153.9,
-        "offRouteMeters": 730,
-        "locality": "Nimyō"
       }
     },
     {
@@ -7277,35 +7028,6 @@
         "stageIndex": 7,
         "kmFromStart": 182.6,
         "offRouteMeters": 110,
-        "locality": "Kumakogen"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423743811",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.891479,
-          33.672031
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Nishimyojin Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423743811",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Nishimyojin",
-          "ja": "西明神簡易郵便局",
-          "ja-Hira": "にしみょうじん かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 7,
-        "kmFromStart": 183.8,
-        "offRouteMeters": 0,
         "locality": "Kumakogen"
       }
     },
@@ -7474,32 +7196,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423739588",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.812959,
-          33.796374
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "松山高井簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423739588",
-        "nameLocalized": {
-          "ja": "松山高井簡易郵便局"
-        },
-        "stageIndex": 7,
-        "kmFromStart": 202.9,
-        "offRouteMeters": 160,
-        "locality": "Takaimachi"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-way384605432",
       "geometry": {
         "type": "Point",
@@ -7545,35 +7241,6 @@
         "kmFromStart": 203.2,
         "offRouteMeters": 680,
         "locality": "Minamitakaimachi"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node13428097756",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.8094439,
-          33.799549
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Matsuyama Takai Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/13428097756",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Takai",
-          "ja": "松山高井簡易郵便局",
-          "ja-Hira": "まつやま たかい かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 7,
-        "kmFromStart": 203.8,
-        "offRouteMeters": 210,
-        "locality": "Kume-kubotamachi"
       }
     },
     {
@@ -11559,35 +11226,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423744008",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.7417307,
-          33.8688343
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Nishinagato Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423744008",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Nishinagato",
-          "ja": "西長戸簡易郵便局",
-          "ja-Hira": "にしながと かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 8,
-        "kmFromStart": 217.2,
-        "offRouteMeters": 800,
-        "locality": "Matsuyama"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node2620788556",
       "geometry": {
         "type": "Point",
@@ -12789,35 +12427,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423731193",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.767713,
-          33.941106
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Hojo Awai Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423731193",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Hojo Awai",
-          "ja": "北条粟井簡易郵便局",
-          "ja-Hira": "ほうじょう あわい かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 8,
-        "kmFromStart": 231.2,
-        "offRouteMeters": 20,
-        "locality": "Kubo"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node5907319485",
       "geometry": {
         "type": "Point",
@@ -13266,32 +12875,6 @@
         "kmFromStart": 236.6,
         "offRouteMeters": 170,
         "locality": "Hojo"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423731167",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.7929,
-          33.983123
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "北条中通簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423731167",
-        "nameLocalized": {
-          "ja": "北条中通簡易郵便局"
-        },
-        "stageIndex": 9,
-        "kmFromStart": 237,
-        "offRouteMeters": 910,
-        "locality": "Nakadori"
       }
     },
     {
@@ -13902,32 +13485,6 @@
         "stageIndex": 9,
         "kmFromStart": 256,
         "offRouteMeters": 10,
-        "locality": "Onishicho-Konbara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-way907988695",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.9373547,
-          34.0668741
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Yamato Transport",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "way/907988695",
-        "nameLocalized": {
-          "ja": "ヤマト運輸"
-        },
-        "stageIndex": 9,
-        "kmFromStart": 256.2,
-        "offRouteMeters": 30,
         "locality": "Onishicho-Konbara"
       }
     },
@@ -15512,32 +15069,6 @@
         "stageIndex": 10,
         "kmFromStart": 263.4,
         "offRouteMeters": 70,
-        "locality": "Imabari"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-way806635053",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.9959568,
-          34.0628664
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Yamato Transport",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "way/806635053",
-        "nameLocalized": {
-          "ja": "ヤマト運輸"
-        },
-        "stageIndex": 10,
-        "kmFromStart": 263.4,
-        "offRouteMeters": 300,
         "locality": "Imabari"
       }
     },
@@ -17442,35 +16973,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node13423122974",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.0612897,
-          33.9641372
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "Kusukawa Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/13423122974",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Kusukawa",
-          "ja": "楠河簡易郵便局",
-          "ja-Hira": "くすかわ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 10,
-        "kmFromStart": 285.8,
-        "offRouteMeters": 360,
-        "locality": "Kawarazu"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1423706814",
       "geometry": {
         "type": "Point",
@@ -17523,32 +17025,6 @@
         "kmFromStart": 287.4,
         "offRouteMeters": 20,
         "locality": "Miyanouchi"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423732209",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.062989,
-          33.941418
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "国安簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423732209",
-        "nameLocalized": {
-          "ja": "国安簡易郵便局"
-        },
-        "stageIndex": 10,
-        "kmFromStart": 288.3,
-        "offRouteMeters": 400,
-        "locality": "Kuwamura"
       }
     },
     {
@@ -17923,32 +17399,6 @@
         "kmFromStart": 317.1,
         "offRouteMeters": 180,
         "locality": "Himi-hei"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423743888",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.146814,
-          33.894481
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "西条橘簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423743888",
-        "nameLocalized": {
-          "ja": "西条橘簡易郵便局"
-        },
-        "stageIndex": 11,
-        "kmFromStart": 318.5,
-        "offRouteMeters": 80,
-        "locality": "Naranoki"
       }
     },
     {
@@ -18912,32 +18362,6 @@
         "stageIndex": 12,
         "kmFromStart": 336.5,
         "offRouteMeters": 230,
-        "locality": "Niihama"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-way1147073524",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.3083164,
-          33.9372353
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "上部営業所",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "way/1147073524",
-        "nameLocalized": {
-          "ja": "上部営業所"
-        },
-        "stageIndex": 12,
-        "kmFromStart": 336.5,
-        "offRouteMeters": 250,
         "locality": "Niihama"
       }
     },
@@ -20401,32 +19825,6 @@
         "stageIndex": 13,
         "kmFromStart": 361,
         "offRouteMeters": 350,
-        "locality": "Shikokuchuo"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423739604",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.564971,
-          33.984285
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "松柏簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423739604",
-        "nameLocalized": {
-          "ja": "松柏簡易郵便局"
-        },
-        "stageIndex": 13,
-        "kmFromStart": 362.5,
-        "offRouteMeters": 940,
         "locality": "Shikokuchuo"
       }
     }

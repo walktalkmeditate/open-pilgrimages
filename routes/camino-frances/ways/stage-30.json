@@ -2395,6 +2395,39 @@
       },
       "frac": 0.999878282,
       "offLineMeters": 7.9
+    },
+    {
+      "id": "lodging-node2465135511",
+      "kind": "bed",
+      "name": "Albergue Los Caminantes II",
+      "at": {
+        "lat": 42.927123,
+        "lon": -8.165078
+      },
+      "frac": 1,
+      "offLineMeters": 128.3
+    },
+    {
+      "id": "lodging-node5099116764",
+      "kind": "bed",
+      "name": "Albergue O Santo",
+      "at": {
+        "lat": 42.926668,
+        "lon": -8.164126
+      },
+      "frac": 1,
+      "offLineMeters": 49.3
+    },
+    {
+      "id": "service-node5963569237",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.92669,
+        "lon": -8.165527
+      },
+      "frac": 1,
+      "offLineMeters": 128.1
     }
   ],
   "stage": {

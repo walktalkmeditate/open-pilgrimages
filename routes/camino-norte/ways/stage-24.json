@@ -1228,6 +1228,17 @@
       "offLineMeters": 41.3
     },
     {
+      "id": "lodging-way358570422",
+      "kind": "bed",
+      "name": "Rico",
+      "at": {
+        "lat": 43.543555,
+        "lon": -6.535731
+      },
+      "frac": 0.990442697,
+      "offLineMeters": 69.7
+    },
+    {
       "id": "lodging-node3029827456",
       "kind": "bed",
       "name": "Albergue de Peregrinos Villa de Luarca",
@@ -1248,6 +1259,28 @@
       },
       "frac": 0.992236432,
       "offLineMeters": 49
+    },
+    {
+      "id": "lodging-node3793526936",
+      "kind": "bed",
+      "name": "El Gurugú",
+      "at": {
+        "lat": 43.542901,
+        "lon": -6.53733
+      },
+      "frac": 1,
+      "offLineMeters": 122.5
+    },
+    {
+      "id": "service-node9198318611",
+      "kind": "water",
+      "name": "Fuente del Bruxo (Brujo)",
+      "at": {
+        "lat": 43.541601,
+        "lon": -6.536277
+      },
+      "frac": 1,
+      "offLineMeters": 79.3
     }
   ],
   "stage": {

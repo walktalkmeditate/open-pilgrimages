@@ -1108,32 +1108,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423654417",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.340366,
-          34.101639
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "南原簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423654417",
-        "nameLocalized": {
-          "ja": "南原簡易郵便局"
-        },
-        "stageIndex": 0,
-        "kmFromStart": 24.2,
-        "offRouteMeters": 620,
-        "locality": "Awa"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-way316325429",
       "geometry": {
         "type": "Point",
@@ -10741,35 +10715,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423658380",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.523016,
-          33.93741
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "Hoshitani Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423658380",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Hoshitani",
-          "ja": "星谷簡易郵便局",
-          "ja-Hira": "ほしたに かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 3,
-        "kmFromStart": 111.4,
-        "offRouteMeters": 510,
-        "locality": "Katsuura"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node415526322",
       "geometry": {
         "type": "Point",
@@ -10790,35 +10735,6 @@
         },
         "stageIndex": 3,
         "kmFromStart": 112.1,
-        "offRouteMeters": 160,
-        "locality": "Katsuura"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423659850",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.517239,
-          33.930328
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "Ikuna Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423659850",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Ikuna",
-          "ja": "生名簡易郵便局",
-          "ja-Hira": "いくな かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 3,
-        "kmFromStart": 112.3,
         "offRouteMeters": 160,
         "locality": "Katsuura"
       }
@@ -10874,31 +10790,6 @@
         "kmFromStart": 132.1,
         "offRouteMeters": 40,
         "locality": "Aratanocho"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423661366",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5896951,
-          33.7986319
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "阿南小野簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423661366",
-        "nameLocalized": {
-          "ja": "阿南小野簡易郵便局"
-        },
-        "stageIndex": 4,
-        "kmFromStart": 139.5,
-        "offRouteMeters": 80
       }
     },
     {

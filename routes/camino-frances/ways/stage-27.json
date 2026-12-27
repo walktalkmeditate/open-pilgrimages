@@ -1564,6 +1564,149 @@
       "offLineMeters": 22.1
     },
     {
+      "id": "lodging-node10945021718",
+      "kind": "bed",
+      "name": "Hotel Novoa",
+      "at": {
+        "lat": 42.776899,
+        "lon": -7.416438
+      },
+      "frac": 1,
+      "offLineMeters": 152.6
+    },
+    {
+      "id": "lodging-node12833768398",
+      "kind": "bed",
+      "name": "Casa Barán",
+      "at": {
+        "lat": 42.777505,
+        "lon": -7.415357
+      },
+      "frac": 1,
+      "offLineMeters": 53.6
+    },
+    {
+      "id": "lodging-node12833768399",
+      "kind": "bed",
+      "name": "casa solance",
+      "at": {
+        "lat": 42.777522,
+        "lon": -7.415122
+      },
+      "frac": 1,
+      "offLineMeters": 35.4
+    },
+    {
+      "id": "lodging-node12833768400",
+      "kind": "bed",
+      "name": "Pensión Don Álvaro",
+      "at": {
+        "lat": 42.776682,
+        "lon": -7.416552
+      },
+      "frac": 1,
+      "offLineMeters": 171.5
+    },
+    {
+      "id": "lodging-node12833773314",
+      "kind": "bed",
+      "name": "Casa Taboada",
+      "at": {
+        "lat": 42.777266,
+        "lon": -7.416378
+      },
+      "frac": 1,
+      "offLineMeters": 137.2
+    },
+    {
+      "id": "lodging-node12833773317",
+      "kind": "bed",
+      "name": "dp Centro Histórico",
+      "at": {
+        "lat": 42.777313,
+        "lon": -7.416197
+      },
+      "frac": 1,
+      "offLineMeters": 122
+    },
+    {
+      "id": "lodging-node2463720053",
+      "kind": "bed",
+      "name": "Albergue Don Álvaro",
+      "at": {
+        "lat": 42.777004,
+        "lon": -7.41683
+      },
+      "frac": 1,
+      "offLineMeters": 179.2
+    },
+    {
+      "id": "lodging-node2463727937",
+      "kind": "bed",
+      "name": "Albergue Los Blasones",
+      "at": {
+        "lat": 42.777339,
+        "lon": -7.416124
+      },
+      "frac": 1,
+      "offLineMeters": 115.8
+    },
+    {
+      "id": "lodging-node2463778275",
+      "kind": "bed",
+      "name": "Albergue O Durminento",
+      "at": {
+        "lat": 42.777396,
+        "lon": -7.414916
+      },
+      "frac": 1,
+      "offLineMeters": 17.1
+    },
+    {
+      "id": "lodging-node3218422962",
+      "kind": "bed",
+      "name": "Albergue Matías Locanda Italiana",
+      "at": {
+        "lat": 42.776901,
+        "lon": -7.417102
+      },
+      "frac": 1,
+      "offLineMeters": 203.7
+    },
+    {
+      "id": "lodging-node3435320757",
+      "kind": "bed",
+      "name": "Albergue Obradoiro",
+      "at": {
+        "lat": 42.777501,
+        "lon": -7.415472
+      },
+      "frac": 1,
+      "offLineMeters": 62.8
+    },
+    {
+      "id": "lodging-node3569889281",
+      "kind": "bed",
+      "name": "Albergue Internacional",
+      "at": {
+        "lat": 42.777522,
+        "lon": -7.4152
+      },
+      "frac": 1,
+      "offLineMeters": 41.5
+    },
+    {
+      "id": "lodging-way515963493",
+      "kind": "bed",
+      "name": "Albergue El Castillo",
+      "at": {
+        "lat": 42.776236,
+        "lon": -7.417277
+      },
+      "frac": 1,
+      "offLineMeters": 247.6
+    },
+    {
       "id": "service-node4971358722",
       "kind": "water",
       "name": "Unnamed",
@@ -1573,6 +1716,28 @@
       },
       "frac": 1,
       "offLineMeters": 116.9
+    },
+    {
+      "id": "service-node5743852121",
+      "kind": "water",
+      "name": "Fonte de San Salvador",
+      "at": {
+        "lat": 42.776858,
+        "lon": -7.41768
+      },
+      "frac": 1,
+      "offLineMeters": 250.4
+    },
+    {
+      "id": "service-node6461874345",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.779128,
+        "lon": -7.413837
+      },
+      "frac": 1,
+      "offLineMeters": 202.5
     },
     {
       "id": "wp-osm-food-node12834509340",

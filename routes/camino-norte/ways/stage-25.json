@@ -2136,6 +2136,28 @@
       },
       "frac": 0.999533569,
       "offLineMeters": 41.6
+    },
+    {
+      "id": "lodging-way639413543",
+      "kind": "bed",
+      "name": "Hotel Rural Casa Xusto",
+      "at": {
+        "lat": 43.550895,
+        "lon": -6.832019
+      },
+      "frac": 1,
+      "offLineMeters": 255.4
+    },
+    {
+      "id": "service-node650719481",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.55044,
+        "lon": -6.831914
+      },
+      "frac": 1,
+      "offLineMeters": 257.3
     }
   ],
   "stage": {

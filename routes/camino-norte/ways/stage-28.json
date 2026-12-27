@@ -1020,6 +1020,28 @@
       },
       "frac": 0.997748687,
       "offLineMeters": 37.5
+    },
+    {
+      "id": "service-node13228436668",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.42814,
+        "lon": -7.36563
+      },
+      "frac": 0.999132491,
+      "offLineMeters": 196.1
+    },
+    {
+      "id": "lodging-node6194827387",
+      "kind": "bed",
+      "name": "Albergue Público de Peregrinos de Mondoñedo",
+      "at": {
+        "lat": 43.427796,
+        "lon": -7.366216
+      },
+      "frac": 1,
+      "offLineMeters": 245.2
     }
   ],
   "stage": {

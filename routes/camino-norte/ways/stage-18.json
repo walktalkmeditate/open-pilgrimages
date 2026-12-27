@@ -1079,6 +1079,105 @@
       },
       "frac": 0.997148081,
       "offLineMeters": 142
+    },
+    {
+      "id": "lodging-node3677474612",
+      "kind": "bed",
+      "name": "Albergue de Villaviciosa",
+      "at": {
+        "lat": 43.481461,
+        "lon": -5.434741
+      },
+      "frac": 1,
+      "offLineMeters": 219.6
+    },
+    {
+      "id": "lodging-node3677474619",
+      "kind": "bed",
+      "name": "Albergue El Congreso",
+      "at": {
+        "lat": 43.481052,
+        "lon": -5.432797
+      },
+      "frac": 1,
+      "offLineMeters": 160.7
+    },
+    {
+      "id": "lodging-node4246566973",
+      "kind": "bed",
+      "name": "Hotel Casa España",
+      "at": {
+        "lat": 43.481359,
+        "lon": -5.435581
+      },
+      "frac": 1,
+      "offLineMeters": 284.8
+    },
+    {
+      "id": "lodging-node5901624386",
+      "kind": "bed",
+      "name": "Hostal Café del Sol",
+      "at": {
+        "lat": 43.481113,
+        "lon": -5.435188
+      },
+      "frac": 1,
+      "offLineMeters": 270.8
+    },
+    {
+      "id": "lodging-way408439854",
+      "kind": "bed",
+      "name": "Hotel Carlos I",
+      "at": {
+        "lat": 43.481468,
+        "lon": -5.435278
+      },
+      "frac": 1,
+      "offLineMeters": 257.5
+    },
+    {
+      "id": "service-node3101661617",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.483174,
+        "lon": -5.434538
+      },
+      "frac": 1,
+      "offLineMeters": 189.6
+    },
+    {
+      "id": "service-node3101661618",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.482732,
+        "lon": -5.435423
+      },
+      "frac": 1,
+      "offLineMeters": 245.7
+    },
+    {
+      "id": "service-node3101667425",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.481914,
+        "lon": -5.432271
+      },
+      "frac": 1,
+      "offLineMeters": 62.5
+    },
+    {
+      "id": "service-node5901608489",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.480131,
+        "lon": -5.433875
+      },
+      "frac": 1,
+      "offLineMeters": 285.9
     }
   ],
   "stage": {

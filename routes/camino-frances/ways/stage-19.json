@@ -1610,6 +1610,138 @@
       },
       "frac": 0.998080003,
       "offLineMeters": 148
+    },
+    {
+      "id": "lodging-node12205012154",
+      "kind": "bed",
+      "name": "Palacio Real Hostel",
+      "at": {
+        "lat": 42.595609,
+        "lon": -5.569849
+      },
+      "frac": 1,
+      "offLineMeters": 139.5
+    },
+    {
+      "id": "lodging-node2598272210",
+      "kind": "bed",
+      "name": "Hospedería Pax",
+      "at": {
+        "lat": 42.595211,
+        "lon": -5.568064
+      },
+      "frac": 1,
+      "offLineMeters": 94
+    },
+    {
+      "id": "lodging-node806933324",
+      "kind": "bed",
+      "name": "Albergue de peregrinos de las Benedictinas (Carbajalas)",
+      "at": {
+        "lat": 42.595102,
+        "lon": -5.568176
+      },
+      "frac": 1,
+      "offLineMeters": 78.8
+    },
+    {
+      "id": "lodging-node8517842141",
+      "kind": "bed",
+      "name": "Hotel Alda Barrio Húmedo",
+      "at": {
+        "lat": 42.595812,
+        "lon": -5.567874
+      },
+      "frac": 1,
+      "offLineMeters": 157.1
+    },
+    {
+      "id": "lodging-way47510154",
+      "kind": "bed",
+      "name": "Hotel Barceló",
+      "at": {
+        "lat": 42.596571,
+        "lon": -5.570812
+      },
+      "frac": 1,
+      "offLineMeters": 272.4
+    },
+    {
+      "id": "lodging-way707085430",
+      "kind": "bed",
+      "name": "Hotel My Palace",
+      "at": {
+        "lat": 42.594672,
+        "lon": -5.569718
+      },
+      "frac": 1,
+      "offLineMeters": 71.8
+    },
+    {
+      "id": "service-node1707601693",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.593675,
+        "lon": -5.571987
+      },
+      "frac": 1,
+      "offLineMeters": 276.5
+    },
+    {
+      "id": "service-node5567600888",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.596981,
+        "lon": -5.568792
+      },
+      "frac": 1,
+      "offLineMeters": 265.4
+    },
+    {
+      "id": "service-node5853758109",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.594336,
+        "lon": -5.571418
+      },
+      "frac": 1,
+      "offLineMeters": 212.3
+    },
+    {
+      "id": "service-node5856282294",
+      "kind": "water",
+      "name": "Caño Santa Ana",
+      "at": {
+        "lat": 42.595794,
+        "lon": -5.566654
+      },
+      "frac": 1,
+      "offLineMeters": 223.8
+    },
+    {
+      "id": "service-node5877025508",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.59539,
+        "lon": -5.568439
+      },
+      "frac": 1,
+      "offLineMeters": 94.6
+    },
+    {
+      "id": "service-node5877025509",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.595428,
+        "lon": -5.568399
+      },
+      "frac": 1,
+      "offLineMeters": 99.7
     }
   ],
   "stage": {

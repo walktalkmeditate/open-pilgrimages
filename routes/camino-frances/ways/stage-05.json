@@ -1519,6 +1519,39 @@
       },
       "frac": 0.99880634,
       "offLineMeters": 284.6
+    },
+    {
+      "id": "lodging-node1341752141",
+      "kind": "bed",
+      "name": "Albergue Casa Alberdi",
+      "at": {
+        "lat": 42.568665,
+        "lon": -2.194552
+      },
+      "frac": 1,
+      "offLineMeters": 120.7
+    },
+    {
+      "id": "lodging-node524735021",
+      "kind": "bed",
+      "name": "Albergue Isaac Santiago",
+      "at": {
+        "lat": 42.569086,
+        "lon": -2.194255
+      },
+      "frac": 1,
+      "offLineMeters": 93.5
+    },
+    {
+      "id": "service-node2701199287",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.568978,
+        "lon": -2.193376
+      },
+      "frac": 1,
+      "offLineMeters": 20.6
     }
   ],
   "stage": {

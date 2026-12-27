@@ -993,61 +993,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-way1255608866",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.2815046,
-          33.5243731
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "生見簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "way/1255608866",
-        "nameLocalized": {
-          "ja": "生見簡易郵便局"
-        },
-        "stageIndex": 1,
-        "kmFromStart": 42,
-        "offRouteMeters": 10,
-        "locality": "Ikumi"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node13455458488",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.2813784,
-          33.5239666
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Ikumi Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/13455458488",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Ikumi",
-          "ja": "生見簡易郵便局",
-          "ja-Hira": "いくみ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 1,
-        "kmFromStart": 42.1,
-        "offRouteMeters": 30,
-        "locality": "Ikumi"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-way1255625139",
       "geometry": {
         "type": "Point",
@@ -1256,35 +1201,6 @@
         "stageIndex": 2,
         "kmFromStart": 67.6,
         "offRouteMeters": 20
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423706772",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.184853,
-          33.290907
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Mitsu Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423706772",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Mitsu",
-          "ja": "三津簡易郵便局",
-          "ja-Hira": "みつ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 2,
-        "kmFromStart": 71.8,
-        "offRouteMeters": 30,
-        "locality": "Muroto"
       }
     },
     {
@@ -1649,35 +1565,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423730771",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.121359,
-          33.299822
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Moto Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423730771",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Moto",
-          "ja": "元簡易郵便局",
-          "ja-Hira": "もと かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 2,
-        "kmFromStart": 87.7,
-        "offRouteMeters": 560,
-        "locality": "Muroto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node10810976848",
       "geometry": {
         "type": "Point",
@@ -1783,34 +1670,6 @@
         "stageIndex": 3,
         "kmFromStart": 101.3,
         "offRouteMeters": 230
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423731080",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.036559,
-          33.382361
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Karyogo Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423731080",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Karyogo",
-          "ja": "加領郷簡易郵便局",
-          "ja-Hira": "かりょうごう かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 3,
-        "kmFromStart": 101.7,
-        "offRouteMeters": 60
       }
     },
     {
@@ -2206,34 +2065,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423733952",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.9459167,
-          33.4589888
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Aki Shimoyama Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423733952",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Aki Shimoyama",
-          "ja": "安芸下山簡易郵便局",
-          "ja-Hira": "あき しもやま かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 4,
-        "kmFromStart": 123.3,
-        "offRouteMeters": 10
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node5563356221",
       "geometry": {
         "type": "Point",
@@ -2337,35 +2168,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423734800",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.9261434,
-          33.5022891
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Kawakita Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423734800",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Kawakita",
-          "ja": "川北簡易郵便局",
-          "ja-Hira": "かわきた かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 4,
-        "kmFromStart": 128.7,
-        "offRouteMeters": 770,
-        "locality": "Aki"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node12888076528",
       "geometry": {
         "type": "Point",
@@ -2439,35 +2241,6 @@
         "stageIndex": 4,
         "kmFromStart": 130,
         "offRouteMeters": 150,
-        "locality": "Aki"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423738807",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.9088396,
-          33.5004706
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Higashihama Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423738807",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Higashihama",
-          "ja": "東浜簡易郵便局",
-          "ja-Hira": "ひがしはま かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 4,
-        "kmFromStart": 130,
-        "offRouteMeters": 20,
         "locality": "Aki"
       }
     },
@@ -2900,31 +2673,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423744728",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.7870508,
-          33.5183742
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "長谷寄簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423744728",
-        "nameLocalized": {
-          "ja": "長谷寄簡易郵便局"
-        },
-        "stageIndex": 4,
-        "kmFromStart": 142.3,
-        "offRouteMeters": 80
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node304885791",
       "geometry": {
         "type": "Point",
@@ -2944,32 +2692,6 @@
         "kmFromStart": 143.8,
         "offRouteMeters": 50,
         "locality": "Yasucho-Teiyama"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423737893",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.756817,
-          33.529567
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "手結簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423737893",
-        "nameLocalized": {
-          "ja": "手結簡易郵便局"
-        },
-        "stageIndex": 4,
-        "kmFromStart": 145.8,
-        "offRouteMeters": 60,
-        "locality": "Yasucho-Tei"
       }
     },
     {
@@ -3671,35 +3393,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423730598",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.698738,
-          33.581253
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Sako Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423730598",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Sako",
-          "ja": "佐古簡易郵便局",
-          "ja-Hira": "さこ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 5,
-        "kmFromStart": 155.9,
-        "offRouteMeters": 20,
-        "locality": "Konan"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1423731326",
       "geometry": {
         "type": "Point",
@@ -3807,61 +3500,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423707049",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.651187,
-          33.590975
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "下末松簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423707049",
-        "nameLocalized": {
-          "ja": "下末松簡易郵便局"
-        },
-        "stageIndex": 5,
-        "kmFromStart": 162.7,
-        "offRouteMeters": 230,
-        "locality": "Nankoku"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423731332",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.6424885,
-          33.6066626
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Nankoku Kokubu Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423731332",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Nankoku Kokubu",
-          "ja": "南国国分簡易郵便局",
-          "ja-Hira": "なんこく こくぶ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 5,
-        "kmFromStart": 164.2,
-        "offRouteMeters": 910,
-        "locality": "Nankoku"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node5537378621",
       "geometry": {
         "type": "Point",
@@ -3942,35 +3580,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423747392",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.6144969,
-          33.594723
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Kochi Daigakubyoin-nai Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423747392",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Kochi Daigakubyoin-nai",
-          "ja": "高知大学病院内簡易郵便局",
-          "ja-Hira": "こうち だいがくびょういんない かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 5,
-        "kmFromStart": 167.1,
-        "offRouteMeters": 200,
-        "locality": "Nankoku"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node3914845913",
       "geometry": {
         "type": "Point",
@@ -3990,64 +3599,6 @@
         "kmFromStart": 167.1,
         "offRouteMeters": 880,
         "locality": "Nankoku"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423731374",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.60258,
-          33.592334
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Nankokiu Kamohara Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423731374",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Nankoku Kamohara",
-          "ja": "南国蒲原簡易郵便局",
-          "ja-Hira": "なんこく かもはら かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 5,
-        "kmFromStart": 168.3,
-        "offRouteMeters": 60,
-        "locality": "Okō-Kamohara"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423744463",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.581119,
-          33.590907
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Osakadaira Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423744463",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Osakadaira",
-          "ja": "逢坂平簡易郵便局",
-          "ja-Hira": "おおさかだいら かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 5,
-        "kmFromStart": 170.7,
-        "offRouteMeters": 230,
-        "locality": "Ikku-Higashimachi"
       }
     },
     {
@@ -4483,35 +4034,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node13449515656",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.5762734,
-          33.5590381
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Takasu Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/13449515656",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Takasu",
-          "ja": "高須簡易郵便局",
-          "ja-Hira": "たかす かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 5,
-        "kmFromStart": 175.5,
-        "offRouteMeters": 250,
-        "locality": "Takasu-Shinmachi"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node2788619074",
       "geometry": {
         "type": "Point",
@@ -4643,32 +4165,6 @@
         "kmFromStart": 175.6,
         "offRouteMeters": 800,
         "locality": "Takasu-Shingi"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423748419",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.582395,
-          33.55991
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "高須簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423748419",
-        "nameLocalized": {
-          "ja": "高須簡易郵便局"
-        },
-        "stageIndex": 5,
-        "kmFromStart": 175.6,
-        "offRouteMeters": 190,
-        "locality": "Takasu-Honmachi"
       }
     },
     {
@@ -4897,35 +4393,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423731276",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.5723457,
-          33.5237264
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Tozu Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423731276",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Tozu",
-          "ja": "十津簡易郵便局",
-          "ja-Hira": "とうづ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 6,
-        "kmFromStart": 187.8,
-        "offRouteMeters": 930,
-        "locality": "Tōzu"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1423706863",
       "geometry": {
         "type": "Point",
@@ -5069,35 +4536,6 @@
         "stageIndex": 6,
         "kmFromStart": 189,
         "offRouteMeters": 230,
-        "locality": "Tanezaki"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423742986",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.568808,
-          33.50826
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Tanezaki Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423742986",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Tanezaki",
-          "ja": "種崎簡易郵便局",
-          "ja-Hira": "たねざき かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 6,
-        "kmFromStart": 189.1,
-        "offRouteMeters": 20,
         "locality": "Tanezaki"
       }
     },
@@ -5676,35 +5114,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423738835",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.41357,
-          33.50509
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Higashinada Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423738835",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Higashinada",
-          "ja": "東灘簡易郵便局",
-          "ja-Hira": "ひがしなだ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 7,
-        "kmFromStart": 206.9,
-        "offRouteMeters": 480,
-        "locality": "Tosa"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-way392134618",
       "geometry": {
         "type": "Point",
@@ -5756,35 +5165,6 @@
         "stageIndex": 7,
         "kmFromStart": 218.5,
         "offRouteMeters": 150,
-        "locality": "Usacho-Usa"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423738714",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.444124,
-          33.45243
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Higashinakamachi Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423738714",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Higashinakamachi",
-          "ja": "東中町簡易郵便局",
-          "ja-Hira": "ひがしなかまち かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 7,
-        "kmFromStart": 218.7,
-        "offRouteMeters": 370,
         "locality": "Usacho-Usa"
       }
     },
@@ -5876,64 +5256,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node13451924943",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.4411165,
-          33.4369618
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Inoshiri Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/13451924943",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Inoshiri",
-          "ja": "井尻簡易郵便局",
-          "ja-Hira": "いのしり かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 7,
-        "kmFromStart": 220.3,
-        "offRouteMeters": 260,
-        "locality": "Usacho-Inoshiri"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423740336",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.4136,
-          33.44457
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Fukaura Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423740336",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Fukaura",
-          "ja": "深浦簡易郵便局",
-          "ja-Hira": "ふかうら かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 8,
-        "kmFromStart": 230.6,
-        "offRouteMeters": 10,
-        "locality": "Uranouchi-Shiwai"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1423740298",
       "geometry": {
         "type": "Point",
@@ -5959,35 +5281,6 @@
         "kmFromStart": 237.6,
         "offRouteMeters": 200,
         "locality": "Uranouchi-Higashibun"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423737900",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.303359,
-          33.403961
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Oshioka Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423737900",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Oshioka",
-          "ja": "押岡簡易郵便局",
-          "ja-Hira": "おしおか かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 8,
-        "kmFromStart": 245.5,
-        "offRouteMeters": 600,
-        "locality": "Susaki"
       }
     },
     {
@@ -6569,35 +5862,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423733925",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.2573508,
-          33.3632069
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Awa Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423733925",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Awa",
-          "ja": "安和簡易郵便局",
-          "ja-Hira": "あわ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 9,
-        "kmFromStart": 253,
-        "offRouteMeters": 240,
-        "locality": "Awa"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-way1169243080",
       "geometry": {
         "type": "Point",
@@ -6985,35 +6249,6 @@
         "stageIndex": 9,
         "kmFromStart": 269.7,
         "offRouteMeters": 150,
-        "locality": "Kageno"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423737469",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.1725301,
-          33.2762819
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Kageno Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423737469",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Kagueno",
-          "ja": "影野簡易郵便局",
-          "ja-Hira": "かげの かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 9,
-        "kmFromStart": 271.7,
-        "offRouteMeters": 10,
         "locality": "Kageno"
       }
     },
@@ -7695,35 +6930,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423730510",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.07231,
-          33.038
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Ida Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423730510",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Ida",
-          "ja": "伊田簡易郵便局",
-          "ja-Hira": "いだ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 11,
-        "kmFromStart": 309.6,
-        "offRouteMeters": 10,
-        "locality": "Ida"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1423706944",
       "geometry": {
         "type": "Point",
@@ -8157,35 +7363,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423733054",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.945608,
-          32.821596
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Oki Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423733054",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Óki",
-          "ja": "大岐簡易郵便局",
-          "ja-Hira": "おおき かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 12,
-        "kmFromStart": 346.8,
-        "offRouteMeters": 400,
-        "locality": "Oki"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1423730309",
       "geometry": {
         "type": "Point",
@@ -8211,35 +7388,6 @@
         "stageIndex": 12,
         "kmFromStart": 350.4,
         "offRouteMeters": 40,
-        "locality": "Tosashimizu"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node13444796332",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.9728462,
-          32.789364
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Tosashimizu GreenHeights Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/13444796332",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Tosashimizu GreenHeights",
-          "ja": "土佐清水グリーンハイツ簡易郵便局",
-          "ja-Hira": "とさしみず ぐりーんはいつ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 12,
-        "kmFromStart": 352,
-        "offRouteMeters": 560,
         "locality": "Tosashimizu"
       }
     },
@@ -8298,35 +7446,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423740244",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.0103932,
-          32.7637718
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "Tsuro Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423740244",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Tsuro",
-          "ja": "津呂簡易郵便局",
-          "ja-Hira": "つろ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 12,
-        "kmFromStart": 358.6,
-        "offRouteMeters": 10,
-        "locality": "Tsuro"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1423744368",
       "geometry": {
         "type": "Point",
@@ -8353,32 +7472,6 @@
         "kmFromStart": 363.7,
         "offRouteMeters": 710,
         "locality": "Ashizurimisaki"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423734060",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          132.86105,
-          32.905572
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-tosa",
-        "name": "宗賀簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423734060",
-        "nameLocalized": {
-          "ja": "宗賀簡易郵便局"
-        },
-        "stageIndex": 14,
-        "kmFromStart": 404.6,
-        "offRouteMeters": 20,
-        "locality": "Mihara"
       }
     },
     {

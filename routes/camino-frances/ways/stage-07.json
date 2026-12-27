@@ -3232,6 +3232,61 @@
       },
       "frac": 0.996439473,
       "offLineMeters": 10.5
+    },
+    {
+      "id": "lodging-node2428203769",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos Sancho III - La Judería",
+      "at": {
+        "lat": 42.415604,
+        "lon": -2.735038
+      },
+      "frac": 1,
+      "offLineMeters": 57.3
+    },
+    {
+      "id": "lodging-way89798730",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos Municipal de Nájera",
+      "at": {
+        "lat": 42.415064,
+        "lon": -2.734164
+      },
+      "frac": 1,
+      "offLineMeters": 148.1
+    },
+    {
+      "id": "service-node2701403360",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.415024,
+        "lon": -2.734222
+      },
+      "frac": 1,
+      "offLineMeters": 148.5
+    },
+    {
+      "id": "service-node2701403364",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.414969,
+        "lon": -2.734885
+      },
+      "frac": 1,
+      "offLineMeters": 127.5
+    },
+    {
+      "id": "service-node4838189337",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.415919,
+        "lon": -2.735218
+      },
+      "frac": 1,
+      "offLineMeters": 19.7
     }
   ],
   "stage": {

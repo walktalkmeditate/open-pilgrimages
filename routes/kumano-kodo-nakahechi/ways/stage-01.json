@@ -842,6 +842,61 @@
       },
       "frac": 0.985241927,
       "offLineMeters": 220.6
+    },
+    {
+      "id": "lodging-kumano-kodo-yado-g-chikatsuyu",
+      "kind": "bed",
+      "name": "Kumano Kodo Yado G Chikatsuyu",
+      "at": {
+        "lat": 33.814374,
+        "lon": 135.608664
+      },
+      "frac": 1,
+      "offLineMeters": 268.6
+    },
+    {
+      "id": "lodging-node12381162101",
+      "kind": "bed",
+      "name": "Minshuku Wago",
+      "at": {
+        "lat": 33.814329,
+        "lon": 135.606487
+      },
+      "frac": 1,
+      "offLineMeters": 67.7
+    },
+    {
+      "id": "lodging-nonagase-guest-house",
+      "kind": "bed",
+      "name": "Nonagase Guest House",
+      "at": {
+        "lat": 33.814641,
+        "lon": 135.607009
+      },
+      "frac": 1,
+      "offLineMeters": 123.1
+    },
+    {
+      "id": "lodging-way706603276",
+      "kind": "bed",
+      "name": "Minshuku Chikatsuyu",
+      "at": {
+        "lat": 33.816809,
+        "lon": 135.605802
+      },
+      "frac": 1,
+      "offLineMeters": 283.9
+    },
+    {
+      "id": "service-node14324731530",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 33.813038,
+        "lon": 135.607094
+      },
+      "frac": 1,
+      "offLineMeters": 183.1
     }
   ],
   "stage": {

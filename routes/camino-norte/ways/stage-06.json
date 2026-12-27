@@ -2654,6 +2654,17 @@
       "offLineMeters": 72.6
     },
     {
+      "id": "lodging-node4713518366",
+      "kind": "bed",
+      "name": "Casual Serantes",
+      "at": {
+        "lat": 43.256475,
+        "lon": -2.922682
+      },
+      "frac": 0.998768794,
+      "offLineMeters": 80
+    },
+    {
       "id": "wp-osm-food-node1247189817",
       "kind": "food",
       "name": "Irrintzi",
@@ -2676,6 +2687,61 @@
       "offLineMeters": 182.9
     },
     {
+      "id": "lodging-node12513214878",
+      "kind": "bed",
+      "name": "Goien Boutique",
+      "at": {
+        "lat": 43.255599,
+        "lon": -2.923289
+      },
+      "frac": 1,
+      "offLineMeters": 135.3
+    },
+    {
+      "id": "lodging-node14245275383",
+      "kind": "bed",
+      "name": "Enea Living",
+      "at": {
+        "lat": 43.254434,
+        "lon": -2.923821
+      },
+      "frac": 1,
+      "offLineMeters": 263.5
+    },
+    {
+      "id": "lodging-node4284690702",
+      "kind": "bed",
+      "name": "Bilbi",
+      "at": {
+        "lat": 43.254744,
+        "lon": -2.925983
+      },
+      "frac": 1,
+      "offLineMeters": 299.9
+    },
+    {
+      "id": "lodging-node4708519025",
+      "kind": "bed",
+      "name": "North Hemp",
+      "at": {
+        "lat": 43.25567,
+        "lon": -2.922832
+      },
+      "frac": 1,
+      "offLineMeters": 139.2
+    },
+    {
+      "id": "lodging-node4713491868",
+      "kind": "bed",
+      "name": "Basque Boutique",
+      "at": {
+        "lat": 43.257495,
+        "lon": -2.925367
+      },
+      "frac": 1,
+      "offLineMeters": 164.1
+    },
+    {
       "id": "lodging-node4713491871",
       "kind": "bed",
       "name": "Iturrienea Ostatua",
@@ -2685,6 +2751,105 @@
       },
       "frac": 1,
       "offLineMeters": 214.4
+    },
+    {
+      "id": "lodging-node4713518365",
+      "kind": "bed",
+      "name": "Quartier Hostel Bilbao",
+      "at": {
+        "lat": 43.256196,
+        "lon": -2.923479
+      },
+      "frac": 1,
+      "offLineMeters": 67.3
+    },
+    {
+      "id": "lodging-way1534230151",
+      "kind": "bed",
+      "name": "Axel Hotel Bilbao",
+      "at": {
+        "lat": 43.256777,
+        "lon": -2.926927
+      },
+      "frac": 1,
+      "offLineMeters": 270.9
+    },
+    {
+      "id": "lodging-way522877351",
+      "kind": "bed",
+      "name": "Hotel Tayko",
+      "at": {
+        "lat": 43.258009,
+        "lon": -2.926275
+      },
+      "frac": 1,
+      "offLineMeters": 256.3
+    },
+    {
+      "id": "service-node13529086601",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.255647,
+        "lon": -2.925566
+      },
+      "frac": 1,
+      "offLineMeters": 205.3
+    },
+    {
+      "id": "service-node13959564010",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.254297,
+        "lon": -2.923837
+      },
+      "frac": 1,
+      "offLineMeters": 278.8
+    },
+    {
+      "id": "service-node3729766742",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.255262,
+        "lon": -2.921983
+      },
+      "frac": 1,
+      "offLineMeters": 214.2
+    },
+    {
+      "id": "service-node3815801874",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.254294,
+        "lon": -2.923831
+      },
+      "frac": 1,
+      "offLineMeters": 279.1
+    },
+    {
+      "id": "service-node7048840810",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.255759,
+        "lon": -2.921644
+      },
+      "frac": 1,
+      "offLineMeters": 194.8
+    },
+    {
+      "id": "service-node9319186484",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.256272,
+        "lon": -2.927213
+      },
+      "frac": 1,
+      "offLineMeters": 299.8
     }
   ],
   "stage": {

@@ -1649,6 +1649,61 @@
       },
       "frac": 0.997004791,
       "offLineMeters": 261.5
+    },
+    {
+      "id": "lodging-node481013826",
+      "kind": "bed",
+      "name": "Don Paco",
+      "at": {
+        "lat": 43.421453,
+        "lon": -4.75711
+      },
+      "frac": 1,
+      "offLineMeters": 111
+    },
+    {
+      "id": "lodging-way112287085",
+      "kind": "bed",
+      "name": "Montemar",
+      "at": {
+        "lat": 43.422168,
+        "lon": -4.756112
+      },
+      "frac": 1,
+      "offLineMeters": 126.5
+    },
+    {
+      "id": "lodging-way113662957",
+      "kind": "bed",
+      "name": "La Casona del Peregrino",
+      "at": {
+        "lat": 43.421735,
+        "lon": -4.756844
+      },
+      "frac": 1,
+      "offLineMeters": 110.7
+    },
+    {
+      "id": "service-node3649801163",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.422137,
+        "lon": -4.758203
+      },
+      "frac": 1,
+      "offLineMeters": 225.1
+    },
+    {
+      "id": "service-node5990368186",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.421582,
+        "lon": -4.757686
+      },
+      "frac": 1,
+      "offLineMeters": 159.4
     }
   ],
   "stage": {

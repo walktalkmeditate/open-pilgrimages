@@ -1886,17 +1886,6 @@
       "offLineMeters": 129.2
     },
     {
-      "id": "wp-osm-food-node4747150445",
-      "kind": "food",
-      "name": "Nino",
-      "at": {
-        "lat": 43.25822,
-        "lon": -2.932989
-      },
-      "frac": 0.067485757,
-      "offLineMeters": 104
-    },
-    {
       "id": "wp-osm-medical-node4745202782",
       "kind": "medical",
       "name": "Clínica Euskalduna",
@@ -4284,17 +4273,6 @@
       "offLineMeters": 83.5
     },
     {
-      "id": "wp-osm-supply-node5357513622",
-      "kind": "supply",
-      "name": "Unnamed",
-      "at": {
-        "lat": 43.292967,
-        "lon": -2.992625
-      },
-      "frac": 0.684796029,
-      "offLineMeters": 104.4
-    },
-    {
       "id": "wp-osm-medical-node704337607",
       "kind": "medical",
       "name": "Jacqueline Andorno Fiore",
@@ -4810,17 +4788,6 @@
       },
       "frac": 0.800909444,
       "offLineMeters": 167.8
-    },
-    {
-      "id": "wp-osm-transport-node4111359137",
-      "kind": "transport",
-      "name": "Polideportivo Lasesarre kiroldegia",
-      "at": {
-        "lat": 43.302105,
-        "lon": -2.990995
-      },
-      "frac": 0.800909444,
-      "offLineMeters": 104.5
     },
     {
       "id": "service-node1740292626",
@@ -5549,17 +5516,6 @@
       "offLineMeters": 37.3
     },
     {
-      "id": "wp-osm-transport-node1714158724",
-      "kind": "transport",
-      "name": "General Castaños 19",
-      "at": {
-        "lat": 43.320221,
-        "lon": -3.019419
-      },
-      "frac": 0.997718927,
-      "offLineMeters": 105.9
-    },
-    {
       "id": "wp-osm-medical-node4235248346",
       "kind": "medical",
       "name": "Unnamed",
@@ -5569,6 +5525,50 @@
       },
       "frac": 0.99838499,
       "offLineMeters": 160.7
+    },
+    {
+      "id": "service-node11234521978",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.318395,
+        "lon": -3.020302
+      },
+      "frac": 1,
+      "offLineMeters": 125.6
+    },
+    {
+      "id": "service-node1416888145",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.317621,
+        "lon": -3.020781
+      },
+      "frac": 1,
+      "offLineMeters": 216.6
+    },
+    {
+      "id": "service-node3005406115",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.317958,
+        "lon": -3.021329
+      },
+      "frac": 1,
+      "offLineMeters": 220
+    },
+    {
+      "id": "service-node3005411085",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.316759,
+        "lon": -3.018727
+      },
+      "frac": 1,
+      "offLineMeters": 273.7
     }
   ],
   "stage": {

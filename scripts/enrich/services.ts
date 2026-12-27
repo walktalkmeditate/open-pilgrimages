@@ -29,9 +29,16 @@ const SHOPS: Record<string, string> = {
 
 /** The village doctor's own words for the place, in each language along these routes. */
 const PUBLIC_HEALTH_CENTER =
-  /centro (m[eé]dico )?de sa[lú]|centro de sa[uú]de|consultorio (m[eé]dico|local|de)|ambulatorio|osasun|unidade de sa[uú]de|extens[aã]o de sa[uú]de|\bUSF\b|\bUCSP\b|legevakt|legekontor|legesenter|helsesenter|診療所/i;
+  /centro (m[eé]dico )?de sa[lú]|centro de sa[uú]de|consultorio (m[eé]dico|local|de)|ambulatorio|osasun[- ](zentro|etxe|gune)|unidade de sa[uú]de|extens[aã]o de sa[uú]de|\bUSF\b|\bUCSP\b|legevakt|legekontor|legesenter|helsesenter|診療所/i;
 
-const OUT_OF_ORDER = /sin agua|no water|fuera de servicio|no funciona|sem [aá]gua|手水/i;
+/** Places that carry a health center's name and would send a hurt walker away. */
+const NOT_FOR_WALKERS = /mental|adikzio|adicci|drogo|administra|hudlege|øyelege|spesialist|dental/i;
+
+/** What mappers write by hand on a tap that no tag has caught up with. */
+const NOT_WATER =
+  /sin agua|no water|fuera de servicio|no funciona|sem [aá]gua|手水|no potable|n(on|[aã]o) (apta|pot[aá]vel)|no apta|non potable|not? drinkable|undrinkable|health guarantee|garant[ií]a sanitaria|still working|demolished/i;
+const SOMETIMES_DRY = /puede estar seca|se seca|sequ[ií]a/i;
+const HAND_WRITTEN = /^(name|note|description|fixme)(:|$)/i;
 
 /** The one chain whose machines all take a foreign card, beside the post office. Others do in some shops. */
 const JAPANESE_CASH = /7-?eleven|セブン.?イレブン/i;
@@ -66,16 +73,20 @@ export function buildServicesQuery(boxes: Box[]): string {
   return overpassQuery(boxes, (box) => CLAUSES.map((clause) => `nwr${clause}${box}`).join(";\n  "), "center tags");
 }
 
+const handWritten = (tags: Record<string, string>): string =>
+  Object.entries(tags).filter(([key]) => HAND_WRITTEN.test(key)).map(([, value]) => value).join(" ");
+
 function isSafeToDrink(tags: Record<string, string>): boolean {
   if (tags["drinking_water:legal"] === "no" || !["yes", "treated", undefined].includes(tags.drinking_water)) return false;
   if (!["yes", "permissive", "public", undefined].includes(tags.access)) return false;
-  return !OUT_OF_ORDER.test(`${tags.note} ${tags.description}`) && !["closed", "broken", "out_of_order"].includes(tags.operational_status);
+  return !NOT_WATER.test(handWritten(tags)) && !["closed", "broken", "out_of_order"].includes(tags.operational_status ?? tags.status);
 }
 
 function kindOf(tags: Record<string, string>, countries: string[]): Pick<ServiceProperties, "type" | "subtype"> | null {
   const isJapan = countries.includes("JP");
   const { amenity } = tags;
-  if (amenity === "drinking_water" || tags.drinking_water === "yes") {
+  const isTap = amenity === "fountain" || tags.man_made === "water_tap" || tags.natural === "spring";
+  if (amenity === "drinking_water" || (isTap && tags.drinking_water === "yes")) {
     return isSafeToDrink(tags) ? { type: "water_source", subtype: tags.natural === "spring" ? "spring" : "fountain" } : null;
   }
   // A Japanese or Norwegian bar opens for the evening. A Spanish one opens for breakfast.
@@ -88,21 +99,25 @@ function kindOf(tags: Record<string, string>, countries: string[]): Pick<Service
   if (amenity === "pharmacy") return { type: "medical", subtype: "pharmacy" };
   if (["clinic", "doctors"].includes(amenity) || tags.healthcare === "centre") {
     const isSpecialist = !["clinic", "doctor", "centre", undefined].includes(tags.healthcare);
-    return !isSpecialist && PUBLIC_HEALTH_CENTER.test(tags.name ?? "") ? { type: "medical", subtype: "health_center" } : null;
+    const isPublic = PUBLIC_HEALTH_CENTER.test(tags.name ?? "") && !NOT_FOR_WALKERS.test(tags.name);
+    return !isSpecialist && isPublic ? { type: "medical", subtype: "health_center" } : null;
   }
-  const givesCash = isJapan ? amenity === "post_office" : amenity === "atm" || (amenity === "bank" && tags.atm !== "no");
+  // Couriers' depots are mapped as post offices too, and a 簡易 one is a counter in a shop, most often with no machine.
+  const isPostOffice = amenity === "post_office" && /郵便局|post office/i.test(tags.name ?? "") && (!tags.name.includes("簡易") || tags.atm === "yes");
+  const givesCash = isJapan ? isPostOffice : amenity === "atm" || (amenity === "bank" && tags.atm !== "no");
   return givesCash ? { type: "money", subtype: "atm" } : null;
 }
 
 export function toService(element: OsmElement, routeId: string, countries: string[]): Service | null {
   const tags = element.tags ?? {};
   const coordinates = positionOf(element);
-  const isGone = tags.abandoned === "yes" || tags.disused === "yes" || /^\s*(closed|off)\b/i.test(tags.opening_hours ?? "");
+  const isGone = ["abandoned", "disused", "removed", "demolished"].some((state) => tags[state] === "yes" || `${state}:amenity` in tags) || /^\s*(closed|off)\b/i.test(tags.opening_hours ?? "");
   const kind = coordinates && !isGone ? kindOf(tags, countries) : null;
   if (!coordinates || !kind) return null;
 
   const phone = kind.type === "medical" ? phoneOf(tags, countries) : undefined;
-  const isPartOfTheYear = kind.type === "water_source" && [tags.seasonal, tags.intermittent].some((value) => value && value !== "no");
+  const isPartOfTheYear = kind.type === "water_source"
+    && ([tags.seasonal, tags.intermittent].some((value) => value && value !== "no") || SOMETIMES_DRY.test(handWritten(tags)));
   const facts = {
     nameLocalized: extractNameLocalized(tags),
     hours: tags.opening_hours,
@@ -156,7 +171,7 @@ export function dropUnsafeWater<T extends Waypoint>(waypoints: T[], elements: Os
   return waypoints.filter(({ geometry, properties: { type, osmId } }) => {
     if (type !== "water_source" || !osmId) return true;
     const element = mapped.get(osmId);
-    if (element) return toService(element, "", countries) !== null;
+    if (element) return toService(element, "", countries)?.properties.type === "water_source";
     // Past the edge of what was asked for, no answer says nothing about the tap.
     return projectOnLine(line, cumulative, geometry.coordinates).offLineMeters > MAX_OFF_ROUTE_METERS;
   });
@@ -172,6 +187,7 @@ async function main() {
   const boxes = sectionBoxes(line, sectionsFor(lineLengthMeters(line)), MAX_OFF_ROUTE_METERS);
   const query = buildServicesQuery(boxes);
   const { elements } = await queryOverpass(query, cacheKey(`services-${name}`, query)) as { elements: OsmElement[] };
+  if (elements.length === 0) throw new Error(`${path}: the map server returned nothing, so the files stay as they are`);
   const settlements = await fetchSettlements(line, name, queryOverpass, overview.countries);
   const services = listServices(elements, readableTowns(settlements, readCurated(routeDir)), line, stages, routeId, overview.countries);
 

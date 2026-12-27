@@ -2661,6 +2661,39 @@
       },
       "frac": 0.999383425,
       "offLineMeters": 13.1
+    },
+    {
+      "id": "lodging-node4078536297",
+      "kind": "bed",
+      "name": "Albergue la Casa Verde",
+      "at": {
+        "lat": 42.493139,
+        "lon": -5.809845
+      },
+      "frac": 1,
+      "offLineMeters": 211.4
+    },
+    {
+      "id": "service-node6409809268",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.494696,
+        "lon": -5.808778
+      },
+      "frac": 1,
+      "offLineMeters": 22.4
+    },
+    {
+      "id": "service-node6410290922",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.495239,
+        "lon": -5.810847
+      },
+      "frac": 1,
+      "offLineMeters": 168.6
     }
   ],
   "stage": {

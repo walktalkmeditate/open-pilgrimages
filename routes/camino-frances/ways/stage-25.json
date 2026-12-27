@@ -1956,6 +1956,28 @@
       },
       "frac": 0.931911848,
       "offLineMeters": 7
+    },
+    {
+      "id": "lodging-node766650465",
+      "kind": "bed",
+      "name": "Hospedería San Giraldo de Aurillac",
+      "at": {
+        "lat": 42.707735,
+        "lon": -7.043271
+      },
+      "frac": 1,
+      "offLineMeters": 246.5
+    },
+    {
+      "id": "service-node5848342425",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.707617,
+        "lon": -7.042791
+      },
+      "frac": 1,
+      "offLineMeters": 206.7
     }
   ],
   "stage": {

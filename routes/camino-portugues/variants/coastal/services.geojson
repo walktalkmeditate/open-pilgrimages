@@ -870,29 +870,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node13619385721",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6112802,
-          41.143646
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Fontanário da Travessa de São Sebastião",
-        "type": "water_source",
-        "subtype": "fountain",
-        "source": "osm",
-        "osmId": "node/13619385721",
-        "stageIndex": 0,
-        "kmFromStart": 0,
-        "offRouteMeters": 40,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node13724968701",
       "geometry": {
         "type": "Point",
@@ -20968,29 +20945,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node5618456817",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.616966,
-          41.158905
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Fontanário da Rua do Melo",
-        "type": "water_source",
-        "subtype": "fountain",
-        "source": "osm",
-        "osmId": "node/5618456817",
-        "stageIndex": 0,
-        "kmFromStart": 2,
-        "offRouteMeters": 290,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node9942421617",
       "geometry": {
         "type": "Point",
@@ -22248,29 +22202,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node13617138468",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.62214,
-          41.1632966
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Fontanário da Rua de Chaimite",
-        "type": "water_source",
-        "subtype": "fountain",
-        "source": "osm",
-        "osmId": "node/13617138468",
-        "stageIndex": 0,
-        "kmFromStart": 2.6,
-        "offRouteMeters": 140,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node7196006102",
       "geometry": {
         "type": "Point",
@@ -22601,29 +22532,6 @@
         "stageIndex": 0,
         "kmFromStart": 2.9,
         "offRouteMeters": 360,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node13617186570",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6225826,
-          41.1655522
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Fontanário da Rua Conde de Vilas Boas",
-        "type": "water_source",
-        "subtype": "fountain",
-        "source": "osm",
-        "osmId": "node/13617186570",
-        "stageIndex": 0,
-        "kmFromStart": 2.9,
-        "offRouteMeters": 170,
         "locality": "Porto"
       }
     },

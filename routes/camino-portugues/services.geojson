@@ -825,29 +825,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node13619385721",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6112802,
-          41.143646
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Fontanário da Travessa de São Sebastião",
-        "type": "water_source",
-        "subtype": "fountain",
-        "source": "osm",
-        "osmId": "node/13619385721",
-        "stageIndex": 0,
-        "kmFromStart": 0,
-        "offRouteMeters": 60,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node13724968701",
       "geometry": {
         "type": "Point",
@@ -22017,29 +21994,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node5618456817",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.616966,
-          41.158905
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Fontanário da Rua do Melo",
-        "type": "water_source",
-        "subtype": "fountain",
-        "source": "osm",
-        "osmId": "node/5618456817",
-        "stageIndex": 0,
-        "kmFromStart": 2.3,
-        "offRouteMeters": 290,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node8635469509",
       "geometry": {
         "type": "Point",
@@ -23443,29 +23397,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node13617138468",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.62214,
-          41.1632966
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Fontanário da Rua de Chaimite",
-        "type": "water_source",
-        "subtype": "fountain",
-        "source": "osm",
-        "osmId": "node/13617138468",
-        "stageIndex": 0,
-        "kmFromStart": 3,
-        "offRouteMeters": 140,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1916963940",
       "geometry": {
         "type": "Point",
@@ -23698,29 +23629,6 @@
         "stageIndex": 0,
         "kmFromStart": 3.2,
         "offRouteMeters": 360,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node13617186570",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6225826,
-          41.1655522
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Fontanário da Rua Conde de Vilas Boas",
-        "type": "water_source",
-        "subtype": "fountain",
-        "source": "osm",
-        "osmId": "node/13617186570",
-        "stageIndex": 0,
-        "kmFromStart": 3.2,
-        "offRouteMeters": 170,
         "locality": "Porto"
       }
     },
@@ -33196,29 +33104,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node14344730705",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.5843522,
-          41.766349
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Unnamed",
-        "type": "water_source",
-        "subtype": "fountain",
-        "source": "osm",
-        "osmId": "node/14344730705",
-        "stageIndex": 2,
-        "kmFromStart": 86.8,
-        "offRouteMeters": 120,
-        "locality": "Ponte de Lima"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1589527903",
       "geometry": {
         "type": "Point",
@@ -39616,29 +39501,6 @@
         "stageIndex": 5,
         "kmFromStart": 143.3,
         "offRouteMeters": 290,
-        "locality": "O Porriño"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1229439326",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6195527,
-          42.160484
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Pastor",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1229439326",
-        "stageIndex": 5,
-        "kmFromStart": 143.3,
-        "offRouteMeters": 300,
         "locality": "O Porriño"
       }
     },
@@ -51967,29 +51829,6 @@
         "kmFromStart": 194.7,
         "offRouteMeters": 270,
         "locality": "A Coita"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node9850835556",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6429719,
-          42.5717257
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Unnamed",
-        "type": "water_source",
-        "subtype": "fountain",
-        "source": "osm",
-        "osmId": "node/9850835556",
-        "stageIndex": 8,
-        "kmFromStart": 195.6,
-        "offRouteMeters": 0,
-        "locality": "O Ameal"
       }
     },
     {

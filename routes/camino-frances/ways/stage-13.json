@@ -1106,6 +1106,83 @@
       },
       "frac": 0.99872659,
       "offLineMeters": 56.2
+    },
+    {
+      "id": "lodging-node1362803286",
+      "kind": "bed",
+      "name": "La Posada de Castrojeriz",
+      "at": {
+        "lat": 42.288226,
+        "lon": -4.141279
+      },
+      "frac": 1,
+      "offLineMeters": 84.1
+    },
+    {
+      "id": "lodging-node2435775927",
+      "kind": "bed",
+      "name": "Refugio de peregrinos de San Juan",
+      "at": {
+        "lat": 42.289085,
+        "lon": -4.142638
+      },
+      "frac": 1,
+      "offLineMeters": 195.3
+    },
+    {
+      "id": "lodging-node3377205238",
+      "kind": "bed",
+      "name": "Casa Rural Real de Poniente",
+      "at": {
+        "lat": 42.289471,
+        "lon": -4.142181
+      },
+      "frac": 1,
+      "offLineMeters": 179.7
+    },
+    {
+      "id": "lodging-node3872232257",
+      "kind": "bed",
+      "name": "Albergue Rosalía",
+      "at": {
+        "lat": 42.288485,
+        "lon": -4.141689
+      },
+      "frac": 1,
+      "offLineMeters": 109.1
+    },
+    {
+      "id": "lodging-way42866848",
+      "kind": "bed",
+      "name": "Albergue de peregrinos San Esteban",
+      "at": {
+        "lat": 42.288894,
+        "lon": -4.140459
+      },
+      "frac": 1,
+      "offLineMeters": 36.7
+    },
+    {
+      "id": "service-node11139740402",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.287722,
+        "lon": -4.142802
+      },
+      "frac": 1,
+      "offLineMeters": 221.3
+    },
+    {
+      "id": "service-node3381780316",
+      "kind": "water",
+      "name": "Fuente de la Plaza",
+      "at": {
+        "lat": 42.288835,
+        "lon": -4.140637
+      },
+      "frac": 1,
+      "offLineMeters": 36.9
     }
   ],
   "stage": {

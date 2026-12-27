@@ -980,6 +980,94 @@
       },
       "frac": 0.99569305,
       "offLineMeters": 113.7
+    },
+    {
+      "id": "lodging-node10230366718",
+      "kind": "bed",
+      "name": "Hotel Spa Ciudad de Astorga by PortBlue Boutique",
+      "at": {
+        "lat": 42.457018,
+        "lon": -6.055006
+      },
+      "frac": 0.999443125,
+      "offLineMeters": 76.2
+    },
+    {
+      "id": "lodging-node1023855201",
+      "kind": "bed",
+      "name": "Hotel Gaudí",
+      "at": {
+        "lat": 42.457253,
+        "lon": -6.056304
+      },
+      "frac": 1,
+      "offLineMeters": 116.8
+    },
+    {
+      "id": "lodging-node1023855236",
+      "kind": "bed",
+      "name": "Albergue San Javier",
+      "at": {
+        "lat": 42.456952,
+        "lon": -6.057718
+      },
+      "frac": 1,
+      "offLineMeters": 195
+    },
+    {
+      "id": "service-node3636048188",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.457621,
+        "lon": -6.056333
+      },
+      "frac": 1,
+      "offLineMeters": 152.7
+    },
+    {
+      "id": "service-node5832406188",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.458589,
+        "lon": -6.05741
+      },
+      "frac": 1,
+      "offLineMeters": 290.6
+    },
+    {
+      "id": "service-node5832406189",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.456355,
+        "lon": -6.057338
+      },
+      "frac": 1,
+      "offLineMeters": 154.4
+    },
+    {
+      "id": "service-node5832413860",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.455916,
+        "lon": -6.057356
+      },
+      "frac": 1,
+      "offLineMeters": 165.1
+    },
+    {
+      "id": "service-node9808998489",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.458647,
+        "lon": -6.057422
+      },
+      "frac": 1,
+      "offLineMeters": 296.5
     }
   ],
   "stage": {

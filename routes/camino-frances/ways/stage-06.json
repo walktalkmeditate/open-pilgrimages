@@ -1639,6 +1639,105 @@
       },
       "frac": 0.999553786,
       "offLineMeters": 119.6
+    },
+    {
+      "id": "lodging-node12323344822",
+      "kind": "bed",
+      "name": "Eurostars Fuerte Ruavieja",
+      "at": {
+        "lat": 42.468212,
+        "lon": -2.445228
+      },
+      "frac": 1,
+      "offLineMeters": 161.4
+    },
+    {
+      "id": "lodging-node12828019470",
+      "kind": "bed",
+      "name": "Winederful Bar And Hostel",
+      "at": {
+        "lat": 42.467294,
+        "lon": -2.444813
+      },
+      "frac": 1,
+      "offLineMeters": 204.3
+    },
+    {
+      "id": "lodging-node2627206138",
+      "kind": "bed",
+      "name": "Albergue Santiago Apóstol",
+      "at": {
+        "lat": 42.468619,
+        "lon": -2.443742
+      },
+      "frac": 1,
+      "offLineMeters": 33.7
+    },
+    {
+      "id": "lodging-node269355901",
+      "kind": "bed",
+      "name": "F&G Logroño",
+      "at": {
+        "lat": 42.468511,
+        "lon": -2.443159
+      },
+      "frac": 1,
+      "offLineMeters": 42.8
+    },
+    {
+      "id": "lodging-node485884999",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos Municipal de Logroño",
+      "at": {
+        "lat": 42.468237,
+        "lon": -2.444669
+      },
+      "frac": 1,
+      "offLineMeters": 119.9
+    },
+    {
+      "id": "service-node3236636820",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.467889,
+        "lon": -2.444338
+      },
+      "frac": 1,
+      "offLineMeters": 127.6
+    },
+    {
+      "id": "service-node446046030",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.466824,
+        "lon": -2.443684
+      },
+      "frac": 1,
+      "offLineMeters": 224
+    },
+    {
+      "id": "service-node446058510",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.466377,
+        "lon": -2.444486
+      },
+      "frac": 1,
+      "offLineMeters": 285.8
+    },
+    {
+      "id": "service-node446058541",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.467035,
+        "lon": -2.44548
+      },
+      "frac": 1,
+      "offLineMeters": 260.1
     }
   ],
   "stage": {

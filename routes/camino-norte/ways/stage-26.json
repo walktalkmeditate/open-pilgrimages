@@ -1426,6 +1426,39 @@
       },
       "frac": 0.998218228,
       "offLineMeters": 201.5
+    },
+    {
+      "id": "lodging-node1831589385",
+      "kind": "bed",
+      "name": "Hotel Santa Cruz",
+      "at": {
+        "lat": 43.534855,
+        "lon": -7.043576
+      },
+      "frac": 1,
+      "offLineMeters": 139.1
+    },
+    {
+      "id": "lodging-node1838992726",
+      "kind": "bed",
+      "name": "Hotel Bouza",
+      "at": {
+        "lat": 43.53584,
+        "lon": -7.043798
+      },
+      "frac": 1,
+      "offLineMeters": 32.8
+    },
+    {
+      "id": "service-node8832854595",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.53471,
+        "lon": -7.046719
+      },
+      "frac": 1,
+      "offLineMeters": 259.4
     }
   ],
   "stage": {

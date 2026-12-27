@@ -3084,6 +3084,116 @@
       },
       "frac": 0.997051847,
       "offLineMeters": 88.3
+    },
+    {
+      "id": "service-node6624759548",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.556164,
+        "lon": -5.921806
+      },
+      "frac": 0.999426156,
+      "offLineMeters": 95.8
+    },
+    {
+      "id": "service-node6624736597",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.556368,
+        "lon": -5.921823
+      },
+      "frac": 0.999589626,
+      "offLineMeters": 118.1
+    },
+    {
+      "id": "lodging-node11877081269",
+      "kind": "bed",
+      "name": "Hostal La Fruta",
+      "at": {
+        "lat": 43.556619,
+        "lon": -5.922353
+      },
+      "frac": 1,
+      "offLineMeters": 144.6
+    },
+    {
+      "id": "lodging-node4103606901",
+      "kind": "bed",
+      "name": "Hotel Don Pedro",
+      "at": {
+        "lat": 43.556621,
+        "lon": -5.922212
+      },
+      "frac": 1,
+      "offLineMeters": 143.9
+    },
+    {
+      "id": "lodging-node4536211990",
+      "kind": "bed",
+      "name": "Hotel 40 Nudos",
+      "at": {
+        "lat": 43.556176,
+        "lon": -5.922415
+      },
+      "frac": 1,
+      "offLineMeters": 96.9
+    },
+    {
+      "id": "lodging-way202463408",
+      "kind": "bed",
+      "name": "Palacio de Avilés",
+      "at": {
+        "lat": 43.55502,
+        "lon": -5.922543
+      },
+      "frac": 1,
+      "offLineMeters": 46.9
+    },
+    {
+      "id": "service-node6037884105",
+      "kind": "water",
+      "name": "Fuente de Doña Rolindes",
+      "at": {
+        "lat": 43.555788,
+        "lon": -5.922286
+      },
+      "frac": 1,
+      "offLineMeters": 52.5
+    },
+    {
+      "id": "service-node6624715184",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.556215,
+        "lon": -5.92401
+      },
+      "frac": 1,
+      "offLineMeters": 179.9
+    },
+    {
+      "id": "service-node6624735985",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.557056,
+        "lon": -5.921869
+      },
+      "frac": 1,
+      "offLineMeters": 193.5
+    },
+    {
+      "id": "service-node6624762048",
+      "kind": "water",
+      "name": "Fuente de los Caños de San Francisco",
+      "at": {
+        "lat": 43.554954,
+        "lon": -5.922829
+      },
+      "frac": 1,
+      "offLineMeters": 69
     }
   ],
   "stage": {

@@ -2015,37 +2015,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-way987585353",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.7868225,
-          43.3361773
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Irungo Osasun Mentaleko Zentroa",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "way/987585353",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Irun",
-          "eu": "Irungo Osasun Mentaleko Zentroa"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34943638380"
-        },
-        "stageIndex": 0,
-        "kmFromStart": 0,
-        "offRouteMeters": 410,
-        "locality": "Irun"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node12466688654",
       "geometry": {
         "type": "Point",
@@ -14479,29 +14448,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node5670358221",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.9734635,
-          43.3169846
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Centro de Salud Mental de Egia",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/5670358221",
-        "stageIndex": 0,
-        "kmFromStart": 24,
-        "offRouteMeters": 900,
-        "locality": "Donostia / San Sebastián"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node5971637592",
       "geometry": {
         "type": "Point",
@@ -25584,37 +25530,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node5675441823",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.005131,
-          43.3137065
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Donostia-Ondarretako Osasun Mentaleko Zentroa",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/5675441823",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Donostia-Ondarreta",
-          "eu": "Donostia-Ondarretako Osasun Mentaleko Zentroa"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34943006610"
-        },
-        "stageIndex": 1,
-        "kmFromStart": 27.2,
-        "offRouteMeters": 230,
-        "locality": "Donostia / San Sebastián"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node6002886092",
       "geometry": {
         "type": "Point",
@@ -30614,37 +30529,6 @@
         "stageIndex": 2,
         "kmFromStart": 47.2,
         "offRouteMeters": 10,
-        "locality": "Zarautz"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node5674684623",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.1786177,
-          43.2823024
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Zarauzko Osasun Mentaleko Zentroa",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/5674684623",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Zarautz",
-          "eu": "Zarauzko Osasun Mentaleko Zentroa"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34943007980"
-        },
-        "stageIndex": 2,
-        "kmFromStart": 47.2,
-        "offRouteMeters": 270,
         "locality": "Zarautz"
       }
     },
@@ -36860,37 +36744,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node12032660841",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.6718149,
-          43.3188742
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Gernikako Osasun Mentaleko Zentroa",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/12032660841",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Gernika",
-          "eu": "Gernikako Osasun Mentaleko Zentroa"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34946274032"
-        },
-        "stageIndex": 4,
-        "kmFromStart": 116.5,
-        "offRouteMeters": 150,
-        "locality": "Guernica"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node12032717483",
       "geometry": {
         "type": "Point",
@@ -40708,37 +40561,6 @@
         "stageIndex": 6,
         "kmFromStart": 144.8,
         "offRouteMeters": 540,
-        "locality": "Bilbao"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node11524212213",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9006693,
-          43.2607755
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Otxarkoagako Osasun Mentaleko Zentroa",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/11524212213",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Otxarkoaga",
-          "eu": "Otxarkoagako Osasun Mentaleko Zentroa"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34944007699"
-        },
-        "stageIndex": 6,
-        "kmFromStart": 145.6,
-        "offRouteMeters": 690,
         "locality": "Bilbao"
       }
     },
@@ -45210,37 +45032,6 @@
         "stageIndex": 6,
         "kmFromStart": 147.7,
         "offRouteMeters": 10,
-        "locality": "Bilbao"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-way277588738",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9198246,
-          43.2562302
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Julian Ajuriagerra Osasun Mentaleko Zentroa - Adikzioak",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "way/277588738",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental Julián de Ajuriaguerra-Adicciones",
-          "eu": "Julian Ajuriagerra Osasun Mentaleko Zentroa - Adikzioak"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34944007720"
-        },
-        "stageIndex": 6,
-        "kmFromStart": 147.7,
-        "offRouteMeters": 240,
         "locality": "Bilbao"
       }
     },
@@ -55089,37 +54880,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node11601398207",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.934026,
-          43.2566804
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Bilboko Haur eta Nerabeen Osasun Mentaleko Zentroa",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/11601398207",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Niños y Adolescentes de Bilbao",
-          "eu": "Bilboko Haur eta Nerabeen Osasun Mentaleko Zentroa"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34944230047"
-        },
-        "stageIndex": 7,
-        "kmFromStart": 149.2,
-        "offRouteMeters": 60,
-        "locality": "Bilbao"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node3541816406",
       "geometry": {
         "type": "Point",
@@ -55679,37 +55439,6 @@
         "subtype": "bakery",
         "source": "osm",
         "osmId": "node/10926226544",
-        "stageIndex": 7,
-        "kmFromStart": 149.3,
-        "offRouteMeters": 930,
-        "locality": "Bilbao"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node11545398269",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9300507,
-          43.2654016
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Ercillako Osasun Mentaleko Zentroa",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/11545398269",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Ercilla",
-          "eu": "Ercillako Osasun Mentaleko Zentroa"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34944230049"
-        },
         "stageIndex": 7,
         "kmFromStart": 149.3,
         "offRouteMeters": 930,
@@ -61616,37 +61345,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node11508097175",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9398403,
-          43.258414
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Etxaniz Suhiltzailearen Osasun Mentaleko Zentroa",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/11508097175",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Bombero Etxaniz",
-          "eu": "Etxaniz Suhiltzailearen Osasun Mentaleko Zentroa"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34946006920"
-        },
-        "stageIndex": 7,
-        "kmFromStart": 149.8,
-        "offRouteMeters": 90,
-        "locality": "Bilbao"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node11975446969",
       "geometry": {
         "type": "Point",
@@ -64733,37 +64431,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node11545402182",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9457776,
-          43.2587501
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Bizkaiko Osasun Mentaleko Sarearen Administrazioa",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/11545402182",
-        "nameLocalized": {
-          "es": "Administración de la Red de Salud Mental de Bizkaia",
-          "eu": "Bizkaiko Osasun Mentaleko Sarearen Administrazioa"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34944705195"
-        },
-        "stageIndex": 7,
-        "kmFromStart": 150.2,
-        "offRouteMeters": 100,
-        "locality": "Bilbao"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node12884355101",
       "geometry": {
         "type": "Point",
@@ -65777,37 +65444,6 @@
         "stageIndex": 7,
         "kmFromStart": 150.3,
         "offRouteMeters": 30,
-        "locality": "Bilbao"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node11539306380",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9479838,
-          43.2561985
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Novia Salcedoko Osasun Mentaleko Zentroa - Adikzioak",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/11539306380",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Adicciones de Novia Salcedo",
-          "eu": "Novia Salcedoko Osasun Mentaleko Zentroa - Adikzioak"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34944273366"
-        },
-        "stageIndex": 7,
-        "kmFromStart": 150.4,
-        "offRouteMeters": 200,
         "locality": "Bilbao"
       }
     },
@@ -72931,37 +72567,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node11001142118",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9835621,
-          43.2966187
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Barakaldoko Osasun Mentaleko Zentroa - Adikzioak",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/11001142118",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Barakaldo-Adicciones",
-          "eu": "Barakaldoko Osasun Mentaleko Zentroa - Adikzioak"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34944388505"
-        },
-        "stageIndex": 7,
-        "kmFromStart": 161,
-        "offRouteMeters": 670,
-        "locality": "Barakaldo"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1541282284",
       "geometry": {
         "type": "Point",
@@ -77867,37 +77472,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node11002731610",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9902328,
-          43.2987525
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Barakaldoko Osasun Mentaleko Zentroa",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/11002731610",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Barakaldo",
-          "eu": "Barakaldoko Osasun Mentaleko Zentroa"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34946007835"
-        },
-        "stageIndex": 7,
-        "kmFromStart": 163.4,
-        "offRouteMeters": 470,
-        "locality": "Barakaldo"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node11693617569",
       "geometry": {
         "type": "Point",
@@ -78720,37 +78294,6 @@
         "stageIndex": 7,
         "kmFromStart": 163.5,
         "offRouteMeters": 650,
-        "locality": "Barakaldo"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-way549735007",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9829949,
-          43.2999591
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Ezkerraldeko Haur eta Nerabeen Osasun Mentaleko Zentroa",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "way/549735007",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Niños y Adolescentes de Ezkerraldea",
-          "eu": "Ezkerraldeko Haur eta Nerabeen Osasun Mentaleko Zentroa"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34946007785"
-        },
-        "stageIndex": 7,
-        "kmFromStart": 163.5,
-        "offRouteMeters": 740,
         "locality": "Barakaldo"
       }
     },
@@ -79753,37 +79296,6 @@
         "stageIndex": 7,
         "kmFromStart": 165.2,
         "offRouteMeters": 220,
-        "locality": "Sestao"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node10997273955",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.0068095,
-          43.305936
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Sestaoko Osasun Mentaleko Zentroa",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/10997273955",
-        "nameLocalized": {
-          "es": "Centro de Salud Mental de Sestao",
-          "eu": "Sestaoko Osasun Mentaleko Zentroa"
-        },
-        "hours": "Mo-Fr 08:00-15:00",
-        "contact": {
-          "phone": "+34946007790"
-        },
-        "stageIndex": 7,
-        "kmFromStart": 165.3,
-        "offRouteMeters": 370,
         "locality": "Sestao"
       }
     },
@@ -161605,6 +161117,7 @@
         "subtype": "fountain",
         "source": "osm",
         "osmId": "node/9623474054",
+        "waterReliability": "seasonal",
         "stageIndex": 26,
         "kmFromStart": 612.8,
         "offRouteMeters": 300,

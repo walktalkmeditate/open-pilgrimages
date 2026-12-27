@@ -1634,32 +1634,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423743103",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.706065,
-          34.162122
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "笠田簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423743103",
-        "nameLocalized": {
-          "ja": "笠田簡易郵便局"
-        },
-        "stageIndex": 1,
-        "kmFromStart": 47,
-        "offRouteMeters": 270,
-        "locality": "Toyonaka-cho Kasada Kasaoka"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-way1010222914",
       "geometry": {
         "type": "Point",
@@ -5127,58 +5101,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-way1106595694",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.7789831,
-          34.281818
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "ヤマト運輸 丸亀営業所",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "way/1106595694",
-        "nameLocalized": {
-          "ja": "ヤマト運輸 丸亀営業所"
-        },
-        "stageIndex": 2,
-        "kmFromStart": 73.4,
-        "offRouteMeters": 240,
-        "locality": "Marugame"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-way1317103475",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.7727871,
-          34.2897742
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "佐川急便 丸亀営業所",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "way/1317103475",
-        "nameLocalized": {
-          "ja": "佐川急便 丸亀営業所"
-        },
-        "stageIndex": 2,
-        "kmFromStart": 73.4,
-        "offRouteMeters": 810,
-        "locality": "Marugame"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-way1106570575",
       "geometry": {
         "type": "Point",
@@ -7706,35 +7628,6 @@
         "stageIndex": 2,
         "kmFromStart": 76.2,
         "offRouteMeters": 350,
-        "locality": "Marugame"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423732461",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.8107134,
-          34.2872233
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "Doki Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423732461",
-        "nameLocalized": {
-          "es": "Oficina Simple de Corrreos de Doqui",
-          "ja": "土器簡易郵便局",
-          "ja-Hira": "どき かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 2,
-        "kmFromStart": 76.2,
-        "offRouteMeters": 850,
         "locality": "Marugame"
       }
     },
@@ -10423,35 +10316,6 @@
         "stageIndex": 3,
         "kmFromStart": 91.3,
         "offRouteMeters": 10,
-        "locality": "Kokubunjicho-Kokubu"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423732201",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.941734,
-          34.301135
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "Kokubu Ekimae Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423732201",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Kokubu Ekimae",
-          "ja": "国分駅前簡易郵便局",
-          "ja-Hira": "こくぶえ きまえ かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 3,
-        "kmFromStart": 91.5,
-        "offRouteMeters": 20,
         "locality": "Kokubunjicho-Kokubu"
       }
     },
@@ -17156,32 +17020,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node941532687",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.161598,
-          34.2662312
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "井戸簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/941532687",
-        "nameLocalized": {
-          "ja": "井戸簡易郵便局"
-        },
-        "stageIndex": 4,
-        "kmFromStart": 149.9,
-        "offRouteMeters": 930,
-        "locality": "Ido"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node12964188849",
       "geometry": {
         "type": "Point",
@@ -17313,35 +17151,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1423731039",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.1762236,
-          34.221688
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "Maeyama Summary Post Office",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423731039",
-        "nameLocalized": {
-          "es": "Oficina Simple de Correos de Maeyama",
-          "ja": "前山簡易郵便局",
-          "ja-Hira": "まえやま かんいゆうびんきょく"
-        },
-        "hours": "Mo-Fr 09:00-17:00",
-        "stageIndex": 4,
-        "kmFromStart": 155.5,
-        "offRouteMeters": 190,
-        "locality": "Maeyama"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node8070711589",
       "geometry": {
         "type": "Point",
@@ -17393,32 +17202,6 @@
         "kmFromStart": 176.2,
         "offRouteMeters": 10,
         "locality": "Yodayama"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1423734448",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.378221,
-          34.218209
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "小海簡易郵便局",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/1423734448",
-        "nameLocalized": {
-          "ja": "小海簡易郵便局"
-        },
-        "stageIndex": 5,
-        "kmFromStart": 182.2,
-        "offRouteMeters": 20,
-        "locality": "Higashi-Kagawa"
       }
     },
     {

@@ -1271,6 +1271,105 @@
       },
       "frac": 0.999414567,
       "offLineMeters": 56.5
+    },
+    {
+      "id": "lodging-node12155914778",
+      "kind": "bed",
+      "name": "Casa Simón",
+      "at": {
+        "lat": 42.755925,
+        "lon": -7.239655
+      },
+      "frac": 1,
+      "offLineMeters": 39
+    },
+    {
+      "id": "lodging-node2461976651",
+      "kind": "bed",
+      "name": "Albergue Aitzenea",
+      "at": {
+        "lat": 42.756127,
+        "lon": -7.241865
+      },
+      "frac": 1,
+      "offLineMeters": 219.2
+    },
+    {
+      "id": "lodging-node2461987176",
+      "kind": "bed",
+      "name": "Albergue Berce do Camiño",
+      "at": {
+        "lat": 42.755633,
+        "lon": -7.242599
+      },
+      "frac": 1,
+      "offLineMeters": 281.5
+    },
+    {
+      "id": "lodging-node2598341816",
+      "kind": "bed",
+      "name": "Albergue A Horta de Abel",
+      "at": {
+        "lat": 42.756175,
+        "lon": -7.239546
+      },
+      "frac": 1,
+      "offLineMeters": 35.6
+    },
+    {
+      "id": "lodging-node3979055204",
+      "kind": "bed",
+      "name": "Pensión Fernández",
+      "at": {
+        "lat": 42.75636,
+        "lon": -7.240714
+      },
+      "frac": 1,
+      "offLineMeters": 131.2
+    },
+    {
+      "id": "lodging-node3979073962",
+      "kind": "bed",
+      "name": "Casa David",
+      "at": {
+        "lat": 42.755392,
+        "lon": -7.24271
+      },
+      "frac": 1,
+      "offLineMeters": 295.4
+    },
+    {
+      "id": "lodging-node4641585756",
+      "kind": "bed",
+      "name": "Albergue Atrio",
+      "at": {
+        "lat": 42.75599,
+        "lon": -7.239655
+      },
+      "frac": 1,
+      "offLineMeters": 38.3
+    },
+    {
+      "id": "lodging-node471708567",
+      "kind": "bed",
+      "name": "Albergue-pensión Complexo Xacobeo",
+      "at": {
+        "lat": 42.75586,
+        "lon": -7.240796
+      },
+      "frac": 1,
+      "offLineMeters": 132.3
+    },
+    {
+      "id": "service-node2719886644",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.75597,
+        "lon": -7.23978
+      },
+      "frac": 1,
+      "offLineMeters": 48.6
     }
   ],
   "stage": {

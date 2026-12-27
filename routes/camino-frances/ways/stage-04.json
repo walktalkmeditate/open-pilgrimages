@@ -1692,6 +1692,39 @@
       },
       "frac": 0.999870749,
       "offLineMeters": 32.9
+    },
+    {
+      "id": "lodging-node13207667401",
+      "kind": "bed",
+      "name": "Estella",
+      "at": {
+        "lat": 42.669083,
+        "lon": -2.029569
+      },
+      "frac": 1,
+      "offLineMeters": 39.6
+    },
+    {
+      "id": "service-node13330526854",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.670045,
+        "lon": -2.032886
+      },
+      "frac": 1,
+      "offLineMeters": 297
+    },
+    {
+      "id": "service-node6777029487",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.668693,
+        "lon": -2.032494
+      },
+      "frac": 1,
+      "offLineMeters": 268.3
     }
   ],
   "stage": {

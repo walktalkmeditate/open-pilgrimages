@@ -676,6 +676,50 @@
       },
       "frac": 0.998127158,
       "offLineMeters": 64.7
+    },
+    {
+      "id": "lodging-node14424483804",
+      "kind": "bed",
+      "name": "Comfort Suites",
+      "at": {
+        "lat": 42.337356,
+        "lon": -4.602663
+      },
+      "frac": 1,
+      "offLineMeters": 37.1
+    },
+    {
+      "id": "lodging-node2440420385",
+      "kind": "bed",
+      "name": "Albergue Espíritu Santo",
+      "at": {
+        "lat": 42.336275,
+        "lon": -4.602816
+      },
+      "frac": 1,
+      "offLineMeters": 124.4
+    },
+    {
+      "id": "lodging-node4850462432",
+      "kind": "bed",
+      "name": "Hostal Santiago",
+      "at": {
+        "lat": 42.337553,
+        "lon": -4.603115
+      },
+      "frac": 1,
+      "offLineMeters": 78.8
+    },
+    {
+      "id": "service-node12033143929",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.337974,
+        "lon": -4.605602
+      },
+      "frac": 1,
+      "offLineMeters": 288
     }
   ],
   "stage": {

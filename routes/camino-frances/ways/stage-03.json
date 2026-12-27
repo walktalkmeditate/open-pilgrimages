@@ -2650,6 +2650,50 @@
       },
       "frac": 0.998021622,
       "offLineMeters": 34
+    },
+    {
+      "id": "lodging-node1336780479",
+      "kind": "bed",
+      "name": "Hotel Rural El Cerco",
+      "at": {
+        "lat": 42.67309,
+        "lon": -1.813908
+      },
+      "frac": 1,
+      "offLineMeters": 98.9
+    },
+    {
+      "id": "lodging-way1331761728",
+      "kind": "bed",
+      "name": "Hostal Plaza",
+      "at": {
+        "lat": 42.672394,
+        "lon": -1.815811
+      },
+      "frac": 1,
+      "offLineMeters": 213.7
+    },
+    {
+      "id": "lodging-way1333200415",
+      "kind": "bed",
+      "name": "Albergue Puente",
+      "at": {
+        "lat": 42.671525,
+        "lon": -1.813521
+      },
+      "frac": 1,
+      "offLineMeters": 97.7
+    },
+    {
+      "id": "service-node2830867219",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.670901,
+        "lon": -1.815454
+      },
+      "frac": 1,
+      "offLineMeters": 246.4
     }
   ],
   "stage": {

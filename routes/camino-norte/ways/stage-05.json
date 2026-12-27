@@ -1727,6 +1727,17 @@
       "offLineMeters": 19.5
     },
     {
+      "id": "service-node5616246807",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.27318,
+        "lon": -2.834801
+      },
+      "frac": 0.999118757,
+      "offLineMeters": 185.2
+    },
+    {
       "id": "wp-osm-transport-node5955612326",
       "kind": "transport",
       "name": "Elexalde",
@@ -1736,6 +1747,50 @@
       },
       "frac": 0.999118757,
       "offLineMeters": 13.9
+    },
+    {
+      "id": "lodging-way492715584",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos de Lezama",
+      "at": {
+        "lat": 43.275644,
+        "lon": -2.833942
+      },
+      "frac": 1,
+      "offLineMeters": 220.5
+    },
+    {
+      "id": "service-node3707704958",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.274071,
+        "lon": -2.833309
+      },
+      "frac": 1,
+      "offLineMeters": 54.7
+    },
+    {
+      "id": "service-node3707704959",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.274804,
+        "lon": -2.832585
+      },
+      "frac": 1,
+      "offLineMeters": 102.4
+    },
+    {
+      "id": "service-node5460279675",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.273885,
+        "lon": -2.834345
+      },
+      "frac": 1,
+      "offLineMeters": 134.4
     }
   ],
   "stage": {

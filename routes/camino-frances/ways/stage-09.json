@@ -1278,6 +1278,17 @@
       "offLineMeters": 7.6
     },
     {
+      "id": "service-node5233363004",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.422702,
+        "lon": -3.188772
+      },
+      "frac": 0.999413068,
+      "offLineMeters": 215
+    },
+    {
       "id": "lodging-node2091662259",
       "kind": "bed",
       "name": "Casa Waslala",
@@ -1287,6 +1298,61 @@
       },
       "frac": 0.999461812,
       "offLineMeters": 23.1
+    },
+    {
+      "id": "lodging-node1497909985",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos Cuatro Cantones",
+      "at": {
+        "lat": 42.421173,
+        "lon": -3.19062
+      },
+      "frac": 1,
+      "offLineMeters": 128.4
+    },
+    {
+      "id": "lodging-node2091645307",
+      "kind": "bed",
+      "name": "Hotel Jacobeo",
+      "at": {
+        "lat": 42.418843,
+        "lon": -3.191499
+      },
+      "frac": 1,
+      "offLineMeters": 289.7
+    },
+    {
+      "id": "lodging-node2091662257",
+      "kind": "bed",
+      "name": "Albergue El Caminante",
+      "at": {
+        "lat": 42.420651,
+        "lon": -3.189424
+      },
+      "frac": 1,
+      "offLineMeters": 27.1
+    },
+    {
+      "id": "service-node2334911198",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.419262,
+        "lon": -3.190999
+      },
+      "frac": 1,
+      "offLineMeters": 227.6
+    },
+    {
+      "id": "service-node2334911211",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.419713,
+        "lon": -3.190621
+      },
+      "frac": 1,
+      "offLineMeters": 169.8
     }
   ],
   "stage": {

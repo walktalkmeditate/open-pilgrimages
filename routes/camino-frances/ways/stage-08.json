@@ -960,6 +960,61 @@
       "offLineMeters": 7.7
     },
     {
+      "id": "lodging-node1271975248",
+      "kind": "bed",
+      "name": "Hostal El Molino de Floren",
+      "at": {
+        "lat": 42.442721,
+        "lon": -2.953931
+      },
+      "frac": 1,
+      "offLineMeters": 197.1
+    },
+    {
+      "id": "lodging-node2555639804",
+      "kind": "bed",
+      "name": "Hostal Miguel",
+      "at": {
+        "lat": 42.439514,
+        "lon": -2.955837
+      },
+      "frac": 1,
+      "offLineMeters": 217.4
+    },
+    {
+      "id": "lodging-node9748005191",
+      "kind": "bed",
+      "name": "Carpe Viam Hostel",
+      "at": {
+        "lat": 42.440449,
+        "lon": -2.954609
+      },
+      "frac": 1,
+      "offLineMeters": 72.8
+    },
+    {
+      "id": "lodging-way621420381",
+      "kind": "bed",
+      "name": "Parador de Santo Domingo de la Calzada",
+      "at": {
+        "lat": 42.440666,
+        "lon": -2.954159
+      },
+      "frac": 1,
+      "offLineMeters": 33.1
+    },
+    {
+      "id": "service-node14047473097",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.439674,
+        "lon": -2.954961
+      },
+      "frac": 1,
+      "offLineMeters": 160.8
+    },
+    {
       "id": "service-node8977240049",
       "kind": "water",
       "name": "Unnamed",

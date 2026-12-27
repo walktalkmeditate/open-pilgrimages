@@ -1723,6 +1723,83 @@
       "offLineMeters": 128.5
     },
     {
+      "id": "service-node535186152",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.008006,
+        "lon": -1.319305
+      },
+      "frac": 0.998016405,
+      "offLineMeters": 100.1
+    },
+    {
+      "id": "lodging-node535186143",
+      "kind": "bed",
+      "name": "La Posada de Roncesvalles",
+      "at": {
+        "lat": 43.008349,
+        "lon": -1.319428
+      },
+      "frac": 0.999419042,
+      "offLineMeters": 79.2
+    },
+    {
+      "id": "lodging-node1896340970",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos de Roncesvalles",
+      "at": {
+        "lat": 43.010385,
+        "lon": -1.319281
+      },
+      "frac": 1,
+      "offLineMeters": 162.3
+    },
+    {
+      "id": "lodging-node4289488213",
+      "kind": "bed",
+      "name": "Casa de los Beneficiados",
+      "at": {
+        "lat": 43.009946,
+        "lon": -1.320163
+      },
+      "frac": 1,
+      "offLineMeters": 151.4
+    },
+    {
+      "id": "lodging-node535186428",
+      "kind": "bed",
+      "name": "Hotel Roncesvalles",
+      "at": {
+        "lat": 43.009984,
+        "lon": -1.319912
+      },
+      "frac": 1,
+      "offLineMeters": 141.7
+    },
+    {
+      "id": "lodging-way42798234",
+      "kind": "bed",
+      "name": "Casa Sabina",
+      "at": {
+        "lat": 43.009382,
+        "lon": -1.320693
+      },
+      "frac": 1,
+      "offLineMeters": 154.4
+    },
+    {
+      "id": "service-node959121600",
+      "kind": "water",
+      "name": "Andre Mariaren iturria",
+      "at": {
+        "lat": 43.008459,
+        "lon": -1.32144
+      },
+      "frac": 1,
+      "offLineMeters": 214.8
+    },
+    {
       "id": "wp-osm-supply-node535186424",
       "kind": "supply",
       "name": "Unnamed",

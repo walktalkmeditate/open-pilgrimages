@@ -1195,6 +1195,39 @@
       },
       "frac": 0.999670753,
       "offLineMeters": 16
+    },
+    {
+      "id": "lodging-node1056848561",
+      "kind": "bed",
+      "name": "Albergue Parroquial de San Juan de Ortega",
+      "at": {
+        "lat": 42.376009,
+        "lon": -3.437351
+      },
+      "frac": 1,
+      "offLineMeters": 68.7
+    },
+    {
+      "id": "service-node2701421660",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.375765,
+        "lon": -3.437561
+      },
+      "frac": 1,
+      "offLineMeters": 75.6
+    },
+    {
+      "id": "service-node4510880501",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.374746,
+        "lon": -3.436497
+      },
+      "frac": 1,
+      "offLineMeters": 103.9
     }
   ],
   "stage": {

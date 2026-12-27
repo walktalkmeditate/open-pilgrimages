@@ -3568,6 +3568,28 @@
       "offLineMeters": 82.5
     },
     {
+      "id": "lodging-way298228793",
+      "kind": "bed",
+      "name": "Hotel Miramar",
+      "at": {
+        "lat": 43.542975,
+        "lon": -5.663704
+      },
+      "frac": 0.990520384,
+      "offLineMeters": 202.6
+    },
+    {
+      "id": "lodging-way298228792",
+      "kind": "bed",
+      "name": "Hotel Blue Santa Rosa",
+      "at": {
+        "lat": 43.54335,
+        "lon": -5.663488
+      },
+      "frac": 0.99160674,
+      "offLineMeters": 171.1
+    },
+    {
       "id": "wp-osm-food-node8771765118",
       "kind": "food",
       "name": "Que no te lo cuenten Gastrobar",
@@ -3632,6 +3654,72 @@
       },
       "frac": 0.999154074,
       "offLineMeters": 67.9
+    },
+    {
+      "id": "lodging-node5758627011",
+      "kind": "bed",
+      "name": "Albergue Universitario Cimadevilla",
+      "at": {
+        "lat": 43.545823,
+        "lon": -5.663288
+      },
+      "frac": 1,
+      "offLineMeters": 86.6
+    },
+    {
+      "id": "lodging-way112243782",
+      "kind": "bed",
+      "name": "Don Manuel",
+      "at": {
+        "lat": 43.543438,
+        "lon": -5.664796
+      },
+      "frac": 1,
+      "offLineMeters": 235.6
+    },
+    {
+      "id": "lodging-way305930930",
+      "kind": "bed",
+      "name": "Hotel Myro",
+      "at": {
+        "lat": 43.546986,
+        "lon": -5.664075
+      },
+      "frac": 1,
+      "offLineMeters": 230
+    },
+    {
+      "id": "lodging-way341609297",
+      "kind": "bed",
+      "name": "Hotel Pathos",
+      "at": {
+        "lat": 43.544228,
+        "lon": -5.662933
+      },
+      "frac": 1,
+      "offLineMeters": 95.1
+    },
+    {
+      "id": "lodging-way90088685",
+      "kind": "bed",
+      "name": "Pasaje",
+      "at": {
+        "lat": 43.543559,
+        "lon": -5.664811
+      },
+      "frac": 1,
+      "offLineMeters": 226.1
+    },
+    {
+      "id": "service-node2421261004",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.544213,
+        "lon": -5.664363
+      },
+      "frac": 1,
+      "offLineMeters": 149.2
     }
   ],
   "stage": {

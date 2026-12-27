@@ -336,6 +336,39 @@
       },
       "frac": 0.989276375,
       "offLineMeters": 1.3
+    },
+    {
+      "id": "lodging-kiri-no-sato-takahara",
+      "kind": "bed",
+      "name": "Kiri-no-Sato Takahara",
+      "at": {
+        "lat": 33.795736,
+        "lon": 135.532042
+      },
+      "frac": 1,
+      "offLineMeters": 280.9
+    },
+    {
+      "id": "lodging-minshuku-takahara-kameya",
+      "kind": "bed",
+      "name": "Minshuku Takahara Kameya",
+      "at": {
+        "lat": 33.795458,
+        "lon": 135.531208
+      },
+      "frac": 1,
+      "offLineMeters": 199.3
+    },
+    {
+      "id": "lodging-suzushiro-takahara",
+      "kind": "bed",
+      "name": "Suzushiro",
+      "at": {
+        "lat": 33.796569,
+        "lon": 135.531208
+      },
+      "frac": 1,
+      "offLineMeters": 287.7
     }
   ],
   "stage": {

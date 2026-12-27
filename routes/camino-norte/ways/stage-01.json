@@ -3791,6 +3791,83 @@
       },
       "frac": 0.998959752,
       "offLineMeters": 52.3
+    },
+    {
+      "id": "lodging-node11103231317",
+      "kind": "bed",
+      "name": "Norte Hotela",
+      "at": {
+        "lat": 43.286539,
+        "lon": -2.176603
+      },
+      "frac": 1,
+      "offLineMeters": 141.7
+    },
+    {
+      "id": "lodging-node4280334199",
+      "kind": "bed",
+      "name": "Musika plaza",
+      "at": {
+        "lat": 43.286134,
+        "lon": -2.17686
+      },
+      "frac": 1,
+      "offLineMeters": 143.7
+    },
+    {
+      "id": "lodging-node739498895",
+      "kind": "bed",
+      "name": "Txiki Polit",
+      "at": {
+        "lat": 43.286019,
+        "lon": -2.176866
+      },
+      "frac": 1,
+      "offLineMeters": 142
+    },
+    {
+      "id": "service-node12099242801",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.28499,
+        "lon": -2.178277
+      },
+      "frac": 1,
+      "offLineMeters": 272.5
+    },
+    {
+      "id": "service-node7769731187",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.284319,
+        "lon": -2.177631
+      },
+      "frac": 1,
+      "offLineMeters": 264.9
+    },
+    {
+      "id": "service-node892564594",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.286944,
+        "lon": -2.176054
+      },
+      "frac": 1,
+      "offLineMeters": 142.5
+    },
+    {
+      "id": "service-node9216863438",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.287336,
+        "lon": -2.177798
+      },
+      "frac": 1,
+      "offLineMeters": 271.8
     }
   ],
   "stage": {

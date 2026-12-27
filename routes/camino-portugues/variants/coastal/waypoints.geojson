@@ -1911,28 +1911,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-water_source-node13619385721",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6112802,
-          41.143646
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Fontanário da Travessa de São Sebastião",
-        "type": "water_source",
-        "subtype": "fountain",
-        "stageIndex": 0,
-        "kmFromStart": 2.8,
-        "icon": "fountain",
-        "source": "osm",
-        "osmId": "node/13619385721"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-food-node4552715143",
       "geometry": {
         "type": "Point",
@@ -6516,28 +6494,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-water_source-node5618456817",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.616966,
-          41.158905
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Fontanário da Rua do Melo",
-        "type": "water_source",
-        "subtype": "fountain",
-        "stageIndex": 0,
-        "kmFromStart": 6.8,
-        "icon": "fountain",
-        "source": "osm",
-        "osmId": "node/5618456817"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-transport-node6627320515",
       "geometry": {
         "type": "Point",
@@ -7483,28 +7439,6 @@
         "icon": "convenience_store",
         "source": "osm",
         "osmId": "node/2034598633"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-water_source-node13617186570",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6225826,
-          41.1655522
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Fontanário da Rua Conde de Vilas Boas",
-        "type": "water_source",
-        "subtype": "fountain",
-        "stageIndex": 0,
-        "kmFromStart": 8.4,
-        "icon": "fountain",
-        "source": "osm",
-        "osmId": "node/13617186570"
       }
     },
     {

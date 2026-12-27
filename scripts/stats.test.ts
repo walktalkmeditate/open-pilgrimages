@@ -13,7 +13,7 @@ test("totals match the figures published on the site and README", () => {
 
   assert.equal(totals.routes, 15);
   assert.equal(totals.routePoints, 191891);
-  assert.equal(totals.waypoints, 11737);
+  assert.equal(totals.waypoints, 11733);
   assert.equal(totals.stages, 167);
 });
 

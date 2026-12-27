@@ -59809,29 +59809,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node514894757",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.7026425,
-          42.3416149
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Caixabank",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/514894757",
-        "stageIndex": 12,
-        "kmFromStart": 281.6,
-        "offRouteMeters": 110,
-        "locality": "Burgos"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node622647046",
       "geometry": {
         "type": "Point",
@@ -77032,29 +77009,6 @@
         "stageIndex": 20,
         "kmFromStart": 459.3,
         "offRouteMeters": 10,
-        "locality": "León"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node11694830966",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.5710093,
-          42.5955723
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Centro de Salud Mental",
-        "type": "medical",
-        "subtype": "health_center",
-        "source": "osm",
-        "osmId": "node/11694830966",
-        "stageIndex": 20,
-        "kmFromStart": 459.3,
-        "offRouteMeters": 110,
         "locality": "León"
       }
     },

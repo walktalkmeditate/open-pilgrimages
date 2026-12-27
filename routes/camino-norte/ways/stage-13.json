@@ -2355,6 +2355,50 @@
       },
       "frac": 0.999364028,
       "offLineMeters": 18.2
+    },
+    {
+      "id": "lodging-node5115816658",
+      "kind": "bed",
+      "name": "La Montañesuca Posada",
+      "at": {
+        "lat": 43.384854,
+        "lon": -4.289491
+      },
+      "frac": 1,
+      "offLineMeters": 210.3
+    },
+    {
+      "id": "lodging-node6592861749",
+      "kind": "bed",
+      "name": "Hotel Paraiso",
+      "at": {
+        "lat": 43.385921,
+        "lon": -4.290388
+      },
+      "frac": 1,
+      "offLineMeters": 132.6
+    },
+    {
+      "id": "service-node1416381457",
+      "kind": "water",
+      "name": "Fuente de los Tres Caños",
+      "at": {
+        "lat": 43.385403,
+        "lon": -4.291772
+      },
+      "frac": 1,
+      "offLineMeters": 256
+    },
+    {
+      "id": "service-node2756042281",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.388271,
+        "lon": -4.291551
+      },
+      "frac": 1,
+      "offLineMeters": 256.6
     }
   ],
   "stage": {

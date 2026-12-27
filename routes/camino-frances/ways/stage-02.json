@@ -2330,6 +2330,17 @@
       "offLineMeters": 97.3
     },
     {
+      "id": "service-node807344181",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.817123,
+        "lon": -1.643343
+      },
+      "frac": 0.998847021,
+      "offLineMeters": 130.7
+    },
+    {
       "id": "lodging-way1412136424",
       "kind": "bed",
       "name": "Hotel Pompaelo Urban Spa",
@@ -2339,6 +2350,127 @@
       },
       "frac": 0.999291662,
       "offLineMeters": 23.2
+    },
+    {
+      "id": "service-node799249323",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.816375,
+        "lon": -1.643062
+      },
+      "frac": 0.999337645,
+      "offLineMeters": 216.5
+    },
+    {
+      "id": "lodging-node13727484486",
+      "kind": "bed",
+      "name": "Pension Escaray",
+      "at": {
+        "lat": 42.81724,
+        "lon": -1.645303
+      },
+      "frac": 1,
+      "offLineMeters": 133.5
+    },
+    {
+      "id": "lodging-node3646396991",
+      "kind": "bed",
+      "name": "Hostal Arriazu",
+      "at": {
+        "lat": 42.816269,
+        "lon": -1.643777
+      },
+      "frac": 1,
+      "offLineMeters": 210.4
+    },
+    {
+      "id": "lodging-node3646409793",
+      "kind": "bed",
+      "name": "Hotel Castillo de Javier",
+      "at": {
+        "lat": 42.816179,
+        "lon": -1.644965
+      },
+      "frac": 1,
+      "offLineMeters": 226
+    },
+    {
+      "id": "lodging-way1412136430",
+      "kind": "bed",
+      "name": "Hotel Maisonnave",
+      "at": {
+        "lat": 42.817454,
+        "lon": -1.64517
+      },
+      "frac": 1,
+      "offLineMeters": 108.9
+    },
+    {
+      "id": "lodging-way1431941947",
+      "kind": "bed",
+      "name": "Soroeta Ostatua",
+      "at": {
+        "lat": 42.818914,
+        "lon": -1.646531
+      },
+      "frac": 1,
+      "offLineMeters": 208.3
+    },
+    {
+      "id": "service-node12135381781",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.817102,
+        "lon": -1.646323
+      },
+      "frac": 1,
+      "offLineMeters": 207
+    },
+    {
+      "id": "service-node1371615872",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.815599,
+        "lon": -1.643801
+      },
+      "frac": 1,
+      "offLineMeters": 283.9
+    },
+    {
+      "id": "service-node5225614428",
+      "kind": "water",
+      "name": "Fuente de Neptuno Niño",
+      "at": {
+        "lat": 42.816767,
+        "lon": -1.645443
+      },
+      "frac": 1,
+      "offLineMeters": 182.3
+    },
+    {
+      "id": "service-node7161913384",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.818257,
+        "lon": -1.647024
+      },
+      "frac": 1,
+      "offLineMeters": 229.9
+    },
+    {
+      "id": "service-node819450738",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.818863,
+        "lon": -1.644717
+      },
+      "frac": 1,
+      "offLineMeters": 91
     }
   ],
   "stage": {

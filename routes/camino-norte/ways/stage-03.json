@@ -1568,6 +1568,50 @@
       "offLineMeters": 4.8
     },
     {
+      "id": "lodging-node6746285680",
+      "kind": "bed",
+      "name": "Albergue Augusto & Daughter",
+      "at": {
+        "lat": 43.267958,
+        "lon": -2.497991
+      },
+      "frac": 1,
+      "offLineMeters": 216.3
+    },
+    {
+      "id": "service-node4267192535",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.267206,
+        "lon": -2.496979
+      },
+      "frac": 1,
+      "offLineMeters": 259.4
+    },
+    {
+      "id": "service-node4358905896",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.267788,
+        "lon": -2.497152
+      },
+      "frac": 1,
+      "offLineMeters": 200.4
+    },
+    {
+      "id": "service-node4359023389",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.268373,
+        "lon": -2.49714
+      },
+      "frac": 1,
+      "offLineMeters": 140
+    },
+    {
       "id": "wp-osm-medical-node5393689725",
       "kind": "medical",
       "name": "Miren Zamakola Alberdi",

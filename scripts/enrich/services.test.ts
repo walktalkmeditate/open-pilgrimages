@@ -34,14 +34,33 @@ test("water nobody has called safe is not listed", () => {
   const unsafe: Record<string, string>[] = [
     { drinking_water: "no" }, { drinking_water: "untreated" }, { "drinking_water:legal": "no" }, { access: "private" },
     { access: "customers" }, { disused: "yes" }, { note: "Fuera de servicio" }, { note: "Actualmente sin agua (junio 2019)" }, { note: "手水" },
+    { description: "Agua non apta para o consumo humano" }, { "description:es": "Agua no potable" }, { name: "Fonte (água não potável)" },
+    { note: 'marked by goverment as "no health guarantee"' }, { "removed:amenity": "yes" }, { "disused:amenity": "yes" }, { status: "closed" },
+    { fixme: "Check if still working" }, { fixme: "Confirm location - possibly demolished." },
   ];
   for (const tags of unsafe) assert.equal(kind({ amenity: "drinking_water", ...tags }), null, JSON.stringify(tags));
   assert.equal(kind({ amenity: "fountain" }), null);
 });
 
+test("a mapper's note that praises or dates a fountain does not take it off the list", () => {
+  const harmless: Record<string, string>[] = [
+    { description: "not controlled by local authorities, but drinkable" }, { name: "Agua potable" }, { fixme: "Position approximate" },
+  ];
+  for (const tags of harmless) {
+    assert.equal(kind({ amenity: "drinking_water", ...tags }), "water_source/fountain", JSON.stringify(tags));
+  }
+});
+
+test("a bar that also gives water is still a bar", () => {
+  assert.equal(kind({ amenity: "bar", name: "Bar Uno", drinking_water: "yes" }), "food/bar");
+  assert.equal(kind({ shop: "convenience", drinking_water: "yes" }), "supply/convenience_store");
+});
+
 test("a source that stops for part of the year says so", () => {
   const { properties } = toService(element({ amenity: "drinking_water", seasonal: "yes" }), "test-route", ["ES"])!;
   assert.equal(properties.waterReliability, "seasonal");
+  const dry = toService(element({ amenity: "drinking_water", description: "En verano o épocas de sequía puede estar seca" }), "test-route", ["ES"])!;
+  assert.equal(dry.properties.waterReliability, "seasonal");
 });
 
 test("a bar is a place to eat in Spain and a night out in Japan", () => {
@@ -71,7 +90,10 @@ test("cash comes from a machine, or from a bank that is not said to lack one", (
 
 test("in Japan cash for a foreign card comes from a convenience store or a post office, and not from a bank", () => {
   assert.equal(kind({ amenity: "bank", atm: "yes" }, ["JP"]), null);
-  assert.equal(kind({ amenity: "post_office" }, ["JP"]), "money/atm");
+  assert.equal(kind({ amenity: "post_office", name: "三角寺郵便局" }, ["JP"]), "money/atm");
+  assert.equal(kind({ amenity: "post_office", name: "ヤマト運輸 丸亀営業所" }, ["JP"]), null);
+  assert.equal(kind({ amenity: "post_office", name: "三津簡易郵便局" }, ["JP"]), null);
+  assert.equal(kind({ amenity: "post_office", name: "三津簡易郵便局", atm: "yes" }, ["JP"]), "money/atm");
   assert.equal(kind({ amenity: "post_office" }), null);
   const shop = toService(element({ shop: "convenience", brand: "セブン-イレブン", "brand:en": "7-Eleven" }), "test-route", ["JP"])!;
   assert.equal(shop.properties.hasCash, true);
@@ -83,7 +105,10 @@ test("a public health center is listed, and a private specialist is not", () => 
   assert.equal(kind({ amenity: "clinic", name: "Centro de Salud de Sarria" }), "medical/health_center");
   assert.equal(kind({ amenity: "clinic", name: "Lezoko Osasun Zentroa" }), "medical/health_center");
   assert.equal(kind({ amenity: "doctors", name: "Consultorio médico" }), "medical/health_center");
-  assert.equal(kind({ amenity: "clinic", name: "Clínica Baviera" }), null);
+  assert.equal(kind({ amenity: "clinic", name: "Aurizberriko osasun-zentroa" }), "medical/health_center");
+  for (const name of ["Clínica Baviera", "Irungo Osasun Mentaleko Zentroa", "Centro de Salud Mental", "Gjøvik Hudlegesenter", "Trondheim Øyelegesenter", "Lilleaker Spesialistlegesenter"]) {
+    assert.equal(kind({ amenity: "clinic", name }), null, name);
+  }
   assert.equal(kind({ amenity: "clinic", name: "Centro de Salud Dental" , healthcare: "dentist" }), null);
   assert.equal(kind({ amenity: "pharmacy" }), "medical/pharmacy");
 });
@@ -129,4 +154,5 @@ test("a tap in the waypoints leaves when OSM stops calling it safe, or no longer
   const elements = [element({ amenity: "drinking_water" }, { id: 1 }), element({ amenity: "drinking_water", drinking_water: "no" }, { id: 2 })];
   const kept = dropUnsafeWater([tap(1), tap(2), tap(3), tap(4, 42.02), cafe, byHand], elements, LINE, ["ES"]);
   assert.deepEqual(kept, [tap(1), tap(4, 42.02), cafe, byHand]);
+  assert.deepEqual(dropUnsafeWater([tap(5)], [element({ amenity: "cafe", name: "Bar" }, { id: 5 })], LINE, ["ES"]), []);
 });

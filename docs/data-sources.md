@@ -280,10 +280,10 @@ Credit is due under CC BY 4.0 to the Federación Española de Asociaciones de Am
 `routes/*/services.geojson` is built by `npm run build-services <route-id>` from OpenStreetMap alone. Nobody has checked it on foot, and whoever shows it should say so.
 
 - **Water and food** count within 300 m of the walked line. **Shops, pharmacies, health centers and cash** count within 1 km, with `offRouteMeters` saying how far.
-- **Water** has to be mapped as drinking water. Anything marked undrinkable, untreated, private, for customers or out of order is left out, and `build-services` takes it out of `waypoints.geojson` as well, because the app reads those aloud as water ahead.
+- **Water** has to be mapped as drinking water. Anything marked undrinkable, untreated, private, for customers or out of order is left out, by a tag or by a mapper's own note, and `build-services` takes it out of `waypoints.geojson` as well, because the app reads those aloud as water ahead.
 - **Health centers** are places named as public ones (centro de salud, consultorio, osasun zentroa, centro de saúde, legevakt, 診療所). OpenStreetMap's clinics are mostly private specialists.
 - **Bars** count as food in Spain, Portugal and France, where they open for breakfast, and not in Japan or Norway.
-- **Cash** is a machine, or a bank not said to lack one. In Japan it is a post office or a 7-Eleven (`hasCash`), the two whose machines are sure to take a foreign card.
+- **Cash** is a machine, or a bank not said to lack one. In Japan it is a post office or a 7-Eleven (`hasCash`), the two whose machines are sure to take a foreign card. Couriers' depots are mapped as post offices too, and a 簡易郵便局 is most often a counter with no machine, so both are left out.
 
 A missing tap is the safe mistake here, since a walker then carries more. A tap that is not there is the dangerous one, so when a tag is in doubt, leave the water out.
 

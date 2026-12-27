@@ -1022,6 +1022,61 @@
       },
       "frac": 0.994474725,
       "offLineMeters": 232.1
+    },
+    {
+      "id": "lodging-node3817816680",
+      "kind": "bed",
+      "name": "Hotel San Martín",
+      "at": {
+        "lat": 42.267149,
+        "lon": -4.407029
+      },
+      "frac": 1,
+      "offLineMeters": 129.6
+    },
+    {
+      "id": "lodging-node4706473946",
+      "kind": "bed",
+      "name": "La Vía Láctea",
+      "at": {
+        "lat": 42.266133,
+        "lon": -4.406452
+      },
+      "frac": 1,
+      "offLineMeters": 30.5
+    },
+    {
+      "id": "lodging-node536660393",
+      "kind": "bed",
+      "name": "Albergue Municipal de Frómista",
+      "at": {
+        "lat": 42.267348,
+        "lon": -4.407207
+      },
+      "frac": 1,
+      "offLineMeters": 156.2
+    },
+    {
+      "id": "service-node14094287412",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.266044,
+        "lon": -4.406532
+      },
+      "frac": 1,
+      "offLineMeters": 40.4
+    },
+    {
+      "id": "service-node536618531",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.266343,
+        "lon": -4.406205
+      },
+      "frac": 1,
+      "offLineMeters": 17.4
     }
   ],
   "stage": {

@@ -1876,6 +1876,39 @@
       },
       "frac": 0.99697082,
       "offLineMeters": 48.5
+    },
+    {
+      "id": "lodging-node5218646422",
+      "kind": "bed",
+      "name": "Hotel El Mesón",
+      "at": {
+        "lat": 43.484401,
+        "lon": -5.272935
+      },
+      "frac": 1,
+      "offLineMeters": 200.6
+    },
+    {
+      "id": "service-node5643665838",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.484781,
+        "lon": -5.270937
+      },
+      "frac": 1,
+      "offLineMeters": 38.6
+    },
+    {
+      "id": "service-node7569524471",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.484344,
+        "lon": -5.270608
+      },
+      "frac": 1,
+      "offLineMeters": 76.4
     }
   ],
   "stage": {

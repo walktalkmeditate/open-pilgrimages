@@ -1161,6 +1161,50 @@
       },
       "frac": 0.997597778,
       "offLineMeters": 173.7
+    },
+    {
+      "id": "lodging-node2440420279",
+      "kind": "bed",
+      "name": "Albergue Santa Clara",
+      "at": {
+        "lat": 42.388408,
+        "lon": -5.145234
+      },
+      "frac": 1,
+      "offLineMeters": 66.3
+    },
+    {
+      "id": "lodging-way222065388",
+      "kind": "bed",
+      "name": "Albergue Parroquial de Bercianos de Real Camino",
+      "at": {
+        "lat": 42.386372,
+        "lon": -5.146642
+      },
+      "frac": 1,
+      "offLineMeters": 204.1
+    },
+    {
+      "id": "lodging-way836227722",
+      "kind": "bed",
+      "name": "Albergue El Sueve",
+      "at": {
+        "lat": 42.386767,
+        "lon": -5.146069
+      },
+      "frac": 1,
+      "offLineMeters": 140.9
+    },
+    {
+      "id": "service-node7810798552",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.389686,
+        "lon": -5.145076
+      },
+      "frac": 1,
+      "offLineMeters": 207.6
     }
   ],
   "stage": {

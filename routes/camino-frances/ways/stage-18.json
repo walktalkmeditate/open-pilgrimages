@@ -716,6 +716,50 @@
       },
       "frac": 0.998968778,
       "offLineMeters": 51.8
+    },
+    {
+      "id": "lodging-node3714485825",
+      "kind": "bed",
+      "name": "Albergue Gaia",
+      "at": {
+        "lat": 42.497311,
+        "lon": -5.415652
+      },
+      "frac": 1,
+      "offLineMeters": 73.4
+    },
+    {
+      "id": "lodging-node6480667285",
+      "kind": "bed",
+      "name": "Alberguería del Camino",
+      "at": {
+        "lat": 42.499234,
+        "lon": -5.416701
+      },
+      "frac": 1,
+      "offLineMeters": 214.9
+    },
+    {
+      "id": "service-node2719595718",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.497804,
+        "lon": -5.415092
+      },
+      "frac": 1,
+      "offLineMeters": 8.8
+    },
+    {
+      "id": "service-node5827414720",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.498903,
+        "lon": -5.417735
+      },
+      "frac": 1,
+      "offLineMeters": 257.6
     }
   ],
   "stage": {

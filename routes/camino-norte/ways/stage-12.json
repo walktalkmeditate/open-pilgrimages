@@ -4317,6 +4317,72 @@
       },
       "frac": 0.983598608,
       "offLineMeters": 24.1
+    },
+    {
+      "id": "lodging-node3040203150",
+      "kind": "bed",
+      "name": "Casa Octavio",
+      "at": {
+        "lat": 43.391947,
+        "lon": -4.105433
+      },
+      "frac": 1,
+      "offLineMeters": 67
+    },
+    {
+      "id": "lodging-node472072866",
+      "kind": "bed",
+      "name": "Posada",
+      "at": {
+        "lat": 43.393589,
+        "lon": -4.105621
+      },
+      "frac": 1,
+      "offLineMeters": 152.4
+    },
+    {
+      "id": "lodging-node864007749",
+      "kind": "bed",
+      "name": "Hotel Casa del Marques",
+      "at": {
+        "lat": 43.391,
+        "lon": -4.106816
+      },
+      "frac": 1,
+      "offLineMeters": 220.6
+    },
+    {
+      "id": "lodging-node864007752",
+      "kind": "bed",
+      "name": "Posada Ansorena",
+      "at": {
+        "lat": 43.390691,
+        "lon": -4.107151
+      },
+      "frac": 1,
+      "offLineMeters": 263.9
+    },
+    {
+      "id": "lodging-node864007753",
+      "kind": "bed",
+      "name": "Hotel Altamira",
+      "at": {
+        "lat": 43.390527,
+        "lon": -4.107477
+      },
+      "frac": 1,
+      "offLineMeters": 295.5
+    },
+    {
+      "id": "service-node864007741",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.391349,
+        "lon": -4.106491
+      },
+      "frac": 1,
+      "offLineMeters": 175.2
     }
   ],
   "stage": {
