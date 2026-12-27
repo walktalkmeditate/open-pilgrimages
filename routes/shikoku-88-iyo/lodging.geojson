@@ -2938,32 +2938,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node4070946590",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.4835577,
-          33.9680671
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-iyo",
-        "name": "ホテルキングダムパート2",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "node/4070946590",
-        "nameLocalized": {
-          "ja": "ホテルキングダムパート2"
-        },
-        "stageIndex": 13,
-        "kmFromStart": 354,
-        "offRouteMeters": 230,
-        "locality": "Toyookacho-Toyoda"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way408767921",
       "geometry": {
         "type": "Point",

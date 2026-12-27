@@ -174,35 +174,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way314705665",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.4754315,
-          34.1397744
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "LA・GITA（ラ・ジータ）",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314705665",
-        "nameLocalized": {
-          "ja": "LA・GITA（ラ・ジータ）"
-        },
-        "contact": {
-          "url": "https://hotenavi.com/gita/index.html"
-        },
-        "stageIndex": 0,
-        "kmFromStart": 3.3,
-        "offRouteMeters": 900,
-        "locality": "Itano"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way313777138",
       "geometry": {
         "type": "Point",
@@ -519,32 +490,6 @@
         "stageIndex": 1,
         "kmFromStart": 34.1,
         "offRouteMeters": 360,
-        "locality": "Yoshinogawa"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314961649",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.3281092,
-          34.0643164
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "ホテル川島　ロミエット",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314961649",
-        "nameLocalized": {
-          "ja": "ホテル川島　ロミエット"
-        },
-        "stageIndex": 1,
-        "kmFromStart": 34.8,
-        "offRouteMeters": 220,
         "locality": "Yoshinogawa"
       }
     },
@@ -979,35 +924,6 @@
         "kmFromStart": 79.5,
         "offRouteMeters": 10,
         "locality": "Kokufucho-Ido"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314547259",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5025768,
-          34.0899553
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "ホテル ファンタジー",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314547259",
-        "nameLocalized": {
-          "ja": "ホテル ファンタジー"
-        },
-        "contact": {
-          "url": "https://hotenavi.com/fantasy/index.html"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 80.9,
-        "offRouteMeters": 780,
-        "locality": "Fudonishimachi 2-chome"
       }
     },
     {
@@ -2282,58 +2198,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way314541293",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5515893,
-          34.0669089
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "Hotel Restay",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314541293",
-        "nameLocalized": {
-          "ja": "レステイ　DEE"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 86.7,
-        "offRouteMeters": 380,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314553458",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5482709,
-          34.0664526
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "タイムシェアホテル ゼロ",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314553458",
-        "nameLocalized": {
-          "ja": "タイムシェアホテル ゼロ"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 86.7,
-        "offRouteMeters": 80,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way310010116",
       "geometry": {
         "type": "Point",
@@ -2413,32 +2277,6 @@
         "stageIndex": 3,
         "kmFromStart": 86.8,
         "offRouteMeters": 150,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314553460",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5485724,
-          34.0658219
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "OSグランドホテル",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314553460",
-        "nameLocalized": {
-          "ja": "OSグランドホテル"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 86.8,
-        "offRouteMeters": 110,
         "locality": "Tokushima"
       }
     },
@@ -2678,110 +2516,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way314553454",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5516933,
-          34.0634557
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "ホテル ウェーブ",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314553454",
-        "nameLocalized": {
-          "ja": "ホテル ウェーブ"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 87.1,
-        "offRouteMeters": 400,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314553455",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5478124,
-          34.0632744
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "ホテル エスカイヤクラブ",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314553455",
-        "nameLocalized": {
-          "ja": "ホテル エスカイヤクラブ"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 87.1,
-        "offRouteMeters": 40,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314553459",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5488529,
-          34.0631534
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "ホテル BiBi",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314553459",
-        "nameLocalized": {
-          "ja": "ホテル BiBi"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 87.1,
-        "offRouteMeters": 140,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314553456",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5481521,
-          34.0624831
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "ホテル ジョイン",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314553456",
-        "nameLocalized": {
-          "ja": "ホテル ジョイン"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 87.2,
-        "offRouteMeters": 70,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node13710645950",
       "geometry": {
         "type": "Point",
@@ -2829,136 +2563,6 @@
         "stageIndex": 3,
         "kmFromStart": 87.4,
         "offRouteMeters": 60,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314517188",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5555163,
-          34.0575458
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "ぺんぎんはうす",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314517188",
-        "nameLocalized": {
-          "ja": "ぺんぎんはうす"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 87.6,
-        "offRouteMeters": 760,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314547258",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5407581,
-          34.0593873
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "ヒルゲート",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314547258",
-        "nameLocalized": {
-          "ja": "ヒルゲート"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 87.7,
-        "offRouteMeters": 590,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314547255",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5405528,
-          34.0579492
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "つれてって～",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314547255",
-        "nameLocalized": {
-          "ja": "つれてって～"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 87.8,
-        "offRouteMeters": 570,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314547256",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5402234,
-          34.0586536
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "ホテル ハローピエロ",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314547256",
-        "nameLocalized": {
-          "ja": "ホテル ハローピエロ"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 87.8,
-        "offRouteMeters": 620,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314547257",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5406248,
-          34.0583741
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "シャガール",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314547257",
-        "nameLocalized": {
-          "ja": "シャガール"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 87.8,
-        "offRouteMeters": 580,
         "locality": "Tokushima"
       }
     },
@@ -3018,58 +2622,6 @@
         "stageIndex": 3,
         "kmFromStart": 89.1,
         "offRouteMeters": 680,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314369480",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5538587,
-          34.0410933
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "ホテルCoCo",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314369480",
-        "nameLocalized": {
-          "ja": "ホテルCoCo"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 90.1,
-        "offRouteMeters": 180,
-        "locality": "Tokushima"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way314369479",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5534801,
-          34.0403913
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-awa",
-        "name": "ホテル オリーブ",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/314369479",
-        "nameLocalized": {
-          "ja": "ホテル オリーブ"
-        },
-        "stageIndex": 3,
-        "kmFromStart": 90.2,
-        "offRouteMeters": 140,
         "locality": "Tokushima"
       }
     },

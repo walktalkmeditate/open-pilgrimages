@@ -227,32 +227,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way663058480",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.7512001,
-          34.236168
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "Hotel パオラ2",
-        "type": "accommodation",
-        "subtype": "motel",
-        "source": "osm",
-        "osmId": "way/663058480",
-        "nameLocalized": {
-          "ja": "Hotel パオラ2"
-        },
-        "stageIndex": 1,
-        "kmFromStart": 61.2,
-        "offRouteMeters": 950,
-        "locality": "Zentsuji"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node9491429062",
       "geometry": {
         "type": "Point",
