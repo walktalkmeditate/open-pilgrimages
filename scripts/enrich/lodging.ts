@@ -16,6 +16,8 @@ const SAME_PLACE_METERS = 150;
 /**
  * tourism=apartment and =chalet are absent on purpose: many of them want a
  * stay of several nights, which is no use to someone walking on in the morning.
+ * So is =wilderness_hut: an open emergency shelter with no host or beds, which
+ * nobody should be sent to as the next place to sleep.
  */
 const SUBTYPES: Record<string, string> = {
   hostel: "hostel",
@@ -24,7 +26,6 @@ const SUBTYPES: Record<string, string> = {
   motel: "motel",
   camp_site: "campsite",
   alpine_hut: "hut",
-  wilderness_hut: "hut",
 };
 
 /** How far a settlement's name reaches, so a city's hotel is not filed under the hamlet beside it. */

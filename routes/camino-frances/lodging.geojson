@@ -1157,32 +1157,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way179292975",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.2886213,
-          43.0373091
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Izandorre",
-        "type": "accommodation",
-        "subtype": "hut",
-        "source": "osm",
-        "osmId": "way/179292975",
-        "nameLocalized": {
-          "fr": "Refuge d'Izandorre"
-        },
-        "checkedOn": "2024-11-20",
-        "stageIndex": 0,
-        "kmFromStart": 18.8,
-        "offRouteMeters": 10
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node1896340970",
       "geometry": {
         "type": "Point",
