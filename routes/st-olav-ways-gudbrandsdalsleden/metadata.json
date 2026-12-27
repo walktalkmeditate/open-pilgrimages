@@ -517,10 +517,11 @@
           "season",
           "cultural",
           "stats",
-          "checks"
+          "checks",
+          "lodging"
         ],
         "accessDate": "2026-10-26",
-        "notes": "Facts only, restated in this dataset's own words; no text from the site is reproduced. Taken from https://www.pilegrimsleden.no/pilegrimsledene/gudbrandsdalsleden, /pilegrimspass-og-olavsbrevet, /artikler/flere-pilegrimer and the 2024 statistics report. Everything that rests on this source, so it can be refreshed or credited together: tradition.credentialSystem; cultural.practices, cultural.etiquette and cultural.historicalSignificance; logistics.seasonalAvailability and overview.bestMonths; the last sentence of logistics.accommodationNotes and of logistics.transportNotes; the Dovrefjell warnings on stages 14, 15, 16 in stages.json; pilgrimage.stats; routes/st-olav-ways-gudbrandsdalsleden/stats.json; and the cross-checks in overview.distanceNote and overview.estimatedDays.note, which set no figure. The two-branch fact in distanceNote is also theirs."
+        "notes": "Facts only, restated in this dataset's own words; no text from the site is reproduced. Taken from https://www.pilegrimsleden.no/pilegrimsledene/gudbrandsdalsleden, /pilegrimspass-og-olavsbrevet, /artikler/flere-pilegrimer and the 2024 statistics report. Everything that rests on this source, so it can be refreshed or credited together: tradition.credentialSystem; cultural.practices, cultural.etiquette and cultural.historicalSignificance; logistics.seasonalAvailability and overview.bestMonths; the last sentence of logistics.accommodationNotes and of logistics.transportNotes; the Dovrefjell warnings on stages 14, 15, 16 in stages.json; pilgrimage.stats; routes/st-olav-ways-gudbrandsdalsleden/stats.json; and the cross-checks in overview.distanceNote and overview.estimatedDays.note, which set no figure. The two-branch fact in distanceNote is also theirs. Read on 2026-12-26 for lodging: the places added in lodging.curated.json, each of which names its own page on the site, and the pilgrim hostel, cabin and room prices in logistics.accommodationPrices that cite it."
       }
     ],
     "contributors": [

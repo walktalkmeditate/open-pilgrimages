@@ -247,11 +247,27 @@ The series itself is the Omotenashi Network's Henro Ambassador certificates (200
 
 - `routes/st-olav-ways-gudbrandsdalsleden/stats.json` — the Gudbrandsdalsleden's long-distance walkers on arrival, 2018–2024, and the Oslo starters, 2012–2024.
 - `pilgrimage.stats` in the section's `metadata.json` — long-distance walkers on arrival by all the St. Olav Ways, 2018–2024. Like Shikoku's circuit figures, these are the whole pilgrimage's, not one section's, and every section of `st-olav-ways` will repeat the block.
+- `routes/st-olav-ways-gudbrandsdalsleden/lodging.geojson` — the pilgrim lodging OpenStreetMap lacks, each with the page it came from in `lodging.curated.json`.
 - The credential system, season, practices, etiquette, historical significance, the Dovrefjell stage warnings, and the cross-checks of distance and days.
 
 **Refreshing the figures:** each year's report replaces the last; take the "Langvandrere til Nidaros pilegrimsgård" table by route, and the Oslo starters table, and update both files together. The office's own news pages sometimes give a newer total before the report — the 2025 figure of 1,793 pilgrims received — but without saying whether short walkers are included, so it is recorded in `dataNote` rather than in the series.
 
 **Sourced elsewhere:** OpenStreetMap (ODbL) for the walked line, stage anchors, waypoints, terrain (surface tags), railway stations and airports; Wikidata (CC0) for St Olav, Olsok and the facts about Norway; EU-DEM v1.1 (Copernicus, full, free and open with attribution) for elevation, because SRTM has no data north of 60° N. Day divisions, distances and hours are derived from those, by rules written out in the section's own `metadata.json`. The stage text is editorial writing grounded in the OpenStreetMap features on each stage; `docs/review/st-olav-ways-gudbrandsdalsleden.md` records what each stage was written from, and its review.
+
+---
+
+## Places to stay
+
+`routes/*/lodging.geojson` is built by `npm run build-lodging <route-id>` from two layers:
+
+- **OpenStreetMap (ODbL)** — every hostel, guesthouse, hotel, motel, campsite and staffed hut within 1 km of the walked line. Places marked closed, abandoned or disused are left out, and no email address is published.
+- **`lodging.curated.json`** — what was checked by hand: places OpenStreetMap lacks, duplicates and closed places to hide, corrected facts, notices, long stretches confirmed to have no bed, and websites that no longer work. Each fact carries the page it came from and the date it was read.
+
+Prices are ranges in `logistics.accommodationPrices`, taken from hosts' own published tariffs or an official one, each with its currency, date and sources. A price far outside the rest is named in the note, not used to stretch the range.
+
+Facts come from the host, the council, the regional government, an official tourism body or a pilgrim association. Do not copy from directories whose terms reserve their listings, such as Gronze or a booking site.
+
+**Refreshing:** run `check-lodging-links`, then `build-lodging`, for each route. Notices carry dates, so read every one again at the start of each season.
 
 ---
 

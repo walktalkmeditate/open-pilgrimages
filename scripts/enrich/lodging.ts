@@ -66,6 +66,7 @@ export interface LodgingProperties {
   seasonalAvailability?: { openMonths: number[] };
   contact?: { phone?: string; url?: string };
   checkedOn?: string;
+  nextBedCheckedOn?: string;
   [key: string]: unknown;
 }
 
@@ -94,6 +95,8 @@ export interface CuratedLodging {
     facts: Record<string, unknown>;
     sources: string[];
   }>;
+  /** Long stretches someone looked along and found no open bed, each named by the osmId or added id of the last bed before it. */
+  stretches?: Array<{ after: string; checkedOn: string; note: string; sources: string[] }>;
   /** Exact addresses, so a listing gets its link back as soon as OSM carries a new one. */
   deadWebsites?: string[];
 }
@@ -482,6 +485,11 @@ export function listLodging(
   ]);
   const listed = mergeDuplicates(placeLodging([...added, ...places], line, stages, settlements), checkedIds);
   listed.sort((a, b) => a.properties.kmFromStart! - b.properties.kmFromStart! || byCodepoint(a.id, b.id));
+  for (const { after, checkedOn } of curated.stretches ?? []) {
+    const last = listed.find(({ id, properties }) => properties.osmId === after || id === `lodging-${after}`);
+    if (last) last.properties.nextBedCheckedOn = checkedOn;
+    else unmatched.push(after);
+  }
   return { places: listed, unmatched };
 }
 

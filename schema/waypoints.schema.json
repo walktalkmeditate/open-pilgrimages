@@ -171,6 +171,11 @@
               "format": "date",
               "description": "When the details were last confirmed"
             },
+            "nextBedCheckedOn": {
+              "type": "string",
+              "format": "date",
+              "description": "When someone last looked along the stretch after this place and found no open lodging before the next one listed. Absent where nobody has: a long gap may then only mean the map is missing a place"
+            },
             "priceRange": {
               "type": "object",
               "properties": {

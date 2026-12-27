@@ -161,7 +161,7 @@ routes/{route-id}/
   route.gpx            # GPX 1.1 track — same geometry, for GPS apps and devices
   stages.json          # Stage-by-stage breakdown with interior journey narratives
   waypoints.geojson    # GeoJSON FeatureCollection — curated + OSM-sourced Points
-  lodging.geojson      # Every place to stay within 1 km of the route (Camino Francés so far)
+  lodging.geojson      # Places to stay within 1 km of the route
   stats.json           # Historical statistics with sources
 ```
 

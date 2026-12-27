@@ -375,3 +375,19 @@ test("a season given by hand becomes months like any other", () => {
   }, "test-route");
   assert.deepEqual(place.properties.seasonalAvailability, { openMonths: [6, 7, 8, 9] });
 });
+
+test("the last bed before a hand-checked stretch says when it was checked", () => {
+  const stretches = [
+    { after: "node/1", checkedOn: "2026-12-26", note: "Nothing until Dos", sources: ["https://example.org/"] },
+    { after: "tres", checkedOn: "2026-12-25", note: "Nothing after Tres", sources: ["https://example.org/"] },
+  ];
+  const added = [{ id: "tres", name: "Albergue Tres", subtype: "hostel", coordinates: [0.05, 42] as Position, facts: {}, sources: [] }];
+  const found = [element({}), element({ name: "Albergue Dos" }, { id: 2, lon: 0.03 })];
+  const { places } = listLodging(found, [], LINE, STAGES, { stretches, added }, "test-route");
+  assert.deepEqual(places.map(({ properties }) => properties.nextBedCheckedOn), ["2026-12-26", undefined, "2026-12-25"]);
+});
+
+test("a checked stretch whose last bed is no longer listed is reported", () => {
+  const stretches = [{ after: "node/9", checkedOn: "2026-12-26", note: "Nothing until Dos", sources: ["https://example.org/"] }];
+  assert.deepEqual(listLodging([element({})], [], LINE, STAGES, { stretches }, "test-route").unmatched, ["node/9"]);
+});

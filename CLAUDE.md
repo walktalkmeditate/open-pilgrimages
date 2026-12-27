@@ -111,6 +111,7 @@ npm run fetch         # Fetch route geometry from OSM
 npm run build-index   # Regenerate index.json
 npm run build-ways            # Build routes/{route-id}/ways/ from the walked line + stages + waypoints
 npm run build-lodging <id>    # Write routes/{route-id}/lodging.geojson from OSM and lodging.curated.json (network); waypoints.geojson is untouched
+npm run check-lodging-links <id>  # Visit every host's website; record the dead ones in lodging.curated.json (network)
 npm run build-main-line <id>  # Derive route.main.geojson from OSM member ways (network)
 npm run fetch-roads   # Fetch road-corridor data from Overpass into .cache/ (gitignored) — network
 npm run build-roads   # Render docs/assets/roads/{route-id}.svg from the .cache/ fetched above; no network access
