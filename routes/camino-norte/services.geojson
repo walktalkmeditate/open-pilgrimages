@@ -100604,6 +100604,52 @@
     },
     {
       "type": "Feature",
+      "id": "service-node10591472005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6360708,
+          43.4556927
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Restaurante La Terraxa",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/10591472005",
+        "stageIndex": 11,
+        "kmFromStart": 258.5,
+        "offRouteMeters": 100,
+        "locality": "Güemes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9177549316",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.6372065,
+          43.4553782
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/9177549316",
+        "stageIndex": 11,
+        "kmFromStart": 258.5,
+        "offRouteMeters": 200,
+        "locality": "Güemes"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "service-node12954217489",
       "geometry": {
         "type": "Point",
@@ -158133,6 +158179,29 @@
     },
     {
       "type": "Feature",
+      "id": "service-node1953471143",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3867516,
+          43.5466257
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Tandy - Charcuteria",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/1953471143",
+        "stageIndex": 24,
+        "kmFromStart": 566.3,
+        "offRouteMeters": 160,
+        "locality": "Cadavéu"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "service-node1955650494",
       "geometry": {
         "type": "Point",
@@ -158154,7 +158223,7 @@
         },
         "stageIndex": 24,
         "kmFromStart": 566.3,
-        "offRouteMeters": 790,
+        "offRouteMeters": 470,
         "locality": "Cadavéu"
       }
     },
@@ -158177,7 +158246,7 @@
         "osmId": "node/1955650506",
         "stageIndex": 24,
         "kmFromStart": 566.3,
-        "offRouteMeters": 690,
+        "offRouteMeters": 560,
         "locality": "Cadavéu"
       }
     },
@@ -158200,7 +158269,145 @@
         "osmId": "node/1955650516",
         "stageIndex": 24,
         "kmFromStart": 566.3,
-        "offRouteMeters": 810,
+        "offRouteMeters": 460,
+        "locality": "Cadavéu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1955670582",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3863358,
+          43.5466394
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Casa Roja",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/1955670582",
+        "stageIndex": 24,
+        "kmFromStart": 566.3,
+        "offRouteMeters": 150,
+        "locality": "Cadavéu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1955670625",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3843862,
+          43.5491382
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Regalina",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/1955670625",
+        "stageIndex": 24,
+        "kmFromStart": 566.3,
+        "offRouteMeters": 180,
+        "locality": "Cadavéu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1955670697",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3844799,
+          43.5490845
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Regalina",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/1955670697",
+        "stageIndex": 24,
+        "kmFromStart": 566.3,
+        "offRouteMeters": 170,
+        "locality": "Cadavéu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1957296044",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3878019,
+          43.5494613
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "La Torre",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/1957296044",
+        "stageIndex": 24,
+        "kmFromStart": 566.3,
+        "offRouteMeters": 220,
+        "locality": "Cadavéu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1981702540",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3868103,
+          43.5455564
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Parrilla El Casino",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/1981702540",
+        "stageIndex": 24,
+        "kmFromStart": 566.3,
+        "offRouteMeters": 280,
+        "locality": "Cadavéu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node6841974885",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.3857901,
+          43.548984
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/6841974885",
+        "stageIndex": 24,
+        "kmFromStart": 566.3,
+        "offRouteMeters": 110,
         "locality": "Cadavéu"
       }
     },
@@ -162069,29 +162276,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node4944445590",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.0389542,
-          43.5364046
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Centro Social",
-        "type": "food",
-        "subtype": "restaurant",
-        "source": "osm",
-        "osmId": "node/4944445590",
-        "stageIndex": 26,
-        "kmFromStart": 633.1,
-        "offRouteMeters": 290,
-        "locality": "Ribadeo"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node5469991691",
       "geometry": {
         "type": "Point",
@@ -162231,30 +162415,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node11294827669",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.040026,
-          43.5353616
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "El Nido de Robin",
-        "type": "food",
-        "subtype": "bar",
-        "source": "osm",
-        "osmId": "node/11294827669",
-        "hours": "Tu-Su 08:00-00:00",
-        "stageIndex": 26,
-        "kmFromStart": 633.2,
-        "offRouteMeters": 290,
-        "locality": "Ribadeo"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node11330609430",
       "geometry": {
         "type": "Point",
@@ -162345,29 +162505,6 @@
         "stageIndex": 26,
         "kmFromStart": 633.2,
         "offRouteMeters": 50,
-        "locality": "Ribadeo"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node1838992993",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.0400588,
-          43.5359635
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "type": "water_source",
-        "subtype": "fountain",
-        "source": "osm",
-        "osmId": "node/1838992993",
-        "stageIndex": 26,
-        "kmFromStart": 633.2,
-        "offRouteMeters": 240,
         "locality": "Ribadeo"
       }
     },
@@ -162892,29 +163029,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node1838992730",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.0412151,
-          43.5352694
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Oviedo Bar 2",
-        "type": "food",
-        "subtype": "restaurant",
-        "source": "osm",
-        "osmId": "node/1838992730",
-        "stageIndex": 26,
-        "kmFromStart": 633.3,
-        "offRouteMeters": 240,
-        "locality": "Ribadeo"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node1838992989",
       "geometry": {
         "type": "Point",
@@ -163054,6 +163168,30 @@
     },
     {
       "type": "Feature",
+      "id": "service-node11294827669",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.040026,
+          43.5353616
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "El Nido de Robin",
+        "type": "food",
+        "subtype": "bar",
+        "source": "osm",
+        "osmId": "node/11294827669",
+        "hours": "Tu-Su 08:00-00:00",
+        "stageIndex": 27,
+        "kmFromStart": 633.4,
+        "offRouteMeters": 150,
+        "locality": "Ribadeo"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "service-node11330689824",
       "geometry": {
         "type": "Point",
@@ -163073,6 +163211,29 @@
         "stageIndex": 26,
         "kmFromStart": 633.4,
         "offRouteMeters": 70,
+        "locality": "Ribadeo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12229368501",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0387029,
+          43.5355206
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/12229368501",
+        "stageIndex": 27,
+        "kmFromStart": 633.4,
+        "offRouteMeters": 200,
         "locality": "Ribadeo"
       }
     },
@@ -163173,6 +163334,29 @@
     },
     {
       "type": "Feature",
+      "id": "service-node1838992730",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0412151,
+          43.5352694
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Oviedo Bar 2",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/1838992730",
+        "stageIndex": 27,
+        "kmFromStart": 633.4,
+        "offRouteMeters": 170,
+        "locality": "Ribadeo"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "service-node1838992733",
       "geometry": {
         "type": "Point",
@@ -163191,7 +163375,7 @@
         "hours": "Mo-Fr, Su 08:00-00:00; Sa 08:00-03:00",
         "stageIndex": 27,
         "kmFromStart": 633.4,
-        "offRouteMeters": 210,
+        "offRouteMeters": 190,
         "locality": "Ribadeo"
       }
     },
@@ -163214,7 +163398,30 @@
         "osmId": "node/1838992766",
         "stageIndex": 27,
         "kmFromStart": 633.4,
-        "offRouteMeters": 260,
+        "offRouteMeters": 140,
+        "locality": "Ribadeo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1838992993",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0400588,
+          43.5359635
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/1838992993",
+        "stageIndex": 27,
+        "kmFromStart": 633.4,
+        "offRouteMeters": 220,
         "locality": "Ribadeo"
       }
     },
@@ -163238,6 +163445,52 @@
         "stageIndex": 26,
         "kmFromStart": 633.4,
         "offRouteMeters": 260,
+        "locality": "Ribadeo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4944445590",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0389542,
+          43.5364046
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Centro Social",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/4944445590",
+        "stageIndex": 27,
+        "kmFromStart": 633.4,
+        "offRouteMeters": 280,
+        "locality": "Ribadeo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5983090086",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0419601,
+          43.5343093
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "O Lar de Manolo",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/5983090086",
+        "stageIndex": 27,
+        "kmFromStart": 633.4,
+        "offRouteMeters": 160,
         "locality": "Ribadeo"
       }
     },
@@ -163286,6 +163539,29 @@
         "stageIndex": 27,
         "kmFromStart": 633.4,
         "offRouteMeters": 190,
+        "locality": "Ribadeo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7801934526",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0403379,
+          43.5344417
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/7801934526",
+        "stageIndex": 27,
+        "kmFromStart": 633.4,
+        "offRouteMeters": 60,
         "locality": "Ribadeo"
       }
     },
@@ -163340,29 +163616,6 @@
         "stageIndex": 26,
         "kmFromStart": 633.4,
         "offRouteMeters": 60,
-        "locality": "Ribadeo"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node5983090086",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.0419601,
-          43.5343093
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "O Lar de Manolo",
-        "type": "food",
-        "subtype": "restaurant",
-        "source": "osm",
-        "osmId": "node/5983090086",
-        "stageIndex": 27,
-        "kmFromStart": 633.5,
-        "offRouteMeters": 240,
         "locality": "Ribadeo"
       }
     },
@@ -165861,32 +166114,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node4101920371",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.6732266,
-          43.2948906
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "type": "medical",
-        "subtype": "pharmacy",
-        "source": "osm",
-        "osmId": "node/4101920371",
-        "contact": {
-          "phone": "+34982887256"
-        },
-        "stageIndex": 30,
-        "kmFromStart": 707,
-        "offRouteMeters": 660,
-        "locality": "Vilalba"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node2846854007",
       "geometry": {
         "type": "Point",
@@ -165955,32 +166182,6 @@
         "stageIndex": 30,
         "kmFromStart": 707.1,
         "offRouteMeters": 40,
-        "locality": "Vilalba"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node4101921231",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.678813,
-          43.2964998
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Francisco Marín Vidal",
-        "type": "medical",
-        "subtype": "pharmacy",
-        "source": "osm",
-        "osmId": "node/4101921231",
-        "contact": {
-          "phone": "+34982510566"
-        },
-        "stageIndex": 30,
-        "kmFromStart": 707.1,
-        "offRouteMeters": 310,
         "locality": "Vilalba"
       }
     },
@@ -166317,6 +166518,196 @@
     },
     {
       "type": "Feature",
+      "id": "service-node2853887915",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.681334,
+          43.2961037
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/2853887915",
+        "stageIndex": 31,
+        "kmFromStart": 707.3,
+        "offRouteMeters": 190,
+        "locality": "Vilalba"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2853887916",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.681656,
+          43.2961155
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Almacen",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/2853887916",
+        "stageIndex": 31,
+        "kmFromStart": 707.3,
+        "offRouteMeters": 220,
+        "locality": "Vilalba"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2853893207",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.6812079,
+          43.2957878
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "bar",
+        "source": "osm",
+        "osmId": "node/2853893207",
+        "stageIndex": 31,
+        "kmFromStart": 707.3,
+        "offRouteMeters": 180,
+        "locality": "Vilalba"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2853896907",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.6813236,
+          43.2954272
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "node/2853896907",
+        "stageIndex": 31,
+        "kmFromStart": 707.3,
+        "offRouteMeters": 200,
+        "locality": "Vilalba"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2853904817",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.6805393,
+          43.294173
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "bar",
+        "source": "osm",
+        "osmId": "node/2853904817",
+        "stageIndex": 31,
+        "kmFromStart": 707.3,
+        "offRouteMeters": 240,
+        "locality": "Vilalba"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2853904819",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.6804263,
+          43.2938771
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Mesón As Fontiñas",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/2853904819",
+        "stageIndex": 31,
+        "kmFromStart": 707.3,
+        "offRouteMeters": 260,
+        "locality": "Vilalba"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4101920371",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.6732266,
+          43.2948906
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Unnamed",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/4101920371",
+        "contact": {
+          "phone": "+34982887256"
+        },
+        "stageIndex": 31,
+        "kmFromStart": 707.3,
+        "offRouteMeters": 480,
+        "locality": "Vilalba"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4101921231",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.678813,
+          43.2964998
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Francisco Marín Vidal",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/4101921231",
+        "contact": {
+          "phone": "+34982510566"
+        },
+        "stageIndex": 31,
+        "kmFromStart": 707.3,
+        "offRouteMeters": 60,
+        "locality": "Vilalba"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "service-node7468221734",
       "geometry": {
         "type": "Point",
@@ -166334,7 +166725,76 @@
         "osmId": "node/7468221734",
         "stageIndex": 31,
         "kmFromStart": 707.3,
-        "offRouteMeters": 260,
+        "offRouteMeters": 120,
+        "locality": "Vilalba"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node765292528",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.6763998,
+          43.2955634
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/765292528",
+        "stageIndex": 31,
+        "kmFromStart": 707.3,
+        "offRouteMeters": 220,
+        "locality": "Vilalba"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7791984685",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.6773857,
+          43.2953005
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/7791984685",
+        "stageIndex": 31,
+        "kmFromStart": 707.3,
+        "offRouteMeters": 150,
+        "locality": "Vilalba"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way251273361",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.6792556,
+          43.2924393
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Dia",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/251273361",
+        "stageIndex": 31,
+        "kmFromStart": 707.3,
+        "offRouteMeters": 400,
         "locality": "Vilalba"
       }
     },
@@ -166616,29 +167076,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node2853887915",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.681334,
-          43.2961037
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "type": "food",
-        "subtype": "cafe",
-        "source": "osm",
-        "osmId": "node/2853887915",
-        "stageIndex": 31,
-        "kmFromStart": 707.6,
-        "offRouteMeters": 280,
-        "locality": "Vilalba"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node2883898806",
       "geometry": {
         "type": "Point",
@@ -166662,75 +167099,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node2853887916",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.681656,
-          43.2961155
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Almacen",
-        "type": "supply",
-        "subtype": "convenience_store",
-        "source": "osm",
-        "osmId": "node/2853887916",
-        "stageIndex": 31,
-        "kmFromStart": 707.8,
-        "offRouteMeters": 250,
-        "locality": "Vilalba"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node2853893207",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.6812079,
-          43.2957878
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "type": "food",
-        "subtype": "bar",
-        "source": "osm",
-        "osmId": "node/2853893207",
-        "stageIndex": 31,
-        "kmFromStart": 707.9,
-        "offRouteMeters": 290,
-        "locality": "Vilalba"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node2853896907",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.6813236,
-          43.2954272
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "type": "food",
-        "subtype": "fast_food",
-        "source": "osm",
-        "osmId": "node/2853896907",
-        "stageIndex": 31,
-        "kmFromStart": 707.9,
-        "offRouteMeters": 280,
-        "locality": "Vilalba"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node2853904818",
       "geometry": {
         "type": "Point",
@@ -166749,29 +167117,6 @@
         "stageIndex": 31,
         "kmFromStart": 708,
         "offRouteMeters": 300,
-        "locality": "Vilalba"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-way251273361",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.6792556,
-          43.2924393
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Dia",
-        "type": "supply",
-        "subtype": "supermarket",
-        "source": "osm",
-        "osmId": "way/251273361",
-        "stageIndex": 31,
-        "kmFromStart": 708,
-        "offRouteMeters": 490,
         "locality": "Vilalba"
       }
     },

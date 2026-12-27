@@ -156,3 +156,11 @@ test("a tap in the waypoints leaves when OSM stops calling it safe, or no longer
   assert.deepEqual(kept, [tap(1), tap(4, 42.02), cafe, byHand]);
   assert.deepEqual(dropUnsafeWater([tap(5)], [element({ amenity: "cafe", name: "Bar" }, { id: 5 })], LINE, ["ES"]), []);
 });
+
+test("a town the day ends in counts as on the way, even where the mapped path passes it at a distance", () => {
+  const village: Position = [0.05, 42.012];
+  const stages = [{ ...STAGES[0], end: { coordinates: village } }, { ...STAGES[1], start: { coordinates: village } }];
+  const at = (id: number, [lon, lat]: Position, meters: number) => element({ amenity: "cafe", name: `Bar ${id}` }, { id, lon, lat: lat + meters / 111_195 });
+  const listed = listServices([at(1, village, 100), at(2, village, 900), at(3, [0.02, 42.012], 0)], [], LINE, stages, "test-route", ["ES"]);
+  assert.deepEqual(listed.map(({ properties: p }) => [p.osmId, p.stageIndex, p.kmFromStart, p.offRouteMeters]), [["node/1", 1, 4, 100]]);
+});

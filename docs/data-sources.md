@@ -279,7 +279,7 @@ Credit is due under CC BY 4.0 to the Federación Española de Asociaciones de Am
 
 `routes/*/services.geojson` is built by `npm run build-services <route-id>` from OpenStreetMap alone. Nobody has checked it on foot, and whoever shows it should say so.
 
-- **Water and food** count within 300 m of the walked line. **Shops, pharmacies, health centers and cash** count within 1 km, with `offRouteMeters` saying how far.
+- **Water and food** count within 300 m of the walked line. **Shops, pharmacies, health centers and cash** count within 1 km, with `offRouteMeters` saying how far. Where a day ends in a town the mapped path passes at a distance, like Cadavedo, what stands within 600 m of the town counts too, measured from the town.
 - **Water** has to be mapped as drinking water. Anything marked undrinkable, untreated, private, for customers or out of order is left out, by a tag or by a mapper's own note, and `build-services` takes it out of `waypoints.geojson` as well, because the app reads those aloud as water ahead.
 - **Health centers** are places named as public ones (centro de salud, consultorio, osasun zentroa, centro de saúde, legevakt, 診療所). OpenStreetMap's clinics are mostly private specialists.
 - **Bars** count as food in Spain, Portugal and France, where they open for breakfast, and not in Japan or Norway.

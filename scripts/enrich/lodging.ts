@@ -354,7 +354,7 @@ function nearestWithin(at: Position, settlements: Settlement[], reach: Record<st
   return best?.name;
 }
 
-const localityOf = (at: Position, settlements: Settlement[]): string | undefined =>
+export const localityOf = (at: Position, settlements: Settlement[]): string | undefined =>
   nearestWithin(at, settlements, SETTLEMENT_REACH_METERS) ?? nearestWithin(at, settlements, QUARTER_REACH_METERS);
 
 /**

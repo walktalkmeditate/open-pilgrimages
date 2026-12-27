@@ -41667,30 +41667,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-way1239997182",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6181639,
-          42.282576
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Mercadona",
-        "type": "supply",
-        "subtype": "supermarket",
-        "source": "osm",
-        "osmId": "way/1239997182",
-        "hours": "Mo-Sa 09:00-21:30",
-        "stageIndex": 6,
-        "kmFromStart": 157.5,
-        "offRouteMeters": 690,
-        "locality": "Redondela"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node11328070243",
       "geometry": {
         "type": "Point",
@@ -43526,6 +43502,102 @@
         "kmFromStart": 160,
         "offRouteMeters": 200,
         "locality": "O Carballiño"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12041891569",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6135153,
+          42.2835794
+        ]
+      },
+      "properties": {
+        "routeId": "camino-portugues",
+        "name": "Tapería Patri",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/12041891569",
+        "stageIndex": 7,
+        "kmFromStart": 160,
+        "offRouteMeters": 290,
+        "locality": "Redondela"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4101920843",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6227979,
+          42.2826685
+        ]
+      },
+      "properties": {
+        "routeId": "camino-portugues",
+        "name": "Concepcion Verde Lusquiños",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/4101920843",
+        "contact": {
+          "phone": "+34986402825"
+        },
+        "stageIndex": 7,
+        "kmFromStart": 160,
+        "offRouteMeters": 480,
+        "locality": "A Portela"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1239997182",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6181639,
+          42.282576
+        ]
+      },
+      "properties": {
+        "routeId": "camino-portugues",
+        "name": "Mercadona",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/1239997182",
+        "hours": "Mo-Sa 09:00-21:30",
+        "stageIndex": 7,
+        "kmFromStart": 160,
+        "offRouteMeters": 110,
+        "locality": "Redondela"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1536250944",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6194979,
+          42.2823198
+        ]
+      },
+      "properties": {
+        "routeId": "camino-portugues",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/1536250944",
+        "stageIndex": 7,
+        "kmFromStart": 160,
+        "offRouteMeters": 220,
+        "locality": "Redondela"
       }
     },
     {

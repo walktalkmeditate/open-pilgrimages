@@ -4,9 +4,8 @@ import { byCodepoint, resolveInvokedPath } from "../cli.js";
 import { cumulativeMeters, haversineMeters, lineLengthMeters, projectOnLine, type AnchoredStage } from "../ways/geo.js";
 import type { Position } from "../ways/types.js";
 import {
-  cacheKey, fetchSettlements, MAX_OFF_ROUTE_METERS, nameOf, overpassQuery, phoneOf, placeAlong, positionOf, readableTowns,
-  readCurated, readWalk, SAME_PLACE_METERS,
-  sectionBoxes, sectionsFor, type Box, type OsmElement, type Settlement,
+  cacheKey, fetchSettlements, localityOf, MAX_OFF_ROUTE_METERS, nameOf, overpassQuery, phoneOf, placeAlong, positionOf, readableTowns,
+  readCurated, readWalk, SAME_PLACE_METERS, sectionBoxes, sectionsFor, type Box, type OsmElement, type Settlement,
 } from "./lodging.js";
 import { extractNameLocalized, queryOverpass } from "./osm.js";
 
@@ -142,6 +141,31 @@ function isListedTwice(kept: Service[], { geometry, properties: { name, subtype 
     && haversineMeters(other.geometry.coordinates, geometry.coordinates) <= SAME_PLACE_METERS);
 }
 
+/** The day's walk goes into these villages, however far off the mapped path passes. */
+const VILLAGE_REACH_METERS = 600;
+
+function inStageTowns(
+  found: Service[], settlements: Settlement[], line: Position[], stages: ReadonlyArray<AnchoredStage & { index: number }>,
+): Service[] {
+  const cumulative = cumulativeMeters(line);
+  let km = 0;
+  const towns = stages.map(({ end, distanceKm }, i) => ({ at: end.coordinates, km: (km += distanceKm), stage: stages[i + 1] ?? stages[i] }))
+    .filter(({ at }) => projectOnLine(line, cumulative, at).offLineMeters > BESIDE_THE_PATH_METERS);
+  return found.flatMap((service) => {
+    const at = service.geometry.coordinates;
+    const town = towns.find((candidate) => haversineMeters(candidate.at, at) <= VILLAGE_REACH_METERS);
+    if (!town) return [];
+    const locality = localityOf(at, settlements);
+    return [{
+      ...service,
+      properties: {
+        ...service.properties, stageIndex: town.stage.index, kmFromStart: Math.round(town.km * 10) / 10,
+        offRouteMeters: Math.round(haversineMeters(town.at, at) / 10) * 10, ...(locality && { locality }),
+      },
+    }];
+  });
+}
+
 export function listServices(
   elements: OsmElement[],
   settlements: Settlement[],
@@ -151,8 +175,13 @@ export function listServices(
   countries: string[],
 ): Service[] {
   const found = elements.flatMap((element) => toService(element, routeId, countries) ?? []);
+  const placed = new Map(placeAlong(found, line, stages, settlements).map((service) => [service.id, service]));
+  for (const service of inStageTowns(found, settlements, line, stages)) {
+    const beside = placed.get(service.id);
+    if (!beside || beside.properties.offRouteMeters! > service.properties.offRouteMeters!) placed.set(service.id, service);
+  }
   const listed: Service[] = [];
-  for (const service of placeAlong(found, line, stages, settlements)) {
+  for (const service of placed.values()) {
     const reach = ["water_source", "food"].includes(service.properties.type) ? BESIDE_THE_PATH_METERS : MAX_OFF_ROUTE_METERS;
     if (service.properties.offRouteMeters! <= reach && !isListedTwice(listed, service)) listed.push(service);
   }

@@ -18346,9 +18346,9 @@
         "source": "osm",
         "osmId": "node/3824297281",
         "hours": "Mo-Sa 07:00-23:00",
-        "stageIndex": 4,
-        "kmFromStart": 153.4,
-        "offRouteMeters": 430,
+        "stageIndex": 5,
+        "kmFromStart": 154.1,
+        "offRouteMeters": 420,
         "locality": "Lena"
       }
     },
@@ -18373,9 +18373,9 @@
         "contact": {
           "phone": "+4761169300"
         },
-        "stageIndex": 4,
-        "kmFromStart": 153.4,
-        "offRouteMeters": 430,
+        "stageIndex": 5,
+        "kmFromStart": 154.1,
+        "offRouteMeters": 420,
         "locality": "Lena"
       }
     },
@@ -18397,9 +18397,9 @@
         "source": "osm",
         "osmId": "way/928560875",
         "hours": "Mo-Sa 07:00-23:00",
-        "stageIndex": 4,
-        "kmFromStart": 153.8,
-        "offRouteMeters": 640,
+        "stageIndex": 5,
+        "kmFromStart": 154.1,
+        "offRouteMeters": 410,
         "locality": "Lena"
       }
     },
@@ -18910,30 +18910,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node13604725262",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.6943835,
-          60.7925378
-        ]
-      },
-      "properties": {
-        "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Rema 1000 Mustadhagen",
-        "type": "supply",
-        "subtype": "supermarket",
-        "source": "osm",
-        "osmId": "node/13604725262",
-        "hours": "Mo-Sa 07:00-23:00; Su 14:00-20:00",
-        "stageIndex": 5,
-        "kmFromStart": 178,
-        "offRouteMeters": 600,
-        "locality": "Gjøvik"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node7342478252",
       "geometry": {
         "type": "Point",
@@ -19027,78 +19003,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node409202047",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.6901542,
-          60.7953225
-        ]
-      },
-      "properties": {
-        "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Totens Sparebank Gjøvik",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/409202047",
-        "hours": "Mo-Fr 09:00-15:30; May 15-Aug 31 Mo-Fr 09:00-15:00",
-        "stageIndex": 5,
-        "kmFromStart": 178.4,
-        "offRouteMeters": 300,
-        "locality": "Gjøvik"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node488515702",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.6948697,
-          60.7935897
-        ]
-      },
-      "properties": {
-        "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Kiwi Strandgata",
-        "type": "supply",
-        "subtype": "supermarket",
-        "source": "osm",
-        "osmId": "node/488515702",
-        "hours": "Mo-Sa 07:00-23:00",
-        "stageIndex": 5,
-        "kmFromStart": 178.4,
-        "offRouteMeters": 620,
-        "locality": "Gjøvik"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node494458627",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.689838,
-          60.795721
-        ]
-      },
-      "properties": {
-        "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Rema 1000 Gjøvik sentrum",
-        "type": "supply",
-        "subtype": "supermarket",
-        "source": "osm",
-        "osmId": "node/494458627",
-        "hours": "Mo-Sa 07:00-23:00",
-        "stageIndex": 5,
-        "kmFromStart": 178.4,
-        "offRouteMeters": 270,
-        "locality": "Gjøvik"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node494458651",
       "geometry": {
         "type": "Point",
@@ -19144,52 +19048,6 @@
         "stageIndex": 5,
         "kmFromStart": 178.4,
         "offRouteMeters": 240,
-        "locality": "Gjøvik"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node7342495131",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.6901519,
-          60.795264
-        ]
-      },
-      "properties": {
-        "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Unnamed",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/7342495131",
-        "stageIndex": 5,
-        "kmFromStart": 178.4,
-        "offRouteMeters": 310,
-        "locality": "Gjøvik"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node7342715105",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.6895551,
-          60.7950339
-        ]
-      },
-      "properties": {
-        "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Amigos",
-        "type": "food",
-        "subtype": "restaurant",
-        "source": "osm",
-        "osmId": "node/7342715105",
-        "stageIndex": 5,
-        "kmFromStart": 178.4,
-        "offRouteMeters": 290,
         "locality": "Gjøvik"
       }
     },
@@ -19259,7 +19117,7 @@
         "osmId": "node/11276585063",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 480,
+        "offRouteMeters": 230,
         "locality": "Gjøvik"
       }
     },
@@ -19283,7 +19141,54 @@
         "hours": "Mo-Fr 09:00-21:00, Sa 09:00-19:00",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 530,
+        "offRouteMeters": 390,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13045452255",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6978379,
+          60.7952747
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/13045452255",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 280,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13604725262",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6943835,
+          60.7925378
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Rema 1000 Mustadhagen",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/13604725262",
+        "hours": "Mo-Sa 07:00-23:00; Su 14:00-20:00",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 460,
         "locality": "Gjøvik"
       }
     },
@@ -19331,7 +19236,31 @@
         "hours": "Mo-Th 15:30-21:00; Fr 15:30-22:00; Sa 15:30-02:30; Su off",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 270,
+        "offRouteMeters": 200,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node409202047",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6901542,
+          60.7953225
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Totens Sparebank Gjøvik",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/409202047",
+        "hours": "Mo-Fr 09:00-15:30; May 15-Aug 31 Mo-Fr 09:00-15:00",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 230,
         "locality": "Gjøvik"
       }
     },
@@ -19361,6 +19290,102 @@
     },
     {
       "type": "Feature",
+      "id": "service-node488515702",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6948697,
+          60.7935897
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Kiwi Strandgata",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/488515702",
+        "hours": "Mo-Sa 07:00-23:00",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 350,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node490186543",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.69383,
+          60.794862
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "San Marino Gjøvik",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "node/490186543",
+        "hours": "Mo-Th 12:00-24:00; Fr-Su 00:00-03:00,12:00-24:00",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 200,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node490186548",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6940706,
+          60.7945438
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "The Social Bar & Bistro",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/490186548",
+        "hours": "Mo-Th 17:30-22:00; Fr-Su 17:30-00:00",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 230,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node494458627",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.689838,
+          60.795721
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Rema 1000 Gjøvik sentrum",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/494458627",
+        "hours": "Mo-Sa 07:00-23:00",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 220,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "service-node495805192",
       "geometry": {
         "type": "Point",
@@ -19378,7 +19403,7 @@
         "osmId": "node/495805192",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 290,
+        "offRouteMeters": 180,
         "locality": "Gjøvik"
       }
     },
@@ -19401,7 +19426,7 @@
         "osmId": "node/495805193",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 330,
+        "offRouteMeters": 160,
         "locality": "Gjøvik"
       }
     },
@@ -19424,7 +19449,7 @@
         "osmId": "node/5921083774",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 290,
+        "offRouteMeters": 180,
         "locality": "Gjøvik"
       }
     },
@@ -19475,7 +19500,7 @@
         },
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 520,
+        "offRouteMeters": 380,
         "locality": "Gjøvik"
       }
     },
@@ -19544,7 +19569,7 @@
         "osmId": "node/7283140075",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 240,
+        "offRouteMeters": 190,
         "locality": "Gjøvik"
       }
     },
@@ -19568,7 +19593,31 @@
         "hours": "Mo off; Tu-Th 16:00-22:00; Fr 16:00-23:00; Sa 15:00-23:00; Su 15:00-21:00",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 220,
+        "offRouteMeters": 200,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7283140077",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6911188,
+          60.7956837
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hygge",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/7283140077",
+        "hours": "Mo-Th 11:00-22:00; Fr-Sa 11:00-02:00; Su 12:00-22:00",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 170,
         "locality": "Gjøvik"
       }
     },
@@ -19591,7 +19640,30 @@
         "osmId": "node/7335934846",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 360,
+        "offRouteMeters": 130,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7341033265",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6935288,
+          60.7967699
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/7341033265",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 20,
         "locality": "Gjøvik"
       }
     },
@@ -19614,7 +19686,53 @@
         "osmId": "node/7341033273",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 320,
+        "offRouteMeters": 140,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7342495131",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6901519,
+          60.795264
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Unnamed",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/7342495131",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 240,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7342495134",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.690404,
+          60.7953788
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "node/7342495134",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 220,
         "locality": "Gjøvik"
       }
     },
@@ -19638,7 +19756,30 @@
         "hours": "Mo-Sa 11:00-18:00",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 370,
+        "offRouteMeters": 110,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7342495150",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6928717,
+          60.7963885
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Gjøvik Kafé",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/7342495150",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 40,
         "locality": "Gjøvik"
       }
     },
@@ -19691,6 +19832,29 @@
     },
     {
       "type": "Feature",
+      "id": "service-node7342715105",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6895551,
+          60.7950339
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Amigos",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/7342715105",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 280,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "service-node878649745",
       "geometry": {
         "type": "Point",
@@ -19709,7 +19873,7 @@
         "hours": "Mo-Sa 11:00-23:00; Su 13:00-23:00",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 210,
+        "offRouteMeters": 200,
         "locality": "Gjøvik"
       }
     },
@@ -19733,7 +19897,7 @@
         "hours": "Mo-Su 11:00-22:00",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 260,
+        "offRouteMeters": 150,
         "locality": "Gjøvik"
       }
     },
@@ -19756,7 +19920,54 @@
         "osmId": "node/9262830565",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 290,
+        "offRouteMeters": 180,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way220585105",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6976819,
+          60.7948546
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "McDonald's Mjøsstranda",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "way/220585105",
+        "hours": "Fr,Sa 08:00-03:00, Su-Th 08:00-24:00",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 300,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way220585108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6930325,
+          60.795843
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "37 EATERY",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/220585108",
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 90,
         "locality": "Gjøvik"
       }
     },
@@ -19779,7 +19990,7 @@
         "osmId": "way/220585112",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 260,
+        "offRouteMeters": 150,
         "locality": "Gjøvik"
       }
     },
@@ -19802,7 +20013,7 @@
         "osmId": "way/220585122",
         "stageIndex": 6,
         "kmFromStart": 178.5,
-        "offRouteMeters": 250,
+        "offRouteMeters": 180,
         "locality": "Gjøvik"
       }
     },

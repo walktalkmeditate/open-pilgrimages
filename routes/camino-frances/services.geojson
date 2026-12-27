@@ -103066,6 +103066,32 @@
     },
     {
       "type": "Feature",
+      "id": "service-node4940568722",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.6144839,
+          42.8088895
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Pazo de Berbetoros",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/4940568722",
+        "nameLocalized": {
+          "es": "Pazo de Berbetoros"
+        },
+        "stageIndex": 29,
+        "kmFromStart": 671.7,
+        "offRouteMeters": 240,
+        "locality": "Portomarín"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "service-node4940667723",
       "geometry": {
         "type": "Point",
@@ -103514,7 +103540,7 @@
         },
         "stageIndex": 29,
         "kmFromStart": 671.7,
-        "offRouteMeters": 310,
+        "offRouteMeters": 160,
         "locality": "Portomarín"
       }
     },
@@ -108286,6 +108312,288 @@
     },
     {
       "type": "Feature",
+      "id": "service-node14400923716",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3596462,
+          42.9063618
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "CH Pizzeria",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/14400923716",
+        "stageIndex": 32,
+        "kmFromStart": 744.3,
+        "offRouteMeters": 150,
+        "locality": "O Pedrouzo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2750752748",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3604672,
+          42.9056233
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Bule",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/2750752748",
+        "stageIndex": 32,
+        "kmFromStart": 744.3,
+        "offRouteMeters": 250,
+        "locality": "O Pedrouzo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2750752752",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.359528,
+          42.906486
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Café Che",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/2750752752",
+        "stageIndex": 32,
+        "kmFromStart": 744.3,
+        "offRouteMeters": 140,
+        "locality": "O Pedrouzo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2750752759",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3593137,
+          42.9067449
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Parrillada Pulpería Stop",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/2750752759",
+        "stageIndex": 32,
+        "kmFromStart": 744.3,
+        "offRouteMeters": 110,
+        "locality": "O Pedrouzo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2750752775",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3607958,
+          42.9053821
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "A Peneira",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "node/2750752775",
+        "nameLocalized": {
+          "es": "A Peneira"
+        },
+        "stageIndex": 32,
+        "kmFromStart": 744.3,
+        "offRouteMeters": 290,
+        "locality": "O Pedrouzo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2750752776",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3606789,
+          42.9054625
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Che 4",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/2750752776",
+        "nameLocalized": {
+          "es": "Che 4"
+        },
+        "stageIndex": 32,
+        "kmFromStart": 744.3,
+        "offRouteMeters": 280,
+        "locality": "O Pedrouzo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2750752777",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3605885,
+          42.9055226
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Pulpería",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/2750752777",
+        "stageIndex": 32,
+        "kmFromStart": 744.3,
+        "offRouteMeters": 270,
+        "locality": "O Pedrouzo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3832320646",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3609313,
+          42.9053403
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Abanca",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/3832320646",
+        "stageIndex": 32,
+        "kmFromStart": 744.3,
+        "offRouteMeters": 300,
+        "locality": "O Pedrouzo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4945498727",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3610026,
+          42.9056726
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Unnamed",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/4945498727",
+        "stageIndex": 32,
+        "kmFromStart": 744.3,
+        "offRouteMeters": 290,
+        "locality": "O Pedrouzo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4946059823",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3599307,
+          42.9060688
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Trébol",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "node/4946059823",
+        "stageIndex": 32,
+        "kmFromStart": 744.3,
+        "offRouteMeters": 190,
+        "locality": "O Pedrouzo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4946059824",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3597812,
+          42.906229
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "A Catriña",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/4946059824",
+        "stageIndex": 32,
+        "kmFromStart": 744.3,
+        "offRouteMeters": 170,
+        "locality": "O Pedrouzo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5629445461",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.3590199,
+          42.9071028
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/5629445461",
+        "stageIndex": 32,
+        "kmFromStart": 744.3,
+        "offRouteMeters": 80,
+        "locality": "O Pedrouzo"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "service-way68275944",
       "geometry": {
         "type": "Point",
@@ -108362,32 +108670,6 @@
     },
     {
       "type": "Feature",
-      "id": "service-node2750752775",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.3607958,
-          42.9053821
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "A Peneira",
-        "type": "supply",
-        "subtype": "bakery",
-        "source": "osm",
-        "osmId": "node/2750752775",
-        "nameLocalized": {
-          "es": "A Peneira"
-        },
-        "stageIndex": 32,
-        "kmFromStart": 744.8,
-        "offRouteMeters": 330,
-        "locality": "O Pedrouzo"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "service-node3648092726",
       "geometry": {
         "type": "Point",
@@ -108406,29 +108688,6 @@
         "stageIndex": 32,
         "kmFromStart": 744.8,
         "offRouteMeters": 210,
-        "locality": "O Pedrouzo"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node3832320646",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.3609313,
-          42.9053403
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Abanca",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/3832320646",
-        "stageIndex": 32,
-        "kmFromStart": 744.8,
-        "offRouteMeters": 330,
         "locality": "O Pedrouzo"
       }
     },
@@ -108502,29 +108761,6 @@
         "stageIndex": 32,
         "kmFromStart": 744.8,
         "offRouteMeters": 320,
-        "locality": "O Pedrouzo"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "service-node4945498727",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.3610026,
-          42.9056726
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Unnamed",
-        "type": "money",
-        "subtype": "atm",
-        "source": "osm",
-        "osmId": "node/4945498727",
-        "stageIndex": 32,
-        "kmFromStart": 744.8,
-        "offRouteMeters": 300,
         "locality": "O Pedrouzo"
       }
     },
