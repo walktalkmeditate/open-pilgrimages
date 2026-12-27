@@ -147,6 +147,13 @@ siblings), a stage file carries no `source` field, and every field of the
 `stage` block is required. `schema/way.schema.json` is that contract; changing
 it changes the app.
 
+The app holds one route at a time and never looks inside `variants/`. So a
+variant that replaces the start of its parent can name a `wholeRoute` in its
+`metadata.json`: `build-ways` joins the variant to the rest of the parent and
+writes `routes/{wholeRoute.id}/ways/`, and `build-index` lists it with
+`packageOnly: true`. Nothing in that directory is edited by hand, and its stage
+numbers are public links like any other route's.
+
 Stages are cut from `route.main.geojson` when a route has one, never from
 `route.geojson`, which bundles optional variants: the Camino Francés' committed
 geometry is 994 km against 764 km of stages.

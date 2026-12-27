@@ -118,6 +118,26 @@ function describeTag(exclude?: string): string {
   return git([...args, "HEAD"]).trim();
 }
 
+/** A package-only route has no stages.json, so its stage files say where each day starts and ends. */
+function stagesFrom(dir: string, read: (path: string) => string): string | undefined {
+  const tried = (path: string) => {
+    try {
+      return read(path);
+    } catch {
+      return undefined;
+    }
+  };
+  const own = tried(`${dir}/stages.json`);
+  if (own !== undefined) return own;
+  const stages: object[] = [];
+  for (let file; (file = tried(`${dir}/ways/stage-${String(stages.length).padStart(2, "0")}.json`)) !== undefined; ) {
+    const { start, end } = (JSON.parse(file) as { stage: Record<"start" | "end", { at: { lat: number; lon: number } }> }).stage;
+    const coordinates = ({ at }: typeof start) => ({ coordinates: [at.lon, at.lat] });
+    stages.push({ index: stages.length, start: coordinates(start), end: coordinates(end) });
+  }
+  return stages.length > 0 ? JSON.stringify({ stages }) : undefined;
+}
+
 /**
  * Walkable routes are listed from the tag rather than the working tree, so
  * a route deleted at head is still compared (and fails), and a tag that
@@ -151,15 +171,12 @@ function main(): void {
   const unreadable: string[] = [];
   for (const dir of walkable) {
     const routeId = basename(dir);
-    let before: string;
-    try {
-      before = git(["show", `${tag}:${dir}/stages.json`]);
-    } catch {
+    const before = stagesFrom(dir, (path) => git(["show", `${tag}:${path}`]));
+    if (before === undefined) {
       unreadable.push(`${routeId}: stages.json could not be read at ${tag}.`);
       continue;
     }
-    const headPath = join(ROOT, dir, "stages.json");
-    const after = existsSync(headPath) ? readFileSync(headPath, "utf8") : undefined;
+    const after = stagesFrom(dir, (path) => readFileSync(join(ROOT, path), "utf8"));
     const result = checkStageNumbering(routeId, tag, before, after);
     changes.push(...result.changes);
     unreadable.push(...result.unreadable);

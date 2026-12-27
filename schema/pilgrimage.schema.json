@@ -20,6 +20,18 @@
       "pattern": "^[a-z0-9-]+$",
       "description": "For variants, references the parent route"
     },
+    "wholeRoute": {
+      "type": "object",
+      "required": ["id", "name", "description", "replacesFirstStages"],
+      "additionalProperties": false,
+      "description": "On a variant that takes the place of its parent's first stages: the route the two make together, from the parent's start to its end. `build-ways` joins them into `routes/{id}/ways/` for the app, which holds one route at a time.",
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "name": { "$ref": "#/$defs/LocalizedString" },
+        "description": { "$ref": "#/$defs/LocalizedString" },
+        "replacesFirstStages": { "type": "integer", "minimum": 1, "description": "How many of the parent's stages, from its first, the variant is walked instead of." }
+      }
+    },
     "metadataOnly": {
       "type": "string",
       "minLength": 1,

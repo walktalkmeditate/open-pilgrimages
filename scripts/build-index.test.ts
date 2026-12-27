@@ -83,7 +83,7 @@ function createTempScriptRepo(fixtures: RouteFixture[]): {
 
   const scriptsDir = join(dir, "scripts");
   mkdirSync(scriptsDir);
-  for (const name of ["build-index.ts", "cli.ts", "region.ts", "pilgrimage.ts"]) {
+  for (const name of ["build-index.ts", "cli.ts", "region.ts", "pilgrimage.ts", "routes.ts"]) {
     cpSync(join(ROOT, "scripts", name), join(scriptsDir, name));
   }
   // main() reads this for releaseTag(): a script-repo fixture with no version
@@ -97,6 +97,7 @@ test("scans every top-level route directory", () => {
   const ids = scannedEntries(ROUTES, ROOT).map((r) => r.id).sort();
   assert.deepEqual(ids, [
     "camino-frances",
+    "camino-frances-winter",
     "camino-ingles",
     "camino-norte",
     "camino-portugues",
@@ -1012,5 +1013,37 @@ test("build-index exits with a named failure, writing no index.json", () => {
     assert.equal(existsSync(indexPath), false, "a failed run must not leave a partial index.json");
   } finally {
     rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("a variant's whole route is listed beside its parent, as a package with nothing else behind it", () => {
+  const { root, routesDir } = createTempRoutesDir([
+    { dirName: "high-way", id: "high-way", metadata: { pilgrimage: { id: "ways", name: { en: "Ways" }, kind: "alternatives", order: 1 } } },
+    { dirName: "other-way", id: "other-way", metadata: { pilgrimage: { id: "ways", name: { en: "Ways" }, kind: "alternatives", order: 2 } } },
+  ]);
+  try {
+    const variantDir = join(routesDir, "high-way", "variants", "low");
+    mkdirSync(variantDir, { recursive: true });
+    writeFileSync(join(variantDir, "metadata.json"), JSON.stringify({
+      ...minimalMetadata("low"), wholeRoute: { id: "high-way-winter", name: { en: "High way, winter" }, description: { en: "By the valley." }, replacesFirstStages: 1 },
+    }));
+    const ids = () => buildIndex(routesDir, null, () => "now", root, "v1.0.0").routes.map(({ id }) => id);
+    assert.deepEqual(ids(), ["high-way", "other-way"]);
+
+    const waysDir = join(routesDir, "high-way-winter", "ways");
+    mkdirSync(waysDir, { recursive: true });
+    writeFileSync(join(waysDir, "report.json"), JSON.stringify({ gate: { passed: true }, places: { sparse: false, placesPerStage: 2 }, stages: [{}, {}] }));
+    writeFileSync(join(waysDir, "route.json"), JSON.stringify({ distanceKm: 12.5 }));
+
+    const index = buildIndex(routesDir, null, () => "now", root, "v1.0.0");
+    const { ways, ...entry } = index.routes.find(({ id }) => id === "high-way-winter")!;
+    assert.deepEqual(entry, {
+      id: "high-way-winter", name: { en: "High way, winter" }, region: "Europe", country: "FR", distanceKm: 12.5, topology: "linear",
+      tradition: "christian", path: "routes/high-way-winter", packageOnly: true, pilgrimage: "ways",
+    });
+    assert.equal(ways?.stageCount, 2);
+    assert.deepEqual(index.pilgrimages![0].sections, ["high-way", "high-way-winter", "other-way"]);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
   }
 });

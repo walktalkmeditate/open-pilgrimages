@@ -1569,6 +1569,7 @@ interface IndexRouteShape {
   distanceKm?: number;
   variants?: IndexVariantShape[];
   ways?: object;
+  packageOnly?: true;
 }
 
 function isIndexRouteShape(value: unknown): value is IndexRouteShape {
@@ -1629,7 +1630,7 @@ function readIndexRoutes(indexPath: string): IndexRoute[] {
     );
   }
 
-  return routes.map((route) => ({
+  return routes.filter(({ packageOnly }) => !packageOnly).map((route) => ({
     id: route.id,
     pilgrimage: route.pilgrimage,
     distanceKm: route.distanceKm,
@@ -1683,7 +1684,7 @@ function pilgrimageNameEn(value: unknown): string | undefined {
  * is the wrong shape is reported.
  */
 function readIndexPilgrimages(indexPath: string): IndexPilgrimage[] {
-  const parsed = JSON.parse(readFileSync(indexPath, "utf-8")) as { pilgrimages?: unknown };
+  const parsed = JSON.parse(readFileSync(indexPath, "utf-8")) as { pilgrimages?: unknown; routes: IndexRouteShape[] };
   if (parsed.pilgrimages === undefined) return [];
 
   if (!Array.isArray(parsed.pilgrimages) || !parsed.pilgrimages.every(isIndexPilgrimageShape)) {
@@ -1692,9 +1693,11 @@ function readIndexPilgrimages(indexPath: string): IndexPilgrimage[] {
     );
   }
 
+  // The app's list, not this site's: a package-only route has no page, no table row and nothing to count.
+  const packages = new Set(parsed.routes.filter(({ packageOnly }) => packageOnly).map(({ id }) => id));
   return parsed.pilgrimages.map((pilgrimage) => ({
     id: pilgrimage.id,
-    sections: pilgrimage.sections,
+    sections: pilgrimage.sections.filter((id) => !packages.has(id)),
     nameEn: pilgrimageNameEn(pilgrimage),
   }));
 }

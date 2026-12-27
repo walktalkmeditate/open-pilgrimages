@@ -1,5 +1,5 @@
-import { existsSync, readdirSync, statSync } from "fs";
-import { join } from "path";
+import { existsSync, readdirSync, readFileSync, statSync } from "fs";
+import { basename, dirname, join } from "path";
 
 /**
  * "Which directories are sections?" has one answer, and it lives here rather
@@ -30,4 +30,23 @@ export function findRouteDirectories(root: string): string[] {
 
   walk(join(root, "routes"));
   return dirs;
+}
+
+/** A variant's `wholeRoute`: the variant in place of its parent's first stages, and the parent's own stages after it. */
+export interface WholeRoute {
+  id: string;
+  name: Record<string, string>;
+  description: Record<string, string>;
+  replacesFirstStages: number;
+}
+
+/** Every whole route a variant names. Its directory holds a `ways/` package for the app and nothing else. */
+export function wholeRoutes(root: string): (WholeRoute & { dir: string; variantDir: string; parentDir: string })[] {
+  return findRouteDirectories(root).filter((dir) => basename(dirname(dir)) === "variants").flatMap((variantDir) => {
+    const { wholeRoute } = JSON.parse(readFileSync(join(variantDir, "metadata.json"), "utf-8")) as { wholeRoute?: WholeRoute };
+    if (!wholeRoute) return [];
+    const dir = join(root, "routes", wholeRoute.id);
+    if (existsSync(join(dir, "metadata.json"))) throw new Error(`"${wholeRoute.id}" is a route of its own, so no variant can name it`);
+    return [{ ...wholeRoute, dir, variantDir, parentDir: join(variantDir, "..", "..") }];
+  });
 }

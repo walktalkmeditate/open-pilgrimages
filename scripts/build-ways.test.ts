@@ -5,7 +5,7 @@ import { join } from "path";
 import { execFileSync } from "child_process";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { buildRouteWays, stageFileName } from "./build-ways.js";
+import { buildRouteWays, joinRoutes, stageFileName } from "./build-ways.js";
 import type { DatasetStage } from "./ways/stage.js";
 import type { WaypointFeature } from "./ways/moments.js";
 
@@ -642,4 +642,60 @@ test("a day shows the beds of the town it ends in, though the next day starts am
   const beds = (stage: number) => ways[stage].marks.filter(({ kind }) => kind === "bed").map(({ id }) => id);
   assert.deepEqual(beds(0), ["in-the-square"]);
   assert.deepEqual(beds(1), ["in-the-square"]);
+});
+
+/** A one-day road that leaves from the fixture's first town and reaches "Middle" another way. */
+const DETOUR = { type: "Feature", geometry: { type: "LineString", coordinates: [[0, 0], [0.005, -0.002], [0.01, 0]] } };
+const place = (id: string, type: string, stageIndex: number, coordinates: [number, number]): WaypointFeature =>
+  ({ id, type: "Feature", geometry: { type: "Point", coordinates }, properties: { type, name: id, stageIndex, offRouteMeters: 0 } });
+const detourStage = (): DatasetStage => ({ ...passingStages()[0], name: { en: "Start Town to Middle by the river" }, distanceKm: 1.2 });
+
+test("a side road and the rest of its parent make one walk", () => {
+  const joined = joinRoutes(
+    { stages: [detourStage()], line: DETOUR.geometry.coordinates as [number, number][], waypoints: [place("river-cafe", "food", 0, [0.005, -0.002])], lodging: [place("inn", "accommodation", 0, [0.01, 0.0002])] },
+    {
+      stages: passingStages(), line: [[0, 0], [0.01, 0], [0.02, 0], [0.02, 0.01], [0.02, 0.02]], waypoints: fixture("waypoints.geojson").features,
+      lodging: [place("inn", "accommodation", 1, [0.01, 0.0002]), place("high-hut", "accommodation", 0, [0.005, 0])],
+    },
+    1,
+  );
+  const { ways, route, emitted } = buildRouteWays({
+    ...joined, routeId: "fixture-winter", metadata: fixture("metadata.json"), walkedLineSource: "route.main.geojson", hasCover: false,
+  });
+
+  assert.equal(emitted, true);
+  assert.deepEqual(route.stages.map(({ index, name }) => [index, name]), [[0, "Start Town to Middle by the river"], [1, "Middle to Bend"], [2, "Bend to End Town"]]);
+  assert.deepEqual(ways.map(({ id, stage }) => [id, stage.count]), [0, 1, 2].map((i) => [`pilgrimage:fixture-winter:${i}`, 3]));
+  const marks = (stage: number) => ways[stage].marks.map(({ id }) => id);
+  assert.deepEqual(marks(0), ["river-cafe", "inn"]);
+  assert.deepEqual(marks(1), ["inn", "wp-cafe"]);
+});
+
+test("a variant that names a whole route gets that package too, and loses it with the name", () => {
+  const dir = tempRepo();
+  try {
+    const parent = addRoute(dir, "fixture-way");
+    const variant = join(parent, "variants", "river");
+    const writeVariant = (wholeRoute?: object) => {
+      mkdirSync(variant, { recursive: true });
+      const write = (name: string, value: object) => writeFileSync(join(variant, name), JSON.stringify(value));
+      write("metadata.json", { ...fixture("metadata.json"), id: "river", parentRouteId: "fixture-way", wholeRoute });
+      write("stages.json", { stages: [detourStage()] });
+      write("route.geojson", { type: "FeatureCollection", features: [DETOUR] });
+      write("waypoints.geojson", { type: "FeatureCollection", features: [] });
+    };
+    const ways = join(dir, "routes", "fixture-winter", "ways");
+
+    writeVariant({ id: "fixture-winter", name: { en: "Fixture, winter" }, description: { en: "By the river." }, replacesFirstStages: 1 });
+    assert.equal(runBuildWays(dir).status, 0);
+    assert.deepEqual(readdirSync(ways).sort(), EMITTED_PACKAGE);
+    const card = loadJson(join(ways, "route.json"));
+    assert.deepEqual([card.id, card.name, card.summary, card.stageCount], ["fixture-winter", "Fixture, winter", "By the river.", 3]);
+
+    writeVariant();
+    assert.equal(runBuildWays(dir).status, 0);
+    assert.equal(existsSync(ways), false);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });

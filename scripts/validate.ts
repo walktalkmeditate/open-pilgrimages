@@ -12,7 +12,7 @@ import {
   firstDifferingPath,
   type PilgrimageBlock,
 } from "./pilgrimage.js";
-import { findRouteDirectories } from "./routes.js";
+import { findRouteDirectories, wholeRoutes } from "./routes.js";
 import {
   ANY_BOX,
   TICKED_BOX,
@@ -315,7 +315,7 @@ function stageIndexFromFileName(fileName: string): number {
  * independently valid, just inconsistent with each other. This function is
  * that cross-check, mirroring PilgrimageWayImporter's own guards.
  */
-export function validateWays(ajv: Ajv, routeDir: string, errors: ValidationError[]): void {
+export function validateWays(ajv: Ajv, routeDir: string, errors: ValidationError[], packageId?: string): void {
   const waysDir = join(routeDir, "ways");
   if (!existsSync(waysDir) || !statSync(waysDir).isDirectory()) return;
 
@@ -323,7 +323,7 @@ export function validateWays(ajv: Ajv, routeDir: string, errors: ValidationError
   const meta = existsSync(metaPath)
     ? (readJsonOrReport(ROOT, metaPath, errors, "the ways package's identity") as { id?: string } | undefined)
     : undefined;
-  const routeId: string | undefined = meta?.id;
+  const routeId: string | undefined = meta?.id ?? packageId;
 
   validateFile(ajv, "way-report.schema.json", join(waysDir, "report.json"), errors);
 
@@ -1118,6 +1118,11 @@ function main() {
     validateWalkedLine(dir, errors);
 
     validateDataConsistency(dir, errors);
+  }
+
+  for (const { id, dir } of wholeRoutes(ROOT)) {
+    console.log(`Validating: ${id} (package only)`);
+    validateWays(ajv, dir, errors, id);
   }
 
   validatePilgrimages(ROOT, routeDirs, errors);

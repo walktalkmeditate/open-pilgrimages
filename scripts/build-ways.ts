@@ -4,6 +4,7 @@ import Ajv2020 from "ajv/dist/2020.js";
 import type { AnySchema } from "ajv";
 import addFormats from "ajv-formats";
 import { resolveInvokedPath } from "./cli.js";
+import { wholeRoutes, type WholeRoute } from "./routes.js";
 import type { Position, WayFile, WayReportFile, WayRouteFile } from "./ways/types.js";
 import { SCHEMA_VERSION } from "./ways/types.js";
 import {
@@ -272,6 +273,37 @@ export function buildRouteWays(input: RouteWaysInput): RouteWaysResult {
   };
 }
 
+export interface RouteParts {
+  stages: DatasetStage[];
+  line: Position[];
+  waypoints: WaypointFeature[];
+  lodging?: WaypointFeature[];
+  services?: WaypointFeature[];
+}
+
+/**
+ * One walk out of two: all of `first`, then `rest` without its first `replaced` stages. The app holds one route at a
+ * time, so a winter road that covers a single day is only useful there with the other weeks behind it.
+ */
+export function joinRoutes(first: RouteParts, rest: RouteParts, replaced: number) {
+  const cut = boundariesForStages(rest.line, cumulativeMeters(rest.line), rest.stages)[replaced].index;
+  const shift = first.stages.length - replaced;
+  const later = (places: WaypointFeature[] = []) =>
+    places.filter(({ properties: { stageIndex = -1 } }) => stageIndex >= replaced)
+      .map((place) => ({ ...place, properties: { ...place.properties, stageIndex: place.properties.stageIndex! + shift } }));
+  const both = (own: WaypointFeature[] = [], others: WaypointFeature[] = []) => {
+    const known = new Set(others.map(({ id }) => id));
+    return [...own.filter(({ id }) => !known.has(id)), ...others];
+  };
+  return {
+    stages: [...first.stages, ...rest.stages.slice(replaced)].map((stage, index) => ({ ...stage, index })),
+    waypoints: both(first.waypoints, later(rest.waypoints)),
+    lodging: both(first.lodging, later(rest.lodging)),
+    services: both(first.services, later(rest.services)),
+    routeGeoJson: { features: [{ geometry: { type: "LineString", coordinates: [...first.line, ...rest.line.slice(cut)] } }] },
+  };
+}
+
 function loadJson(path: string): unknown {
   return JSON.parse(readFileSync(path, "utf-8"));
 }
@@ -292,8 +324,8 @@ function createValidator(root: string): Ajv {
  * package; `lastUpdated` is what every departedAt is built from, and is what
  * makes the build deterministic enough for CI's drift check.
  */
-function readRouteMetadata(path: string): RouteMetadata & { id: string; lastUpdated: string } {
-  const metadata = loadJson(path) as RouteMetadata & { id?: unknown; lastUpdated?: unknown };
+function readRouteMetadata(path: string): RouteMetadata & { id: string; lastUpdated: string; wholeRoute?: WholeRoute } {
+  const metadata = loadJson(path) as RouteMetadata & { id?: unknown; lastUpdated?: unknown; wholeRoute?: WholeRoute };
   if (typeof metadata.id !== "string") {
     throw new Error(`metadata.json has no string "id", which names every file this build writes`);
   }
@@ -305,6 +337,61 @@ function readRouteMetadata(path: string): RouteMetadata & { id: string; lastUpda
 
 function writeJson(path: string, value: unknown): void {
   writeFileSync(path, JSON.stringify(value, null, 2) + "\n");
+}
+
+/** What a route directory holds for this build, or nothing where a file it needs is missing. */
+function readRouteInput(routeDir: string): Omit<RouteWaysInput, "metadata"> & { metadata: ReturnType<typeof readRouteMetadata> } | undefined {
+  const metadataPath = join(routeDir, "metadata.json");
+  const stagesPath = join(routeDir, "stages.json");
+  const waypointsPath = join(routeDir, "waypoints.geojson");
+  if (!existsSync(metadataPath) || !existsSync(stagesPath) || !existsSync(waypointsPath)) return undefined;
+
+  const walkedLineSource = existsSync(join(routeDir, "route.main.geojson")) ? "route.main.geojson" : "route.geojson";
+  const geoPath = join(routeDir, walkedLineSource);
+  if (!existsSync(geoPath)) return undefined;
+
+  const metadata = readRouteMetadata(metadataPath);
+  // The two casts below are the only place this build takes a file's word for
+  // its shape. buildRouteWays checks the stages array itself, and names the
+  // route when it is not one.
+  const stagesFile = loadJson(stagesPath) as { stages?: unknown };
+  const waypointsFile = loadJson(waypointsPath) as { features?: unknown };
+
+  const features = (file: string) =>
+    existsSync(join(routeDir, file)) ? (loadJson(join(routeDir, file)) as { features: WaypointFeature[] }).features : undefined;
+
+  return {
+    routeId: metadata.id,
+    metadata,
+    stages: stagesFile.stages as DatasetStage[],
+    waypoints: waypointsFile.features as WaypointFeature[],
+    lodging: features("lodging.geojson"),
+    services: features("services.geojson"),
+    routeGeoJson: loadJson(geoPath),
+    walkedLineSource,
+    hasCover: existsSync(join(routeDir, "cover.jpg")),
+  };
+}
+
+/** The whole route a variant makes with its parent, for the variants that name one. */
+function readWholeRoute(variantDir: string): RouteWaysInput | undefined {
+  const variant = readRouteInput(variantDir);
+  const whole = variant?.metadata.wholeRoute;
+  if (!variant || !whole) return undefined;
+  const parent = readRouteInput(join(variantDir, "..", ".."));
+  if (!parent) throw new Error(`"${whole.id}" needs its parent route, which has files missing`);
+
+  const parts = (input: RouteWaysInput): RouteParts => ({ ...input, line: walkedLine(input.routeGeoJson) });
+  return {
+    ...joinRoutes(parts(variant), parts(parent), whole.replacesFirstStages),
+    routeId: whole.id,
+    metadata: {
+      ...parent.metadata, name: whole.name, description: whole.description,
+      lastUpdated: [variant.metadata.lastUpdated, parent.metadata.lastUpdated].sort()[1],
+    },
+    walkedLineSource: parent.walkedLineSource,
+    hasCover: parent.hasCover,
+  };
 }
 
 /**
@@ -320,48 +407,24 @@ function buildRouteDirectory(routeDir: string, ajv: Ajv, failures: string[]): vo
   // and CI's drift check would never see it go.
   rmSync(waysDir, { recursive: true, force: true });
 
-  const metadataPath = join(routeDir, "metadata.json");
-  const stagesPath = join(routeDir, "stages.json");
-  const waypointsPath = join(routeDir, "waypoints.geojson");
-  if (!existsSync(metadataPath) || !existsSync(stagesPath) || !existsSync(waypointsPath)) return;
+  const input = readRouteInput(routeDir);
+  if (input) writePackage(waysDir, input, ajv, failures);
+}
 
-  const mainLinePath = join(routeDir, "route.main.geojson");
-  const source = existsSync(mainLinePath) ? "route.main.geojson" : "route.geojson";
-  const geoPath = join(routeDir, source);
-  if (!existsSync(geoPath)) return;
-
-  const metadata = readRouteMetadata(metadataPath);
-  // The two casts below are the only place this build takes a file's word for
-  // its shape. buildRouteWays checks the stages array itself, and names the
-  // route when it is not one.
-  const stagesFile = loadJson(stagesPath) as { stages?: unknown };
-  const waypointsFile = loadJson(waypointsPath) as { features?: unknown };
-
-  const features = (file: string) =>
-    existsSync(join(routeDir, file)) ? (loadJson(join(routeDir, file)) as { features: WaypointFeature[] }).features : undefined;
-
-  const result = buildRouteWays({
-    routeId: metadata.id,
-    metadata,
-    stages: stagesFile.stages as DatasetStage[],
-    waypoints: waypointsFile.features as WaypointFeature[],
-    lodging: features("lodging.geojson"),
-    services: features("services.geojson"),
-    routeGeoJson: loadJson(geoPath),
-    walkedLineSource: source,
-    hasCover: existsSync(join(routeDir, "cover.jpg")),
-  });
+function writePackage(waysDir: string, input: RouteWaysInput, ajv: Ajv, failures: string[]): void {
+  const { routeId, metadata } = input;
+  const result = buildRouteWays(input);
 
   mkdirSync(waysDir, { recursive: true });
 
   if (!ajv.validate("way-report.schema.json", result.report)) {
-    failures.push(`${metadata.id}: report.json is invalid — ${JSON.stringify(ajv.errors)}`);
+    failures.push(`${routeId}: report.json is invalid — ${JSON.stringify(ajv.errors)}`);
     return;
   }
   writeJson(join(waysDir, "report.json"), result.report);
 
   for (const droppedLine of result.report.dropped) {
-    console.log(`${metadata.id}: ${droppedLine}`);
+    console.log(`${routeId}: ${droppedLine}`);
   }
 
   // A coverage failure is reported, not fatal: a dataset whose routes do not
@@ -372,7 +435,7 @@ function buildRouteDirectory(routeDir: string, ajv: Ajv, failures: string[]): vo
     const reasons = result.report.gate.reasons ?? [];
     const reasonNote = reasons.length > 0 ? `, ${reasons.length} route-level reason(s)` : "";
     console.log(
-      `${metadata.id}: no package — ${result.report.gate.failing.length} stage(s) outside the gate${reasonNote}`,
+      `${routeId}: no package — ${result.report.gate.failing.length} stage(s) outside the gate${reasonNote}`,
     );
     for (const index of result.report.gate.failing) {
       // A stalled, skipped stage leaves a gap in report.stages, so a failing
@@ -394,19 +457,19 @@ function buildRouteDirectory(routeDir: string, ajv: Ajv, failures: string[]): vo
   const declaredTempleHours = templeHoursCurrent(metadata);
   if (declaredTempleHours !== undefined && result.route.stampHours === undefined) {
     console.log(
-      `${metadata.id}: templeHours "${declaredTempleHours}" is not HH:MM-HH:MM, so route.json carries no stampHours`,
+      `${routeId}: templeHours "${declaredTempleHours}" is not HH:MM-HH:MM, so route.json carries no stampHours`,
     );
   }
 
   if (!ajv.validate("way-route.schema.json", result.route)) {
-    failures.push(`${metadata.id}: route.json is invalid — ${JSON.stringify(ajv.errors)}`);
+    failures.push(`${routeId}: route.json is invalid — ${JSON.stringify(ajv.errors)}`);
     return;
   }
   writeJson(join(waysDir, "route.json"), result.route);
 
   for (const way of result.ways) {
     if (!ajv.validate("way.schema.json", way)) {
-      failures.push(`${metadata.id}: ${way.id} is invalid — ${JSON.stringify(ajv.errors)}`);
+      failures.push(`${routeId}: ${way.id} is invalid — ${JSON.stringify(ajv.errors)}`);
       continue;
     }
     writeJson(join(waysDir, stageFileName(way.stage.index)), way);
@@ -415,7 +478,7 @@ function buildRouteDirectory(routeDir: string, ajv: Ajv, failures: string[]): vo
   const coverage = result.report.places.sparse
     ? `sparse (${result.report.places.placesPerStage} places per stage — ${result.report.places.note})`
     : `${result.report.places.placesPerStage} places per stage`;
-  console.log(`${metadata.id}: ${result.ways.length} stage(s), listed, ${coverage}`);
+  console.log(`${routeId}: ${result.ways.length} stage(s), listed, ${coverage}`);
   const trimmed = result.report.stages.filter((stage) => stage.marksTrimmed > 0);
   for (const stage of trimmed) {
     console.log(`    stage ${stage.index}: ${stage.marksTrimmed} mark(s) over the app's limit, farthest from the line dropped`);
@@ -441,6 +504,16 @@ function main(): void {
       buildRouteDirectory(routeDir, ajv, failures);
     } catch (error) {
       failures.push(`${entry}: ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+
+  // After every route, because the loop above clears each package it finds, these included.
+  for (const { id, dir, variantDir } of wholeRoutes(root)) {
+    try {
+      const input = readWholeRoute(variantDir);
+      if (input) writePackage(join(dir, "ways"), input, ajv, failures);
+    } catch (error) {
+      failures.push(`${id}: ${error instanceof Error ? error.message : String(error)}`);
     }
   }
 

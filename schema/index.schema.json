@@ -115,6 +115,10 @@
           "description": "Relative path from repo root to route directory"
         },
         "pilgrimage": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "packageOnly": {
+          "const": true,
+          "description": "This route is a variant and the rest of its parent, joined for the app. Its directory holds a `ways/` package and nothing else, so there is no metadata.json, stages.json or route.geojson to fetch, and it does not count as another route."
+        },
         "variants": {
           "type": "array",
           "items": {

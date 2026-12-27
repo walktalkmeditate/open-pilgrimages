@@ -330,7 +330,7 @@ async function main() {
   const args = process.argv.slice(2);
   const routeId = args.find((arg) => !arg.startsWith("--"));
   if (!routeId) {
-    console.error(`Usage: tsx scripts/enrich/waypoints.ts <route-id> [${OVERWRITE_FLAG}]`);
+    console.error(`Usage: tsx scripts/enrich/waypoints.ts <route-id>, or <route-id>/variants/<variant-id> [${OVERWRITE_FLAG}]`);
     process.exit(1);
   }
 
@@ -385,7 +385,7 @@ async function main() {
 
   console.log(`Fetching POIs for ${routeId} within bbox [${bbox}]...`);
   const query = buildPoiQuery(bbox);
-  const data = await queryOverpass(query, `pois-${routeId}`) as { elements: OsmNode[] };
+  const data = await queryOverpass(query, `pois-${routeId.replaceAll("/", "-")}`) as { elements: OsmNode[] };
   const nodes = data.elements.filter((e): e is OsmNode => e.type === "node");
   console.log(`Received ${nodes.length} POIs from OSM`);
 
@@ -442,7 +442,7 @@ async function main() {
       id: `wp-osm-${classification.type}-node${node.id}`,
       geometry: { type: "Point", coordinates: coord },
       properties: {
-        routeId,
+        routeId: meta.id,
         name,
         ...(nameLocalized && { nameLocalized }),
         type: classification.type,

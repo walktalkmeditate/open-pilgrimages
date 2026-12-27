@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "release": "v1.17.0",
-  "generatedAt": "2026-12-27T21:48:38.853Z",
+  "generatedAt": "2026-12-27T22:12:46.790Z",
   "pilgrimages": [
     {
       "id": "camino-de-santiago",
@@ -12,6 +12,7 @@
       "kind": "alternatives",
       "sections": [
         "camino-frances",
+        "camino-frances-winter",
         "camino-norte",
         "camino-primitivo",
         "camino-ingles",
@@ -116,10 +117,32 @@
       ],
       "ways": {
         "stageCount": 33,
-        "bytes": 1220182,
+        "bytes": 1220231,
         "placesPerStage": 0.1,
         "sparse": true
       }
+    },
+    {
+      "id": "camino-frances-winter",
+      "name": {
+        "en": "Camino de Santiago (Frances), winter road",
+        "es": "Camino de Santiago (Francés), por Valcarlos",
+        "fr": "Chemin de Saint-Jacques (Voie française), par Valcarlos"
+      },
+      "region": "Europe",
+      "country": "ES",
+      "distanceKm": 763,
+      "topology": "linear",
+      "tradition": "christian",
+      "path": "routes/camino-frances-winter",
+      "pilgrimage": "camino-de-santiago",
+      "ways": {
+        "stageCount": 33,
+        "bytes": 1227901,
+        "placesPerStage": 0.3,
+        "sparse": true
+      },
+      "packageOnly": true
     },
     {
       "id": "camino-ingles",
