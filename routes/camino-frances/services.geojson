@@ -59809,6 +59809,29 @@
     },
     {
       "type": "Feature",
+      "id": "service-node514894757",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7026425,
+          42.3416149
+        ]
+      },
+      "properties": {
+        "routeId": "camino-frances",
+        "name": "Caixabank",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/514894757",
+        "stageIndex": 12,
+        "kmFromStart": 281.6,
+        "offRouteMeters": 110,
+        "locality": "Burgos"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "service-node622647046",
       "geometry": {
         "type": "Point",

@@ -39506,6 +39506,29 @@
     },
     {
       "type": "Feature",
+      "id": "service-node1229439326",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.6195527,
+          42.160484
+        ]
+      },
+      "properties": {
+        "routeId": "camino-portugues",
+        "name": "Pastor",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1229439326",
+        "stageIndex": 5,
+        "kmFromStart": 143.3,
+        "offRouteMeters": 300,
+        "locality": "O Porriño"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "service-node1229439355",
       "geometry": {
         "type": "Point",

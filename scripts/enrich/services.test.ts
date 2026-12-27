@@ -51,6 +51,14 @@ test("a mapper's note that praises or dates a fountain does not take it off the 
   }
 });
 
+test("a building that used to be something else still counts for what it is now", () => {
+  assert.equal(kind({ amenity: "atm", "disused:amenity": "bank" }), "money/atm");
+  assert.equal(kind({ shop: "bakery", "disused:amenity": "bank" }), "supply/bakery");
+  assert.equal(kind({ amenity: "cafe", "disused:amenity": "cafe" }), null);
+  assert.equal(kind({ man_made: "water_tap", drinking_water: "yes", "disused:amenity": "drinking_water" }), null);
+  assert.equal(kind({ man_made: "water_tap", drinking_water: "yes" }), "water_source/fountain");
+});
+
 test("a bar that also gives water is still a bar", () => {
   assert.equal(kind({ amenity: "bar", name: "Bar Uno", drinking_water: "yes" }), "food/bar");
   assert.equal(kind({ shop: "convenience", drinking_water: "yes" }), "supply/convenience_store");

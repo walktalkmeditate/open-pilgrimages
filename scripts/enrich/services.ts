@@ -107,11 +107,20 @@ function kindOf(tags: Record<string, string>, countries: string[]): Pick<Service
   return givesCash ? { type: "money", subtype: "atm" } : null;
 }
 
+const GONE = ["abandoned", "disused", "removed", "demolished"];
+
+/** A bank that closed can still have its cash machine, so an old use counts only when it is the one listed now. */
+function isGone(tags: Record<string, string>): boolean {
+  const oldUses = GONE.map((state) => tags[`${state}:amenity`]).filter(Boolean);
+  return GONE.some((state) => tags[state] === "yes")
+    || oldUses.some((use) => ["yes", "drinking_water", tags.amenity].includes(use))
+    || /^\s*(closed|off)\b/i.test(tags.opening_hours ?? "");
+}
+
 export function toService(element: OsmElement, routeId: string, countries: string[]): Service | null {
   const tags = element.tags ?? {};
   const coordinates = positionOf(element);
-  const isGone = ["abandoned", "disused", "removed", "demolished"].some((state) => tags[state] === "yes" || `${state}:amenity` in tags) || /^\s*(closed|off)\b/i.test(tags.opening_hours ?? "");
-  const kind = coordinates && !isGone ? kindOf(tags, countries) : null;
+  const kind = coordinates && !isGone(tags) ? kindOf(tags, countries) : null;
   if (!coordinates || !kind) return null;
 
   const phone = kind.type === "medical" ? phoneOf(tags, countries) : undefined;
