@@ -1368,39 +1368,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way82360346",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.3204893,
-          43.0088617
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Refugio Itzandegia",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "way/82360346",
-        "capacity": 183,
-        "hours": "13:00-22:00",
-        "amenities": [
-          "wifi",
-          "kitchen",
-          "laundry"
-        ],
-        "contact": {
-          "phone": "+34948760000"
-        },
-        "stageIndex": 1,
-        "kmFromStart": 24.3,
-        "offRouteMeters": 60,
-        "locality": "Orreaga / Roncesvalles"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way216608590",
       "geometry": {
         "type": "Point",
