@@ -1,3 +1,4 @@
+import { createHash } from "crypto";
 import { existsSync, readFileSync, writeFileSync } from "fs";
 import { join } from "path";
 import { byCodepoint, resolveInvokedPath } from "../cli.js";
@@ -54,6 +55,9 @@ export interface LodgingProperties {
   offRouteMeters?: number;
   locality?: string;
   capacity?: number;
+  hours?: string;
+  seasonalAvailability?: { openMonths: number[] };
+  contact?: { phone?: string; url?: string };
   checkedOn?: string;
   [key: string]: unknown;
 }
@@ -86,7 +90,7 @@ export interface CuratedLodging {
   deadWebsites?: string[];
 }
 
-export function sectionBoxes(line: Position[], sections: number): Box[] {
+export function sectionBoxes(line: Position[], sections: number, marginMeters: number): Box[] {
   const size = Math.ceil((line.length - 1) / sections);
   const boxes: Box[] = [];
   for (let from = 0; from < line.length - 1; from += size) {
@@ -95,38 +99,57 @@ export function sectionBoxes(line: Position[], sections: number): Box[] {
     const lats = part.map(([, lat]) => lat);
     const south = Math.min(...lats);
     const north = Math.max(...lats);
-    const latMargin = MAX_OFF_ROUTE_METERS / 110_000;
+    const latMargin = marginMeters / 110_000;
     const lonMargin = latMargin / Math.cos((Math.max(Math.abs(south), Math.abs(north)) * Math.PI) / 180);
     boxes.push([Math.min(...lons) - lonMargin, south - latMargin, Math.max(...lons) + lonMargin, north + latMargin]);
   }
   return boxes;
 }
 
-export function buildLodgingQuery(boxes: Box[]): string {
-  const lodging = Object.keys(SUBTYPES).join("|");
-  const settlements = Object.keys(SETTLEMENT_REACH_METERS).join("|");
-  const clauses = boxes.map(([west, south, east, north]) => {
-    const box = `(${[south, west, north, east].map((value) => value.toFixed(5)).join(",")})`;
-    return `  nwr["tourism"~"^(${lodging})$"]${box};\n  node["place"~"^(${settlements})$"]${box};`;
-  });
-  return `[out:json][timeout:60];\n(\n${clauses.join("\n")}\n);\nout center tags;`;
+const overpassBox = ([west, south, east, north]: Box) =>
+  `(${[south, west, north, east].map((value) => value.toFixed(5)).join(",")})`;
+
+export function buildLodgingQuery(box: Box): string {
+  return `[out:json][timeout:60];\nnwr["tourism"~"^(${Object.keys(SUBTYPES).join("|")})$"]${overpassBox(box)};\nout center tags;`;
 }
+
+/** queryOverpass serves a cached answer by its key alone, so the key has to change with the question. */
+export function cacheKey(name: string, query: string): string {
+  return `${name}-${createHash("sha256").update(query).digest("hex").slice(0, 12)}`;
+}
+
+type Ask = (query: string, cacheKey: string) => Promise<unknown>;
 
 export async function fetchLodging(
   line: Position[],
   routeId: string,
   sections: number = SECTIONS,
-  query: (query: string, cacheKey: string) => Promise<unknown> = queryOverpass,
+  ask: Ask = queryOverpass,
 ): Promise<OsmElement[]> {
   const found = new Map<string, OsmElement>();
-  const boxes = sectionBoxes(line, sections);
+  const boxes = sectionBoxes(line, sections, MAX_OFF_ROUTE_METERS);
   for (const [i, box] of boxes.entries()) {
-    const data = await query(buildLodgingQuery([box]), `lodging-${routeId}-${i + 1}of${boxes.length}`);
+    const query = buildLodgingQuery(box);
+    const data = await ask(query, cacheKey(`lodging-${routeId}-${i + 1}of${boxes.length}`, query));
     for (const element of (data as { elements: OsmElement[] }).elements) {
       found.set(`${element.type}/${element.id}`, element);
     }
   }
   return [...found.values()];
+}
+
+/** A place can stand a kilometre off the line and still belong to a town whose center is far beyond it. */
+export async function fetchSettlements(line: Position[], routeId: string, ask: Ask = queryOverpass): Promise<Settlement[]> {
+  const kinds = Object.keys(SETTLEMENT_REACH_METERS).join("|");
+  const margin = MAX_OFF_ROUTE_METERS + Math.max(...Object.values(SETTLEMENT_REACH_METERS));
+  const clauses = sectionBoxes(line, SECTIONS, margin).map((box) => `  node["place"~"^(${kinds})$"]${overpassBox(box)};`);
+  const query = `[out:json][timeout:60];\n(\n${clauses.join("\n")}\n);\nout body;`;
+  const data = await ask(query, cacheKey(`settlements-${routeId}`, query));
+  return (data as { elements: OsmElement[] }).elements.flatMap((element) => {
+    const name = resolveName(element.tags);
+    const coordinates = positionOf(element);
+    return name && coordinates ? [{ name, kind: element.tags.place, coordinates }] : [];
+  });
 }
 
 function positionOf(element: OsmElement): Position | undefined {
@@ -139,7 +162,7 @@ function wholeNumber(value: string | undefined): number | undefined {
 }
 
 function phoneOf(tags: Record<string, string>): string | undefined {
-  const listed = [tags["contact:phone"], tags.phone, tags["contact:mobile"]].filter(Boolean).join(";");
+  const listed = [tags["contact:phone"], tags.phone, tags["contact:mobile"], tags.mobile].filter(Boolean).join(";");
   return listed.split(/[;,]/).map((phone) => phone.replace(/[\s().-]/g, "")).find((phone) => /^\+\d{8,15}$/.test(phone));
 }
 
@@ -160,13 +183,19 @@ export function openMonths(hours: string): number[] | undefined {
 
 export function hostOf(tags: Record<string, string>): string | undefined {
   if (tags.tourism === "hostel") {
-    if (/municipal/i.test(tags.name)) return "municipal";
-    if (/parroquial/i.test(tags.name)) return "parish";
-    if (/xunta/i.test(tags.name)) return "public";
+    const said = `${tags.name} ${tags.operator ?? ""}`;
+    if (/xunta/i.test(said)) return "public";
+    if (/municipal|ayuntamiento|junta vecinal/i.test(said)) return "municipal";
+    if (/parr?oqui/i.test(said)) return "parish";
   }
   const operator = tags["operator:type"];
   if (operator === "private" || operator === "religious") return operator;
   return operator === "government" || operator === "public" ? "public" : undefined;
+}
+
+function isShut(tags: Record<string, string>): boolean {
+  return tags.abandoned === "yes" || tags.disused === "yes" || "disused:tourism" in tags
+    || /^\s*(closed|off)\b/i.test(tags.opening_hours ?? "");
 }
 
 function amenitiesOf(tags: Record<string, string>): string[] {
@@ -186,7 +215,7 @@ export function toLodging(element: OsmElement, routeId: string): Lodging | null 
   const subtype = SUBTYPES[tags.tourism];
   const name = resolveName(tags)?.split(";")[0].trim();
   const coordinates = positionOf(element);
-  if (!subtype || !name || !coordinates) return null;
+  if (!subtype || !name || !coordinates || isShut(tags)) return null;
 
   const phone = phoneOf(tags);
   const url = websiteOf(tags);
@@ -282,20 +311,53 @@ function nameKey(name: string): string {
   return (own.length > 0 ? own : words).join(" ");
 }
 
+/** What the name itself promises: a bunk among others, or a room of your own. */
+function nightOf(name: string): "bunk" | "room" | undefined {
+  if (/albergue|refugio|g[iî]te|hostel\b/i.test(name)) return "bunk";
+  return /hostal|hotel|pensi[oó]n/i.test(name) ? "room" : undefined;
+}
+
+function isSamePlace(a: Lodging, b: Lodging): boolean {
+  const nights = new Set([nightOf(a.properties.name), nightOf(b.properties.name)]);
+  return a.properties.subtype === b.properties.subtype
+    && !(nights.has("bunk") && nights.has("room"))
+    && nameKey(a.properties.name) === nameKey(b.properties.name)
+    && haversineMeters(a.geometry.coordinates, b.geometry.coordinates) <= SAME_PLACE_METERS;
+}
+
+/** `hours` and the months read from them describe one timetable, so they are only ever taken together. */
+function fillGaps(kept: Lodging, other: Lodging): Lodging {
+  const { hours, seasonalAvailability, ...facts } = other.properties;
+  const timetable = kept.properties.hours ? {} : { ...(hours && { hours }), ...(seasonalAvailability && { seasonalAvailability }) };
+  const contact = { ...other.properties.contact, ...kept.properties.contact };
+  return {
+    ...kept,
+    properties: {
+      ...facts,
+      ...timetable,
+      ...kept.properties,
+      ...(Object.keys(contact).length > 0 && { contact }),
+    },
+  };
+}
+
 /**
  * Distance alone never merges two places: albergues stand next door to each
- * other all along a village street. The subtype has to match as well, because
- * a hotel and an albergue under one name are two different nights.
+ * other all along a village street. The kind of night has to match as well,
+ * because a hotel and an albergue under one name are two different nights.
  */
-export function mergeDuplicates(lodgings: Lodging[]): Lodging[] {
+export function mergeDuplicates(lodgings: Lodging[], checkedIds: ReadonlySet<string> = new Set()): Lodging[] {
+  const weight = (lodging: Lodging) =>
+    checkedIds.has(lodging.id) ? Infinity : Object.keys(lodging.properties).length;
   const kept: Lodging[] = [];
   for (const lodging of lodgings) {
-    const twin = kept.findIndex((other) =>
-      other.properties.subtype === lodging.properties.subtype
-      && nameKey(other.properties.name) === nameKey(lodging.properties.name)
-      && haversineMeters(other.geometry.coordinates, lodging.geometry.coordinates) <= SAME_PLACE_METERS);
+    const twin = kept.findIndex((other) => isSamePlace(other, lodging));
     if (twin === -1) kept.push(lodging);
-    else if (Object.keys(lodging.properties).length > Object.keys(kept[twin].properties).length) kept[twin] = lodging;
+    else {
+      kept[twin] = weight(lodging) > weight(kept[twin])
+        ? fillGaps(lodging, kept[twin])
+        : fillGaps(kept[twin], lodging);
+    }
   }
   return kept;
 }
@@ -319,7 +381,7 @@ export function applyCurated(
     places: lodgings
       .filter(({ properties }) => !places[properties.osmId ?? ""]?.hide)
       .map((lodging) => {
-        const { contact, ...facts } = lodging.properties as LodgingProperties & { contact?: { phone?: string; url?: string } };
+        const { contact, ...facts } = lodging.properties;
         const { url, ...reachable } = contact ?? {};
         const kept = url && !dead.has(url) ? { ...reachable, url } : reachable;
         return {
@@ -335,13 +397,25 @@ export function applyCurated(
   };
 }
 
-function settlementsIn(elements: OsmElement[]): Settlement[] {
-  return elements.flatMap((element) => {
-    const name = resolveName(element.tags ?? {});
-    const coordinates = positionOf(element);
-    const kind = element.tags?.place;
-    return name && coordinates && kind in SETTLEMENT_REACH_METERS ? [{ name, kind, coordinates }] : [];
-  });
+/** Hidden places leave and checked facts arrive before any merge, so a merge can undo neither. */
+export function listLodging(
+  elements: OsmElement[],
+  settlements: Settlement[],
+  line: Position[],
+  stages: ReadonlyArray<AnchoredStage & { index: number }>,
+  curated: CuratedLodging,
+  routeId: string,
+): { places: Lodging[]; unmatched: string[] } {
+  const found = elements.map((element) => toLodging(element, routeId)).filter((lodging) => lodging !== null);
+  const { places, unmatched } = applyCurated(found, curated);
+  const added = addedLodging(curated, routeId);
+  const checkedIds = new Set([
+    ...added.map(({ id }) => id),
+    ...places.filter(({ properties }) => curated.places?.[properties.osmId ?? ""]?.set).map(({ id }) => id),
+  ]);
+  const listed = mergeDuplicates(placeLodging([...added, ...places], line, stages, settlements), checkedIds);
+  listed.sort((a, b) => a.properties.kmFromStart! - b.properties.kmFromStart! || byCodepoint(a.id, b.id));
+  return { places: listed, unmatched };
 }
 
 async function main() {
@@ -355,20 +429,16 @@ async function main() {
   const { stages } = read("stages.json");
   const curated: CuratedLodging = existsSync(join(routeDir, "lodging.curated.json")) ? read("lodging.curated.json") : {};
 
+  const settlements = await fetchSettlements(line, routeId);
   const elements = await fetchLodging(line, routeId);
-  const named = elements.map((element) => toLodging(element, routeId)).filter((lodging) => lodging !== null);
-  const candidates = [...named, ...addedLodging(curated, routeId)];
-  const { places, unmatched } = applyCurated(
-    mergeDuplicates(placeLodging(candidates, line, stages, settlementsIn(elements))), curated);
-  places.sort((a, b) =>
-    a.properties.kmFromStart! - b.properties.kmFromStart! || byCodepoint(a.id, b.id));
+  const { places, unmatched } = listLodging(elements, settlements, line, stages, curated, routeId);
 
   writeFileSync(
     join(routeDir, "lodging.geojson"),
     JSON.stringify({ type: "FeatureCollection", features: places }, null, 2) + "\n",
   );
   console.log(`${routeId}: ${places.length} places to stay, from ${elements.length} OSM elements`);
-  for (const osmId of unmatched) console.warn(`  ⚠ ${osmId} is hand-checked but no longer in OSM`);
+  for (const osmId of unmatched) console.warn(`  ⚠ ${osmId} is hand-checked but OSM no longer lists it as open`);
 }
 
 if (import.meta.filename === resolveInvokedPath(process.argv[1])) {

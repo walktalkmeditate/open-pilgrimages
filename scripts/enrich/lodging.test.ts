@@ -2,8 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import type { Position } from "../ways/types.js";
 import {
-  addedLodging, applyCurated, buildLodgingQuery, fetchLodging, hostOf, mergeDuplicates, openMonths,
-  placeLodging, sectionBoxes, toLodging, type Lodging, type OsmElement,
+  addedLodging, applyCurated, buildLodgingQuery, cacheKey, fetchLodging, fetchSettlements, hostOf, listLodging,
+  mergeDuplicates, openMonths, placeLodging, sectionBoxes, toLodging, type Lodging, type OsmElement,
 } from "./lodging.js";
 
 const LINE: Position[] = [[0, 42], [0.05, 42], [0.1, 42]];
@@ -23,13 +23,13 @@ function lodging(tags: Record<string, string>, over: Partial<OsmElement> = {}): 
 }
 
 test("the query asks for points, buildings and areas", () => {
-  const query = buildLodgingQuery([[0, 42, 0.1, 42.1]]);
+  const query = buildLodgingQuery([0, 42, 0.1, 42.1]);
   assert.match(query, /nwr\["tourism"~/);
   assert.match(query, /out center tags;/);
 });
 
 test("the section boxes together cover the whole line with the margin around it", () => {
-  const boxes = sectionBoxes(LINE, 2);
+  const boxes = sectionBoxes(LINE, 2, 1000);
   assert.equal(boxes.length, 2);
   assert.ok(boxes[0][0] < -0.01 && boxes[1][2] > 0.11);
   assert.ok(boxes[0][2] >= boxes[1][0]);
@@ -199,4 +199,77 @@ test("a place OSM lacks is added as a curated one", () => {
   assert.equal(place.properties.source, "curated");
   assert.equal(place.properties.capacity, 14);
   assert.ok(!("osmId" in place.properties));
+});
+
+test("a place OSM marks as closed, abandoned or disused is not listed", () => {
+  const shut: Record<string, string>[] = [
+    { opening_hours: "closed" }, { opening_hours: "off" }, { abandoned: "yes" }, { disused: "yes" },
+    { "disused:tourism": "hostel" },
+  ];
+  for (const tags of shut) assert.equal(toLodging(element(tags), "test-route"), null, JSON.stringify(tags));
+});
+
+test("a plain mobile number is a phone", () => {
+  assert.deepEqual(lodging({ mobile: "+34 609 658 158" }).properties.contact, { phone: "+34609658158" });
+});
+
+test("the host is also read from who operates an albergue", () => {
+  const host = (operator: string, name = "Albergue Uno") => hostOf({ tourism: "hostel", name, operator });
+  assert.equal(host("Municipal"), "municipal");
+  assert.equal(host("Junta Vecinal de El Acebo"), "municipal");
+  assert.equal(host("Parroquia de San Miguel"), "parish");
+  assert.equal(host("Xunta de Galicia", "Albergue Municipal de Arzúa"), "public");
+});
+
+test("an albergue and a hostal sharing a name are both kept when OSM calls both hostels", () => {
+  const pair = [lodging({ name: "Albergue Puente Fitero" }), lodging({ name: "Hostal Puente Fitero" }, { id: 2 })];
+  assert.equal(mergeDuplicates(pair).length, 2);
+});
+
+test("a merged place keeps the facts only its other record holds", () => {
+  const [merged] = mergeDuplicates([
+    lodging({ website: "https://example.org/" }),
+    lodging({ phone: "+34948760031", beds: "20", rooms: "2" }, { type: "way", id: 2 }),
+  ]);
+  assert.equal(merged.properties.capacity, 20);
+  assert.deepEqual(merged.properties.contact, { url: "https://example.org/", phone: "+34948760031" });
+});
+
+test("a merged place never pairs one record's hours with another's season", () => {
+  const [merged] = mergeDuplicates([
+    lodging({ opening_hours: "Mar-Oct" }),
+    lodging({ opening_hours: "12:00-22:00", beds: "20", rooms: "2", phone: "+34948760031" }, { type: "way", id: 2 }),
+  ]);
+  assert.equal(merged.properties.hours, "12:00-22:00");
+  assert.ok(!("seasonalAvailability" in merged.properties));
+});
+
+const TWINS = [
+  element({}, { id: 1 }),
+  element({ beds: "20", rooms: "2", phone: "+34948760031" }, { id: 2 }),
+];
+
+test("hiding a duplicate never takes the real place with it", () => {
+  const { places } = listLodging(TWINS, [], LINE, STAGES, { places: { "node/2": { hide: true } } }, "test-route");
+  assert.deepEqual(places.map(({ properties }) => properties.osmId), ["node/1"]);
+});
+
+test("a hand-checked fact survives a merge with a fuller record", () => {
+  const curated = { places: { "node/1": { set: { capacity: 14, checkedOn: "2026-12-26" } } } };
+  const { places, unmatched } = listLodging(TWINS, [], LINE, STAGES, curated, "test-route");
+  assert.equal(places.length, 1);
+  assert.equal(places[0].properties.capacity, 14);
+  assert.deepEqual(unmatched, []);
+});
+
+test("towns are looked for as far out as their names reach", async () => {
+  let asked = "";
+  await fetchSettlements(LINE, "test-route", async (query) => { asked = query; return { elements: [] }; });
+  const [, south] = asked.match(/\((-?[\d.]+),/)!;
+  assert.ok(Number(south) < 42 - 4500 / 111_000);
+});
+
+test("a changed query is never answered from the old one's cache", () => {
+  assert.notEqual(cacheKey("lodging-test-1of2", "a"), cacheKey("lodging-test-1of2", "b"));
+  assert.equal(cacheKey("lodging-test-1of2", "a"), cacheKey("lodging-test-1of2", "a"));
 });
