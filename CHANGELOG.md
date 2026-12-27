@@ -6,6 +6,27 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [1.18.0] — 2026-12-27
+
+The winter road over the Pyrenees, in the app.
+
+### Added
+
+- **`camino-frances-winter`**, the Camino Francés by Valcarlos on its first day and on the same stages after it: 33 stages, 763 km. It leaves out 207 beds that shut for most of the winter. The Pilgrim app keeps one route on the phone and never looks inside `variants/`, so until now it could only warn that the high road is closed. `build-ways` joins the variant to the rest of its parent, and the catalog lists it with **`packageOnly: true`**: its directory holds a `ways/` package and nothing else, and it is not a sixteenth route.
+- **`wholeRoute`** in a variant's `metadata.json`, which names such a route and the months it is for.
+- **`waypoints.geojson`** for the Valcarlos variant: Arnéguy, Valcarlos and its church, the Roland monument and the chapel on the Ibañeta pass, with the shops, bars and pharmacy on the way.
+- **`services.curated.json`**, for places the map lacks and an official page names.
+
+### Fixed
+
+- **Factual corrections: drinks on the Nakahechi.** The Tanabe City Kumano Tourism Bureau counts on the machines at the Hosshinmon-oji bus stop, and lists others at Takijiri and at the roadside station before Chikatsuyu. The longest stretch without a drink is 13 km, not 20.
+
+### Changed
+
+- The first warning on stage 1 of the Francés names the winter route.
+- `check-stage-numbering` reads a package-only route from its stage files, since its stage numbers are public links too.
+- The catalog's release pin is `v1.18.0`.
+
 ## [1.17.0] — 2026-12-27
 
 How far to the next water, and a road over the Pyrenees for the winter.
@@ -1301,6 +1322,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.18.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.17.0...v1.18.0
 [1.17.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.16.2...v1.17.0
 [1.16.2]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.16.1...v1.16.2
 [1.16.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.16.0...v1.16.1
