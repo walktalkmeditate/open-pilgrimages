@@ -32,8 +32,8 @@ const PUBLIC_HEALTH_CENTER =
 
 const OUT_OF_ORDER = /sin agua|no water|fuera de servicio|no funciona|sem [aá]gua|手水/i;
 
-/** Machines that take a foreign card, inside shops that never close. */
-const JAPANESE_CASH = /7-?eleven|セブン|lawson|ローソン|family ?mart|ファミリーマート/i;
+/** The one chain whose machines all take a foreign card, beside the post office. Others do in some shops. */
+const JAPANESE_CASH = /7-?eleven|セブン.?イレブン/i;
 
 export interface ServiceProperties {
   routeId: string;

@@ -643,28 +643,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-water_source-node830200786",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.8459991,
-          43.3592506
-        ]
-      },
-      "properties": {
-        "routeId": "camino-primitivo",
-        "name": "Fuente \"Caño del Fontán\"",
-        "type": "water_source",
-        "subtype": "fountain",
-        "stageIndex": 0,
-        "kmFromStart": 0.2,
-        "icon": "fountain",
-        "source": "osm",
-        "osmId": "node/830200786"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-medical-node995060783",
       "geometry": {
         "type": "Point",
@@ -11310,28 +11288,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-water_source-node5860652986",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.3910052,
-          43.017625
-        ]
-      },
-      "properties": {
-        "routeId": "camino-primitivo",
-        "name": "Unnamed",
-        "type": "water_source",
-        "subtype": "fountain",
-        "stageIndex": 8,
-        "kmFromStart": 200.4,
-        "icon": "fountain",
-        "source": "osm",
-        "osmId": "node/5860652986"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-supply-node2870964601",
       "geometry": {
         "type": "Point",
@@ -11350,28 +11306,6 @@
         "icon": "vending_machine",
         "source": "osm",
         "osmId": "node/2870964601"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-water_source-node5860655385",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.4227071,
-          43.0212301
-        ]
-      },
-      "properties": {
-        "routeId": "camino-primitivo",
-        "name": "Unnamed",
-        "type": "water_source",
-        "subtype": "fountain",
-        "stageIndex": 8,
-        "kmFromStart": 203.7,
-        "icon": "fountain",
-        "source": "osm",
-        "osmId": "node/5860655385"
       }
     },
     {
@@ -15509,28 +15443,6 @@
         "source": "osm",
         "osmId": "way/1148691871",
         "hours": "Apr-Nov Mo-Su 13:00-22:00"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-water_source-node2870961293",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.8543481,
-          42.9418101
-        ]
-      },
-      "properties": {
-        "routeId": "camino-primitivo",
-        "name": "Unnamed",
-        "type": "water_source",
-        "subtype": "fountain",
-        "stageIndex": 10,
-        "kmFromStart": 246.4,
-        "icon": "fountain",
-        "source": "osm",
-        "osmId": "node/2870961293"
       }
     },
     {

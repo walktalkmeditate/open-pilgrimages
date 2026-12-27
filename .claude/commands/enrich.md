@@ -40,7 +40,8 @@ npx tsx scripts/enrich/waypoints.ts {routeId}
 Report what was added by type, what was skipped, and the new total.
 
 If the route has a `lodging.geojson`, the refresh has just brought back beds that were checked and found shut.
-Run `npm run build-lodging {routeId}` and `npm run build-ways`, and report every bed it says left the waypoints.
+Run `npm run build-lodging {routeId}`, `npm run build-services {routeId}` and `npm run build-ways`, and report every bed and
+every tap they say left the waypoints. The second one takes out water that OSM marks as unsafe.
 
 A route that has both `stages.json` and `route.main.geojson` exits 1 here
 instead, printing both lines' lengths: its days are cut from the walked line and

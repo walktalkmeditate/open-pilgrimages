@@ -1,0 +1,921 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "service-node11507868770",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5861617,
+          34.2134492
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "UCC Coffee",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/11507868770",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 150,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12669206422",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.593248,
+          34.2126724
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Coca-Cola",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/12669206422",
+        "nameLocalized": {
+          "ja": "コカ・コーラ"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 560,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12761554414",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5882065,
+          34.2126377
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "かさ國",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/12761554414",
+        "nameLocalized": {
+          "ja": "かさ國"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 90,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423094650",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5867093,
+          34.2128918
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Koya Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423094650",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Koya",
+          "ja": "高野郵便局",
+          "ja-Hira": "こうや ゆうびんきょく",
+          "pt": "Correio de Koya"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 70,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node14317169201",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5888567,
+          34.2132285
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Tommy Nana Café",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/14317169201",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 170,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2722914025",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5890906,
+          34.2127794
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Café Hirugashi",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/2722914025",
+        "nameLocalized": {
+          "es": "Bon On Sha",
+          "ja": "ひぐらし"
+        },
+        "hours": "We, Fr-Mo 11:00-18:00",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 180,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2984492821",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5873851,
+          34.2123802
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Daily Yamazaki",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/2984492821",
+        "nameLocalized": {
+          "ja": "デイリーヤマザキ"
+        },
+        "hours": "Mo-Su 08:58-22:30",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 20,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2984492822",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5783071,
+          34.2122467
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/2984492822",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 740,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4795891627",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5861406,
+          34.2133133
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "順敬堂薬局",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/4795891627",
+        "nameLocalized": {
+          "ja": "順敬堂薬局"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 140,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4916163221",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5869001,
+          34.2127617
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Hanabishi",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/4916163221",
+        "nameLocalized": {
+          "ja": "花菱"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 40,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4994907321",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5882433,
+          34.2128208
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "udon restaurant",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/4994907321",
+        "nameLocalized": {
+          "fr": "restaurant udon",
+          "ja": "うどん屋"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 100,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node6349395287",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5857609,
+          34.2131769
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Maru Man",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/6349395287",
+        "hours": "Fr-We 09:00-15:30",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 150,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node6412021145",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5861553,
+          34.2136963
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Chuoshokudo Sanbo 中央食堂 さんぼう",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/6412021145",
+        "nameLocalized": {
+          "ja": "Chuoshokudo Sanbo 中央食堂 さんぼう"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 170,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node6412021147",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5861509,
+          34.213626
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Sweet cafe Kiku 甘党喫茶 きく",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/6412021147",
+        "nameLocalized": {
+          "ja": "Sweet cafe Kiku 甘党喫茶 きく"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 160,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node6412021148",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5861409,
+          34.2135474
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Yōkaten 養花天（ようかてん）",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/6412021148",
+        "nameLocalized": {
+          "ja": "Yōkaten 養花天（ようかてん）"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 160,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7738725345",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5814183,
+          34.2116727
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/7738725345",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 440,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7996826707",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5954517,
+          34.2136825
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/7996826707",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 770,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way516730365",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.587115,
+          34.2118501
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "安平",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/516730365",
+        "nameLocalized": {
+          "ja": "安平"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 10,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423092550",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.738486,
+          33.9617
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Shigesato Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423092550",
+        "nameLocalized": {
+          "es": "Oficina de Correo de Shiguesato",
+          "ja": "重里郵便局",
+          "ja-Hira": "しげさと ゆうびんきょく",
+          "pt": "Correio de Shigesato"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 2,
+        "kmFromStart": 43.7,
+        "offRouteMeters": 20,
+        "locality": "Shigesato"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13100065348",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7662879,
+          33.9406861
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/13100065348",
+        "stageIndex": 3,
+        "kmFromStart": 48.6,
+        "offRouteMeters": 850,
+        "locality": "Kaito"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13100104056",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7634435,
+          33.9393725
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/13100104056",
+        "stageIndex": 3,
+        "kmFromStart": 48.6,
+        "offRouteMeters": 550,
+        "locality": "Warabio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423090549",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.758013,
+          33.867101
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Hagi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423090549",
+        "nameLocalized": {
+          "ja": "萩郵便局",
+          "ja-Hira": "はぎ ゆうびんきょく"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 3,
+        "kmFromStart": 58.8,
+        "offRouteMeters": 100,
+        "locality": "Hongucho-Fushiogami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13100148616",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7618256,
+          33.8653134
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/13100148616",
+        "stageIndex": 3,
+        "kmFromStart": 59.1,
+        "offRouteMeters": 190,
+        "locality": "Hongucho-Fushiogami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13100087952",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7707198,
+          33.8549147
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/13100087952",
+        "stageIndex": 3,
+        "kmFromStart": 61.6,
+        "offRouteMeters": 470,
+        "locality": "Hongucho-Oi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423069052",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7741097,
+          33.8378653
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Hongu Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423069052",
+        "nameLocalized": {
+          "ja": "本宮郵便局",
+          "ja-Hira": "ほんぐう ゆうびんきょく"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 230,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node14380671502",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7743349,
+          33.8379021
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "鰻魚料理鹿六本宮店",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/14380671502",
+        "nameLocalized": {
+          "ja": "鰻魚料理鹿六本宮店"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 230,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node14380689502",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7750152,
+          33.8388014
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "八咫庵",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/14380689502",
+        "nameLocalized": {
+          "ja": "八咫庵"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 170,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4440681391",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.775267,
+          33.8375284
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Conan supermarket",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/4440681391",
+        "nameLocalized": {
+          "ja": "コーナン"
+        },
+        "hours": "Mo-Su 09:00-19:30",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 300,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5115872221",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7741895,
+          33.8376511
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "三軒茶屋",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "node/5115872221",
+        "nameLocalized": {
+          "ja": "三軒茶屋"
+        },
+        "hours": "Mo-Su 08:00-17:00",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 260,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5115872222",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7741462,
+          33.8375558
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "手作りのパン マーブル",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "node/5115872222",
+        "nameLocalized": {
+          "ja": "手作りのパン マーブル"
+        },
+        "hours": "We-Su 11:00-18:30",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 270,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node6710271450",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7741539,
+          33.8389918
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/6710271450",
+        "hours": "We-Mo 09:00-16:00",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 110,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7461114792",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7743591,
+          33.8386365
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/7461114792",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 160,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7461114793",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7743765,
+          33.8386387
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/7461114793",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 160,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7472478786",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7745326,
+          33.8377525
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Yamazaki",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/7472478786",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 250,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7472496586",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7722083,
+          33.8337734
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/7472496586",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 690,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way350350722",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7752207,
+          33.8388884
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Ippuku",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/350350722",
+        "nameLocalized": {
+          "es": "Ippuku",
+          "ja": "いっぷく"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 170,
+        "locality": "Hongucho-Hongu"
+      }
+    }
+  ]
+}

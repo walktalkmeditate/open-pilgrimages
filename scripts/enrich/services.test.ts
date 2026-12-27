@@ -75,7 +75,7 @@ test("in Japan cash for a foreign card comes from a convenience store or a post 
   assert.equal(kind({ amenity: "post_office" }), null);
   const shop = toService(element({ shop: "convenience", brand: "セブン-イレブン", "brand:en": "7-Eleven" }), "test-route", ["JP"])!;
   assert.equal(shop.properties.hasCash, true);
-  const other = toService(element({ shop: "convenience", brand: "Yamazaki" }), "test-route", ["JP"])!;
+  const other = toService(element({ shop: "convenience", brand: "ローソン", "brand:en": "Lawson" }), "test-route", ["JP"])!;
   assert.ok(!("hasCash" in other.properties));
 });
 

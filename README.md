@@ -144,6 +144,7 @@ https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.16.2/routes/cam
 https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.16.2/routes/camino-frances/route.gpx
 https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.16.2/routes/camino-frances/waypoints.geojson
 https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.16.2/routes/camino-frances/lodging.geojson
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.16.2/routes/camino-frances/services.geojson
 https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.16.2/routes/camino-frances/stages.json
 https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.16.2/routes/camino-frances/metadata.json
 https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.16.2/routes/camino-frances/stats.json
@@ -162,6 +163,7 @@ routes/{route-id}/
   stages.json          # Stage-by-stage breakdown with interior journey narratives
   waypoints.geojson    # GeoJSON FeatureCollection — curated + OSM-sourced Points
   lodging.geojson      # Places to stay within 1 km of the route
+  services.geojson     # Water, food, shops, pharmacies, health centers and cash along the route
   stats.json           # Historical statistics with sources
 ```
 
