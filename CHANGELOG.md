@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [1.15.2] — 2026-12-26
+
+Itzandegia, in Roncesvalles, is no longer listed as a place to stay.
+
+### Fixed
+
+- **Factual corrections: Itzandegia is a former dormitory, now in cultural use.** OpenStreetMap still tags it as a hostel with 183 beds, which is the capacity of the pilgrim albergue, so Roncesvalles looked to have far more beds than it does. `lodging.geojson` loses that one entry and is otherwise unchanged, at 1,193 places.
+
+### Changed
+
+- The catalog's release pin is `v1.15.2`.
+
 ## [1.15.1] — 2026-12-26
 
 An emergency shelter is no longer listed as a place to stay.
@@ -1191,6 +1203,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.15.2]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.15.1...v1.15.2
 [1.15.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.15.0...v1.15.1
 [1.15.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.14.0...v1.15.0
 [1.14.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.13.1...v1.14.0
