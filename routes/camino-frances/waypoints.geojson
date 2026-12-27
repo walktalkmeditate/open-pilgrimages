@@ -545,28 +545,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node12643048191",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.2401536,
-          43.161309
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Gîte du marché",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 0,
-        "kmFromStart": 0.2,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/12643048191"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-water_source-node4530847127",
       "geometry": {
         "type": "Point",
@@ -9982,12 +9960,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node1336780298",
+      "id": "wp-osm-accommodation-way1501456136",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.8630233,
-          42.6684845
+          -1.8632008,
+          42.6684703
         ]
       },
       "properties": {
@@ -9996,10 +9974,10 @@
         "type": "accommodation",
         "subtype": "guesthouse",
         "stageIndex": 4,
-        "kmFromStart": 94.2,
+        "kmFromStart": 94.8,
         "icon": "guesthouse",
         "source": "osm",
-        "osmId": "node/1336780298"
+        "osmId": "way/1501456136"
       }
     },
     {
@@ -12747,7 +12725,8 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/2429922087",
-        "hours": "Jun-Sep: 12:00-22:00"
+        "hours": "Jun-Sep: 12:00-22:00",
+        "closed": true
       }
     },
     {
@@ -12881,50 +12860,6 @@
         "icon": "fountain",
         "source": "osm",
         "osmId": "node/2701199280"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node4834689621",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.4374116,
-          42.4778267
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 6,
-        "kmFromStart": 158.9,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/4834689621"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node4834689622",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.4377316,
-          42.47716
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 6,
-        "kmFromStart": 158.9,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/4834689622"
       }
     },
     {
@@ -19674,7 +19609,8 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/1497909984",
-        "hours": "Apr-Oct: 12:30-22:00"
+        "hours": "Apr-Oct: 12:30-22:00",
+        "closed": true
       }
     },
     {
@@ -20542,29 +20478,6 @@
         "icon": "fountain",
         "source": "osm",
         "osmId": "node/2701421670"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node1505248433",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.2821377,
-          42.4059085
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue La Campana",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 10,
-        "kmFromStart": 240.5,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/1505248433",
-        "hours": "closed"
       }
     },
     {
@@ -35336,7 +35249,8 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/1505776237",
-        "hours": "10:30- 22:30"
+        "hours": "10:30- 22:30",
+        "closed": true
       }
     },
     {
@@ -35448,7 +35362,8 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/1505776236",
-        "hours": "Apr-Oct 12:00-22:00"
+        "hours": "Apr-Oct 12:00-22:00",
+        "closed": true
       }
     },
     {
@@ -51933,12 +51848,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node5091917805",
+      "id": "wp-osm-accommodation-way570455826",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -6.813837,
-          42.6037123
+          -6.8137458,
+          42.6036923
         ]
       },
       "properties": {
@@ -51950,10 +51865,10 @@
         "type": "accommodation",
         "subtype": "hotel",
         "stageIndex": 24,
-        "kmFromStart": 581.6,
+        "kmFromStart": 582.5,
         "icon": "hotel",
         "source": "osm",
-        "osmId": "node/5091917805"
+        "osmId": "way/570455826"
       }
     },
     {
@@ -52413,7 +52328,8 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/1414325769",
-        "hours": "12:30-22:30"
+        "hours": "12:30-22:30",
+        "closed": true
       }
     },
     {
@@ -54193,7 +54109,8 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/766652489",
-        "hours": "13:00-22:00"
+        "hours": "13:00-22:00",
+        "closed": true
       }
     },
     {
@@ -55174,29 +55091,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node2463735473",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.4149031,
-          42.777469
-        ]
-      },
-      "properties": {
-        "routeId": "camino-frances",
-        "name": "Albergue Xunta de Sarria",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 27,
-        "kmFromStart": 649.5,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/2463735473",
-        "hours": "13:00-23:00"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-food-node3704533825",
       "geometry": {
         "type": "Point",
@@ -55512,7 +55406,8 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/470350604",
-        "hours": "13:00-22:00"
+        "hours": "13:00-22:00",
+        "closed": true
       }
     },
     {
@@ -55892,7 +55787,8 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/2418219205",
-        "hours": "Apr-Oct"
+        "hours": "Apr-Oct",
+        "closed": true
       }
     },
     {
@@ -56115,7 +56011,8 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/2475704570",
-        "hours": "Apr-Oct 12:00-24:00"
+        "hours": "Apr-Oct 12:00-24:00",
+        "closed": true
       }
     },
     {
@@ -56370,12 +56267,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node10178896163",
+      "id": "wp-osm-accommodation-way737141638",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.693265,
-          42.8252727
+          -7.6930471,
+          42.8252039
         ]
       },
       "properties": {
@@ -56384,10 +56281,10 @@
         "type": "accommodation",
         "subtype": "guesthouse",
         "stageIndex": 29,
-        "kmFromStart": 678,
+        "kmFromStart": 679.4,
         "icon": "guesthouse",
         "source": "osm",
-        "osmId": "node/10178896163"
+        "osmId": "way/737141638"
       }
     },
     {
@@ -56588,7 +56485,8 @@
         "icon": "hostel",
         "source": "osm",
         "osmId": "node/801247765",
-        "hours": "13:00-22:00"
+        "hours": "13:00-22:00",
+        "closed": true
       }
     },
     {
@@ -60158,12 +60056,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node13545989288",
+      "id": "wp-osm-accommodation-way1509093818",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.360014,
-          42.906933
+          -8.3600313,
+          42.9070472
         ]
       },
       "properties": {
@@ -60172,10 +60070,10 @@
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 32,
-        "kmFromStart": 744.9,
+        "kmFromStart": 744.8,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/13545989288"
+        "osmId": "way/1509093818"
       }
     },
     {

@@ -109,7 +109,8 @@
         "host": "municipal",
         "capacity": 36,
         "notice": "Closed for renovation since November 15, 2026. Reopening was planned for February 1, 2027.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "closed": true
       },
       "sources": [
         "https://www.rubiaes.pt/freguesia/caracterizacao",
@@ -121,7 +122,8 @@
       "set": {
         "host": "municipal",
         "notice": "Closed for renovation since November 27, 2026. The town expects to reopen it in 2027 but has not given a date.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "closed": true
       },
       "sources": [
         "https://cm-valenca.pt/albergue-de-peregrinos-de-sao-teotonio-de-valenca-encerra-a-27-de-novembro-para-obras-de-requalificacao/"
@@ -178,8 +180,7 @@
         "checkedOn": "2026-12-26"
       },
       "sources": [
-        "https://www.alberguesantiagoderedondela.com/",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+        "https://www.alberguesantiagoderedondela.com/"
       ]
     },
     "way/170363322": {
@@ -268,8 +269,7 @@
         "checkedOn": "2026-12-26"
       },
       "sources": [
-        "https://alberguemilladoiro.com/",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+        "https://alberguemilladoiro.com/"
       ]
     },
     "node/766498721": {
@@ -283,11 +283,11 @@
     },
     "node/11330023949": {
       "set": {
-        "notice": "Reported closed in 2026. Call before counting on it.",
-        "checkedOn": "2026-12-26"
+        "notice": "A guide lists it as closed for good. Call before counting on it.",
+        "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+        "https://www.alberguescaminosantiago.com/camino-portugues/guia-albergues/albergue-santo-domingo-tui-pontevedra/"
       ]
     },
     "node/13200751801": {
@@ -483,8 +483,7 @@
         "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://campingbungalowrocagrossa.es/camping-cesantes-344/",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+        "https://campingbungalowrocagrossa.es/camping-cesantes-344/"
       ]
     },
     "node/13197870903": {
@@ -558,19 +557,8 @@
         "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
         "https://www.alberguescaminosantiago.com/camino-portugues/albergue-jacobs-hostel-tui/",
         "https://pilgrim8.com/es/camino-portugues/tui/jacobs-hostel-tui"
-      ]
-    },
-    "way/569696761": {
-      "set": {
-        "notice": "Closed from December 24, 2026 to January 7, 2027.",
-        "checkedOn": "2026-12-27"
-      },
-      "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
-        "https://www.turismo.gal/osdam/filestore/1/9/3/7/2_81d086d0379690b/19372_6059596ec26ec2e.pdf"
       ]
     },
     "way/823337556": {
@@ -596,7 +584,6 @@
         }
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
         "https://pilgrim8.com/camino-portugues/os-eidos/casa-alternativo",
         "https://www.alberguescaminosantiago.com/camino-portugues/albergues/albergue-casa-alternativo-orbenlle-pontevedra-camino-portugues/"
       ]
@@ -618,8 +605,6 @@
         "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
-        "https://www.turismo.gal/recurso/-/detalle/170321000120/albergue-lameirinas?ctre=1000120&langId=es_ES&tp=1000100",
         "https://soutomaior.gal/promocion-economica/",
         "https://www.alberguescaminosantiago.com/camino-portugues/albergue-lameirinas-arcade/"
       ]
@@ -630,7 +615,6 @@
         "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
         "https://xacobea.com/es/dormir-en-o-milladoiro/"
       ]
     },
@@ -785,8 +769,7 @@
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-portugues/guia-albergues/albergue-o-cruceiro-caldas-de-reis-pontevedra/",
-        "https://hotelcruceiro.com/",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv"
+        "https://hotelcruceiro.com/"
       ]
     },
     "node/2598587758": {
@@ -801,7 +784,6 @@
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/guia-albergues/albergue-roots-boots-santiago-de-compostela-la-coruna/",
         "https://www.hotelgaio7.es/en/",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv",
         "https://www.rayyrosa.com/albergue-roots-boots"
       ],
       "name": "Hotel Gaio 7"
@@ -1186,6 +1168,8 @@
     "https://www.premiumportodowntown.com/",
     "https://rosalmahostel.com/",
     "https://bofernandestomas.com/",
-    "http://www.alberguelaestacion.com/"
+    "http://www.alberguelaestacion.com/",
+    "http://www.alojamientocaminoportugues.com",
+    "http://www.ocruceiroalbergue.com/"
   ]
 }

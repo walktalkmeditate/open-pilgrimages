@@ -130,7 +130,8 @@
       "set": {
         "host": "private",
         "notice": "Closed until further notice, according to its own website on December 26, 2026.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "closed": true
       },
       "sources": [
         "http://camin-antiguo.blogspot.com/"
@@ -140,7 +141,8 @@
       "set": {
         "host": "municipal",
         "notice": "Closed for renovation, with no reopening date announced as of December 26, 2026.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "closed": true
       },
       "sources": [
         "https://contratos.gobierto.es/licitaciones/4967077",
@@ -443,7 +445,6 @@
       },
       "sources": [
         "https://olardoalecrin.com/contacto/",
-        "https://www.turismo.gal/recurso/-/detalle/220808000091/o-lar-do-alecrin?ctre=135&langId=es_ES&tp=67",
         "https://docs.google.com/spreadsheets/d/1zT9wyucuGQ7QCU0nxa69P8MBb-Ryt5vQZIYuxtnhIaw/edit#gid=170872051",
         "https://www.santiago.nl/wp-content/themes/hello-theme-child-master/download-file.php?url=/wp-content/uploads/2025/04/Voorzieningen-ES-CaminoPrimitivo-EN-20250421.pdf"
       ]
@@ -562,11 +563,16 @@
     },
     "node/5863676389": {
       "set": {
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34639756199",
+          "url": "https://ocrucedoburgo.com/"
+        }
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
-        "https://www.turismo.gal/osdam/filestore/1/9/3/7/2_81d086d0379690b/19372_6059596ec26ec2e.pdf"
+        "https://ocrucedoburgo.com/",
+        "https://www.paxinasgalegas.es/o-cruce-do-burgo-688813em.html",
+        "https://www.mycaminobed.com/hotel/hotel-rural-o-cruce-do-burgo/"
       ],
       "name": "O Cruce do Burgo"
     },
@@ -845,6 +851,7 @@
     "https://www.ayrehoteles.com/",
     "https://www.bookalbergue.com/en/albergue/cantina-albergue-a-toqueira",
     "http://www.hotelovetense.es",
-    "http://www.castillovaldesalas.com/hotel-overview.html"
+    "http://www.castillovaldesalas.com/hotel-overview.html",
+    "https://alberguecasacuartel.com/"
   ]
 }

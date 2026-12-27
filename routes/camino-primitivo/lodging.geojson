@@ -3195,6 +3195,7 @@
         "host": "private",
         "notice": "Closed until further notice, according to its own website on December 26, 2026.",
         "checkedOn": "2026-12-26",
+        "closed": true,
         "stageIndex": 4,
         "kmFromStart": 112.9,
         "offRouteMeters": 20,
@@ -3226,6 +3227,7 @@
         "host": "municipal",
         "notice": "Closed for renovation, with no reopening date announced as of December 26, 2026.",
         "checkedOn": "2026-12-26",
+        "closed": true,
         "stageIndex": 5,
         "kmFromStart": 116.9,
         "offRouteMeters": 10,
@@ -4916,6 +4918,10 @@
         "source": "osm",
         "osmId": "node/5863676389",
         "checkedOn": "2026-12-27",
+        "contact": {
+          "phone": "+34639756199",
+          "url": "https://ocrucedoburgo.com/"
+        },
         "stageIndex": 10,
         "kmFromStart": 238.6,
         "offRouteMeters": 10,

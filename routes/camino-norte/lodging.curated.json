@@ -151,7 +151,8 @@
       "set": {
         "host": "municipal",
         "notice": "Temporarily closed, with no reopening date given, according to the Basque Government on December 26, 2026.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "closed": true
       },
       "sources": [
         "https://www.euskadi.eus/gobierno-vasco/-/albergue-juvenil-de-gernika/",
@@ -339,7 +340,8 @@
     "way/71564408": {
       "set": {
         "notice": "Temporarily closed, with no reopening date given, as of December 26, 2026.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "closed": true
       },
       "sources": [
         "https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/el-pontarron"
@@ -381,7 +383,8 @@
       "set": {
         "host": "municipal",
         "notice": "Listed as closed, with no reopening date, by the Cantabria Camino foundation on December 26, 2026.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "closed": true
       },
       "sources": [
         "https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/albergue-de-requejada",
@@ -392,7 +395,8 @@
       "set": {
         "host": "municipal",
         "notice": "Closed for rebuilding. The town council expects work to restart in early 2027.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "closed": true
       },
       "sources": [
         "https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/albergue-de-serdio",
@@ -921,7 +925,8 @@
     "way/316431922": {
       "set": {
         "contact": {
-          "phone": "+34942718180"
+          "phone": "+34942718180",
+          "url": "https://www.hostalbaviera.com/"
         },
         "checkedOn": "2026-12-27"
       },
@@ -1022,7 +1027,8 @@
     "node/4847114758": {
       "set": {
         "notice": "Closed for years, with no reopening date given.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a",
@@ -1034,7 +1040,8 @@
     "way/964566265": {
       "set": {
         "notice": "Closed until further notice, according to the abbey’s website.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.monasterioviaceli.com/hospeder%C3%ADa",
@@ -1046,7 +1053,8 @@
     "node/3674103049": {
       "set": {
         "notice": "Out of regular service since 2020. The town hall awarded a contract for building work in May 2026.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://contratos.gobierto.es/licitaciones/5121774",
@@ -1773,7 +1781,6 @@
         "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://www.turismo.gal/osdam/filestore/1/9/3/7/2_81d086d0379690b/19372_6059596ec26ec2e.pdf",
         "https://www.paxinasgalegas.es/tropicana-157166em.html"
       ]
     },
@@ -1786,7 +1793,6 @@
       },
       "sources": [
         "https://casabracamonte.es/",
-        "https://www.turismo.gal/recurso/-/detalle/270334560/casa-bracamonte?ctre=135&langId=es_ES&tp=67",
         "https://docs.google.com/spreadsheets/d/1QXxsop8Hm5RClfPwgdHX4OzK-pDn0h4s2QwIJlzZLAs/edit#gid=2087573628"
       ]
     },
@@ -1956,7 +1962,6 @@
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/guia-albergues/albergue-casa-del-peregrino-arzua-la-coruna/",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv",
         "https://www.caminoguide.net/guide/arzua",
         "https://pilgrim8.com/camino-frances/arzua"
       ],
@@ -2409,6 +2414,10 @@
     "https://www.labiesca.com/",
     "http://www.hotelcasaespana.es",
     "http://www.hoteldonmanuel.com",
-    "http://hotelruralenasturias.com/"
+    "http://hotelruralenasturias.com/",
+    "https://www.posadaelangeldelaguarda.com/",
+    "https://www.villamiguela.com/",
+    "http://www.hostelsantander.com",
+    "https://www.hotelelfoyu.com/"
   ]
 }

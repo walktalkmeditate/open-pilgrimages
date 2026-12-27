@@ -345,7 +345,8 @@
           "url": "http://www.casabanderas.com/"
         },
         "checkedOn": "2026-12-27",
-        "notice": "It did not open in 2025. The owners hope to reopen but give no date."
+        "notice": "It did not open in 2025. The owners hope to reopen but give no date.",
+        "closed": true
       },
       "sources": [
         "http://www.casabanderas.com/",
@@ -1375,7 +1376,8 @@
           "phone": "+34674921319"
         },
         "checkedOn": "2026-12-27",
-        "notice": "Closed for building work until further notice, according to its own website."
+        "notice": "Closed for building work until further notice, according to its own website.",
+        "closed": true
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-el-caminante-portomarin/",
@@ -1408,7 +1410,6 @@
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-o-abrigadoiro-san-xulian-do-camino/",
-        "https://www.turismo.gal/osdam/filestore/1/9/3/7/2_81d086d0379690b/19372_6059596ec26ec2e.pdf",
         "https://caminodesantiago.consumer.es/albergue/albergue-o-abrigadoiro"
       ]
     },
@@ -1440,7 +1441,8 @@
     "node/1505776236": {
       "set": {
         "notice": "Closed. In December 2024 the town hall was looking for help to reopen it.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/2023/06/albergues-cerrados/",
@@ -1508,7 +1510,8 @@
     "node/2597610747": {
       "set": {
         "notice": "Two directories listed it as closed for now in December 2026, with no reopening date.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-de-peregrinos-de-cardenuela-riopico/",
@@ -1520,7 +1523,8 @@
     "node/1505776237": {
       "set": {
         "notice": "Closed for now, with no reopening date given.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-de-peregrinos-de-itero-de-la-vega/",
@@ -1624,30 +1628,8 @@
         }
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
         "https://rectoraldelestedo.com/",
         "https://rectoraldelestedo.com/casa-rural-palas-de-rei/lugo/"
-      ]
-    },
-    "node/3978724021": {
-      "set": {
-        "hours": "May 15-Nov 15",
-        "seasonalAvailability": {
-          "openMonths": [
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11
-          ]
-        },
-        "checkedOn": "2026-12-27"
-      },
-      "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
-        "https://www.turismo.gal/osdam/filestore/1/9/3/7/2_81d086d0379690b/19372_6059596ec26ec2e.pdf"
       ]
     },
     "node/12670137194": {
@@ -1679,7 +1661,6 @@
         "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
         "https://casadelossomoza.com/"
       ]
     },
@@ -1730,8 +1711,6 @@
         "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
-        "https://www.turismo.gal/osdam/filestore/1/9/3/7/2_81d086d0379690b/19372_6059596ec26ec2e.pdf",
         "http://www.concellopedrafita.es/portal_localweb/p_161_contenedor_ayto_pedrafita.jsp?codMenu=442&codMenuPN=414&codResi=9&codbusqueda=200&language=es&layout=p_161_contenedor_ayto_pedrafita.jsp&level=1&seccion=s_fdes_d4_v2.jsp"
       ]
     },
@@ -1743,8 +1722,6 @@
         "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
-        "https://www.turismo.gal/recurso/-/detalle/280382719/los-dos-alemanes-die-zwei-deutschen-?ctre=135&langId=es_ES&tp=67",
         "https://www.caminosleeps.com/en/towns/o-coto.html"
       ]
     },
@@ -1756,9 +1733,7 @@
         "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
-        "https://casadacuriscada.com/contacto/",
-        "https://www.turismo.gal/recurso/-/detalle/34229/a-curiscada?ctre=134&langId=es_ES&tp=71"
+        "https://casadacuriscada.com/contacto/"
       ]
     },
     "node/822790770": {
@@ -1769,7 +1744,6 @@
         "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
         "https://www.pensionche.com/contactar/"
       ]
     },
@@ -1860,8 +1834,7 @@
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/guia-albergues/albergue-de-peregrinos-el-chalet-a-brea-la-coruna-camino-frances/",
         "https://pilgrim8.com/camino-frances/a-brea",
-        "https://www.caminoguide.net/guide/listofplaces",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv"
+        "https://www.caminoguide.net/guide/listofplaces"
       ]
     },
     "way/207399132": {
@@ -1974,14 +1947,14 @@
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-a-paso-de-formiga-portos/",
         "https://apasodeformiga.com/",
         "https://www.caminoguide.net/guide/listofplaces",
-        "https://pilgrim8.com/camino-frances/portos/albergue-a-paso-de-formiga",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv"
+        "https://pilgrim8.com/camino-frances/portos/albergue-a-paso-de-formiga"
       ]
     },
     "node/2966194257": {
       "set": {
         "notice": "Closed since at least 2022, with no reopening date given.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-amalur-puente-la-reina/",
@@ -1993,7 +1966,8 @@
     "node/2429922087": {
       "set": {
         "notice": "Closed until the restoration of the church is finished, with no date given.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-parroquial-de-viana/",
@@ -2005,7 +1979,8 @@
     "node/2597482718": {
       "set": {
         "notice": "Closed since 2020, with no reopening date given.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-hostel-entresuenos-logrono/",
@@ -2018,7 +1993,8 @@
     "node/1497909984": {
       "set": {
         "notice": "Two guides list it as closed for now, with no reopening date.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-san-luis-de-francia-villamayor-del-rio/",
@@ -2031,7 +2007,8 @@
     "node/1414325769": {
       "set": {
         "notice": "Closed since 2020, with no reopening date given.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-de-peregrinos-de-pereje/",
@@ -2043,7 +2020,8 @@
     "node/801247765": {
       "set": {
         "notice": "Two guides list it as closed for now, with no reopening date.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-de-peregrinos-escuela-de-ligonde/",
@@ -2149,7 +2127,6 @@
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-dos-oito-marabedis-sarria/",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv",
         "https://pilgrim8.com/camino-frances/sarria/albergue-el-castillo"
       ],
       "name": "Albergue El Castillo"
@@ -2166,7 +2143,6 @@
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/guia-albergues/albergue-roots-boots-santiago-de-compostela-la-coruna/",
         "https://www.hotelgaio7.es/en/",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv",
         "https://www.rayyrosa.com/albergue-roots-boots"
       ],
       "name": "Hotel Gaio 7"
@@ -2181,7 +2157,6 @@
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-hostel-o-castelo-palas-de-rei/",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv",
         "https://www.mycaminobed.com/hotel/hostel-o-castelo/"
       ],
       "name": "Pensión O Castelo"
@@ -2194,7 +2169,6 @@
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/guia-albergues/albergue-casa-del-peregrino-arzua-la-coruna/",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv",
         "https://www.caminoguide.net/guide/arzua",
         "https://pilgrim8.com/camino-frances/arzua"
       ],
@@ -2398,8 +2372,7 @@
         "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://caminoalbergue.com/es/listado/albergue-the-way/",
-        "https://www.turismo.gal/recurso/-/detalle/280382717/mar-de-frisia?langId=en_US&tp=67&ctre=135"
+        "https://caminoalbergue.com/es/listado/albergue-the-way/"
       ]
     },
     "node/5209321421": {
@@ -2531,7 +2504,8 @@
     "way/1312106919": {
       "set": {
         "notice": "Two guides list it as closed for now, with no reopening date.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/albergue-de-peregrinos-de-valdeviejas/",
@@ -2542,7 +2516,8 @@
     "node/766652489": {
       "set": {
         "notice": "Closed since spring 2024 in a dispute over building work, with no reopening date.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://www.paxinasgalegas.es/albergue-de-calvor-230642em.html",
@@ -2553,7 +2528,8 @@
     "node/470350604": {
       "set": {
         "notice": "Closed since spring 2024 in a dispute over building work, with no reopening date.",
-        "checkedOn": "2026-12-27"
+        "checkedOn": "2026-12-27",
+        "closed": true
       },
       "sources": [
         "https://pilgrim8.com/camino-frances/o-mosteiro-barbadelo/albergue-de-peregrinos-de-barbadelo",
@@ -2894,8 +2870,7 @@
         }
       },
       "sources": [
-        "https://www.pensionafonte.com/",
-        "https://www.turismo.gal/recurso/-/detalle/220914000268/pension-a-fonte?langId=en_US&tp=67&ctre=135"
+        "https://www.pensionafonte.com/"
       ]
     },
     "node/7675060891": {
@@ -2921,7 +2896,6 @@
         }
       },
       "sources": [
-        "https://www.turismo.gal/recurso/-/detalle/280376114/casa-garea?langId=es_ES&tp=67&ctre=135",
         "https://www.casagarea.es/",
         "https://www.paxinasgalegas.es/casa-garea-649982em.html"
       ]
@@ -2942,7 +2916,6 @@
       },
       "sources": [
         "https://www.mardefrisia.es/",
-        "https://www.turismo.gal/recurso/-/detalle/280382717/mar-de-frisia?langId=en_US&tp=67&ctre=135",
         "https://www.peregrino.online/en/french-way/alojamientos/pension-mar-de-frigia-a-brea/"
       ]
     },
@@ -4059,6 +4032,11 @@
     "http://casacines.com/",
     "http://casacurropalas.com/",
     "http://www.garcashotel.com/",
-    "https://www.casalois.com/"
+    "https://www.casalois.com/",
+    "http://gitecompostella.jimdo.com/english/",
+    "https://www.gite-izaxulo.com/",
+    "http://www.donamaria.fr/",
+    "http://www.sejour-pays-basque.fr/",
+    "http://www.pensionperegrinolarrasoana.com"
   ]
 }

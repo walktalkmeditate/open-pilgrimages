@@ -969,24 +969,24 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node540381394",
+      "id": "wp-osm-accommodation-node6395580285",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.7971412,
-          43.3404525
+          -1.797123,
+          43.3403816
         ]
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Pensión Lizaso",
+        "name": "Pension Lizaso",
         "type": "accommodation",
-        "subtype": "guesthouse",
+        "subtype": "hotel",
         "stageIndex": 0,
-        "kmFromStart": 0.5,
-        "icon": "guesthouse",
+        "kmFromStart": 0.6,
+        "icon": "hotel",
         "source": "osm",
-        "osmId": "node/540381394"
+        "osmId": "node/6395580285"
       }
     },
     {
@@ -1251,28 +1251,6 @@
         "icon": "cafe",
         "source": "osm",
         "osmId": "node/1325647150"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node5667902021",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.8009346,
-          43.3422751
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 0,
-        "kmFromStart": 0.8,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/5667902021"
       }
     },
     {
@@ -8811,28 +8789,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node5484550021",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.1771709,
-          43.2837534
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "stageIndex": 2,
-        "kmFromStart": 47,
-        "icon": "hotel",
-        "source": "osm",
-        "osmId": "node/5484550021"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-medical-node5674684623",
       "geometry": {
         "type": "Point",
@@ -11485,7 +11441,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Erromesen aterpetxea",
+        "name": "Albergue de Peregrinos de Markina",
         "nameLocalized": {
           "es": "Albergue de Peregrinos",
           "eu": "Erromesen aterpetxea"
@@ -19100,31 +19056,6 @@
         "icon": "hotel",
         "source": "osm",
         "osmId": "node/10865891857"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node11907017769",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9352735,
-          43.2554201
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "nameLocalized": {
-          "pt": "Hotel BED4U Bilbao"
-        },
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 7,
-        "kmFromStart": 149.5,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/11907017769"
       }
     },
     {
@@ -27263,28 +27194,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node5222520322",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.0174476,
-          43.3172292
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 7,
-        "kmFromStart": 166.5,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/5222520322"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-medical-node5393647526",
       "geometry": {
         "type": "Point",
@@ -29423,28 +29332,6 @@
         "icon": "bus_stop",
         "source": "osm",
         "osmId": "node/11614929146"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node11871085630",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.1925476,
-          43.3319793
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 8,
-        "kmFromStart": 189.7,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/11871085630"
       }
     },
     {
@@ -40925,7 +40812,8 @@
         "kmFromStart": 304.4,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/2968473081"
+        "osmId": "node/2968473081",
+        "closed": true
       }
     },
     {
@@ -42492,7 +42380,8 @@
         "kmFromStart": 332.4,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/3674103049"
+        "osmId": "node/3674103049",
+        "closed": true
       }
     },
     {
@@ -43623,28 +43512,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node7778065811",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.3986862,
-          43.3824541
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "stageIndex": 14,
-        "kmFromStart": 348.2,
-        "icon": "hotel",
-        "source": "osm",
-        "osmId": "node/7778065811"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-supply-node14087186073",
       "geometry": {
         "type": "Point",
@@ -43794,7 +43661,8 @@
         "kmFromStart": 356.9,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/2968473083"
+        "osmId": "node/2968473083",
+        "closed": true
       }
     },
     {
@@ -57760,7 +57628,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue Iglesia de san Martin de Laspra",
+        "name": "Casina San Martín",
         "nameLocalized": {
           "es": "Albergue Iglesia de san Martin de Laspra"
         },
@@ -59477,28 +59345,6 @@
         "icon": "restaurant",
         "source": "osm",
         "osmId": "node/12172814864"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node3793790207",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.6499733,
-          43.5453988
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 25,
-        "kmFromStart": 593.9,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/3793790207"
       }
     },
     {
@@ -61826,31 +61672,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node492070732",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.2391039,
-          43.4872211
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Refuxio de Peregrinos de Cabarcos",
-        "nameLocalized": {
-          "es": "Refugio de Peregrinos de Cabarcos"
-        },
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 28,
-        "kmFromStart": 654.3,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/492070732"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-sacred_site-node13524477420",
       "geometry": {
         "type": "Point",
@@ -61939,12 +61760,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node14118321901",
+      "id": "wp-osm-accommodation-way1567684252",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.2996664,
-          43.4712037
+          -7.2997681,
+          43.4712082
         ]
       },
       "properties": {
@@ -61953,10 +61774,10 @@
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 28,
-        "kmFromStart": 659.5,
+        "kmFromStart": 661,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/14118321901"
+        "osmId": "way/1567684252"
       }
     },
     {
@@ -63677,28 +63498,6 @@
         "icon": "wayside_cross",
         "source": "osm",
         "osmId": "node/3273510580"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node3814718315",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.8250192,
-          43.1326072
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 32,
-        "kmFromStart": 737.1,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/3814718315"
       }
     },
     {

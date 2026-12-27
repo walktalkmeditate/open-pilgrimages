@@ -5940,28 +5940,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node14079742201",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.5752016,
-          59.93375
-        ]
-      },
-      "properties": {
-        "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 0,
-        "kmFromStart": 19.4,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/14079742201"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-transport-node1262187783",
       "geometry": {
         "type": "Point",
@@ -8491,28 +8469,6 @@
         "icon": "bus_stop",
         "source": "osm",
         "osmId": "node/1289158540"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node6164658885",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.6449809,
-          60.5216096
-        ]
-      },
-      "properties": {
-        "routeId": "st-olav-ways-gudbrandsdalsleden",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 4,
-        "kmFromStart": 126.7,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/6164658885"
       }
     },
     {

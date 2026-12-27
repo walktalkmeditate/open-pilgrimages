@@ -114,6 +114,13 @@ test("a service on the section line but off this stage's slice names its stale s
   );
 });
 
+test("a bed that is closed is not drawn", () => {
+  const { line, cumulative } = stageSlice(30, 40);
+  const waypoints = waypointsForStage(2).map((w) => ({ ...w, properties: { ...w.properties, closed: true } }));
+  const { marks } = buildMarks({ line, cumulative, waypoints, section: sectionAt(30, 40, 2) });
+  assert.equal(marks.some(({ kind }) => kind === "bed"), false);
+});
+
 test("a moment-type waypoint never becomes a mark", () => {
   const { line, cumulative } = stageSlice(10, 30);
   const { marks } = buildMarks({ line, cumulative, waypoints: waypointsForStage(1), section: sectionAt(10, 30, 1) });

@@ -71,6 +71,9 @@ export interface LodgingProperties {
   contact?: { phone?: string; url?: string };
   checkedOn?: string;
   nextBedCheckedOn?: string;
+  /** Shut with no reopening in sight, where a season or a holiday belongs in `notice` alone. */
+  closed?: boolean;
+  nameLocalized?: Record<string, string>;
   [key: string]: unknown;
 }
 
@@ -410,7 +413,9 @@ function nightOf(name: string): "bunk" | "room" | undefined {
   return /hostal|hotel|pensi[oó]n/i.test(name) ? "room" : undefined;
 }
 
-function isSamePlace(a: Lodging, b: Lodging): boolean {
+type Placed = { geometry: Lodging["geometry"]; properties: { name: string; subtype: string } };
+
+function isSamePlace(a: Placed, b: Placed): boolean {
   if (haversineMeters(a.geometry.coordinates, b.geometry.coordinates) > SAME_PLACE_METERS) return false;
   const [one, other] = [a.properties, b.properties];
   const oneIsCampsite = one.subtype !== other.subtype && [one.subtype, other.subtype].includes("campsite");
@@ -529,31 +534,57 @@ export function listLodging(
 }
 
 interface Waypoint {
-  properties: { type?: string; osmId?: string; name?: string; [key: string]: unknown };
+  id?: string;
+  geometry: Lodging["geometry"];
+  properties: { type?: string; osmId?: string; name: string; subtype: string; [key: string]: unknown };
 }
 
-/** The walking packages take their beds from the waypoints, so what was checked here has to reach that file as well. */
-export function syncWaypoints<T extends Waypoint>(waypoints: T[], lodgings: Lodging[], { places = {} }: CuratedLodging): T[] {
-  const listed = new Map(lodgings.map(({ properties }) => [properties.osmId, properties]));
-  const isBed = ({ properties }: T) => properties.type === "accommodation" && properties.osmId !== undefined;
-  return waypoints
-    .filter((waypoint) => !(isBed(waypoint) && places[waypoint.properties.osmId!]?.hide))
-    .map((waypoint) => {
-      const bed = isBed(waypoint) ? listed.get(waypoint.properties.osmId) : undefined;
-      if (!bed) return waypoint;
-      const { hours: _, ...facts } = waypoint.properties;
-      const isNativeName = Object.values(bed.nameLocalized ?? {}).includes(facts.name);
-      return {
-        ...waypoint,
-        properties: {
-          ...facts,
-          name: isNativeName ? facts.name : bed.name,
-          subtype: bed.subtype,
-          icon: bed.subtype,
-          ...(bed.hours && { hours: bed.hours }),
-        },
-      };
-    });
+function asListed<T extends Waypoint>(waypoint: T, { properties: bed }: Lodging): T {
+  const { hours: _, closed: __, ...facts } = waypoint.properties;
+  return {
+    ...waypoint,
+    properties: {
+      ...facts,
+      name: facts.name === bed.nameLocalized?.ja ? facts.name : bed.name,
+      subtype: bed.subtype,
+      icon: bed.subtype,
+      ...(bed.hours && { hours: bed.hours }),
+      ...(bed.closed && { closed: true }),
+    },
+  };
+}
+
+/**
+ * The walking packages take their beds from the waypoints, so the lodging list has the last word there as well.
+ * A bed it leaves out has closed, has no name or is not lodging, unless OSM only gave the place a new id.
+ */
+export function syncWaypoints<T extends Waypoint>(waypoints: T[], lodgings: Lodging[], line: Position[]): T[] {
+  const cumulative = cumulativeMeters(line);
+  const listed = new Map(lodgings.filter(({ properties }) => properties.osmId).map((bed) => [bed.properties.osmId, bed]));
+  const present = new Set(waypoints.map(({ properties }) => properties.osmId));
+
+  return waypoints.flatMap((waypoint) => {
+    const { type, osmId } = waypoint.properties;
+    if (type !== "accommodation" || !osmId) return [waypoint];
+
+    const bed = listed.get(osmId);
+    if (bed) return [asListed(waypoint, bed)];
+
+    const moved = [...listed.values()].find((other) => !present.has(other.properties.osmId) && isSamePlace(waypoint, other));
+    if (!moved) {
+      const isInReach = projectOnLine(line, cumulative, waypoint.geometry.coordinates).offLineMeters <= MAX_OFF_ROUTE_METERS;
+      return isInReach ? [] : [waypoint];
+    }
+    const { osmId: newId, stageIndex, kmFromStart } = moved.properties;
+    present.add(newId);
+    const followed = asListed(waypoint, moved);
+    return [{
+      ...followed,
+      id: `wp-osm-accommodation-${newId!.replace("/", "")}`,
+      geometry: moved.geometry,
+      properties: { ...followed.properties, osmId: newId, stageIndex, kmFromStart },
+    }];
+  });
 }
 
 async function main() {
@@ -582,7 +613,7 @@ async function main() {
   );
   if (existsSync(join(routeDir, "waypoints.geojson"))) {
     const waypoints = read("waypoints.geojson");
-    const features = syncWaypoints(waypoints.features, places, curated);
+    const features = syncWaypoints(waypoints.features, places, line);
     writeFileSync(join(routeDir, "waypoints.geojson"), JSON.stringify({ ...waypoints, features }, null, 2) + "\n");
   }
   const declaredKm = stages.reduce((sum: number, stage: AnchoredStage) => sum + stage.distanceKm, 0);

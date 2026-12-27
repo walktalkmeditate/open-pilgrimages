@@ -9449,28 +9449,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node5787904643",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.5260668,
-          43.3366607
-        ]
-      },
-      "properties": {
-        "routeId": "camino-primitivo",
-        "name": "Albergue Casa Herminia",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 3,
-        "kmFromStart": 83.6,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/5787904643"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-accommodation-node11966331469",
       "geometry": {
         "type": "Point",
@@ -15512,12 +15490,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node2870961270",
+      "id": "wp-osm-accommodation-way1148691871",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.8202523,
-          42.9463747
+          -7.8202075,
+          42.9464157
         ]
       },
       "properties": {
@@ -15526,10 +15504,10 @@
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 10,
-        "kmFromStart": 244.1,
+        "kmFromStart": 243.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/2870961270",
+        "osmId": "way/1148691871",
         "hours": "Apr-Nov Mo-Su 13:00-22:00"
       }
     },
@@ -15580,12 +15558,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node2870961294",
+      "id": "wp-osm-accommodation-way1507657901",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -7.8833005,
-          42.9425281
+          -7.8833491,
+          42.9424048
         ]
       },
       "properties": {
@@ -15594,10 +15572,10 @@
         "type": "accommodation",
         "subtype": "hostel",
         "stageIndex": 10,
-        "kmFromStart": 249,
+        "kmFromStart": 248.6,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/2870961294"
+        "osmId": "way/1507657901"
       }
     },
     {

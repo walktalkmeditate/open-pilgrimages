@@ -38,7 +38,8 @@
           "url": "https://www.caminodesantiago.gal/es/recurso/230705000061/albergue-de-ferrol"
         },
         "notice": "Closed since October 19, 2026, with no reopening date announced.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "closed": true
       },
       "sources": [
         "https://www.caminodesantiago.gal/es/recurso/230705000061/albergue-de-ferrol",
@@ -259,8 +260,6 @@
         "checkedOn": "2026-12-27"
       },
       "sources": [
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
-        "https://www.turismo.gal/recurso/-/detalle/33664/el-ferrol?ctre=135&langId=en_US&tp=67",
         "https://hospedajeferrol.com/"
       ]
     },
@@ -292,7 +291,6 @@
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-frances/guia-albergues/albergue-roots-boots-santiago-de-compostela-la-coruna/",
         "https://www.hotelgaio7.es/en/",
-        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.csv",
         "https://www.rayyrosa.com/albergue-roots-boots"
       ],
       "name": "Hotel Gaio 7"
@@ -646,6 +644,7 @@
     "https://www.compostelawelcome.com/mafer/es/",
     "https://www.meiga-backpackers.es/welcome",
     "https://www.casalois.com/",
-    "https://alberguescaminosantiago.com/"
+    "https://alberguescaminosantiago.com/",
+    "https://www.granhoteldeferrol.com/"
   ]
 }

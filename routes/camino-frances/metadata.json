@@ -332,6 +332,22 @@
   "provenance": {
     "sources": [
       {
+        "name": "Federación Española de Asociaciones de Amigos del Camino de Santiago",
+        "url": "https://www.caminosantiago.org/",
+        "license": "CC-BY-4.0",
+        "dataTypes": ["lodging"],
+        "accessDate": "2026-12-27",
+        "notes": "Phone numbers, seasons and closures of the albergues whose pages are cited in lodging.curated.json, and its list of albergues for the stretches confirmed to have none."
+      },
+      {
+        "name": "Junta de Castilla y León: Registro de Turismo",
+        "url": "https://analisis.datosabiertos.jcyl.es/explore/dataset/registro-de-turismo-de-castilla-y-leon/",
+        "license": "CC-BY-4.0",
+        "dataTypes": ["lodging"],
+        "accessDate": "2026-12-27",
+        "notes": "Phone numbers of the lodging whose entries cite it in lodging.curated.json, and which albergues are registered."
+      },
+      {
         "name": "OpenStreetMap",
         "url": "https://www.openstreetmap.org",
         "license": "ODbL-1.0",

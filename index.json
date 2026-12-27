@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "release": "v1.16.1",
-  "generatedAt": "2026-12-27T16:02:14.388Z",
+  "generatedAt": "2026-12-27T16:08:12.102Z",
   "pilgrimages": [
     {
       "id": "camino-de-santiago",
@@ -103,7 +103,7 @@
       "pilgrimage": "camino-de-santiago",
       "ways": {
         "stageCount": 33,
-        "bytes": 1047120,
+        "bytes": 1043450,
         "placesPerStage": 0.1,
         "sparse": true
       }
@@ -155,7 +155,7 @@
       "pilgrimage": "camino-de-santiago",
       "ways": {
         "stageCount": 34,
-        "bytes": 1385160,
+        "bytes": 1382597,
         "placesPerStage": 4.1,
         "sparse": false
       }
@@ -343,7 +343,7 @@
       "pilgrimage": "shikoku-88",
       "ways": {
         "stageCount": 14,
-        "bytes": 481202,
+        "bytes": 481013,
         "placesPerStage": 2.1,
         "sparse": false
       }
@@ -362,7 +362,7 @@
       "pilgrimage": "shikoku-88",
       "ways": {
         "stageCount": 6,
-        "bytes": 260693,
+        "bytes": 260450,
         "placesPerStage": 4.7,
         "sparse": false
       }
@@ -381,7 +381,7 @@
       "pilgrimage": "shikoku-88",
       "ways": {
         "stageCount": 15,
-        "bytes": 388551,
+        "bytes": 388403,
         "placesPerStage": 1.6,
         "sparse": false
       }
@@ -401,7 +401,7 @@
       "pilgrimage": "st-olav-ways",
       "ways": {
         "stageCount": 24,
-        "bytes": 709956,
+        "bytes": 709520,
         "placesPerStage": 1.8,
         "sparse": false
       }

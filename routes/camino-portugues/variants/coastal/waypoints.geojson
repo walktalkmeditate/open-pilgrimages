@@ -1779,28 +1779,6 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node4925325406",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.609577,
-          41.14447
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Cats Hostel Porto",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 0,
-        "kmFromStart": 2.8,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/4925325406"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "wp-osm-food-node5640956822",
       "geometry": {
         "type": "Point",
@@ -3041,28 +3019,6 @@
         "icon": "restaurant",
         "source": "osm",
         "osmId": "node/3699879672"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node4454992891",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6167368,
-          41.143133
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 0,
-        "kmFromStart": 3.9,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/4454992891"
       }
     },
     {
@@ -4513,28 +4469,6 @@
         "icon": "hotel",
         "source": "osm",
         "osmId": "node/11432117804"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node11432212462",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6179548,
-          41.1486944
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 0,
-        "kmFromStart": 5.9,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/11432212462"
       }
     },
     {
@@ -15496,24 +15430,25 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node4222955589",
+      "id": "wp-osm-accommodation-node4259186890",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.7694901,
-          41.3868995
+          -8.76964,
+          41.3866849
         ]
       },
       "properties": {
         "routeId": "coastal",
-        "name": "Costa Verde",
+        "name": "Hotel Costa Verde",
         "type": "accommodation",
         "subtype": "hotel",
         "stageIndex": 1,
-        "kmFromStart": 34.1,
+        "kmFromStart": 32.3,
         "icon": "hotel",
         "source": "osm",
-        "osmId": "node/4222955589"
+        "osmId": "node/4259186890",
+        "hours": "24/7"
       }
     },
     {
@@ -15697,12 +15632,12 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node1259822477",
+      "id": "wp-osm-accommodation-way790398711",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.7733153,
-          41.3910877
+          -8.7733313,
+          41.3910225
         ]
       },
       "properties": {
@@ -15711,10 +15646,10 @@
         "type": "accommodation",
         "subtype": "hotel",
         "stageIndex": 1,
-        "kmFromStart": 34.6,
+        "kmFromStart": 32.9,
         "icon": "hotel",
         "source": "osm",
-        "osmId": "node/1259822477"
+        "osmId": "way/790398711"
       }
     },
     {
@@ -16918,24 +16853,24 @@
     },
     {
       "type": "Feature",
-      "id": "wp-osm-accommodation-node4236323630",
+      "id": "wp-osm-accommodation-way1529181585",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -8.7758813,
-          41.5244039
+          -8.7758686,
+          41.5243655
         ]
       },
       "properties": {
         "routeId": "coastal",
-        "name": "Mira Rio",
+        "name": "Slow Stay",
         "type": "accommodation",
         "subtype": "hotel",
         "stageIndex": 1,
-        "kmFromStart": 50.9,
+        "kmFromStart": 50.6,
         "icon": "hotel",
         "source": "osm",
-        "osmId": "node/4236323630"
+        "osmId": "way/1529181585"
       }
     },
     {
@@ -22325,28 +22260,6 @@
         "icon": "cafe",
         "source": "osm",
         "osmId": "node/4296805576"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node4844188321",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.8660026,
-          41.8486981
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Unnamed",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "stageIndex": 3,
-        "kmFromStart": 103.2,
-        "icon": "guesthouse",
-        "source": "osm",
-        "osmId": "node/4844188321"
       }
     },
     {
