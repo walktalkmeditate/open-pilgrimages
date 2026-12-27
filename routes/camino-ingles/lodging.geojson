@@ -13,7 +13,7 @@
       },
       "properties": {
         "routeId": "camino-ingles",
-        "name": "Pilgrim's hostel of Ferrol",
+        "name": "Albergue de Peregrinos de Ferrol",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -23,9 +23,14 @@
           "fr": "Auberge des pèlerins de Ferrol"
         },
         "contact": {
-          "url": "https://www.alberguescaminosantiago.com/"
+          "url": "https://www.caminodesantiago.gal/es/recurso/230705000061/albergue-de-ferrol"
         },
-        "hours": "24/7",
+        "hours": "13:00-22:00",
+        "host": "public",
+        "reservable": false,
+        "capacity": 60,
+        "notice": "Closed since October 19, 2026, with no reopening date announced.",
+        "checkedOn": "2026-12-26",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 630,
@@ -643,7 +648,7 @@
       },
       "properties": {
         "routeId": "camino-ingles",
-        "name": "Neda Pilgrim Albergue",
+        "name": "Albergue de Peregrinos de Neda",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -653,8 +658,8 @@
           "gl": "Albergue de Peregrinos de Neda",
           "ja": "28床-到着順"
         },
-        "host": "municipal",
-        "capacity": 28,
+        "host": "public",
+        "capacity": 26,
         "contact": {
           "phone": "+34682623335",
           "url": "https://alberguescaminosantiago.com/"
@@ -663,6 +668,8 @@
         "amenities": [
           "wifi"
         ],
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 0,
         "kmFromStart": 10.9,
         "offRouteMeters": 60,
@@ -1170,12 +1177,13 @@
         "offRouteMeters": 270,
         "locality": "Telle",
         "host": "public",
-        "capacity": 22,
+        "capacity": 21,
         "contact": {
           "phone": "+34689233678"
         },
         "hours": "13:00-22:00",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "reservable": false
       }
     },
     {
@@ -1305,6 +1313,64 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-hostal-brisa-paderne",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.208806,
+          43.335444
+        ]
+      },
+      "properties": {
+        "routeId": "camino-ingles",
+        "name": "Hostal Brisa",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "rooms": 5,
+        "contact": {
+          "phone": "+34981782022"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 2,
+        "kmFromStart": 38.7,
+        "offRouteMeters": 560,
+        "locality": "Insua"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-bemar-do-camino",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.195858,
+          43.315363
+        ]
+      },
+      "properties": {
+        "routeId": "camino-ingles",
+        "name": "Bemar do Camiño",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "rooms": 5,
+        "reservable": true,
+        "contact": {
+          "phone": "+34881045926",
+          "url": "https://www.bemardocamino.es/"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 2,
+        "kmFromStart": 42.3,
+        "offRouteMeters": 100,
+        "locality": "Chantada"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-node9788688117",
       "geometry": {
         "type": "Point",
@@ -1343,6 +1409,13 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/9804430017",
+        "capacity": 16,
+        "hours": "13:00-22:30",
+        "reservable": true,
+        "contact": {
+          "url": "https://www.camidesantiago.com/es/albergue-betanzos"
+        },
+        "checkedOn": "2026-12-26",
         "stageIndex": 2,
         "kmFromStart": 47,
         "offRouteMeters": 10,
@@ -1366,8 +1439,8 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/372117602",
-        "host": "municipal",
-        "capacity": 35,
+        "host": "public",
+        "capacity": 36,
         "rooms": 3,
         "contact": {
           "url": "https://www.caminodesantiago.gal/es/recurso/280380555/albergue-de-peregrinos-casa-da-pescaderia-"
@@ -1376,6 +1449,9 @@
         "amenities": [
           "wifi"
         ],
+        "reservable": false,
+        "notice": "Closed from October 5, 2026 to February 5, 2027.",
+        "checkedOn": "2026-12-26",
         "stageIndex": 2,
         "kmFromStart": 47.1,
         "offRouteMeters": 40,
@@ -1508,6 +1584,37 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-beche-eco-camp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.309174,
+          43.183219
+        ]
+      },
+      "properties": {
+        "routeId": "camino-ingles",
+        "name": "Beche Eco-Camp",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "rooms": 4,
+        "reservable": true,
+        "contact": {
+          "phone": "+34635601265",
+          "url": "https://www.beche-ecocamp.com/"
+        },
+        "notice": "Rents whole cabins for up to six people, from €135 a night, not single beds.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 64,
+        "offRouteMeters": 10,
+        "locality": "Beche"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-node11353605780",
       "geometry": {
         "type": "Point",
@@ -1518,21 +1625,23 @@
       },
       "properties": {
         "routeId": "camino-ingles",
-        "name": "Albergue San Lorenzo de Bruma",
+        "name": "Hostal San Lorenzo de Bruma",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/11353605780",
-        "capacity": 22,
-        "rooms": 4,
+        "capacity": 13,
+        "rooms": 6,
         "contact": {
           "phone": "+34619464240",
-          "url": "http://www.alberguesanlorenzobruma.com"
+          "url": "https://alberguesanlorenzobruma.com/"
         },
         "amenities": [
           "kitchen",
           "laundry"
         ],
+        "host": "private",
+        "checkedOn": "2026-12-26",
         "stageIndex": 3,
         "kmFromStart": 71.1,
         "offRouteMeters": 10,
@@ -1551,7 +1660,7 @@
       },
       "properties": {
         "routeId": "camino-ingles",
-        "name": "Pilgrim's hostel O Hospital de Bruma",
+        "name": "Albergue de Peregrinos de Bruma",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -1560,13 +1669,15 @@
           "eu": "O Hospital de Brumako erromesen aterpetxea",
           "fr": "Auberge des pèlerins d'O Hospital de Bruma"
         },
-        "host": "municipal",
-        "capacity": 22,
+        "host": "public",
+        "capacity": 19,
         "rooms": 2,
         "contact": {
           "phone": "+34981692921"
         },
         "hours": "13:00-22:00",
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 3,
         "kmFromStart": 71.3,
         "offRouteMeters": 20,
@@ -1608,15 +1719,69 @@
       },
       "properties": {
         "routeId": "camino-ingles",
-        "name": "Casa Rural",
+        "name": "Casa Rural Dona María",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/988266512",
+        "host": "private",
+        "rooms": 5,
+        "capacity": 10,
+        "contact": {
+          "phone": "+34675680108",
+          "url": "https://casadonamaria.es/"
+        },
+        "checkedOn": "2026-12-26",
         "stageIndex": 4,
         "kmFromStart": 78.4,
         "offRouteMeters": 10,
         "locality": "A Rúa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-casa-rural-anton-veiras",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.381448,
+          43.07761
+        ]
+      },
+      "properties": {
+        "routeId": "camino-ingles",
+        "name": "Casa Rural Antón Veiras",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "capacity": 11,
+        "rooms": 6,
+        "contact": {
+          "phone": "+34981682303",
+          "url": "https://www.casaruralantonveiras.es/"
+        },
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12
+          ]
+        },
+        "notice": "The Galicia tourism board lists it as closed in November.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 80.7,
+        "offRouteMeters": 50,
+        "locality": "A Costa"
       }
     },
     {
@@ -1637,7 +1802,7 @@
         "source": "osm",
         "osmId": "node/6600806573",
         "host": "public",
-        "capacity": 42,
+        "capacity": 44,
         "rooms": 42,
         "contact": {
           "phone": "+34676966461",
@@ -1648,10 +1813,42 @@
           "kitchen",
           "laundry"
         ],
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "checkedOn": "2026-12-26",
         "stageIndex": 4,
         "kmFromStart": 80.9,
         "offRouteMeters": 50,
         "locality": "A Costa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-pension-vilanova",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.441041,
+          42.979649
+        ]
+      },
+      "properties": {
+        "routeId": "camino-ingles",
+        "name": "Pensión Vilanova",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "reservable": true,
+        "contact": {
+          "phone": "+34630125544",
+          "url": "https://www.pensionvilanova.es/"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 94.7,
+        "offRouteMeters": 650,
+        "locality": "O Alto de Vilanova"
       }
     },
     {

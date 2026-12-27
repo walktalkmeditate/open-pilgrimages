@@ -1,5 +1,6 @@
 {
   "schemaVersion": "1.0.0",
+  "routeId": "camino-norte",
   "places": {
     "node/12653978998": {
       "hide": true,
@@ -40,8 +41,876 @@
         "https://albergueusandi.com/"
       ],
       "name": "Albergue Usandi"
+    },
+    "node/4847061832": {
+      "hide": true,
+      "note": "Moved. The association that ran it opened its new Bilbao hostel at Jesús Galíndez 1 on June 1, 2026 (way/376262166, already in your list), and this one is no longer on its own list. (https://www.caminobizkaia.net/albergues/)"
+    },
+    "way/306879186": {
+      "set": {
+        "capacity": 60,
+        "hours": "Feb 1-Nov 30: 16:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34640361640",
+          "url": "https://irunsantiago.com/albergue/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://irunsantiago.com/albergue/"
+      ]
+    },
+    "node/13593970965": {
+      "set": {
+        "host": "municipal",
+        "contact": {
+          "phone": "+34688631535",
+          "url": "https://zumaia.eus/es/turismo/zumaia-turismo/patrimonio/camino-de-santiago-en-zumaia/albergue"
+        },
+        "notice": "Open only in summer. The town council gives no dates.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://zumaia.eus/es/turismo/zumaia-turismo/patrimonio/camino-de-santiago-en-zumaia/albergue"
+      ]
+    },
+    "node/2062801948": {
+      "set": {
+        "capacity": 56,
+        "reservable": false,
+        "contact": {
+          "phone": "+34943192452",
+          "url": "https://www.deba.eus/es/turismo/organiza-tu-estancia/camino-de-santiago"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.deba.eus/es/turismo/organiza-tu-estancia/camino-de-santiago"
+      ],
+      "name": "Albergue de Peregrinos Geltokia"
+    },
+    "node/4358935591": {
+      "set": {
+        "capacity": 40,
+        "hours": "Mar 13-Oct 18: 15:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34609031526",
+          "url": "https://www.hosvobi.org/albergues/markina-xemein/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hosvobi.org/albergues/apertura-de-albergues-nueva/",
+        "https://www.hosvobi.org/albergues/markina-xemein/"
+      ],
+      "name": "Albergue de Peregrinos de Markina"
+    },
+    "node/6611757212": {
+      "set": {
+        "host": "religious",
+        "capacity": 28,
+        "reservable": false,
+        "contact": {
+          "url": "https://monasteriozenarruza.net"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://monasteriozenarruza.net"
+      ]
+    },
+    "way/195911930": {
+      "set": {
+        "host": "municipal",
+        "notice": "Temporarily closed, with no reopening date given, according to the Basque Government on December 26, 2026.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.euskadi.eus/gobierno-vasco/-/albergue-juvenil-de-gernika/",
+        "https://www.visitbiscay.eus/es/-/kilometros-con-mucho-caracter"
+      ],
+      "name": "Albergue Juvenil de Gernika"
+    },
+    "node/4949285366": {
+      "set": {
+        "capacity": 20,
+        "hours": "Apr 1-Oct 18: 15:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34609031526",
+          "url": "https://www.hosvobi.org/albergues/larrabetzu/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hosvobi.org/albergues/apertura-de-albergues-nueva/",
+        "https://www.hosvobi.org/albergues/larrabetzu/"
+      ]
+    },
+    "way/492715584": {
+      "set": {
+        "capacity": 20,
+        "hours": "Jun 1-Sep 30: 15:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34609031526",
+          "url": "https://www.hosvobi.org/albergues/lezama/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hosvobi.org/albergues/apertura-de-albergues-nueva/",
+        "https://www.hosvobi.org/albergues/lezama/"
+      ],
+      "name": "Albergue de Peregrinos de Lezama"
+    },
+    "way/376262166": {
+      "set": {
+        "capacity": 60,
+        "hours": "Jun 1-Sep 30: 15:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34687529627",
+          "url": "https://www.caminobizkaia.net/albergues/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminobizkaia.net/albergues/",
+        "https://www.caminobizkaia.net/visita-al-nuevo-albergue-de-peregrinos-de-bilbao/",
+        "https://www.deia.eus/bilbao/2026/05/27/albergue-peregrinos-zabalbide-fecha-apertura-11122604.html"
+      ],
+      "name": "Albergue de Peregrinos de Bilbao"
+    },
+    "node/6612955137": {
+      "set": {
+        "capacity": 16,
+        "hours": "Jun 1-Sep 30: 15:00-21:30",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34687529627",
+          "url": "https://www.caminobizkaia.net/albergues/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminobizkaia.net/albergues/"
+      ]
+    },
+    "node/6612989598": {
+      "set": {
+        "capacity": 30,
+        "hours": "Jun 1-Sep 30: 15:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34687529627",
+          "url": "https://www.caminobizkaia.net/albergues/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminobizkaia.net/albergues/"
+      ]
+    },
+    "way/189602290": {
+      "set": {
+        "capacity": 40,
+        "hours": "Apr 1-Oct 18: 15:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34609031526",
+          "url": "https://www.hosvobi.org/albergues/pobena-muskiz/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.hosvobi.org/albergues/apertura-de-albergues-nueva/",
+        "https://www.hosvobi.org/albergues/pobena-muskiz/"
+      ],
+      "name": "Albergue de Peregrinos de Pobeña"
+    },
+    "way/71551541": {
+      "set": {
+        "capacity": 16,
+        "hours": "Mar 27-Nov 1: 14:00-20:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "reservable": false,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "http://turismo.castro-urdiales.net/turcastro/alojamientos/castro-urdiales-albergue-de-peregrinos-",
+        "https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/albergue-de-castro-urdiales"
+      ],
+      "name": "Albergue de Peregrinos de Castro-Urdiales"
+    },
+    "way/71564408": {
+      "set": {
+        "notice": "Temporarily closed, with no reopening date given, as of December 26, 2026.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/el-pontarron"
+      ]
+    },
+    "way/704458804": {
+      "set": {
+        "notice": "Closed from October 31, 2026 to April 1, 2027.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://albergueliendo.com/"
+      ]
+    },
+    "node/4124212961": {
+      "set": {
+        "capacity": 38,
+        "contact": {
+          "phone": "+34942219747",
+          "url": "https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/santos-martires"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/santos-martires"
+      ]
+    },
+    "way/501155891": {
+      "set": {
+        "capacity": 70,
+        "reservable": true,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/la-cabana-del-abuelo-peuto"
+      ]
+    },
+    "node/2968473081": {
+      "set": {
+        "host": "municipal",
+        "notice": "Listed as closed, with no reopening date, by the Cantabria Camino foundation on December 26, 2026.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/albergue-de-requejada",
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a"
+      ]
+    },
+    "node/2968473083": {
+      "set": {
+        "host": "municipal",
+        "notice": "Closed for rebuilding. The town council expects work to restart in early 2027.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/albergue-de-serdio",
+        "https://www.eldiariomontanes.es/region/occidental/albergue-serdio-arreglado-ayuntamiento-tras-echarse-atras-20260921185439-nt.html",
+        "https://contratos.gobierto.es/licitaciones/5262488"
+      ]
+    },
+    "node/11220658653": {
+      "set": {
+        "capacity": 9,
+        "contact": {
+          "phone": "+34697650755",
+          "url": "https://alberguecolombres.com/es/la-casa-de-los-peregrinos-colombres/"
+        },
+        "hours": "Apr-Oct: from 14:30, closed Saturdays and all of August",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ]
+        },
+        "notice": "Closed until about March 20, 2027. In season it also closes every Saturday and all of August.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://alberguecolombres.com/es/la-casa-de-los-peregrinos-colombres/"
+      ]
+    },
+    "way/501050946": {
+      "set": {
+        "host": "municipal",
+        "reservable": true,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/albergues/albergues-de-peregrinos/albergue-de-peregrinos-de-san-esteban-de-leces"
+      ]
+    },
+    "node/3111132782": {
+      "set": {
+        "host": "municipal",
+        "capacity": 56,
+        "hours": "Apr-Oct: 13:00-22:00; Nov-Mar: from 16:00",
+        "contact": {
+          "phone": "+34984703117",
+          "url": "https://aviles.es/albergue-de-peregrinos-pedro-sol%C3%ADs-de-avil%C3%A9s"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://aviles.es/albergue-de-peregrinos-pedro-sol%C3%ADs-de-avil%C3%A9s"
+      ]
+    },
+    "way/195957011": {
+      "set": {
+        "hours": "14:00-20:00",
+        "contact": {
+          "phone": "+34640692591",
+          "url": "https://www.alberguesotodeluina.es/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.alberguesotodeluina.es/"
+      ],
+      "name": "Albergue de Peregrinos de Soto de Luiña"
+    },
+    "way/173075395": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 11,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380581/albergue-de-peregrinos-de-ribadeo",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ]
+    },
+    "way/1185485190": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380582/albergue-de-peregrinos-de-lourenza"
+      ],
+      "name": "Albergue de Peregrinos de Lourenzá"
+    },
+    "node/6194827387": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 23,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380583/albergue-de-peregrinos-de-mondonedo",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ]
+    },
+    "way/377824182": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380580/albergue-de-peregrinos-de-gontan"
+      ]
+    },
+    "node/1414379561": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 43,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380607/albergue-de-peregrinos-de-vilalba",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ],
+      "name": "Albergue de Peregrinos de Vilalba"
+    },
+    "way/378056952": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380577/albergue-de-peregrinos-de-baamonde"
+      ]
+    },
+    "node/495679296": {
+      "set": {
+        "capacity": 20,
+        "hours": "Apr-Oct: from 14:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34683331961",
+          "url": "https://www.csj.org.uk/albergue-san-martn"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.csj.org.uk/albergue-san-martn"
+      ],
+      "name": "Albergue de Peregrinos de Miraz"
+    },
+    "node/6201643685": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 29,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/181011000123/a-cabana",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ],
+      "name": "Albergue de Peregrinos de A Cabana"
+    },
+    "node/3158593831": {
+      "set": {
+        "host": "religious",
+        "capacity": 98,
+        "hours": "13:00-22:00",
+        "reservable": false,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.monasteriodesobrado.org/albergue/"
+      ]
+    },
+    "node/3782603309": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380564/albergue-de-peregrinos-telleira-de-baiuca"
+      ],
+      "name": "Albergue de Peregrinos de Boimorto"
+    },
+    "node/817796887": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 54,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380541/albergue-de-peregrinos-de-arzua",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ],
+      "name": "Albergue de Peregrinos de Arzúa"
     }
   },
+  "added": [
+    {
+      "id": "albergue-de-peon",
+      "name": "Albergue de Peón",
+      "subtype": "hostel",
+      "coordinates": [
+        -5.5579,
+        43.460127
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 30,
+        "hours": "Apr 1-Oct 15",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "reservable": true,
+        "contact": {
+          "phone": "+34616076772",
+          "url": "https://casacapion.es/proyecto-albergue-la-giralda/"
+        },
+        "notice": "About 3 km off the route. The host picks walkers up from the Camino and drives them back in the morning, free of charge, so call ahead.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://casacapion.es/proyecto-albergue-la-giralda/",
+        "https://www.caminosantiago.org/cpperegrino/caminos/albficha.asp?AlbergueId=3412&PoblacionId=4043&CaminoId=3"
+      ]
+    },
+    {
+      "id": "casa-selmo",
+      "name": "Casa Selmo",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -5.79267,
+        43.532043
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 8,
+        "rooms": 4,
+        "contact": {
+          "phone": "+34600551156"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/turismo-rural/casas-de-aldea-compartido/casa-selmo"
+      ]
+    },
+    {
+      "id": "tentempe-peregrino",
+      "name": "Tentempé Peregrino",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -7.214889,
+        43.493417
+      ],
+      "facts": {
+        "host": "private",
+        "reservable": true,
+        "contact": {
+          "phone": "+34610451518",
+          "url": "https://tentempeperegrino.jimdofree.com/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://tentempeperegrino.jimdofree.com/",
+        "https://www.turismo.gal/recurso/-/detalle/170829000464/tentempe-pension?langId=es_ES&tp=67",
+        "https://www.concellodebarreiros.gal/es/turismo/hosteleria/alojamientos/tentempe-peregrino"
+      ]
+    },
+    {
+      "id": "casa-maragata",
+      "name": "Pensión Casa Maragata",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -7.723833,
+        43.245
+      ],
+      "facts": {
+        "host": "private",
+        "rooms": 11,
+        "contact": {
+          "phone": "+34982510402"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.turismo.gal/recurso/-/detalle/16925/casa-maragata?ctre=135&langId=es_ES&tp=67",
+        "https://www.turismo.gal/osdam/filestore/1/9/3/7/2_81d086d0379690b/19372_6059596ec26ec2e.pdf",
+        "https://www.elprogreso.es/articulo/a-chaira/maragatos-moita-historia/202108041400521517800.html"
+      ]
+    },
+    {
+      "id": "witericus-hospedaxe",
+      "name": "Witericus Hospedaxe",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -7.825019,
+        43.132607
+      ],
+      "facts": {
+        "host": "private",
+        "reservable": true,
+        "contact": {
+          "phone": "+34678415728",
+          "url": "https://witericushospedaxe.com/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://witericushospedaxe.com/",
+        "https://www.turismo.gal/osdam/filestore/1/9/3/7/2_81d086d0379690b/19372_6059596ec26ec2e.pdf"
+      ]
+    },
+    {
+      "id": "casa-rebordinos",
+      "name": "Casa Rebordiños",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -7.994417,
+        43.03
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 9,
+        "rooms": 5,
+        "contact": {
+          "phone": "+34981777300"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.turismo.gal/recurso/-/detalle/21352/casa-rebordinos?ctre=134&langId=es_ES&tp=71"
+      ]
+    },
+    {
+      "id": "pension-o-real",
+      "name": "Pensión O Real",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -8.120167,
+        43.015389
+      ],
+      "facts": {
+        "host": "private",
+        "rooms": 9,
+        "reservable": true,
+        "contact": {
+          "phone": "+34659852121",
+          "url": "https://www.casaoreal.com/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.casaoreal.com/",
+        "https://www.turismo.gal/recurso/-/detalle/180309000122/pension-o-real?ctre=135&langId=es_ES&tp=67"
+      ]
+    },
+    {
+      "id": "albergue-idatze-etxea-mendata",
+      "name": "Albergue Municipal Idatze Etxea",
+      "subtype": "hostel",
+      "coordinates": [
+        -2.644056,
+        43.281573
+      ],
+      "facts": {
+        "host": "municipal",
+        "capacity": 36,
+        "contact": {
+          "phone": "+34946257204"
+        },
+        "hours": "Apr 1-Oct 31",
+        "notice": "Closed on Mondays and Tuesdays.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminosantiago.org/cpperegrino/caminos/albficha.asp?AlbergueId=3414&PoblacionId=4048&CaminoId=3"
+      ]
+    },
+    {
+      "id": "albergue-anden-de-novellana",
+      "name": "Albergue Andén de Novellana",
+      "subtype": "hostel",
+      "coordinates": [
+        -6.289385,
+        43.557926
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 18,
+        "reservable": true,
+        "contact": {
+          "phone": "+34644969940",
+          "url": "https://www.alberguenovellana.com/"
+        },
+        "hours": "Mar 1-Nov 15",
+        "notice": "On the coast route, not the hill route our distances follow.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.alberguenovellana.com/",
+        "https://www.caminosantiago.org/cpperegrino/caminos/albficha.asp?AlbergueId=2422&PoblacionId=820&CaminoId=3"
+      ]
+    }
+  ],
+  "stretches": [
+    {
+      "after": "way/49450852",
+      "checkedOn": "2026-12-26",
+      "note": "Izarbide to Markina: the Basque Government's register has only two holiday apartments, at Olatz.",
+      "sources": [
+        "https://opendata.euskadi.eus/contenidos/ds_recursos_turisticos/alojamiento_de_euskadi/opendata/alojamientos.geojson"
+      ]
+    },
+    {
+      "after": "node/2428411114",
+      "checkedOn": "2026-12-26",
+      "note": "Cazanes to Peón: nothing on the federation's list or the regional tourism pages. The albergue at Peón opens from April to October 15.",
+      "sources": [
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a",
+        "https://casacapion.es/proyecto-albergue-la-giralda/"
+      ]
+    },
+    {
+      "after": "way/159260381",
+      "checkedOn": "2026-12-26",
+      "note": "Gijón to El Valle: nothing on the federation's list or the regional tourism pages before Casa Selmo.",
+      "sources": [
+        "https://www.caminosantiago.org/cpperegrino/caminos/ListaBreveAlb.asp?CaminoId=3&kCamino=ES03a",
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/turismo-rural/casas-de-aldea-compartido/casa-selmo"
+      ]
+    },
+    {
+      "after": "way/473551271",
+      "checkedOn": "2026-12-26",
+      "note": "Sa to Vilamartín Grande: nothing in Galicia's lodging register within 3 km of the route.",
+      "sources": [
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+      ]
+    },
+    {
+      "after": "node/3812269767",
+      "checkedOn": "2026-12-26",
+      "note": "Mondoñedo to Gontán: nothing in Galicia's lodging register within 3 km of the route.",
+      "sources": [
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+      ]
+    },
+    {
+      "after": "casa-maragata",
+      "checkedOn": "2026-12-26",
+      "note": "After Casa Maragata until Baamonde: nothing in Galicia's lodging register within 3 km of the route.",
+      "sources": [
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+      ]
+    },
+    {
+      "after": "way/423226094",
+      "checkedOn": "2026-12-26",
+      "note": "Miraz to A Roxica: nothing in Galicia's lodging register within 3 km of the route.",
+      "sources": [
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+      ]
+    },
+    {
+      "after": "node/6201643685",
+      "checkedOn": "2026-12-26",
+      "note": "A Cabana to O Lodeiro: Galicia's lodging register has one house here, let only as a whole.",
+      "sources": [
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+      ]
+    },
+    {
+      "after": "way/1250875902",
+      "checkedOn": "2026-12-26",
+      "note": "Sobrado to Boimorto: Galicia's lodging register has two houses here, let only to groups or as a whole.",
+      "sources": [
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+      ]
+    }
+  ],
   "deadWebsites": [
     "http://centralbilbao.com/a/en/ostatu-in-bilbao/",
     "http://downtownriverhostel.es/",

@@ -1,5 +1,6 @@
 {
   "schemaVersion": "1.0.0",
+  "routeId": "camino-ingles",
   "places": {
     "node/4337988592": {
       "hide": true,
@@ -15,14 +16,275 @@
         "contact": {
           "phone": "+34689233678"
         },
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-26",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 21
       },
       "sources": [
         "https://www.xn--turismodemio-khb.com/es/4960/camino-ingles-a-santiago/-",
-        "https://www.caminosantiago.org/cpperegrino/caminos/ifralbficha.asp?AlbergueId=740&PoblacionId=921&AsociacionId=114&CaminoId=6&Via=albergues.asp"
+        "https://www.caminosantiago.org/cpperegrino/caminos/ifralbficha.asp?AlbergueId=740&PoblacionId=921&AsociacionId=114&CaminoId=6&Via=albergues.asp",
+        "https://www.caminodesantiago.gal/es/recurso/280380557/albergue-de-peregrinos-de-mino",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ]
+    },
+    "node/13032232001": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 60,
+        "contact": {
+          "url": "https://www.caminodesantiago.gal/es/recurso/230705000061/albergue-de-ferrol"
+        },
+        "notice": "Closed since October 19, 2026, with no reopening date announced.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/230705000061/albergue-de-ferrol",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ],
+      "name": "Albergue de Peregrinos de Ferrol"
+    },
+    "way/221671332": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 26,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380558/albergue-de-peregrinos-de-neda",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ],
+      "name": "Albergue de Peregrinos de Neda"
+    },
+    "node/9804430017": {
+      "set": {
+        "capacity": 16,
+        "hours": "13:00-22:30",
+        "reservable": true,
+        "contact": {
+          "url": "https://www.camidesantiago.com/es/albergue-betanzos"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.camidesantiago.com/es/albergue-betanzos"
+      ]
+    },
+    "way/372117602": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 36,
+        "notice": "Closed from October 5, 2026 to February 5, 2027.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380555/albergue-de-peregrinos-casa-da-pescaderia-",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ]
+    },
+    "node/11353605780": {
+      "set": {
+        "subtype": "guesthouse",
+        "host": "private",
+        "rooms": 6,
+        "capacity": 13,
+        "contact": {
+          "phone": "+34619464240",
+          "url": "https://alberguesanlorenzobruma.com/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://alberguesanlorenzobruma.com/"
+      ],
+      "name": "Hostal San Lorenzo de Bruma"
+    },
+    "way/133668418": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 19,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/280380530/albergue-de-peregrinos-hospital-de-bruma",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
+      ],
+      "name": "Albergue de Peregrinos de Bruma"
+    },
+    "node/988266512": {
+      "set": {
+        "host": "private",
+        "rooms": 5,
+        "capacity": 10,
+        "contact": {
+          "phone": "+34675680108",
+          "url": "https://casadonamaria.es/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://casadonamaria.es/es-es/",
+        "https://turismo.ordes.gal/aloxamentos"
+      ],
+      "name": "Casa Rural Dona María"
+    },
+    "node/6600806573": {
+      "set": {
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 44,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/es/recurso/190621000388/albergue-de-peregrinos-de-poulo",
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf"
       ]
     }
   },
+  "added": [
+    {
+      "id": "hostal-brisa-paderne",
+      "name": "Hostal Brisa",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -8.208806,
+        43.335444
+      ],
+      "facts": {
+        "host": "private",
+        "rooms": 5,
+        "contact": {
+          "phone": "+34981782022"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.turismo.gal/recurso/-/detalle/37113/brisa?ctre=135&langId=es_ES&tp=67",
+        "https://concellodepaderne.com/pages/empresas",
+        "https://www.turismo.gal/osdam/filestore/1/9/3/7/2_81d086d0379690b/19372_6059596ec26ec2e.pdf"
+      ]
+    },
+    {
+      "id": "bemar-do-camino",
+      "name": "Bemar do Camiño",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -8.195858,
+        43.315363
+      ],
+      "facts": {
+        "host": "private",
+        "rooms": 5,
+        "reservable": true,
+        "contact": {
+          "phone": "+34881045926",
+          "url": "https://www.bemardocamino.es/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.bemardocamino.es/",
+        "https://www.turismo.gal/osdam/filestore/1/9/3/7/2_81d086d0379690b/19372_6059596ec26ec2e.pdf",
+        "https://www.openstreetmap.org/node/6147317595"
+      ]
+    },
+    {
+      "id": "beche-eco-camp",
+      "name": "Beche Eco-Camp",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -8.309174,
+        43.183219
+      ],
+      "facts": {
+        "host": "private",
+        "rooms": 4,
+        "reservable": true,
+        "contact": {
+          "phone": "+34635601265",
+          "url": "https://www.beche-ecocamp.com/"
+        },
+        "notice": "Rents whole cabins for up to six people, from €135 a night, not single beds.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.beche-ecocamp.com/",
+        "https://www.beche-ecocamp.com/cabanas/",
+        "https://www.caminoingles.gal/experiencias-stelares"
+      ]
+    },
+    {
+      "id": "casa-rural-anton-veiras",
+      "name": "Casa Rural Antón Veiras",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -8.381448,
+        43.07761
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 11,
+        "rooms": 6,
+        "contact": {
+          "phone": "+34981682303",
+          "url": "https://www.casaruralantonveiras.es/"
+        },
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12
+          ]
+        },
+        "notice": "The Galicia tourism board lists it as closed in November.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.casaruralantonveiras.es/",
+        "https://www.turismo.gal/recurso/-/detalle/260298266/casa-rural-anton-veiras?ctre=134&langId=es_ES&tp=71",
+        "https://turismo.ordes.gal/aloxamentos"
+      ]
+    },
+    {
+      "id": "pension-vilanova",
+      "name": "Pensión Vilanova",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -8.441041,
+        42.979649
+      ],
+      "facts": {
+        "host": "private",
+        "reservable": true,
+        "contact": {
+          "phone": "+34630125544",
+          "url": "https://www.pensionvilanova.es/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pensionvilanova.es/",
+        "https://www.turismo.gal/recurso/-/detalle/170518000361/pension-vilanova?ctre=135&langId=es_ES&tp=67"
+      ]
+    }
+  ],
   "deadWebsites": [
     "http://hotelhorreo.net/",
     "http://www.acuariosantiago.com/",

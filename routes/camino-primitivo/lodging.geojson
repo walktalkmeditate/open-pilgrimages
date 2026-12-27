@@ -175,11 +175,15 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/839099174",
-        "capacity": 51,
+        "capacity": 65,
         "contact": {
-          "phone": "+34985228525"
+          "phone": "+34985228525",
+          "url": "https://caminosantiagoastur.com/albergue-de-peregrinos-de-oviedo/"
         },
-        "hours": "Mo-Su 16:00-21:00",
+        "hours": "Jun-Sep: 16:00-22:00; Oct-May: 16:30-21:00",
+        "host": "municipal",
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 510,
@@ -1336,14 +1340,13 @@
         "source": "osm",
         "osmId": "way/484273586",
         "rooms": 72,
-        "contact": {
-          "phone": "+34985255000",
-          "url": "http://www.barcelo.com/BarceloHotels/es_ES/hoteles/Espana/Oviedo/hotel-barcelo-oviedo-cervantes/descripcion-general.aspx"
-        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
+        "contact": {
+          "phone": "+34985255000"
+        },
         "stageIndex": 0,
         "kmFromStart": 1.6,
         "offRouteMeters": 190,
@@ -1620,14 +1623,46 @@
         "source": "osm",
         "osmId": "node/2258342540",
         "host": "municipal",
-        "capacity": 33,
+        "capacity": 16,
         "contact": {
           "phone": "+34985799005"
         },
+        "checkedOn": "2026-12-26",
         "stageIndex": 0,
         "kmFromStart": 12.2,
         "offRouteMeters": 40,
         "locality": "L'Escampleru"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-albergue-villa-palatina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.014132,
+          43.399648
+        ]
+      },
+      "properties": {
+        "routeId": "camino-primitivo",
+        "name": "Albergue Villa Palatina",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "host": "private",
+        "capacity": 30,
+        "hours": "13:00-17:00",
+        "reservable": true,
+        "contact": {
+          "phone": "+34985058097",
+          "url": "https://alberguevillapalatina.com/"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 0,
+        "kmFromStart": 19,
+        "offRouteMeters": 60,
+        "locality": "Paladín"
       }
     },
     {
@@ -1648,7 +1683,7 @@
         "source": "osm",
         "osmId": "node/4380487992",
         "host": "municipal",
-        "capacity": 18,
+        "capacity": 16,
         "contact": {
           "phone": "+34985752766",
           "url": "https://www.ayto-grado.es/"
@@ -1658,7 +1693,20 @@
           "wifi",
           "wheelchair"
         ],
-        "checkedOn": "2024-07-06",
+        "checkedOn": "2026-12-26",
+        "reservable": false,
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "notice": "Closed from November through February. The town council says it opens in March; the association that runs it says April 1.",
         "stageIndex": 0,
         "kmFromStart": 24.6,
         "offRouteMeters": 180,
@@ -1763,15 +1811,46 @@
         "source": "osm",
         "osmId": "way/428636626",
         "host": "municipal",
-        "capacity": 22,
+        "capacity": 20,
         "contact": {
           "phone": "+34670596854",
-          "url": "https://www.ayto-grado.es/"
+          "url": "https://www.ayto-grado.es/donde-dormir"
         },
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 1,
         "kmFromStart": 27.9,
         "offRouteMeters": 630,
         "locality": "San Xuan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-albergue-cabrunana",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.121997,
+          43.39823
+        ]
+      },
+      "properties": {
+        "routeId": "camino-primitivo",
+        "name": "Albergue de Peregrinos de Cabruñana",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "host": "municipal",
+        "capacity": 18,
+        "reservable": true,
+        "contact": {
+          "phone": "+34672026177"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 1,
+        "kmFromStart": 30.9,
+        "offRouteMeters": 1220,
+        "locality": "Cabruñana"
       }
     },
     {
@@ -1951,6 +2030,7 @@
         "contact": {
           "phone": "+34985832279"
         },
+        "checkedOn": "2026-12-26",
         "stageIndex": 2,
         "kmFromStart": 47.2,
         "offRouteMeters": 240,
@@ -2467,11 +2547,13 @@
         "source": "osm",
         "osmId": "node/826805568",
         "host": "municipal",
-        "capacity": 38,
+        "capacity": 24,
         "rooms": 1,
         "contact": {
           "phone": "+34985801067"
         },
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 2,
         "kmFromStart": 66.5,
         "offRouteMeters": 120,
@@ -2597,6 +2679,34 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-pension-casa-vicente",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.475591,
+          43.31784
+        ]
+      },
+      "properties": {
+        "routeId": "camino-primitivo",
+        "name": "Pensión Casa Vicente",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "capacity": 14,
+        "contact": {
+          "phone": "+34985901109"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 73.9,
+        "offRouteMeters": 1640,
+        "locality": "El Peligro"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-node3726944725",
       "geometry": {
         "type": "Point",
@@ -2708,6 +2818,8 @@
         "contact": {
           "phone": "+34985801067"
         },
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 3,
         "kmFromStart": 82.9,
         "offRouteMeters": 90,
@@ -2815,6 +2927,7 @@
         "contact": {
           "phone": "+34637190192"
         },
+        "checkedOn": "2026-12-26",
         "stageIndex": 3,
         "kmFromStart": 94.9,
         "offRouteMeters": 40,
@@ -2955,10 +3068,12 @@
         "contact": {
           "phone": "+34637190192"
         },
+        "checkedOn": "2026-12-26",
         "stageIndex": 4,
         "kmFromStart": 97.9,
         "offRouteMeters": 100,
-        "locality": "Las Viñas"
+        "locality": "Las Viñas",
+        "nextBedCheckedOn": "2026-12-26"
       }
     },
     {
@@ -2988,7 +3103,7 @@
         "amenities": [
           "wifi"
         ],
-        "checkedOn": "2024-06-12",
+        "checkedOn": "2026-12-26",
         "stageIndex": 4,
         "kmFromStart": 112.5,
         "offRouteMeters": 10,
@@ -3083,6 +3198,9 @@
         "amenities": [
           "wheelchair"
         ],
+        "host": "private",
+        "notice": "Closed until further notice, according to its own website on December 26, 2026.",
+        "checkedOn": "2026-12-26",
         "stageIndex": 4,
         "kmFromStart": 112.9,
         "offRouteMeters": 20,
@@ -3111,6 +3229,9 @@
         "contact": {
           "phone": "+34639451660"
         },
+        "host": "municipal",
+        "notice": "Closed for renovation, with no reopening date announced as of December 26, 2026.",
+        "checkedOn": "2026-12-26",
         "stageIndex": 5,
         "kmFromStart": 116.9,
         "offRouteMeters": 10,
@@ -3144,7 +3265,8 @@
         "stageIndex": 4,
         "kmFromStart": 116.9,
         "offRouteMeters": 20,
-        "locality": "A Mesa"
+        "locality": "A Mesa",
+        "nextBedCheckedOn": "2026-12-26"
       }
     },
     {
@@ -3231,16 +3353,16 @@
         "source": "osm",
         "osmId": "node/2870893318",
         "host": "municipal",
-        "capacity": 51,
+        "capacity": 28,
         "rooms": 14,
         "contact": {
-          "phone": "+34985228525",
-          "url": "http://www.caminosantiagoastur.com/"
+          "url": "https://grandasdesalime.es/index.php?M1=3&M2=62"
         },
         "amenities": [
           "laundry",
           "wheelchair"
         ],
+        "checkedOn": "2026-12-26",
         "stageIndex": 5,
         "kmFromStart": 133,
         "offRouteMeters": 220,
@@ -3397,7 +3519,7 @@
       },
       "properties": {
         "routeId": "camino-primitivo",
-        "name": "Hotel Castro ChaoSaMartín",
+        "name": "Hotel Castro Chao Samartín",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -3408,7 +3530,8 @@
         "stageIndex": 6,
         "kmFromStart": 138.9,
         "offRouteMeters": 10,
-        "locality": "Castro"
+        "locality": "Castro",
+        "nextBedCheckedOn": "2026-12-26"
       }
     },
     {
@@ -3552,7 +3675,7 @@
       },
       "properties": {
         "routeId": "camino-primitivo",
-        "name": "Albergue de Peregrinos Ramón Rodríguez",
+        "name": "Albergue de Peregrinos Casa de Pasarín",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -3567,6 +3690,10 @@
           "kitchen",
           "laundry"
         ],
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "checkedOn": "2026-12-26",
         "stageIndex": 7,
         "kmFromStart": 160.2,
         "offRouteMeters": 20,
@@ -3687,7 +3814,8 @@
           "laundry",
           "breakfast",
           "dinner"
-        ]
+        ],
+        "nextBedCheckedOn": "2026-12-26"
       }
     },
     {
@@ -3707,7 +3835,7 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/310291643",
-        "capacity": 22,
+        "capacity": 21,
         "rooms": 2,
         "contact": {
           "phone": "+34636947117",
@@ -3716,6 +3844,10 @@
         "amenities": [
           "kitchen"
         ],
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "checkedOn": "2026-12-26",
         "stageIndex": 7,
         "kmFromStart": 184.6,
         "offRouteMeters": 20,
@@ -3792,7 +3924,7 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/310291642",
-        "capacity": 34,
+        "capacity": 33,
         "rooms": 3,
         "contact": {
           "phone": "+34699832747"
@@ -3801,6 +3933,9 @@
         "amenities": [
           "wheelchair"
         ],
+        "host": "public",
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 8,
         "kmFromStart": 192.2,
         "offRouteMeters": 20,
@@ -3870,6 +4005,38 @@
         "kmFromStart": 199.1,
         "offRouteMeters": 10,
         "locality": "Vilar de Cas"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-rectoral-de-romean",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.431472,
+          43.007583
+        ]
+      },
+      "properties": {
+        "routeId": "camino-primitivo",
+        "name": "Albergue Rectoral de Romeán",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "host": "private",
+        "capacity": 20,
+        "reservable": true,
+        "contact": {
+          "phone": "+34982199872",
+          "url": "https://www.rectoralderomean.com/"
+        },
+        "notice": "In San Pedro de Romeán, 1.3 km off the route by a signposted detour.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 8,
+        "kmFromStart": 203.2,
+        "offRouteMeters": 1130,
+        "locality": "O Tellado",
+        "nextBedCheckedOn": "2026-12-26"
       }
     },
     {
@@ -3959,29 +4126,6 @@
         "stageIndex": 8,
         "kmFromStart": 214.5,
         "offRouteMeters": 260,
-        "locality": "Lugo"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node4418882489",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.5517396,
-          43.0142081
-        ]
-      },
-      "properties": {
-        "routeId": "camino-primitivo",
-        "name": "apartment",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "source": "osm",
-        "osmId": "node/4418882489",
-        "stageIndex": 8,
-        "kmFromStart": 214.5,
-        "offRouteMeters": 290,
         "locality": "Lugo"
       }
     },
@@ -4294,7 +4438,7 @@
       },
       "properties": {
         "routeId": "camino-primitivo",
-        "name": "Pilgrims Hostel",
+        "name": "Albergue de Peregrinos de Lugo",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -4303,13 +4447,15 @@
           "es": "Albergue de peregrinos Municipal de Lugo",
           "gl": "Albergue de pelegrins Municipal de Lugo"
         },
-        "host": "municipal",
-        "capacity": 42,
+        "host": "public",
+        "capacity": 41,
         "rooms": 3,
         "hours": "13:00-22:00",
         "amenities": [
           "wheelchair"
         ],
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 8,
         "kmFromStart": 215,
         "offRouteMeters": 30,
@@ -4622,7 +4768,39 @@
         "stageIndex": 9,
         "kmFromStart": 219.9,
         "offRouteMeters": 830,
-        "locality": "Bela Vista"
+        "locality": "Bela Vista",
+        "nextBedCheckedOn": "2026-12-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-ecocamp-san-roman",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.739056,
+          42.954833
+        ]
+      },
+      "properties": {
+        "routeId": "camino-primitivo",
+        "name": "EcoCamp San Román",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "capacity": 20,
+        "reservable": true,
+        "contact": {
+          "phone": "+34982147212",
+          "url": "https://suitesnature.com/ecocamps/san-roman/"
+        },
+        "notice": "Cabins with their own bathrooms; no tent pitches are offered.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 10,
+        "kmFromStart": 234.7,
+        "offRouteMeters": 50,
+        "locality": "San Romao"
       }
     },
     {
@@ -4673,7 +4851,7 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/589592740",
-        "host": "municipal",
+        "host": "public",
         "capacity": 12,
         "rooms": 2,
         "contact": {
@@ -4683,7 +4861,8 @@
         "amenities": [
           "wifi"
         ],
-        "checkedOn": "2024-08-14",
+        "checkedOn": "2026-12-26",
+        "reservable": false,
         "stageIndex": 10,
         "kmFromStart": 235.5,
         "offRouteMeters": 0,
@@ -4922,13 +5101,15 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/2870961271",
-        "host": "municipal",
+        "host": "public",
         "capacity": 35,
         "rooms": 3,
         "hours": "13:00-22:00",
         "amenities": [
           "wheelchair"
         ],
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "contact": {
           "phone": "+34609669057"
         },
@@ -5487,7 +5668,7 @@
         "source": "osm",
         "osmId": "node/476505169",
         "host": "public",
-        "capacity": 140,
+        "capacity": 138,
         "rooms": 6,
         "contact": {
           "phone": "+34660396822",
@@ -5498,6 +5679,8 @@
           "kitchen",
           "laundry"
         ],
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 10,
         "kmFromStart": 262.9,
         "offRouteMeters": 270,

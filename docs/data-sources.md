@@ -265,7 +265,9 @@ The series itself is the Omotenashi Network's Henro Ambassador certificates (200
 
 Prices are ranges in `logistics.accommodationPrices`, taken from hosts' own published tariffs or an official one, each with its currency, date and sources. A price far outside the rest is named in the note, not used to stretch the range.
 
-Facts come from the host, the council, the regional government, an official tourism body or a pilgrim association. Do not copy from directories whose terms reserve their listings, such as Gronze or a booking site.
+Facts come from the host, the council, the regional government, an official tourism body or a pilgrim association. Do not copy from directories whose terms reserve their listings, such as Gronze or a booking site. Galicia's own lodging register is CC BY-SA 4.0, which does not mix with ODbL: read it to check whether a stretch is empty, but take no value from it.
+
+Credit is due under CC BY 4.0 to the Federación Española de Asociaciones de Amigos del Camino de Santiago, to Turismo Asturias (Principado de Asturias) and to Open Data Euskadi (Basque Government), and each has a `provenance` entry on the routes that use it.
 
 **Refreshing:** run `check-lodging-links`, then `build-lodging`, for each route. Notices carry dates, so read every one again at the start of each season.
 

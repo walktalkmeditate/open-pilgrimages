@@ -346,6 +346,26 @@
   "provenance": {
     "sources": [
       {
+        "name": "Federación Española de Asociaciones de Amigos del Camino de Santiago",
+        "url": "https://www.caminosantiago.org/",
+        "license": "CC-BY-4.0",
+        "dataTypes": [
+          "lodging"
+        ],
+        "accessDate": "2026-12-26",
+        "notes": "Beds, seasons and positions of the albergues it lists, each cited in lodging.curated.json, and its list of albergues for the stretches confirmed to have none."
+      },
+      {
+        "name": "Turismo Asturias, Principado de Asturias",
+        "url": "https://www.turismoasturias.es/",
+        "license": "CC-BY-4.0",
+        "dataTypes": [
+          "lodging"
+        ],
+        "accessDate": "2026-12-26",
+        "notes": "Details of the lodging whose pages are cited in lodging.curated.json."
+      },
+      {
         "name": "OpenStreetMap",
         "url": "https://www.openstreetmap.org/relation/19298101",
         "license": "ODbL-1.0",

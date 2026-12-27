@@ -236,11 +236,12 @@
         "rooms": 3,
         "contact": {
           "phone": "+34640361640",
-          "url": "https://irunsantiago.com/"
+          "url": "https://irunsantiago.com/albergue/"
         },
-        "hours": "Mar-Oct",
+        "hours": "Feb 1-Nov 30: 16:00-22:00",
         "seasonalAvailability": {
           "openMonths": [
+            2,
             3,
             4,
             5,
@@ -248,12 +249,15 @@
             7,
             8,
             9,
-            10
+            10,
+            11
           ]
         },
         "amenities": [
           "wifi"
         ],
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 0,
         "kmFromStart": 1.2,
         "offRouteMeters": 40,
@@ -5133,8 +5137,12 @@
         "source": "osm",
         "osmId": "node/13593970965",
         "contact": {
-          "phone": "+34688631535"
+          "phone": "+34688631535",
+          "url": "https://zumaia.eus/es/turismo/zumaia-turismo/patrimonio/camino-de-santiago-en-zumaia/albergue"
         },
+        "host": "municipal",
+        "notice": "Open only in summer. The town council gives no dates.",
+        "checkedOn": "2026-12-26",
         "stageIndex": 2,
         "kmFromStart": 56.3,
         "offRouteMeters": 0,
@@ -5458,7 +5466,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Erromesen aterpetxea",
+        "name": "Albergue de Peregrinos Geltokia",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -5471,7 +5479,13 @@
         "amenities": [
           "wifi"
         ],
-        "checkedOn": "2025-07-06",
+        "checkedOn": "2026-12-26",
+        "capacity": 56,
+        "reservable": false,
+        "contact": {
+          "phone": "+34943192452",
+          "url": "https://www.deba.eus/es/turismo/organiza-tu-estancia/camino-de-santiago"
+        },
         "stageIndex": 3,
         "kmFromStart": 68,
         "offRouteMeters": 40,
@@ -5577,7 +5591,8 @@
         "checkedOn": "2026-06-11",
         "stageIndex": 3,
         "kmFromStart": 72.8,
-        "offRouteMeters": 10
+        "offRouteMeters": 10,
+        "nextBedCheckedOn": "2026-12-26"
       }
     },
     {
@@ -5646,7 +5661,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Erromesen aterpetxea",
+        "name": "Albergue de Peregrinos de Markina",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -5656,11 +5671,28 @@
           "eu": "Erromesen aterpetxea"
         },
         "contact": {
+          "phone": "+34609031526",
           "url": "https://www.hosvobi.org/albergues/markina-xemein/"
         },
         "amenities": [
           "wifi"
         ],
+        "capacity": 40,
+        "hours": "Mar 13-Oct 18: 15:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 4,
         "kmFromStart": 92.1,
         "offRouteMeters": 10,
@@ -5746,6 +5778,10 @@
         "contact": {
           "url": "https://monasteriozenarruza.net"
         },
+        "host": "religious",
+        "capacity": 28,
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 4,
         "kmFromStart": 99.6,
         "offRouteMeters": 30,
@@ -5776,6 +5812,47 @@
         "stageIndex": 4,
         "kmFromStart": 105.7,
         "offRouteMeters": 150
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-albergue-idatze-etxea-mendata",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.644056,
+          43.281573
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Albergue Municipal Idatze Etxea",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "host": "municipal",
+        "capacity": 36,
+        "contact": {
+          "phone": "+34946257204"
+        },
+        "hours": "Apr 1-Oct 31",
+        "notice": "Closed on Mondays and Tuesdays.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 108.9,
+        "offRouteMeters": 750,
+        "locality": "Mendata"
       }
     },
     {
@@ -5813,7 +5890,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Gernika's Hostel",
+        "name": "Albergue Juvenil de Gernika",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -5825,6 +5902,9 @@
         "contact": {
           "phone": "+34944650775"
         },
+        "host": "municipal",
+        "notice": "Temporarily closed, with no reopening date given, according to the Basque Government on December 26, 2026.",
+        "checkedOn": "2026-12-26",
         "stageIndex": 4,
         "kmFromStart": 116.6,
         "offRouteMeters": 160,
@@ -6068,6 +6148,25 @@
           "es": "Albergue de Peregrinos de Larrabetzu",
           "eu": "Larrabetzuko erromesen aterpetxea"
         },
+        "capacity": 20,
+        "hours": "Apr 1-Oct 18: 15:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34609031526",
+          "url": "https://www.hosvobi.org/albergues/larrabetzu/"
+        },
+        "checkedOn": "2026-12-26",
         "stageIndex": 5,
         "kmFromStart": 133.7,
         "offRouteMeters": 10,
@@ -6086,18 +6185,30 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue de Peregrinos",
+        "name": "Albergue de Peregrinos de Lezama",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/492715584",
         "capacity": 20,
         "contact": {
-          "phone": "+34686794389"
+          "phone": "+34609031526",
+          "url": "https://www.hosvobi.org/albergues/lezama/"
         },
         "amenities": [
           "laundry"
         ],
+        "hours": "Jun 1-Sep 30: 15:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 6,
         "kmFromStart": 137.2,
         "offRouteMeters": 140,
@@ -6244,11 +6355,27 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue de peregrinos",
+        "name": "Albergue de Peregrinos de Bilbao",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/376262166",
+        "capacity": 60,
+        "hours": "Jun 1-Sep 30: 15:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34687529627",
+          "url": "https://www.caminobizkaia.net/albergues/"
+        },
+        "checkedOn": "2026-12-26",
         "stageIndex": 6,
         "kmFromStart": 146.6,
         "offRouteMeters": 200,
@@ -6352,29 +6479,6 @@
         "stageIndex": 6,
         "kmFromStart": 147.1,
         "offRouteMeters": 690,
-        "locality": "Bilbao"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node4847061832",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9190096,
-          43.2593563
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Albergue de Peregrinos Santa Cruz de Begoña",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/4847061832",
-        "stageIndex": 6,
-        "kmFromStart": 147.2,
-        "offRouteMeters": 30,
         "locality": "Bilbao"
       }
     },
@@ -8686,6 +8790,22 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/6612955137",
+        "capacity": 16,
+        "hours": "Jun 1-Sep 30: 15:00-21:30",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34687529627",
+          "url": "https://www.caminobizkaia.net/albergues/"
+        },
+        "checkedOn": "2026-12-26",
         "stageIndex": 7,
         "kmFromStart": 159.3,
         "offRouteMeters": 220,
@@ -8953,14 +9073,25 @@
         "osmId": "node/6612989598",
         "capacity": 30,
         "contact": {
-          "phone": "+34944729320",
-          "url": "https://www.portugalete.org/es-ES/Turismo/Dondedormir/Paginas/Pensiones_Alberguemunicipal.aspx"
+          "phone": "+34687529627",
+          "url": "https://www.caminobizkaia.net/albergues/"
         },
         "amenities": [
           "wifi",
           "kitchen",
           "laundry"
         ],
+        "hours": "Jun 1-Sep 30: 15:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 7,
         "kmFromStart": 167.1,
         "offRouteMeters": 270,
@@ -9217,11 +9348,30 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue de pelegrinos",
+        "name": "Albergue de Peregrinos de Pobeña",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/189602290",
+        "capacity": 40,
+        "hours": "Apr 1-Oct 18: 15:00-22:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "reservable": false,
+        "contact": {
+          "phone": "+34609031526",
+          "url": "https://www.hosvobi.org/albergues/pobena-muskiz/"
+        },
+        "checkedOn": "2026-12-26",
         "stageIndex": 8,
         "kmFromStart": 179.1,
         "offRouteMeters": 290,
@@ -9601,7 +9751,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue de Peregrinos",
+        "name": "Albergue de Peregrinos de Castro-Urdiales",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -9615,6 +9765,20 @@
           "kitchen"
         ],
         "reservable": false,
+        "hours": "Mar 27-Nov 1: 14:00-20:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-26",
         "stageIndex": 9,
         "kmFromStart": 200.8,
         "offRouteMeters": 20,
@@ -9803,6 +9967,8 @@
         "contact": {
           "phone": "+34942850061"
         },
+        "notice": "Temporarily closed, with no reopening date given, as of December 26, 2026.",
+        "checkedOn": "2026-12-26",
         "stageIndex": 9,
         "kmFromStart": 212.3,
         "offRouteMeters": 190,
@@ -9863,6 +10029,8 @@
           "kitchen",
           "laundry"
         ],
+        "notice": "Closed from October 31, 2026 to April 1, 2027.",
+        "checkedOn": "2026-12-26",
         "stageIndex": 9,
         "kmFromStart": 223.2,
         "offRouteMeters": 20,
@@ -10666,6 +10834,9 @@
         "contact": {
           "phone": "+34942621122"
         },
+        "capacity": 70,
+        "reservable": true,
+        "checkedOn": "2026-12-26",
         "stageIndex": 10,
         "kmFromStart": 257.6,
         "offRouteMeters": 20
@@ -11745,14 +11916,15 @@
         "osmId": "node/4124212961",
         "capacity": 38,
         "contact": {
-          "phone": "+34942219747"
+          "phone": "+34942219747",
+          "url": "https://www.caminolebaniego.com/informacion-ultil-para-el-peregrino/albergues/albergues-del-camino-del-norte/santos-martires"
         },
         "amenities": [
           "wifi",
           "kitchen",
           "laundry"
         ],
-        "checkedOn": "2026-04-08",
+        "checkedOn": "2026-12-26",
         "stageIndex": 12,
         "kmFromStart": 277.5,
         "offRouteMeters": 130,
@@ -13065,6 +13237,8 @@
         "contact": {
           "phone": "+34942583708"
         },
+        "notice": "Listed as closed, with no reopening date, by the Cantabria Camino foundation on December 26, 2026.",
+        "checkedOn": "2026-12-26",
         "stageIndex": 12,
         "kmFromStart": 304.4,
         "offRouteMeters": 70,
@@ -15146,6 +15320,9 @@
         "amenities": [
           "wifi"
         ],
+        "host": "municipal",
+        "notice": "Closed for rebuilding. The town council expects work to restart in early 2027.",
+        "checkedOn": "2026-12-26",
         "stageIndex": 14,
         "kmFromStart": 354.8,
         "offRouteMeters": 120,
@@ -15315,6 +15492,19 @@
           "breakfast",
           "dinner"
         ],
+        "hours": "Apr-Oct: from 14:30, closed Saturdays and all of August",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ]
+        },
+        "notice": "Closed until about March 20, 2027. In season it also closes every Saturday and all of August.",
+        "checkedOn": "2026-12-26",
         "stageIndex": 15,
         "kmFromStart": 363.9,
         "offRouteMeters": 280,
@@ -18360,7 +18550,9 @@
           "laundry",
           "breakfast"
         ],
-        "checkedOn": "2025-03-07",
+        "checkedOn": "2026-12-26",
+        "host": "municipal",
+        "reservable": true,
         "stageIndex": 17,
         "kmFromStart": 421.1,
         "offRouteMeters": 240,
@@ -19319,7 +19511,51 @@
         "stageIndex": 19,
         "kmFromStart": 457.6,
         "offRouteMeters": 820,
-        "locality": "Cazanes"
+        "locality": "Cazanes",
+        "nextBedCheckedOn": "2026-12-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-albergue-de-peon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.5579,
+          43.460127
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Albergue de Peón",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "host": "private",
+        "capacity": 30,
+        "hours": "Apr 1-Oct 15",
+        "reservable": true,
+        "contact": {
+          "phone": "+34616076772",
+          "url": "https://casacapion.es/proyecto-albergue-la-giralda/"
+        },
+        "notice": "About 3 km off the route. The host picks walkers up from the Camino and drives them back in the morning, free of charge, so call ahead.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 19,
+        "kmFromStart": 468.9,
+        "offRouteMeters": 3180,
+        "locality": "Santecía"
       }
     },
     {
@@ -20460,7 +20696,37 @@
         "stageIndex": 20,
         "kmFromStart": 486.5,
         "offRouteMeters": 210,
-        "locality": "Gijón"
+        "locality": "Gijón",
+        "nextBedCheckedOn": "2026-12-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-casa-selmo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.79267,
+          43.532043
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Casa Selmo",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "capacity": 8,
+        "rooms": 4,
+        "contact": {
+          "phone": "+34600551156"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 20,
+        "kmFromStart": 496.5,
+        "offRouteMeters": 410,
+        "locality": "Zancornio"
       }
     },
     {
@@ -20609,12 +20875,16 @@
         "capacity": 56,
         "rooms": 1,
         "contact": {
+          "phone": "+34984703117",
           "url": "https://aviles.es/albergue-de-peregrinos-pedro-sol%C3%ADs-de-avil%C3%A9s"
         },
         "amenities": [
           "kitchen",
           "laundry"
         ],
+        "host": "municipal",
+        "hours": "Apr-Oct: 13:00-22:00; Nov-Mar: from 16:00",
+        "checkedOn": "2026-12-26",
         "stageIndex": 20,
         "kmFromStart": 508.8,
         "offRouteMeters": 60,
@@ -21717,7 +21987,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue de Peregrinos",
+        "name": "Albergue de Peregrinos de Soto de Luiña",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -21727,12 +21997,15 @@
         },
         "capacity": 40,
         "contact": {
-          "phone": "+34640692591"
+          "phone": "+34640692591",
+          "url": "https://www.alberguesotodeluina.es/"
         },
         "amenities": [
           "wifi",
           "laundry"
         ],
+        "hours": "14:00-20:00",
+        "checkedOn": "2026-12-26",
         "stageIndex": 23,
         "kmFromStart": 548,
         "offRouteMeters": 40,
@@ -21791,6 +22064,51 @@
         "kmFromStart": 549.2,
         "offRouteMeters": 10,
         "locality": "Llanurrozu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-albergue-anden-de-novellana",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.289385,
+          43.557926
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Albergue Andén de Novellana",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "host": "private",
+        "capacity": 18,
+        "reservable": true,
+        "contact": {
+          "phone": "+34644969940",
+          "url": "https://www.alberguenovellana.com/"
+        },
+        "hours": "Mar 1-Nov 15",
+        "notice": "On the coast route, not the hill route our distances follow.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 23,
+        "kmFromStart": 553.5,
+        "offRouteMeters": 1480,
+        "locality": "Castañeras"
       }
     },
     {
@@ -23214,7 +23532,7 @@
         "source": "osm",
         "osmId": "way/173075395",
         "host": "public",
-        "capacity": 10,
+        "capacity": 11,
         "contact": {
           "phone": "+34648931930",
           "url": "https://www.alberguescaminosantiago.com/camino-del-norte/albergues/galicia/albergue-peregrinos-xunta-galicia-ribadeo/"
@@ -23222,6 +23540,9 @@
         "amenities": [
           "wifi"
         ],
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "checkedOn": "2026-12-26",
         "stageIndex": 26,
         "kmFromStart": 632.4,
         "offRouteMeters": 100,
@@ -23875,7 +24196,37 @@
         "stageIndex": 27,
         "kmFromStart": 642,
         "offRouteMeters": 160,
-        "locality": "Sa"
+        "locality": "Sa",
+        "nextBedCheckedOn": "2026-12-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-tentempe-peregrino",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.214889,
+          43.493417
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Tentempé Peregrino",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "reservable": true,
+        "contact": {
+          "phone": "+34610451518",
+          "url": "https://tentempeperegrino.jimdofree.com/"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 27,
+        "kmFromStart": 651.8,
+        "offRouteMeters": 10,
+        "locality": "Vilamartín Grande"
       }
     },
     {
@@ -23970,11 +24321,15 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue de Peregrinos da Gracia",
+        "name": "Albergue de Peregrinos de Lourenzá",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/1185485190",
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "checkedOn": "2026-12-26",
         "stageIndex": 28,
         "kmFromStart": 661.2,
         "offRouteMeters": 30,
@@ -24165,7 +24520,7 @@
         "source": "osm",
         "osmId": "node/6194827387",
         "host": "public",
-        "capacity": 28,
+        "capacity": 23,
         "rooms": 2,
         "contact": {
           "phone": "+34658652403",
@@ -24178,7 +24533,8 @@
           "laundry",
           "wheelchair"
         ],
-        "checkedOn": "2023-10-01",
+        "checkedOn": "2026-12-26",
+        "reservable": false,
         "stageIndex": 29,
         "kmFromStart": 670.2,
         "offRouteMeters": 180,
@@ -24228,7 +24584,8 @@
         "stageIndex": 29,
         "kmFromStart": 672.5,
         "offRouteMeters": 10,
-        "locality": "Maariz"
+        "locality": "Maariz",
+        "nextBedCheckedOn": "2026-12-26"
       }
     },
     {
@@ -24257,6 +24614,10 @@
           "kitchen",
           "laundry"
         ],
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "checkedOn": "2026-12-26",
         "stageIndex": 29,
         "kmFromStart": 685.7,
         "offRouteMeters": 20,
@@ -24453,13 +24814,13 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue Municipal de Vilaba",
+        "name": "Albergue de Peregrinos de Vilalba",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/1414379561",
-        "host": "municipal",
-        "capacity": 48,
+        "host": "public",
+        "capacity": 43,
         "rooms": 3,
         "contact": {
           "phone": "+34649900391"
@@ -24469,6 +24830,9 @@
           "kitchen",
           "laundry"
         ],
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "checkedOn": "2026-12-26",
         "stageIndex": 30,
         "kmFromStart": 704.9,
         "offRouteMeters": 40,
@@ -24721,6 +25085,35 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-casa-maragata",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.723833,
+          43.245
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Pensión Casa Maragata",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "rooms": 11,
+        "contact": {
+          "phone": "+34982510402"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 31,
+        "kmFromStart": 715.2,
+        "offRouteMeters": 40,
+        "locality": "Carlete",
+        "nextBedCheckedOn": "2026-12-26"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-way378056952",
       "geometry": {
         "type": "Point",
@@ -24749,7 +25142,8 @@
           "laundry",
           "wheelchair"
         ],
-        "checkedOn": "2023-10-02",
+        "checkedOn": "2026-12-26",
+        "reservable": false,
         "stageIndex": 32,
         "kmFromStart": 725.8,
         "offRouteMeters": 20,
@@ -24843,6 +25237,35 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-witericus-hospedaxe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.825019,
+          43.132607
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Witericus Hospedaxe",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "reservable": true,
+        "contact": {
+          "phone": "+34678415728",
+          "url": "https://witericushospedaxe.com/"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 32,
+        "kmFromStart": 735,
+        "offRouteMeters": 200,
+        "locality": "Leocadia"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-node3814718314",
       "geometry": {
         "type": "Point",
@@ -24880,20 +25303,34 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue de Peregrinos",
+        "name": "Albergue de Peregrinos de Miraz",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/495679296",
-        "capacity": 32,
+        "capacity": 20,
         "contact": {
-          "phone": "+34683331961"
+          "phone": "+34683331961",
+          "url": "https://www.csj.org.uk/albergue-san-martn"
         },
-        "hours": "Mo-Su 15:00-22:30",
+        "hours": "Apr-Oct: from 14:00",
         "amenities": [
           "kitchen",
           "laundry"
         ],
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 32,
         "kmFromStart": 740.6,
         "offRouteMeters": 20,
@@ -24920,7 +25357,8 @@
         "stageIndex": 32,
         "kmFromStart": 741,
         "offRouteMeters": 50,
-        "locality": "As Laxes"
+        "locality": "As Laxes",
+        "nextBedCheckedOn": "2026-12-26"
       }
     },
     {
@@ -24963,15 +25401,50 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue",
+        "name": "Albergue de Peregrinos de A Cabana",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/6201643685",
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "capacity": 29,
+        "checkedOn": "2026-12-26",
         "stageIndex": 32,
         "kmFromStart": 751.1,
         "offRouteMeters": 180,
-        "locality": "A Cabana"
+        "locality": "A Cabana",
+        "nextBedCheckedOn": "2026-12-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-casa-rebordinos",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.994417,
+          43.03
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Casa Rebordiños",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "capacity": 9,
+        "rooms": 5,
+        "contact": {
+          "phone": "+34981777300"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 32,
+        "kmFromStart": 763,
+        "offRouteMeters": 800,
+        "locality": "O Lodeiro"
       }
     },
     {
@@ -25015,7 +25488,7 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/3158593831",
-        "capacity": 120,
+        "capacity": 98,
         "contact": {
           "phone": "+34620710895",
           "url": "https://www.monasteriodesobrado.org/index.php/bienvenido/albergue/"
@@ -25023,7 +25496,10 @@
         "amenities": [
           "kitchen"
         ],
-        "checkedOn": "2025-04-13",
+        "checkedOn": "2026-12-26",
+        "host": "religious",
+        "hours": "13:00-22:00",
+        "reservable": false,
         "stageIndex": 32,
         "kmFromStart": 765.5,
         "offRouteMeters": 150,
@@ -25054,7 +25530,38 @@
         "stageIndex": 32,
         "kmFromStart": 765.6,
         "offRouteMeters": 10,
-        "locality": "Sobrado"
+        "locality": "Sobrado",
+        "nextBedCheckedOn": "2026-12-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-pension-o-real",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.120167,
+          43.015389
+        ]
+      },
+      "properties": {
+        "routeId": "camino-norte",
+        "name": "Pensión O Real",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "host": "private",
+        "rooms": 9,
+        "reservable": true,
+        "contact": {
+          "phone": "+34659852121",
+          "url": "https://www.casaoreal.com/"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 33,
+        "kmFromStart": 775.7,
+        "offRouteMeters": 30,
+        "locality": "O Cruceiro"
       }
     },
     {
@@ -25069,7 +25576,7 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue Boimorto",
+        "name": "Albergue de Peregrinos de Boimorto",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -25083,6 +25590,10 @@
           "kitchen",
           "laundry"
         ],
+        "host": "public",
+        "reservable": false,
+        "hours": "13:00-22:00",
+        "checkedOn": "2026-12-26",
         "stageIndex": 33,
         "kmFromStart": 776.2,
         "offRouteMeters": 140,
@@ -26034,13 +26545,13 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Albergue Municipal de Arzúa",
+        "name": "Albergue de Peregrinos de Arzúa",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/817796887",
         "host": "public",
-        "capacity": 48,
+        "capacity": 54,
         "contact": {
           "phone": "+34981787509"
         },
@@ -26048,6 +26559,8 @@
         "amenities": [
           "wheelchair"
         ],
+        "reservable": false,
+        "checkedOn": "2026-12-26",
         "stageIndex": 33,
         "kmFromStart": 787.6,
         "offRouteMeters": 300,

@@ -368,6 +368,36 @@
   "provenance": {
     "sources": [
       {
+        "name": "Federación Española de Asociaciones de Amigos del Camino de Santiago",
+        "url": "https://www.caminosantiago.org/",
+        "license": "CC-BY-4.0",
+        "dataTypes": [
+          "lodging"
+        ],
+        "accessDate": "2026-12-26",
+        "notes": "Beds, seasons and positions of the albergues it lists, each cited in lodging.curated.json, and its list of albergues for the stretches confirmed to have none."
+      },
+      {
+        "name": "Turismo Asturias, Principado de Asturias",
+        "url": "https://www.turismoasturias.es/",
+        "license": "CC-BY-4.0",
+        "dataTypes": [
+          "lodging"
+        ],
+        "accessDate": "2026-12-26",
+        "notes": "Details of the lodging whose pages are cited in lodging.curated.json."
+      },
+      {
+        "name": "Open Data Euskadi, Basque Government: accommodation register",
+        "url": "https://opendata.euskadi.eus/contenidos/ds_recursos_turisticos/alojamiento_de_euskadi/opendata/alojamientos.geojson",
+        "license": "CC-BY-4.0",
+        "dataTypes": [
+          "lodging"
+        ],
+        "accessDate": "2026-12-26",
+        "notes": "Read to confirm that the stretch from Izarbide to Markina has no bed."
+      },
+      {
         "name": "OpenStreetMap",
         "url": "https://www.openstreetmap.org/relation/19001007",
         "license": "ODbL-1.0",
