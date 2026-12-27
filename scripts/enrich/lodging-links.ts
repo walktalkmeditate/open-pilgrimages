@@ -55,7 +55,7 @@ async function visit(url: string): Promise<Answer | Failure> {
   try {
     const response = await fetch(url, {
       signal: AbortSignal.timeout(TIMEOUT_MS),
-      headers: { "User-Agent": "Mozilla/5.0 (compatible; open-pilgrimages/1.0; +https://github.com/walktalkmeditate/open-pilgrimages)" },
+      headers: { "User-Agent": "Mozilla/5.0 (compatible; link-check/1.0)" },
     });
     return { status: response.status, finalUrl: response.url, body: (await response.text()).slice(0, 300_000) };
   } catch {
