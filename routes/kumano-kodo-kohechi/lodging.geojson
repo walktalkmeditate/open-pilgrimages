@@ -700,12 +700,12 @@
         "nameLocalized": {
           "es": "Sekishoin"
         },
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+81736562734"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 650,
@@ -785,11 +785,11 @@
         "nameLocalized": {
           "ja": "光明院"
         },
-        "checkedOn": "2025-03-15",
         "contact": {
           "phone": "+81736562149",
           "url": "http://www.komyouin.jp/"
         },
+        "checkedOn": "2025-03-15",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 640,
@@ -1190,10 +1190,10 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/14007548801",
-        "checkedOn": "2026-07-13",
         "contact": {
           "url": "https://trailhead590hongu.wixsite.com/home"
         },
+        "checkedOn": "2026-07-13",
         "stageIndex": 3,
         "kmFromStart": 63.2,
         "offRouteMeters": 280,
@@ -1226,10 +1226,7 @@
         },
         "amenities": [
           "wifi"
-        ],
-        "contact": {
-          "url": "https://abnb.me/3V2YADTow6"
-        }
+        ]
       }
     }
   ]

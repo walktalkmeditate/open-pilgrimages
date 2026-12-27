@@ -43,15 +43,15 @@
         "source": "osm",
         "osmId": "way/8874969",
         "rooms": 480,
+        "contact": {
+          "phone": "+4724103000",
+          "url": "https://www.thonhotels.no/hoteller/norge/oslo/thon-hotel-opera/"
+        },
         "amenities": [
           "wifi",
           "breakfast",
           "wheelchair"
         ],
-        "contact": {
-          "phone": "+4724103000",
-          "url": "https://www.thonhotels.no/hoteller/norge/oslo/thon-hotel-opera/"
-        },
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 880,
@@ -75,15 +75,15 @@
         "subtype": "campsite",
         "source": "osm",
         "osmId": "way/28473177",
+        "contact": {
+          "phone": "+4722198568",
+          "url": "https://topcamp.no/topcamp-ekeberg"
+        },
         "amenities": [
           "wifi",
           "laundry",
           "wheelchair"
         ],
-        "contact": {
-          "phone": "+4722198568",
-          "url": "https://topcamp.no/topcamp-ekeberg"
-        },
         "stageIndex": 0,
         "kmFromStart": 0.2,
         "offRouteMeters": 710,
@@ -141,15 +141,15 @@
           "ko": "래디슨 블루 플라자 호텔"
         },
         "rooms": 694,
+        "contact": {
+          "phone": "+4722058000",
+          "url": "https://www.radissonblu.com/plazahotel-oslo"
+        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
         "checkedOn": "2026-09-26",
-        "contact": {
-          "phone": "+4722058000",
-          "url": "https://www.radissonblu.com/plazahotel-oslo"
-        },
         "stageIndex": 0,
         "kmFromStart": 2.9,
         "offRouteMeters": 770,
@@ -173,11 +173,11 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/6235965895",
-        "checkedOn": "2025-06-26",
         "contact": {
           "phone": "+4723362700",
           "url": "https://www.thonhotels.no/hoteller/norge/oslo/thon-hotel-spectrum/"
         },
+        "checkedOn": "2025-06-26",
         "stageIndex": 0,
         "kmFromStart": 3,
         "offRouteMeters": 700,
@@ -201,16 +201,16 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/2790244101",
+        "contact": {
+          "phone": "+4722993000",
+          "url": "https://www.bunks.no"
+        },
         "hours": "24/7",
         "amenities": [
           "wifi",
           "wheelchair"
         ],
         "checkedOn": "2025-05-31",
-        "contact": {
-          "phone": "+4722993000",
-          "url": "https://www.bunks.no"
-        },
         "stageIndex": 0,
         "kmFromStart": 3.4,
         "offRouteMeters": 780,
@@ -235,15 +235,15 @@
         "source": "osm",
         "osmId": "node/475861368",
         "rooms": 296,
+        "contact": {
+          "url": "https://anker-hotel.no/"
+        },
         "amenities": [
           "wifi",
           "breakfast",
           "wheelchair"
         ],
         "checkedOn": "2025-06-23",
-        "contact": {
-          "url": "https://anker-hotel.no/"
-        },
         "stageIndex": 0,
         "kmFromStart": 3.5,
         "offRouteMeters": 340,
@@ -318,13 +318,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/4738519186",
+        "contact": {
+          "url": "https://www.strawberry.no/hotell/norge/oslo/home-hotel-folketeateret/"
+        },
         "amenities": [
           "wheelchair"
         ],
         "checkedOn": "2025-02-14",
-        "contact": {
-          "url": "https://www.strawberry.no/hotell/norge/oslo/home-hotel-folketeateret/"
-        },
         "stageIndex": 0,
         "kmFromStart": 4.1,
         "offRouteMeters": 810,
@@ -352,10 +352,10 @@
           "ko": "로얄 크리스티아니아 호텔",
           "no": "Clarion Hotel The Hub"
         },
-        "checkedOn": "2025-05-12",
         "contact": {
           "url": "https://www.nordicchoicehotels.no/hotell/norge/oslo/clarion-hotel-the-hub/"
         },
+        "checkedOn": "2025-05-12",
         "stageIndex": 0,
         "kmFromStart": 4.1,
         "offRouteMeters": 980,
@@ -379,12 +379,12 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/112243882",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+4722031100"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 0,
         "kmFromStart": 4.1,
         "offRouteMeters": 550,
@@ -408,13 +408,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/1694634845",
+        "contact": {
+          "url": "https://www.scandichotels.no/hotell/norge/oslo/scandic-vulkan"
+        },
         "amenities": [
           "wheelchair"
         ],
         "checkedOn": "2025-07-22",
-        "contact": {
-          "url": "https://www.scandichotels.no/hotell/norge/oslo/scandic-vulkan"
-        },
         "stageIndex": 0,
         "kmFromStart": 4.3,
         "offRouteMeters": 50,
@@ -462,13 +462,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/1437766224",
+        "contact": {
+          "url": "https://www.bondeheimen.com"
+        },
         "amenities": [
           "wheelchair"
         ],
         "checkedOn": "2026-08-14",
-        "contact": {
-          "url": "https://www.bondeheimen.com"
-        },
         "stageIndex": 0,
         "kmFromStart": 4.9,
         "offRouteMeters": 850,
@@ -492,14 +492,14 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/1884362795",
+        "contact": {
+          "url": "https://www.scandichotels.com/hotels/norway/oslo/scandic-grensen"
+        },
         "hours": "24/7",
         "amenities": [
           "wifi"
         ],
         "checkedOn": "2026-08-11",
-        "contact": {
-          "url": "https://www.scandichotels.com/hotels/norway/oslo/scandic-grensen"
-        },
         "stageIndex": 0,
         "kmFromStart": 4.9,
         "offRouteMeters": 890,
@@ -579,14 +579,14 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/2785848162",
-        "amenities": [
-          "wifi"
-        ],
-        "checkedOn": "2026-08-14",
         "contact": {
           "phone": "+4723161700",
           "url": "https://karljohanhotel.com/"
         },
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-08-14",
         "stageIndex": 0,
         "kmFromStart": 4.9,
         "offRouteMeters": 940,
@@ -610,14 +610,14 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/307505492",
-        "hours": "24/7",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+4723212000",
           "url": "http://www.grand.no/"
         },
+        "hours": "24/7",
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 0,
         "kmFromStart": 4.9,
         "offRouteMeters": 970,
@@ -674,13 +674,13 @@
         "source": "osm",
         "osmId": "node/5015490124",
         "rooms": 90,
+        "contact": {
+          "url": "https://www.scandichotels.no/hotell/norge/oslo/scandic-karl-johan"
+        },
         "amenities": [
           "wifi"
         ],
         "checkedOn": "2026-08-14",
-        "contact": {
-          "url": "https://www.scandichotels.no/hotell/norge/oslo/scandic-karl-johan"
-        },
         "stageIndex": 0,
         "kmFromStart": 4.9,
         "offRouteMeters": 910,
@@ -785,14 +785,14 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/1884293696",
-        "amenities": [
-          "wheelchair"
-        ],
-        "checkedOn": "2026-07-24",
         "contact": {
           "phone": "+4722824000",
           "url": "http://www.hotelcontinental.no/"
         },
+        "amenities": [
+          "wheelchair"
+        ],
+        "checkedOn": "2026-07-24",
         "stageIndex": 0,
         "kmFromStart": 5.1,
         "offRouteMeters": 980,
@@ -844,13 +844,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/33730394",
+        "contact": {
+          "url": "https://www.radissonblu.com/scandinaviahotel-oslo"
+        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
-        "contact": {
-          "url": "https://www.radissonblu.com/scandinaviahotel-oslo"
-        },
         "stageIndex": 0,
         "kmFromStart": 5.1,
         "offRouteMeters": 510,
@@ -874,15 +874,15 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/4131364916",
+        "contact": {
+          "phone": "+4741536508",
+          "url": "https://smarthotel.no/no/oslo"
+        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
         "checkedOn": "2025-08-05",
-        "contact": {
-          "phone": "+4741536508",
-          "url": "https://smarthotel.no/no/oslo"
-        },
         "stageIndex": 0,
         "kmFromStart": 5.1,
         "offRouteMeters": 540,
@@ -906,14 +906,14 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/294016047",
-        "amenities": [
-          "wifi"
-        ],
-        "checkedOn": "2026-06-10",
         "contact": {
           "phone": "+4723157200",
           "url": "https://www.scandichotels.no/hotell/norge/oslo/scandic-holberg"
         },
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-06-10",
         "stageIndex": 0,
         "kmFromStart": 5.4,
         "offRouteMeters": 380,
@@ -1011,10 +1011,10 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/973857205",
-        "checkedOn": "2025-08-21",
         "contact": {
           "url": "https://www.cochspensjonat.no/"
         },
+        "checkedOn": "2025-08-21",
         "stageIndex": 0,
         "kmFromStart": 5.9,
         "offRouteMeters": 300,
@@ -1038,14 +1038,14 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/931907584",
+        "contact": {
+          "url": "https://www.thonhotels.no/hoteller/norge/oslo/thon-hotel-gyldenlove/"
+        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
         "checkedOn": "2025-08-21",
-        "contact": {
-          "url": "https://www.thonhotels.no/hoteller/norge/oslo/thon-hotel-gyldenlove/"
-        },
         "stageIndex": 0,
         "kmFromStart": 6.2,
         "offRouteMeters": 160,
@@ -1115,14 +1115,14 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/3712490725",
-        "amenities": [
-          "wifi"
-        ],
-        "checkedOn": "2025-05-03",
         "contact": {
           "phone": "+4722554490",
           "url": "https://sagahoteloslo.no/saga-hotel/"
         },
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2025-05-03",
         "stageIndex": 0,
         "kmFromStart": 6.3,
         "offRouteMeters": 120,
@@ -1172,13 +1172,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/116386028",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+4722554490",
           "url": "https://sagahoteloslo.no/saga-apartments/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 0,
         "kmFromStart": 6.4,
         "offRouteMeters": 60,
@@ -1203,13 +1203,13 @@
         "source": "osm",
         "osmId": "way/133325958",
         "rooms": 57,
+        "contact": {
+          "url": "https://frognerhouse.no/adresser-oslo/bygdy-alle-53/"
+        },
         "hours": "24/7",
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "url": "https://frognerhouse.no/adresser-oslo/bygdy-alle-53/"
-        },
         "stageIndex": 0,
         "kmFromStart": 7.6,
         "offRouteMeters": 500,
@@ -1374,13 +1374,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/697935467",
+        "contact": {
+          "url": "https://www.sundvolden.no"
+        },
         "amenities": [
           "wheelchair"
         ],
         "checkedOn": "2025-07-12",
-        "contact": {
-          "url": "https://www.sundvolden.no"
-        },
         "stageIndex": 1,
         "kmFromStart": 47.9,
         "offRouteMeters": 90,
@@ -1486,12 +1486,12 @@
         "source": "osm",
         "osmId": "way/612311647",
         "capacity": 250,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "url": "https://www.odincamping.com/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 2,
         "kmFromStart": 58.9,
         "offRouteMeters": 990,
@@ -1784,13 +1784,13 @@
         "source": "osm",
         "osmId": "node/1902970226",
         "rooms": 45,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+4761337700",
           "url": "https://granavolden.no/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 3,
         "kmFromStart": 104.5,
         "offRouteMeters": 20,
@@ -2361,10 +2361,10 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "relation/13438929",
-        "checkedOn": "2026-11-03",
         "contact": {
           "url": "https://www.strawberry.no/hotell/norge/gjovik/home-hotel-grand-gjovik/"
         },
+        "checkedOn": "2026-11-03",
         "stageIndex": 6,
         "kmFromStart": 178.5,
         "offRouteMeters": 290,
@@ -2391,10 +2391,10 @@
         "nameLocalized": {
           "alt": "Hovdetun"
         },
-        "checkedOn": "2025-05-06",
         "contact": {
           "url": "https://hihostels.no/vandrerhjem/gjovik-vandrerhjem/"
         },
+        "checkedOn": "2025-05-06",
         "stageIndex": 6,
         "kmFromStart": 179.2,
         "offRouteMeters": 400,
@@ -2418,10 +2418,10 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/772338808",
-        "checkedOn": "2026-11-03",
         "contact": {
           "url": "https://www.gjovik-overnatting.no"
         },
+        "checkedOn": "2026-11-03",
         "stageIndex": 6,
         "kmFromStart": 179.4,
         "offRouteMeters": 450,
@@ -2738,13 +2738,13 @@
         "subtype": "campsite",
         "source": "osm",
         "osmId": "way/38498761",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+4761253333",
           "url": "https://lillehammer-camping.no/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 8,
         "kmFromStart": 227.6,
         "offRouteMeters": 780,
@@ -2852,13 +2852,13 @@
         "source": "osm",
         "osmId": "way/123984863",
         "rooms": 58,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+4761057080",
           "url": "https://aksjemollen.no/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 8,
         "kmFromStart": 228.8,
         "offRouteMeters": 60,
@@ -2905,13 +2905,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/6808271332",
+        "contact": {
+          "phone": "+4761271700"
+        },
         "amenities": [
           "wifi"
         ],
         "checkedOn": "2024-08-28",
-        "contact": {
-          "phone": "+4761271700"
-        },
         "stageIndex": 8,
         "kmFromStart": 228.9,
         "offRouteMeters": 20,
@@ -2936,14 +2936,14 @@
         "source": "osm",
         "osmId": "way/123984864",
         "rooms": 303,
-        "amenities": [
-          "wheelchair"
-        ],
-        "checkedOn": "2025-08-27",
         "contact": {
           "phone": "+4761286000",
           "url": "https://www.scandichotels.com/en/hotels/scandic-lillehammer-hotel"
         },
+        "amenities": [
+          "wheelchair"
+        ],
+        "checkedOn": "2025-08-27",
         "stageIndex": 8,
         "kmFromStart": 229,
         "offRouteMeters": 640,
@@ -2990,12 +2990,12 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/6808271331",
-        "amenities": [
-          "wheelchair"
-        ],
         "contact": {
           "url": "https://www.strawberry.no/hotell/norge/lillehammer/home-hotel-hammer"
         },
+        "amenities": [
+          "wheelchair"
+        ],
         "stageIndex": 8,
         "kmFromStart": 229.2,
         "offRouteMeters": 120,
@@ -3119,11 +3119,11 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/2332802489",
-        "checkedOn": "2025-05-23",
         "contact": {
           "phone": "+4761277612",
           "url": "https://aasletten.no/"
         },
+        "checkedOn": "2025-05-23",
         "stageIndex": 8,
         "kmFromStart": 245.6,
         "offRouteMeters": 760,
@@ -3423,11 +3423,11 @@
         "nameLocalized": {
           "de": "Mageli Campingplatz"
         },
-        "checkedOn": "2024-08-23",
         "contact": {
           "phone": "+4761276322",
           "url": "https://www.magelicamping.no/"
         },
+        "checkedOn": "2024-08-23",
         "stageIndex": 9,
         "kmFromStart": 270.4,
         "offRouteMeters": 180,
@@ -3610,14 +3610,14 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/3051727920",
-        "amenities": [
-          "wifi"
-        ],
-        "checkedOn": "2026-07-08",
         "contact": {
           "phone": "+4740247797",
           "url": "https://www.jonsgardbnb.no/"
         },
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-07-08",
         "stageIndex": 10,
         "kmFromStart": 294.2,
         "offRouteMeters": 110,
@@ -4547,12 +4547,11 @@
             10
           ]
         },
-        "contact": {
-          "phone": "+4746420102",
-          "url": "https://frich.no/overnatting/basecamp-frich-s-hjerkinn"
-        },
         "hours": "Jun-Oct",
         "checkedOn": "2026-12-26",
+        "contact": {
+          "phone": "+4746420102"
+        },
         "stageIndex": 16,
         "kmFromStart": 431.7,
         "offRouteMeters": 1080,
@@ -4605,7 +4604,7 @@
         "osmId": "node/833725123",
         "capacity": 70,
         "contact": {
-          "url": "https://ut.no/hytte/10792/kongsvold-fjeldstue-by-frichs-hotel-spiseri;https://frich.no/"
+          "url": "https://ut.no/hytte/10792/kongsvold-fjeldstue-by-frichs-hotel-spiseri"
         },
         "stageIndex": 16,
         "kmFromStart": 443.7,
@@ -4719,13 +4718,13 @@
         "subtype": "campsite",
         "source": "osm",
         "osmId": "way/202582264",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+4799642947",
           "url": "https://granmocamping.no/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 17,
         "kmFromStart": 482.7,
         "offRouteMeters": 300
@@ -5087,14 +5086,14 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/748647214",
-        "amenities": [
-          "wifi"
-        ],
-        "reservable": true,
         "contact": {
           "phone": "+4799542018",
           "url": "https://www.vollalaks.no"
         },
+        "amenities": [
+          "wifi"
+        ],
+        "reservable": true,
         "stageIndex": 20,
         "kmFromStart": 541.4,
         "offRouteMeters": 610,
@@ -5432,14 +5431,14 @@
         "subtype": "campsite",
         "source": "osm",
         "osmId": "way/75923474",
-        "amenities": [
-          "wifi"
-        ],
-        "checkedOn": "2026-07-21",
         "contact": {
           "phone": "+4772872415",
           "url": "https://www.oysandcamping.no/"
         },
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-07-21",
         "stageIndex": 22,
         "kmFromStart": 619.1,
         "offRouteMeters": 20,
@@ -5539,13 +5538,13 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/9153258063",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+4773513218",
           "url": "http://jarlen.no"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 23,
         "kmFromStart": 641.9,
         "offRouteMeters": 320,
@@ -5570,13 +5569,13 @@
         "source": "osm",
         "osmId": "way/315195450",
         "rooms": 128,
+        "contact": {
+          "url": "https://p-hotels.no/en"
+        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
-        "contact": {
-          "url": "https://p-hotels.no/en"
-        },
         "stageIndex": 23,
         "kmFromStart": 641.9,
         "offRouteMeters": 970,
@@ -5623,15 +5622,15 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/156719797",
+        "contact": {
+          "phone": "+4773807000",
+          "url": "https://www.nordicchoicehotels.no/hotell/norge/trondheim/quality-hotel-prinsen"
+        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
         "checkedOn": "2024-10-09",
-        "contact": {
-          "phone": "+4773807000",
-          "url": "https://www.nordicchoicehotels.no/hotell/norge/trondheim/quality-hotel-prinsen"
-        },
         "stageIndex": 23,
         "kmFromStart": 642.2,
         "offRouteMeters": 400,
@@ -5655,15 +5654,15 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/1769499181",
+        "contact": {
+          "phone": "+4773547000",
+          "url": "https://www.nordicchoicehotels.com/quality/quality-hotel-augustin/"
+        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
         "checkedOn": "2024-10-09",
-        "contact": {
-          "phone": "+4773547000",
-          "url": "https://www.nordicchoicehotels.com/quality/quality-hotel-augustin/"
-        },
         "stageIndex": 23,
         "kmFromStart": 642.2,
         "offRouteMeters": 410,
@@ -5687,15 +5686,15 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/89943608",
+        "contact": {
+          "phone": "+4773833900",
+          "url": "https://www.nordicchoicehotels.com/hotels/norway/trondheim/comfort-hotel-park/"
+        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
         "checkedOn": "2022-10-02",
-        "contact": {
-          "phone": "+4773833900",
-          "url": "https://www.nordicchoicehotels.com/hotels/norway/trondheim/comfort-hotel-park/"
-        },
         "stageIndex": 23,
         "kmFromStart": 642.2,
         "offRouteMeters": 150,
@@ -5719,14 +5718,14 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/60335614",
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+4773872500",
           "url": "https://norlandia.no/hotell/stolav"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 23,
         "kmFromStart": 642.6,
         "offRouteMeters": 340,
@@ -5776,12 +5775,12 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/11373501344",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "url": "https://trondheimhotell.no/hotell/comfort-hotel-trondheim/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 23,
         "kmFromStart": 643,
         "offRouteMeters": 750,
@@ -5906,13 +5905,13 @@
         "source": "osm",
         "osmId": "node/386579894",
         "rooms": 51,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+4733292220",
           "url": "https://villanord.no"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 23,
         "kmFromStart": 643,
         "offRouteMeters": 580,
@@ -5937,14 +5936,14 @@
         "source": "osm",
         "osmId": "node/4744954423",
         "rooms": 257,
-        "amenities": [
-          "wifi"
-        ],
-        "checkedOn": "2026-07-11",
         "contact": {
           "phone": "+4773800800",
           "url": "https://britannia.no/"
         },
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-07-11",
         "stageIndex": 23,
         "kmFromStart": 643,
         "offRouteMeters": 550,

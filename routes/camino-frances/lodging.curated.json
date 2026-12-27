@@ -116,6 +116,56 @@
       ]
     }
   ],
+  "stretches": [
+    {
+      "after": "node/9572026791",
+      "checkedOn": "2026-12-26",
+      "note": "Auberge Borda to Roncesvalles: 16.8 km with no bed at all.",
+      "sources": [
+        "https://caminantes.co/guides/saint-jean-pied-de-port-to-roncesvalles/"
+      ]
+    },
+    {
+      "after": "node/5695770221",
+      "checkedOn": "2026-12-26",
+      "note": "Luquin to Los Arcos: no village with lodging once Villamayor de Monjardín and Luquin are behind.",
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-frances/etapa-estella-los-arcos/"
+      ]
+    },
+    {
+      "after": "node/2429922086",
+      "checkedOn": "2026-12-26",
+      "note": "Torres del Río to Viana: no village on the way.",
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-frances/etapa-los-arcos-logrono/"
+      ]
+    },
+    {
+      "after": "node/3123788585",
+      "checkedOn": "2026-12-26",
+      "note": "Villafranca Montes de Oca to San Juan de Ortega: 12 km of forest with no village.",
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-frances/etapa-belorado-san-juan-de-ortega/"
+      ]
+    },
+    {
+      "after": "node/2337844986",
+      "checkedOn": "2026-12-26",
+      "note": "Carrión de los Condes to Calzadilla de la Cueza: 17 km with no village.",
+      "sources": [
+        "https://caminantes.co/es/guias/carrion-de-los-condes/"
+      ]
+    },
+    {
+      "after": "node/2458924530",
+      "checkedOn": "2026-12-26",
+      "note": "El Burgo Ranero to Reliegos: 12.6 km with no village.",
+      "sources": [
+        "https://www.alberguescaminosantiago.com/camino-frances/etapa-el-burgo-ranero-mansilla-de-las-mulas/"
+      ]
+    }
+  ],
   "deadWebsites": [
     "http://alberguejardindemuruzabal.com/",
     "http://alberguenajera.es/albergue-el-peregrino-najera/",
@@ -169,6 +219,7 @@
     "http://www.casas-aurea.es/Albergue%20Villasirga.htm",
     "http://www.casaverdeancho.com/index.html",
     "http://www.casavictoriarural.com/casavictoria/Bienvenidos.html",
+    "http://www.cimadolugar.com/",
     "http://www.cister-lacalzada.com/albergue.asp",
     "http://www.corazonpuro.es/",
     "http://www.ctrpiedrasblancas.com/",
@@ -185,6 +236,7 @@
     "http://www.hostalalfonsovi.com/",
     "http://www.hostalezequiel.com/",
     "http://www.hostalhiltonburgos.com/",
+    "http://www.hostallacodorniz.com/",
     "http://www.hostallascantigas.es/",
     "http://www.hostalrestaurantelamontana.es/",
     "http://www.hostalsantamaria.net/",
@@ -196,6 +248,7 @@
     "http://www.hotelasturplaza.es/",
     "http://www.hotelcampustavern.es/",
     "http://www.hoteles-silken.com/hoteles/gran-teatro-burgos/",
+    "http://www.hoteles-silken.com/hoteles/luis-de-leon/",
     "http://www.hotelinfantasdeleon.com/en/",
     "http://www.hotellostemplarios.info",
     "http://www.hotelredecilladelcamino.com/",
@@ -212,7 +265,6 @@
     "http://www.pensiondonaurraca.com/",
     "http://www.pensionelcamino.com/",
     "http://www.pensionlavialactea.com",
-    "http://www.pensionperegrinolarrasoana.com",
     "http://www.pensionsanpedro.com/",
     "http://www.pensionvilarino.com/",
     "http://www.rootsandboots.es/en/",
@@ -234,7 +286,9 @@
     "https://www.HSuiza.com",
     "https://www.albergueelcantero.com/inicio",
     "https://www.alberguemonterrey.es/",
+    "https://www.aldahotels.es/alojamientos/hotel-alda-centro-ponferrada/",
     "https://www.aldahotels.es/hoteles/navarra/pamplona/hotel-alda-centro-pamplona",
+    "https://www.booking.com/Pension-Casa-David",
     "https://www.centroruralsantelmo.com",
     "https://www.compostelawelcome.com/mafer/es/",
     "https://www.essentiacamino.com/",
@@ -243,55 +297,5 @@
     "https://www.las-almas.es/",
     "https://www.meiga-backpackers.es/welcome",
     "https://www.plazahostal.es/"
-  ],
-  "stretches": [
-    {
-      "after": "node/9572026791",
-      "checkedOn": "2026-12-26",
-      "note": "Auberge Borda to Roncesvalles: 16.8 km with no bed at all.",
-      "sources": [
-        "https://caminantes.co/guides/saint-jean-pied-de-port-to-roncesvalles/"
-      ]
-    },
-    {
-      "after": "node/5695770221",
-      "checkedOn": "2026-12-26",
-      "note": "Luquin to Los Arcos: no village with lodging once Villamayor de Monjardín and Luquin are behind.",
-      "sources": [
-        "https://www.alberguescaminosantiago.com/camino-frances/etapa-estella-los-arcos/"
-      ]
-    },
-    {
-      "after": "node/2429922086",
-      "checkedOn": "2026-12-26",
-      "note": "Torres del Río to Viana: no village on the way.",
-      "sources": [
-        "https://www.alberguescaminosantiago.com/camino-frances/etapa-los-arcos-logrono/"
-      ]
-    },
-    {
-      "after": "node/3123788585",
-      "checkedOn": "2026-12-26",
-      "note": "Villafranca Montes de Oca to San Juan de Ortega: 12 km of forest with no village.",
-      "sources": [
-        "https://www.alberguescaminosantiago.com/camino-frances/etapa-belorado-san-juan-de-ortega/"
-      ]
-    },
-    {
-      "after": "node/2337844986",
-      "checkedOn": "2026-12-26",
-      "note": "Carrión de los Condes to Calzadilla de la Cueza: 17 km with no village.",
-      "sources": [
-        "https://caminantes.co/es/guias/carrion-de-los-condes/"
-      ]
-    },
-    {
-      "after": "node/2458924530",
-      "checkedOn": "2026-12-26",
-      "note": "El Burgo Ranero to Reliegos: 12.6 km with no village.",
-      "sources": [
-        "https://www.alberguescaminosantiago.com/camino-frances/etapa-el-burgo-ranero-mansilla-de-las-mulas/"
-      ]
-    }
   ]
 }

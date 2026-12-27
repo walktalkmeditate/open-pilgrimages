@@ -22,10 +22,10 @@
           "eu": "Ferrolgo erromesen aterpetxea",
           "fr": "Auberge des pèlerins de Ferrol"
         },
-        "hours": "24/7",
         "contact": {
           "url": "https://www.alberguescaminosantiago.com/"
         },
+        "hours": "24/7",
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 630,
@@ -50,13 +50,13 @@
         "source": "osm",
         "osmId": "way/32931878",
         "rooms": 36,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981356720",
           "url": "https://paradores.es/es/parador-de-ferrol"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 0,
         "kmFromStart": 0.4,
         "offRouteMeters": 30,
@@ -422,11 +422,11 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/2007217307",
-        "checkedOn": "2026-06-10",
         "contact": {
           "phone": "+34981370208",
           "url": "http://hotelamericaferrol.es"
         },
+        "checkedOn": "2026-06-10",
         "stageIndex": 0,
         "kmFromStart": 2.3,
         "offRouteMeters": 200,
@@ -450,12 +450,12 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/4285801589",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34655757647"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 0,
         "kmFromStart": 2.3,
         "offRouteMeters": 210,
@@ -655,14 +655,14 @@
         },
         "host": "municipal",
         "capacity": 28,
-        "hours": "13:00-22:00",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34682623335",
           "url": "https://alberguescaminosantiago.com/"
         },
+        "hours": "13:00-22:00",
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 0,
         "kmFromStart": 10.9,
         "offRouteMeters": 60,
@@ -1171,10 +1171,10 @@
         "locality": "Telle",
         "host": "public",
         "capacity": 22,
-        "hours": "13:00-22:00",
         "contact": {
           "phone": "+34689233678"
         },
+        "hours": "13:00-22:00",
         "checkedOn": "2026-12-26"
       }
     },
@@ -1369,13 +1369,13 @@
         "host": "municipal",
         "capacity": 35,
         "rooms": 3,
+        "contact": {
+          "url": "https://www.caminodesantiago.gal/es/recurso/280380555/albergue-de-peregrinos-casa-da-pescaderia-"
+        },
         "hours": "13:00-22:00",
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "url": "https://www.caminodesantiago.gal/es/recurso/280380555/albergue-de-peregrinos-casa-da-pescaderia-"
-        },
         "stageIndex": 2,
         "kmFromStart": 47.1,
         "offRouteMeters": 40,
@@ -1525,14 +1525,14 @@
         "osmId": "node/11353605780",
         "capacity": 22,
         "rooms": 4,
-        "amenities": [
-          "kitchen",
-          "laundry"
-        ],
         "contact": {
           "phone": "+34619464240",
           "url": "http://www.alberguesanlorenzobruma.com"
         },
+        "amenities": [
+          "kitchen",
+          "laundry"
+        ],
         "stageIndex": 3,
         "kmFromStart": 71.1,
         "offRouteMeters": 10,
@@ -1563,10 +1563,10 @@
         "host": "municipal",
         "capacity": 22,
         "rooms": 2,
-        "hours": "13:00-22:00",
         "contact": {
           "phone": "+34981692921"
         },
+        "hours": "13:00-22:00",
         "stageIndex": 3,
         "kmFromStart": 71.3,
         "offRouteMeters": 20,
@@ -1639,15 +1639,15 @@
         "host": "public",
         "capacity": 42,
         "rooms": 42,
+        "contact": {
+          "phone": "+34676966461",
+          "url": "https://www.caminodesantiago.gal/es/recurso/190621000388/albergue-de-peregrinos-de-poulo"
+        },
         "amenities": [
           "wifi",
           "kitchen",
           "laundry"
         ],
-        "contact": {
-          "phone": "+34676966461",
-          "url": "https://www.caminodesantiago.gal/es/recurso/190621000388/albergue-de-peregrinos-de-poulo"
-        },
         "stageIndex": 4,
         "kmFromStart": 80.9,
         "offRouteMeters": 50,
@@ -1704,12 +1704,12 @@
         },
         "host": "private",
         "capacity": 20,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34626592444"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 96.1,
         "offRouteMeters": 60,
@@ -1734,14 +1734,14 @@
         "source": "osm",
         "osmId": "node/10307803170",
         "capacity": 22,
-        "amenities": [
-          "wifi"
-        ],
-        "checkedOn": "2025-08-17",
         "contact": {
           "phone": "+34648746023",
           "url": "https://www.caminorealsantiago.com"
         },
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2025-08-17",
         "stageIndex": 5,
         "kmFromStart": 96.2,
         "offRouteMeters": 10,
@@ -1788,14 +1788,14 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/5102184421",
-        "hours": "24/7",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981973636",
           "url": "http://www.sigueirohostel.com/"
         },
+        "hours": "24/7",
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 96.3,
         "offRouteMeters": 120,
@@ -1869,14 +1869,14 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/836776252",
-        "amenities": [
-          "wifi"
-        ],
-        "reservable": true,
         "contact": {
           "phone": "+34981694571",
           "url": "http://www.hotelsanvicente.com/"
         },
+        "amenities": [
+          "wifi"
+        ],
+        "reservable": true,
         "stageIndex": 5,
         "kmFromStart": 100.5,
         "offRouteMeters": 330,
@@ -1926,15 +1926,15 @@
         "subtype": "campsite",
         "source": "osm",
         "osmId": "way/189084164",
+        "contact": {
+          "phone": "+34981580266",
+          "url": "https://www.campingascancelas.com/"
+        },
         "hours": "24/7",
         "amenities": [
           "wifi",
           "wheelchair"
         ],
-        "contact": {
-          "phone": "+34981580266",
-          "url": "https://www.campingascancelas.com/"
-        },
         "stageIndex": 5,
         "kmFromStart": 109.5,
         "offRouteMeters": 760,
@@ -1960,14 +1960,14 @@
         "osmId": "node/2465490360",
         "host": "private",
         "capacity": 40,
-        "hours": "09:00-23:30",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34657402403",
           "url": "http://www.elsantosantiago.com/"
         },
+        "hours": "09:00-23:30",
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 109.9,
         "offRouteMeters": 710,
@@ -2026,14 +2026,14 @@
         "osmId": "node/3312401494",
         "host": "private",
         "rooms": 31,
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34981584344",
           "url": "http://www.hotelsanlazaro.es/"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 109.9,
         "offRouteMeters": 690,
@@ -2059,15 +2059,15 @@
         "osmId": "node/9959453317",
         "capacity": 30,
         "rooms": 1,
+        "contact": {
+          "phone": "+34604019115",
+          "url": "https://alberguesafonte.com/reservas/"
+        },
         "amenities": [
           "wifi",
           "kitchen",
           "laundry"
         ],
-        "contact": {
-          "phone": "+34604019115",
-          "url": "https://alberguesafonte.com/reservas/"
-        },
         "stageIndex": 5,
         "kmFromStart": 109.9,
         "offRouteMeters": 730,
@@ -2093,6 +2093,10 @@
         "osmId": "way/360209947",
         "capacity": 112,
         "rooms": 8,
+        "contact": {
+          "phone": "+34981587324",
+          "url": "https://alberguefindelcamino.com"
+        },
         "hours": "May-Oct: 11:30-24:00",
         "seasonalAvailability": {
           "openMonths": [
@@ -2109,10 +2113,6 @@
           "kitchen",
           "laundry"
         ],
-        "contact": {
-          "phone": "+34981587324",
-          "url": "https://alberguefindelcamino.com"
-        },
         "stageIndex": 5,
         "kmFromStart": 109.9,
         "offRouteMeters": 970,
@@ -2136,11 +2136,11 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/6709456958",
-        "checkedOn": "2025-02-28",
         "contact": {
           "phone": "+34981561921",
           "url": "http://www.hotelcapitaldegalicia.com/"
         },
+        "checkedOn": "2025-02-28",
         "stageIndex": 5,
         "kmFromStart": 110,
         "offRouteMeters": 510,
@@ -2165,15 +2165,15 @@
         "source": "osm",
         "osmId": "node/11858960603",
         "capacity": 36,
+        "contact": {
+          "phone": "+34639966704",
+          "url": "https://www.lacredencial.es"
+        },
         "amenities": [
           "wifi",
           "kitchen",
           "laundry"
         ],
-        "contact": {
-          "phone": "+34639966704",
-          "url": "https://www.lacredencial.es"
-        },
         "stageIndex": 5,
         "kmFromStart": 110.3,
         "offRouteMeters": 460,
@@ -2227,13 +2227,13 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/6434225128",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34622037300",
           "url": "https://www.alberguescq.com"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 110.4,
         "offRouteMeters": 430,
@@ -2258,13 +2258,13 @@
         "source": "osm",
         "osmId": "node/6499965064",
         "capacity": 24,
+        "contact": {
+          "phone": "+34881169386"
+        },
         "amenities": [
           "wifi"
         ],
         "checkedOn": "2024-05-20",
-        "contact": {
-          "phone": "+34881169386"
-        },
         "stageIndex": 5,
         "kmFromStart": 110.4,
         "offRouteMeters": 550,
@@ -2289,15 +2289,15 @@
         "source": "osm",
         "osmId": "node/6592082585",
         "rooms": 42,
+        "contact": {
+          "phone": "+34881024195",
+          "url": "https://www.alberguesixtos.com"
+        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
         "reservable": true,
-        "contact": {
-          "phone": "+34881024195",
-          "url": "https://www.alberguesixtos.com"
-        },
         "stageIndex": 5,
         "kmFromStart": 110.4,
         "offRouteMeters": 440,
@@ -2321,10 +2321,10 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/11372321248",
-        "hours": "Mo-Su 08:00-22:00",
         "contact": {
           "url": "https://www.hotelconcheiros.com/"
         },
+        "hours": "Mo-Su 08:00-22:00",
         "stageIndex": 5,
         "kmFromStart": 110.5,
         "offRouteMeters": 550,
@@ -2350,13 +2350,13 @@
         "osmId": "node/2598616020",
         "host": "private",
         "capacity": 24,
+        "contact": {
+          "phone": "+34617882529"
+        },
         "amenities": [
           "wifi"
         ],
         "checkedOn": "2024-05-20",
-        "contact": {
-          "phone": "+34617882529"
-        },
         "stageIndex": 5,
         "kmFromStart": 110.5,
         "offRouteMeters": 580,
@@ -2405,13 +2405,13 @@
         "source": "osm",
         "osmId": "node/4773459313",
         "rooms": 10,
+        "contact": {
+          "phone": "+34661894536"
+        },
         "amenities": [
           "wifi"
         ],
         "checkedOn": "2025-02-28",
-        "contact": {
-          "phone": "+34661894536"
-        },
         "stageIndex": 5,
         "kmFromStart": 110.7,
         "offRouteMeters": 10,
@@ -2521,14 +2521,14 @@
         "source": "osm",
         "osmId": "way/100510296",
         "rooms": 159,
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34981558070",
           "url": "http://www.nh-hoteles.es/hotel/nh-collection-santiago-de-compostela"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 110.8,
         "offRouteMeters": 410,
@@ -2553,13 +2553,13 @@
         "source": "osm",
         "osmId": "way/172978224",
         "rooms": 14,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981580046",
           "url": "http://www.hostaltambre.com/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 110.8,
         "offRouteMeters": 820,
@@ -2633,14 +2633,14 @@
         "source": "osm",
         "osmId": "node/2465541934",
         "host": "private",
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34981585667",
           "url": "https://loopinnhostels.com/"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111,
         "offRouteMeters": 90,
@@ -2666,6 +2666,10 @@
         "osmId": "node/3072285576",
         "host": "private",
         "capacity": 24,
+        "contact": {
+          "phone": "+34633610114",
+          "url": "https://alberguesdocamino.com/albergues/albergue-porta-real-santiago-de-compostela/"
+        },
         "hours": "Mar-Nov: Mo-Su 09:00-17:00",
         "seasonalAvailability": {
           "openMonths": [
@@ -2684,10 +2688,6 @@
           "wifi"
         ],
         "checkedOn": "2025-02-28",
-        "contact": {
-          "phone": "+34633610114",
-          "url": "https://alberguesdocamino.com/albergues/albergue-porta-real-santiago-de-compostela/"
-        },
         "stageIndex": 5,
         "kmFromStart": 111,
         "offRouteMeters": 650,
@@ -2713,14 +2713,14 @@
         "osmId": "node/3260094761",
         "host": "private",
         "rooms": 30,
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34981569320",
           "url": "http://www.hotelciudaddecompostela.com/"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111,
         "offRouteMeters": 790,
@@ -2744,13 +2744,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/4216442891",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981554712",
           "url": "https://www.altairhotel.net/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.2,
         "offRouteMeters": 10,
@@ -2774,13 +2774,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/5600318512",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981583637",
           "url": "https://www.mourehotel.com/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.2,
         "offRouteMeters": 10,
@@ -2832,14 +2832,14 @@
         "source": "osm",
         "osmId": "way/291429597",
         "rooms": 15,
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34981554447",
           "url": "https://hotelfontedesanroque.com/"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.2,
         "offRouteMeters": 40,
@@ -2888,14 +2888,14 @@
         "osmId": "node/2465494569",
         "host": "private",
         "capacity": 20,
-        "hours": "10:00-23:00",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981582920",
           "url": "http://www.fogarteodomiro.com/"
         },
+        "hours": "10:00-23:00",
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.3,
         "offRouteMeters": 110,
@@ -2966,13 +2966,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/193120288",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981569530",
           "url": "https://www.costavella.com/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.3,
         "offRouteMeters": 10,
@@ -3096,14 +3096,14 @@
         "source": "osm",
         "osmId": "way/193327496",
         "rooms": 17,
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34981555779",
           "url": "http://sanmiguelsantiago.com/"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.4,
         "offRouteMeters": 50,
@@ -3204,13 +3204,13 @@
         "source": "osm",
         "osmId": "node/1446887421",
         "rooms": 8,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981587071",
           "url": "http://www.hostalgiadas.com/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.5,
         "offRouteMeters": 260,
@@ -3237,6 +3237,10 @@
         "host": "private",
         "capacity": 62,
         "rooms": 8,
+        "contact": {
+          "phone": "+34981563525",
+          "url": "https://thelaststamp.es/"
+        },
         "hours": "Jan 16-Dec 14",
         "seasonalAvailability": {
           "openMonths": [
@@ -3260,10 +3264,6 @@
           "laundry"
         ],
         "checkedOn": "2025-12-09",
-        "contact": {
-          "phone": "+34981563525",
-          "url": "https://thelaststamp.es/"
-        },
         "stageIndex": 5,
         "kmFromStart": 111.5,
         "offRouteMeters": 70,
@@ -3289,13 +3289,13 @@
         "osmId": "node/2598611555",
         "host": "private",
         "capacity": 20,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981071254",
           "url": "https://albergueazabache.com"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.5,
         "offRouteMeters": 10,
@@ -3345,13 +3345,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/4225978952",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981569350",
           "url": "http://www.pousadasdecompostela.com/reservas/alojamientos/hotel-virxe-da-cerca"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.5,
         "offRouteMeters": 270,
@@ -3496,6 +3496,10 @@
         "source": "osm",
         "osmId": "node/766498721",
         "capacity": 177,
+        "contact": {
+          "phone": "+34881031768",
+          "url": "http://www.alberguesdelcamino.com/santiago/albergue-seminario-menor"
+        },
         "hours": "Mar 15-Nov 03: 09:30-23:00",
         "seasonalAvailability": {
           "openMonths": [
@@ -3513,10 +3517,6 @@
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "phone": "+34881031768",
-          "url": "http://www.alberguesdelcamino.com/santiago/albergue-seminario-menor"
-        },
         "stageIndex": 5,
         "kmFromStart": 111.5,
         "offRouteMeters": 710,
@@ -3573,15 +3573,15 @@
         "osmId": "node/766499552",
         "host": "private",
         "rooms": 14,
+        "contact": {
+          "phone": "+34981568923",
+          "url": "http://www.atafonadoperegrino.com/"
+        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
         "checkedOn": "2025-02-28",
-        "contact": {
-          "phone": "+34981568923",
-          "url": "http://www.atafonadoperegrino.com/"
-        },
         "stageIndex": 5,
         "kmFromStart": 111.5,
         "offRouteMeters": 240,
@@ -3630,14 +3630,14 @@
         "osmId": "node/912946631",
         "host": "private",
         "rooms": 21,
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34981554340",
           "url": "http://www.miradordebelvis.es/"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.5,
         "offRouteMeters": 360,
@@ -3662,15 +3662,15 @@
         "source": "osm",
         "osmId": "way/1126783839",
         "rooms": 19,
+        "contact": {
+          "phone": "+34981563302",
+          "url": "https://hotelcapitol.es/"
+        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
         "reservable": true,
-        "contact": {
-          "phone": "+34981563302",
-          "url": "https://hotelcapitol.es/"
-        },
         "stageIndex": 5,
         "kmFromStart": 111.5,
         "offRouteMeters": 500,
@@ -3721,13 +3721,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/192521880",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981555709",
           "url": "https://casasreais.es/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.5,
         "offRouteMeters": 230,
@@ -3829,12 +3829,12 @@
         "source": "osm",
         "osmId": "way/193133652",
         "rooms": 14,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981565016"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.5,
         "offRouteMeters": 30,
@@ -3858,14 +3858,14 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/193312047",
-        "amenities": [
-          "wifi"
-        ],
-        "checkedOn": "2026-06-24",
         "contact": {
           "phone": "+34881304171",
           "url": "https://www.aldahotels.es/hoteles/galicia/a-coruna/santiago-de-compostela/hotel-alda-san-bieito"
         },
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-06-24",
         "stageIndex": 5,
         "kmFromStart": 111.5,
         "offRouteMeters": 130,
@@ -3965,15 +3965,15 @@
         "source": "osm",
         "osmId": "node/10303469872",
         "rooms": 81,
+        "contact": {
+          "phone": "+34981559600",
+          "url": "https://www.eurostarshotels.com/eurostars-araguaney.html"
+        },
         "amenities": [
           "wheelchair"
         ],
         "reservable": true,
         "checkedOn": "2025-09-05",
-        "contact": {
-          "phone": "+34981559600",
-          "url": "https://www.eurostarshotels.com/eurostars-araguaney.html"
-        },
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 720,
@@ -3997,10 +3997,10 @@
         "subtype": "hostel",
         "source": "osm",
         "osmId": "node/10873286105",
-        "checkedOn": "2025-02-28",
         "contact": {
           "phone": "+34981560282"
         },
+        "checkedOn": "2025-02-28",
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 50,
@@ -4072,14 +4072,14 @@
         "source": "osm",
         "osmId": "node/12097712312",
         "rooms": 6,
+        "contact": {
+          "phone": "+34604040892"
+        },
         "amenities": [
           "wifi"
         ],
         "reservable": true,
         "checkedOn": "2024-08-08",
-        "contact": {
-          "phone": "+34604040892"
-        },
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 820,
@@ -4105,15 +4105,15 @@
         "osmId": "node/1265059872",
         "host": "private",
         "rooms": 38,
+        "contact": {
+          "phone": "+34981592939",
+          "url": "http://www.hotelwindsor.es/"
+        },
         "amenities": [
           "wifi",
           "wheelchair"
         ],
         "checkedOn": "2026-11-15",
-        "contact": {
-          "phone": "+34981592939",
-          "url": "http://www.hotelwindsor.es/"
-        },
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 760,
@@ -4139,14 +4139,14 @@
         "osmId": "node/1265067452",
         "host": "private",
         "rooms": 132,
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34981561100",
           "url": "http://www.hotelgelmirez.com/"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 800,
@@ -4197,13 +4197,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/13395295161",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34960660657",
           "url": "https://neststylehotels.com/alojamiento/nest-style-santiago/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 670,
@@ -4260,14 +4260,14 @@
         "osmId": "node/2292918821",
         "host": "private",
         "rooms": 9,
-        "hours": "14:00-23:00",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981585926",
           "url": "http://www.anosacasa.com/"
         },
+        "hours": "14:00-23:00",
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 460,
@@ -4293,14 +4293,14 @@
         "osmId": "node/2465501322",
         "host": "private",
         "capacity": 34,
-        "hours": "10:00-23:00",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981588625",
           "url": "http://www.mundoalbergue.es/"
         },
+        "hours": "10:00-23:00",
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 400,
@@ -4354,14 +4354,14 @@
         "osmId": "node/2962642269",
         "host": "private",
         "rooms": 31,
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34981560505",
           "url": "http://www.hotelsancarlos.net/"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 940,
@@ -4491,11 +4491,11 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "node/4225706411",
-        "checkedOn": "2025-10-29",
         "contact": {
           "phone": "+34981569350",
           "url": "http://www.pousadasdecompostela.com/reservas/alojamientos/hotel-san-clemente"
         },
+        "checkedOn": "2025-10-29",
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 400,
@@ -4543,12 +4543,12 @@
         "source": "osm",
         "osmId": "node/4758397821",
         "rooms": 20,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34881976850"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 380,
@@ -4601,12 +4601,12 @@
         "nameLocalized": {
           "es": "Albergue guest house"
         },
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34630058885"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 280,
@@ -4680,12 +4680,12 @@
         "source": "osm",
         "osmId": "node/9260081145",
         "rooms": 20,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "url": "https://www.alamedaroomssantiago.com/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 430,
@@ -4711,14 +4711,14 @@
         "osmId": "relation/17175162",
         "host": "private",
         "rooms": 54,
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34981580133",
           "url": "https://www.hsanlorenzo.com/"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 730,
@@ -4748,14 +4748,14 @@
           "ko": "호스탈 도스 레이스 카톨리코스(파라도르 데 산티아고)"
         },
         "rooms": 137,
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34981582200",
           "url": "http://www.parador.es/en/parador-de-santiago-de-compostela"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 140,
@@ -4802,14 +4802,14 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/1127575011",
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34981585700",
           "url": "http://www.hotelcompostela.es/en/"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 500,
@@ -4834,14 +4834,14 @@
         "source": "osm",
         "osmId": "way/1175308193",
         "rooms": 14,
-        "amenities": [
-          "wifi",
-          "wheelchair"
-        ],
         "contact": {
           "phone": "+34655951345",
           "url": "https://www.gescahoteles.com/pombal-rooms/"
         },
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 440,
@@ -4934,13 +4934,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/193319755",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981583271",
           "url": "https://casacelsa.com/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 220,
@@ -4964,13 +4964,13 @@
         "subtype": "hotel",
         "source": "osm",
         "osmId": "way/193319766",
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981519858",
           "url": "https://www.hotelruavillar.com/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 180,
@@ -5018,13 +5018,13 @@
         "source": "osm",
         "osmId": "way/202952800",
         "rooms": 21,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981528300",
           "url": "http://www.rosarosae.es/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 990,
@@ -5122,13 +5122,13 @@
         "source": "osm",
         "osmId": "way/544336835",
         "rooms": 56,
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+34981585800",
           "url": "http://www.hoteluniversalsantiago.com/"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 530,

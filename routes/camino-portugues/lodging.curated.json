@@ -1,5 +1,6 @@
 {
   "schemaVersion": "1.0.0",
+  "routeId": "camino-portugues",
   "places": {
     "node/8432867984": {
       "hide": true,
@@ -27,8 +28,442 @@
     },
     "way/281688802": {
       "name": "A Portuguesa Guest House"
+    },
+    "node/12645851804": {
+      "hide": true,
+      "note": "A restaurant. The Barcelos council lists it only as one, with opening hours, and it has no lodging registration. (https://www.cm-barcelos.pt/locais/lista/pedra-furada)"
+    },
+    "relation/13053182": {
+      "hide": true,
+      "note": "A 17th-century hospital building, now the fire station. The name means it once gave shelter. (http://www.monumentos.gov.pt/Site/APP_PagesUser/SIPA.aspx?id=4132)"
+    },
+    "node/6201429185": {
+      "hide": true,
+      "note": "Closed for good. A guide says so (page updated August 2, 2026) and it is not in the Xunta register of December 1, 2026. (https://www.alberguescaminosantiago.com/camino-portugues/guia-albergues/albergue-recuncho-do-peregrino-viso-redondela/)"
+    },
+    "way/620639520": {
+      "hide": true,
+      "note": "Not lodging: a self-service rest stop with showers, toilets and vending machines. (https://www.lavozdegalicia.es/noticia/arousa/pontecesures/2019/01/10/peregrinos-sirvanse/0003_201901A10C3997.htm)"
+    },
+    "node/5775911316": {
+      "hide": true,
+      "note": "A shelter for people without means, not for walkers. Its own site asks travelers who can pay not to use it. (https://www.centrojuanxxiii.org/albergue-juan-xxiii)"
+    },
+    "node/10027755021": {
+      "hide": true,
+      "note": "Now Albergue Km 24, under a new owner, so its phone and website are the old one's (https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx)"
+    },
+    "node/4505098495": {
+      "set": {
+        "host": "private",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://albergueperegrinosporto.pt/pt/albergue-peregrinos-porto-portugues"
+      ]
+    },
+    "node/11192792019": {
+      "set": {
+        "host": "municipal",
+        "capacity": 24,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://files.diariodarepublica.pt/2s/2025/10/196000000/0059700600.pdf",
+        "https://www.cm-barcelos.pt/visitar/caminho-portugues-de-santiago/albergues-de-peregrinos/"
+      ],
+      "name": "Albergue de Peregrinos O Palhuço"
+    },
+    "node/5142560321": {
+      "set": {
+        "capacity": 20,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.alberguedebarcelos.com/about"
+      ]
+    },
+    "node/4833069321": {
+      "set": {
+        "host": "municipal",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.cm-barcelos.pt/visitar/caminho-portugues-de-santiago/albergues-de-peregrinos/"
+      ],
+      "name": "Albergue Municipal de Peregrinos A Recoleta"
+    },
+    "node/1370429111": {
+      "set": {
+        "host": "municipal",
+        "capacity": 60,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.cm-pontedelima.pt/pages/417",
+        "https://www.cm-pontedelima.pt/cmpontedelima/uploads/writer_file/document/1978/Normas_de_Utiliza__o_PT.pdf"
+      ]
+    },
+    "node/2261946536": {
+      "set": {
+        "host": "municipal",
+        "capacity": 36,
+        "notice": "Closed for renovation since November 15, 2026. Reopening was planned for February 1, 2027.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.rubiaes.pt/freguesia/caracterizacao",
+        "https://www.paredesdecoura.pt/21949-2/",
+        "https://www.altominho.tv/site/2026/10/19/albergue-de-peregrinos-de-rubiaes-encerra-tres-meses-para-obras-de-reabilitacao/"
+      ]
+    },
+    "way/169724759": {
+      "set": {
+        "host": "municipal",
+        "notice": "Closed for renovation since November 27, 2026. The town expects to reopen it in 2027 but has not given a date.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://cm-valenca.pt/albergue-de-peregrinos-de-sao-teotonio-de-valenca-encerra-a-27-de-novembro-para-obras-de-requalificacao/"
+      ]
+    },
+    "way/335612865": {
+      "set": {
+        "host": "public",
+        "capacity": 47,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf?version=1.6",
+        "https://www.caminodesantiago.gal/es/recurso/280380540/"
+      ]
+    },
+    "way/92937553": {
+      "set": {
+        "host": "public",
+        "capacity": 51,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf?version=1.6",
+        "https://www.caminodesantiago.gal/es/recurso/280380532/"
+      ],
+      "name": "Albergue de Peregrinos do Porriño"
+    },
+    "way/170361997": {
+      "set": {
+        "host": "public",
+        "capacity": 33,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf?version=1.6",
+        "https://www.caminodesantiago.gal/es/recurso/280380528/"
+      ]
+    },
+    "node/12969150446": {
+      "set": {
+        "host": "public",
+        "capacity": 35,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf?version=1.6",
+        "https://www.caminodesantiago.gal/es/recurso/280380535/"
+      ]
+    },
+    "way/1219298721": {
+      "set": {
+        "host": "parish",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.alberguesantiagoderedondela.com/",
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+      ]
+    },
+    "way/170363322": {
+      "set": {
+        "host": "public",
+        "capacity": 86,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf?version=1.6",
+        "https://www.caminodesantiago.gal/es/recurso/280380529/"
+      ]
+    },
+    "node/11176389637": {
+      "set": {
+        "host": "private",
+        "notice": "Closed from November 1 to March 22.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://hostelpontevedra.es/"
+      ]
+    },
+    "way/1496235218": {
+      "set": {
+        "host": "public",
+        "capacity": 26,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf?version=1.6",
+        "https://www.caminodesantiago.gal/es/recurso/280380521/"
+      ]
+    },
+    "way/405779890": {
+      "set": {
+        "host": "public",
+        "capacity": 76,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf?version=1.6",
+        "https://www.caminodesantiago.gal/es/recurso/280380544/"
+      ],
+      "name": "Albergue de Peregrinos de Valga (O Pino)"
+    },
+    "way/589942518": {
+      "set": {
+        "host": "public",
+        "capacity": 53,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf?version=1.6",
+        "https://www.caminodesantiago.gal/es/recurso/280380527/"
+      ],
+      "name": "Albergue de Peregrinos de Pontecesures"
+    },
+    "way/172974030": {
+      "set": {
+        "host": "public",
+        "capacity": 47,
+        "notice": "Closed from December 21, 2026 to January 7, 2027.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf?version=1.6",
+        "https://www.caminodesantiago.gal/es/recurso/280380561/"
+      ]
+    },
+    "way/172975595": {
+      "set": {
+        "host": "public",
+        "capacity": 21,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminodesantiago.gal/documents/17639/1236272/Albergues.%20Hostels.pdf?version=1.6",
+        "https://www.caminodesantiago.gal/es/recurso/280380560/"
+      ]
+    },
+    "node/6551375226": {
+      "set": {
+        "host": "private",
+        "notice": "Closed until March 1, 2027.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://alberguemilladoiro.com/",
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+      ]
+    },
+    "node/766498721": {
+      "set": {
+        "host": "religious",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://seminariomenorsantiago.com/"
+      ]
+    },
+    "node/11330023949": {
+      "set": {
+        "notice": "Reported closed in 2026. Call before counting on it.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx"
+      ]
     }
   },
+  "added": [
+    {
+      "id": "refugio-via-portuscale",
+      "name": "Refúgio de Peregrinos Via Portuscale",
+      "subtype": "hostel",
+      "coordinates": [
+        -8.649721,
+        41.188346
+      ],
+      "facts": {
+        "capacity": 20,
+        "contact": {
+          "phone": "+351960227134",
+          "url": "https://viaportuscale.wixsite.com/viaportuscale"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://viaportuscale.wixsite.com/viaportuscale",
+        "https://www.vialusitana.org/albergues/"
+      ]
+    },
+    {
+      "id": "casa-dos-caminhos-mosteiro",
+      "name": "Casa dos Caminhos",
+      "subtype": "hostel",
+      "coordinates": [
+        -8.670937,
+        41.278813
+      ],
+      "facts": {
+        "host": "private",
+        "contact": {
+          "phone": "+351912687020",
+          "url": "https://casasdoscaminhos.com"
+        },
+        "hours": "Mar-Nov",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://casasdoscaminhos.com/pt/"
+      ]
+    },
+    {
+      "id": "albergue-amigos-da-montanha",
+      "name": "Albergue de Peregrinos Amigos da Montanha",
+      "subtype": "hostel",
+      "coordinates": [
+        -8.621486,
+        41.526228
+      ],
+      "facts": {
+        "capacity": 16,
+        "contact": {
+          "phone": "+351253830430",
+          "url": "https://www.amigosdamontanha.com/albergue_de_peregrinos"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.amigosdamontanha.com/albergue_de_peregrinos",
+        "https://www.cm-barcelos.pt/visitar/caminho-portugues-de-santiago/albergues-de-peregrinos/"
+      ]
+    },
+    {
+      "id": "casa-de-sao-sebastiao-lijo",
+      "name": "Casa de São Sebastião",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -8.617727,
+        41.566085
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 6,
+        "contact": {
+          "phone": "+351253884117"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.cm-barcelos.pt/locais/lista/casa-de-sao-sebastiao",
+        "https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=25333"
+      ]
+    },
+    {
+      "id": "casa-palma-hostel",
+      "name": "Casa Palma Hostel",
+      "subtype": "hostel",
+      "coordinates": [
+        -8.609527,
+        41.588465
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 10,
+        "rooms": 4,
+        "contact": {
+          "phone": "+351937743834",
+          "url": "https://www.casapalma.pt"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.casapalma.pt/",
+        "https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=176697"
+      ]
+    },
+    {
+      "id": "bota-rota-pilgrim-house",
+      "name": "Bota Rota Pilgrim House",
+      "subtype": "hostel",
+      "coordinates": [
+        -8.620036,
+        41.877455
+      ],
+      "facts": {
+        "host": "private",
+        "rooms": 3,
+        "contact": {
+          "phone": "+351932313851",
+          "url": "https://botarota.pt"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://botarota.pt/",
+        "https://botarota.pt/the-project/",
+        "https://botarota.pt/contact/",
+        "https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=168099"
+      ]
+    },
+    {
+      "id": "hospital-san-antonio-de-herbon",
+      "name": "Hospital de Peregrinos San Antonio de Herbón",
+      "subtype": "hostel",
+      "coordinates": [
+        -8.630739,
+        42.732592
+      ],
+      "facts": {
+        "capacity": 30,
+        "contact": {
+          "phone": "+34881098102",
+          "url": "https://www.amigosdelcamino.com/la-asociacion/hospitalidad-agacs/albergue-de-peregrinos-san-antonio-de-herbon"
+        },
+        "hours": "Apr-Oct",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.padronturismo.gal/wp-content/uploads/2025/04/Guia-Padron-Turismo-ENG-2025.pdf",
+        "https://asafaherbon.es/convento-de-herbon-visitas-campamentos-e-peregrinos/",
+        "https://www.amigosdelcamino.com/la-asociacion/hospitalidad-agacs/albergue-de-peregrinos-san-antonio-de-herbon"
+      ]
+    },
+    {
+      "id": "albergue-km-24",
+      "name": "Albergue Km 24",
+      "subtype": "hostel",
+      "coordinates": [
+        -8.657845,
+        42.743605
+      ],
+      "facts": {
+        "host": "private",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://descargascdn.xunta.gal/interno/smarxa/reat_directorio-aloxamentos_gal.xlsx",
+        "https://www.padronturismo.gal/negocios/albergue-cafeteria-rio-sar/"
+      ]
+    }
+  ],
   "deadWebsites": [
     "http://casamaia-iriaflavia.com.es",
     "http://hotelhorreo.net/",
@@ -43,9 +478,11 @@
     "http://www.rootsandboots.es/en/",
     "http://www.seminariodevilar.pt.vu/",
     "http://www.shiadu.pt/casa-dos-loios-overview/",
+    "https://abnb.me/lVJ7uq606rb",
     "https://abrasileiraporto.com/ohotel.php",
     "https://albergueriosar.es/",
     "https://area-de-descanso-buen-camino.negocio.site/",
+    "https://hostalmaracaibo.webnode.es/alojamiento/",
     "https://hostalmaracaibo.webnode.es/el-restaurante/",
     "https://hotel-isape.com/",
     "https://www.casaaldeadapedreira.com/",

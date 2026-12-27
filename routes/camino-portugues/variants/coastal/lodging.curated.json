@@ -1,5 +1,6 @@
 {
   "schemaVersion": "1.0.0",
+  "routeId": "coastal",
   "places": {
     "node/8432867984": {
       "hide": true,
@@ -33,26 +34,333 @@
       "hide": true,
       "note": "Hotel Axis (node/2179774074) again, 11 m away"
     },
-    "node/2952376419": {
-      "hide": true,
-      "note": "Residencial Arca Nova (node/1563112425) again, 4 m away"
-    },
     "way/281688802": {
       "name": "A Portuguesa Guest House"
     },
     "way/397830239": {
       "hide": true,
       "note": "Hotel Axis (node/2179774074) again: its building"
+    },
+    "way/280156042": {
+      "hide": true,
+      "note": "A scout camp. Its own site says it is not a campground and takes no bookings from individuals. (https://apulia.escutismo.pt/reservas/)"
+    },
+    "node/6739748151": {
+      "hide": true,
+      "note": "Closed. Its registration, 96737/AL, is no longer in the national register, no other hostel is registered at that address, and its website is gone. (https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=96737)"
+    },
+    "node/4505098495": {
+      "set": {
+        "host": "private",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://albergueperegrinosporto.pt/pt/albergue-peregrinos-porto-portugues"
+      ]
+    },
+    "node/4696040189": {
+      "set": {
+        "host": "municipal",
+        "capacity": 25,
+        "notice": "Closed since spring 2026. The town has not said when, or whether, it will reopen.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.visitviladoconde.pt/pages/825/?geo_article_id=2668",
+        "https://www.vialusitana.org/albergue-de-vila-do-conde-encerra-sem-aviso/",
+        "https://www.rtp.pt/noticias/pais/albergue-de-santa-clara-em-vila-do-conde-fecha-por-falta-de-condicoes_v1734408"
+      ]
+    },
+    "node/4078855556": {
+      "set": {
+        "host": "parish",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.cm-pvarzim.pt/territorio/visite-povoa-de-varzim/ponto-de-interesse/albergue-de-peregrinos-de-s-jose-de-ribamar/",
+        "http://caminhosantiagoviana.pt/albergues.html"
+      ]
+    },
+    "way/694941892": {
+      "set": {
+        "host": "private",
+        "capacity": 24,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.alberguedeagucadoura.com"
+      ]
+    },
+    "way/135224108": {
+      "set": {
+        "capacity": 30,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://alberguemarinhas.org/"
+      ]
+    },
+    "node/6110102865": {
+      "set": {
+        "capacity": 20,
+        "hours": "Mar-Oct",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.cm-viana-castelo.pt/visite-viana/sentir-viana/caminho-portugues-da-costa/poi/albergue-de-peregrinos-don-nausti"
+      ],
+      "name": "Albergue de Peregrinos Don Nausti"
+    },
+    "node/4288748392": {
+      "set": {
+        "host": "religious",
+        "capacity": 50,
+        "notice": "From November to February it takes pilgrims only from Monday to Friday.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://viana.carmelitas.pt/?page_id=158"
+      ],
+      "name": "Albergue São João da Cruz dos Caminhos"
+    },
+    "node/6572206087": {
+      "set": {
+        "host": "religious",
+        "capacity": 40,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://confrariadesantaluzia.pt/albergue/",
+        "https://www.cm-viana-castelo.pt/visite-viana/planear-a-visita/onde-dormir/onde-dormir-no-mapa"
+      ],
+      "name": "Albergue de Santa Luzia"
+    },
+    "node/4294981791": {
+      "set": {
+        "host": "private",
+        "capacity": 20,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.cm-viana-castelo.pt/visite-viana/planear-a-visita/onde-dormir/onde-dormir-no-mapa"
+      ]
+    },
+    "node/2329811747": {
+      "set": {
+        "capacity": 27,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "http://caminhosantiagoviana.pt/instalacoes_condicoes.html",
+        "https://www.cm-caminha.pt/visitar/descobrir-caminha/atividades-na-natureza/caminhos-de-santiago"
+      ]
+    },
+    "node/4084059542": {
+      "set": {
+        "host": "municipal",
+        "capacity": 36,
+        "rooms": 2,
+        "contact": {
+          "phone": "+34619258075",
+          "url": "https://www.turismoaguarda.es/datos-de-interes/"
+        },
+        "notice": "Closed for maintenance from December 12, 2026 through January 2027. The town expects to reopen it in February 2027.",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.aguarda.es/o-albergue-municipal-da-guarda-pechara-temporalmente-por-tarefas-de-mantemento/",
+        "https://www.aguarda.es/o-albergue-municipal-da-guarda-amplia-a-sua-atencion-aos-peregrinos/",
+        "https://www.turismoaguarda.es/datos-de-interes/"
+      ],
+      "name": "Albergue Municipal de Peregrinos da Guarda"
+    },
+    "node/9988600717": {
+      "set": {
+        "host": "private",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://albergueopeirao.com"
+      ],
+      "name": "Albergue O Peirao"
     }
   },
+  "added": [
+    {
+      "id": "refugio-via-portuscale",
+      "name": "Refúgio de Peregrinos Via Portuscale",
+      "subtype": "hostel",
+      "coordinates": [
+        -8.649721,
+        41.188346
+      ],
+      "facts": {
+        "capacity": 20,
+        "contact": {
+          "phone": "+351960227134",
+          "url": "https://viaportuscale.wixsite.com/viaportuscale"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://viaportuscale.wixsite.com/viaportuscale",
+        "https://www.vialusitana.org/albergues/"
+      ]
+    },
+    {
+      "id": "angeiras-beach-hostel",
+      "name": "Angeiras Beach Hostel",
+      "subtype": "hostel",
+      "coordinates": [
+        -8.72626,
+        41.264977
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 70,
+        "rooms": 12,
+        "contact": {
+          "phone": "+351221152815",
+          "url": "https://www.cm-matosinhos.pt/turismo/alojamento/alojamento-local/poi/angeiras-beach-hostel"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.cm-matosinhos.pt/turismo/alojamento/alojamento-local/poi/angeiras-beach-hostel",
+        "https://rnt.turismodeportugal.pt/rnt/RNAL.aspx?nr=171737"
+      ]
+    },
+    {
+      "id": "orbitur-angeiras",
+      "name": "Orbitur Angeiras",
+      "subtype": "campsite",
+      "coordinates": [
+        -8.71972,
+        41.2672
+      ],
+      "facts": {
+        "host": "private",
+        "contact": {
+          "phone": "+351229270571",
+          "url": "https://www.orbitur.pt/pt/destinos/regiao-norte/orbitur-angeiras"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.orbitur.pt/pt/destinos/regiao-norte/orbitur-angeiras"
+      ]
+    },
+    {
+      "id": "albergue-sao-tiago-labruge",
+      "name": "Albergue de São Tiago de Labruge",
+      "subtype": "hostel",
+      "coordinates": [
+        -8.718169,
+        41.278307
+      ],
+      "facts": {
+        "host": "municipal",
+        "capacity": 78,
+        "contact": {
+          "phone": "+351961180256",
+          "url": "https://jflabruge.com/turismo/albergue-s-tiago"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://jflabruge.com/turismo/albergue-s-tiago",
+        "https://www.cm-viladoconde.pt/visitar/onde-ficar"
+      ]
+    },
+    {
+      "id": "albergue-sao-mamede-vila-cha",
+      "name": "Albergue de São Mamede de Vila Chã",
+      "subtype": "hostel",
+      "coordinates": [
+        -8.731265,
+        41.297536
+      ],
+      "facts": {
+        "host": "municipal",
+        "contact": {
+          "phone": "+351934379460",
+          "url": "https://www.cm-viladoconde.pt/visitar/onde-ficar/poi/albergue-de-s-mamede"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.cm-viladoconde.pt/visitar/onde-ficar/poi/albergue-de-s-mamede",
+        "https://www.cm-viladoconde.pt/visitar/onde-ficar",
+        "http://www.jfvilacha.pt/index.php/a-freguesia/turismo-e-lazer"
+      ]
+    },
+    {
+      "id": "camping-vila-cha",
+      "name": "Parque de Campismo de Vila Chã",
+      "subtype": "campsite",
+      "coordinates": [
+        -8.732736,
+        41.298235
+      ],
+      "facts": {
+        "host": "private",
+        "contact": {
+          "phone": "+351229283163",
+          "url": "https://www.campingvilacha.com/pt/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.campingvilacha.com/pt/",
+        "https://www.cm-viladoconde.pt/visitar/onde-ficar"
+      ]
+    },
+    {
+      "id": "mae-maria-house-vila-cha",
+      "name": "Mãe Maria House",
+      "subtype": "hostel",
+      "coordinates": [
+        -8.733668,
+        41.302142
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 8,
+        "rooms": 3,
+        "contact": {
+          "phone": "+351916649376",
+          "url": "https://www.maemariahouseguesthouse.pt"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.maemariahouseguesthouse.pt/pt"
+      ]
+    }
+  ],
   "deadWebsites": [
     "http://www.bthegest.com",
     "http://www.caminhahostelandsuites.pt",
     "http://www.seminariodevilar.pt.vu/",
     "http://www.shiadu.pt/casa-dos-loios-overview/",
     "https://a-vianesa-guest-house.webnode.pt/",
+    "https://abnb.me/lVJ7uq606rb",
     "https://abrasileiraporto.com/ohotel.php",
+    "https://hostal-del-mar.reservahotel.top/",
     "https://hotelflordesal.com/",
+    "https://www.aldahotels.es/hoteles/galicia/pontevedra/a-guarda/hotel-alda-santa-trega",
     "https://www.businessoverborders.com/",
     "https://www.cm-viladoconde.pt/pages/861",
     "https://www.hoteloneshotaliadosgoldsmith12.com/en/",

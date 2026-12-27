@@ -47,12 +47,12 @@
         "nameLocalized": {
           "ja": "民宿 なかの"
         },
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "phone": "+81739650317"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 1,
         "kmFromStart": 12.1,
         "offRouteMeters": 700,
@@ -392,12 +392,12 @@
         "nameLocalized": {
           "ja": "ゲストハウスムイ"
         },
-        "amenities": [
-          "wifi"
-        ],
         "contact": {
           "url": "https://guesthousemui.jimdo.com"
         },
+        "amenities": [
+          "wifi"
+        ],
         "stageIndex": 2,
         "kmFromStart": 16.7,
         "offRouteMeters": 20,
@@ -477,10 +477,10 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/14007548801",
-        "checkedOn": "2026-07-13",
         "contact": {
           "url": "https://trailhead590hongu.wixsite.com/home"
         },
+        "checkedOn": "2026-07-13",
         "stageIndex": 3,
         "kmFromStart": 36,
         "offRouteMeters": 280,
@@ -513,10 +513,7 @@
         },
         "amenities": [
           "wifi"
-        ],
-        "contact": {
-          "url": "https://abnb.me/3V2YADTow6"
-        }
+        ]
       }
     }
   ]
