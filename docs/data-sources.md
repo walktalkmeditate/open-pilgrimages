@@ -277,7 +277,7 @@ Credit is due under CC BY 4.0 to the Federación Española de Asociaciones de Am
 
 ## Water, food and help
 
-`routes/*/services.geojson` is built by `npm run build-services <route-id>` from OpenStreetMap alone. Nobody has checked it on foot, and whoever shows it should say so. On the coastal Portugués the drawn line stops at the Caminha ferry, so for the last 3 km into A Guarda `kmFromStart` and `offRouteMeters` are measured from a straight line to the town and are approximate, for beds as well.
+`routes/*/services.geojson` is built by `npm run build-services <route-id>` from OpenStreetMap. Nobody has checked it on foot, and whoever shows it should say so. `services.curated.json` beside it adds what the map lacks and an official page names, with that page: today only the drinks machines on the Nakahechi that the Tanabe City Kumano Tourism Bureau tells walkers to count on. On the coastal Portugués the drawn line stops at the Caminha ferry, so for the last 3 km into A Guarda `kmFromStart` and `offRouteMeters` are measured from a straight line to the town and are approximate, for beds as well.
 
 - **Water and food** count within 300 m of the walked line. **Shops, pharmacies, health centers and cash** count within 1 km, with `offRouteMeters` saying how far. Where a day ends in a town the mapped path passes at a distance, like Cadavedo, what stands within 600 m of the town counts too, measured from the town.
 - **Water** has to be mapped as drinking water. Anything marked undrinkable, untreated, private, for customers or out of order is left out, by a tag or by a mapper's own note, and `build-services` takes it out of `waypoints.geojson` as well, because the app reads those aloud as water ahead.

@@ -19,6 +19,7 @@ routes/{route-id}/          # One directory per pilgrimage
   lodging.geojson           # Every place to stay within 1 km of the walked line (npm run build-lodging, which also updates the beds in waypoints.geojson)
   lodging.curated.json      # Hand-checked lodging facts, added places and dead websites, laid over OSM by build-lodging
   services.geojson          # Water, food, shops, medicine and cash along the walked line (npm run build-services, which also drops unsafe taps from waypoints.geojson)
+  services.curated.json     # Places an official page names and OSM lacks, added by build-services
   route.main.geojson        # Walked line: main route with variants removed (npm run build-main-line)
   ways/                     # Stage packages for the Pilgrim app (npm run build-ways)
   variants/{variant-id}/    # Sub-routes with same file structure

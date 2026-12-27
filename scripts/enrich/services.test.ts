@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import type { Position } from "../ways/types.js";
 import type { OsmElement } from "./lodging.js";
-import { buildServicesQuery, dropUnsafeWater, listServices, toService } from "./services.js";
+import { addedServices, buildServicesQuery, dropUnsafeWater, listServices, toService } from "./services.js";
 
 const LINE: Position[] = [[0, 42], [0.05, 42], [0.1, 42]];
 const STAGES = [
@@ -171,4 +171,20 @@ test("a town the day ends in counts as on the way, even where the mapped path pa
   const at = (id: number, [lon, lat]: Position, meters: number) => element({ amenity: "cafe", name: `Bar ${id}` }, { id, lon, lat: lat + meters / 111_195 });
   const listed = listServices([at(1, village, 100), at(2, village, 900), at(3, [0.02, 42.012], 0)], [], LINE, stages, "test-route", ["ES"]);
   assert.deepEqual(listed.map(({ properties: p }) => [p.osmId, p.stageIndex, p.kmFromStart, p.offRouteMeters]), [["node/1", 1, 4, 100]]);
+});
+
+test("a place someone read about on an official page is placed like the mapped ones, and says it is not from the map", () => {
+  const added = addedServices({ added: [
+    { id: "rest-area", name: "Drinks machines", type: "supply", subtype: "vending_machine", coordinates: [0.02, 42.001], checkedOn: "2026-12-27", sources: ["https://example.org/"] },
+  ] }, "test-route");
+  const [cafe, machine] = listServices([element({ amenity: "cafe", name: "Bar" })], [], LINE, STAGES, "test-route", ["JP"], added);
+  assert.equal(cafe.properties.source, "osm");
+  assert.deepEqual(machine, {
+    type: "Feature", id: "service-rest-area", geometry: { type: "Point", coordinates: [0.02, 42.001] },
+    properties: {
+      routeId: "test-route", name: "Drinks machines", type: "supply", subtype: "vending_machine", source: "curated", checkedOn: "2026-12-27",
+      stageIndex: 0, kmFromStart: 1.6, offRouteMeters: 110,
+    },
+  });
+  assert.deepEqual(addedServices({}, "test-route"), []);
 });

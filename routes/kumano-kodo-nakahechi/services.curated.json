@@ -1,0 +1,50 @@
+{
+  "added": [
+    {
+      "id": "takijiri-machines",
+      "name": "Drinks machines at Takijiri",
+      "type": "supply",
+      "subtype": "vending_machine",
+      "coordinates": [
+        135.503971,
+        33.775371
+      ],
+      "checkedOn": "2026-12-27",
+      "sources": [
+        "https://www.tb-kumano.jp/en/2024/12/13/13833/"
+      ]
+    },
+    {
+      "id": "michi-no-eki-nakahechi",
+      "name": "Michi-no-eki Kumano Kodo Nakahechi",
+      "nameLocalized": {
+        "ja": "道の駅 熊野古道中辺路"
+      },
+      "type": "supply",
+      "subtype": "vending_machine",
+      "coordinates": [
+        135.5949938,
+        33.8122204
+      ],
+      "checkedOn": "2026-12-27",
+      "sources": [
+        "https://www.tb-kumano.jp/en/2024/12/13/13833/"
+      ]
+    },
+    {
+      "id": "hosshinmon-oji-machines",
+      "name": "Drinks machines at the Hosshinmon-oji bus stop",
+      "type": "supply",
+      "subtype": "vending_machine",
+      "coordinates": [
+        135.7234915,
+        33.8613869
+      ],
+      "checkedOn": "2026-12-27",
+      "sources": [
+        "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/tsugizakura-oji-to-kumano-hongu-taisha/doyukawa-bashi-bus-stop-to-kumano-hongu-taisha/",
+        "https://visitwakayama.jp/en/itineraries/detail_148.html"
+      ]
+    }
+  ]
+}
