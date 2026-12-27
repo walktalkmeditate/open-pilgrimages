@@ -194,6 +194,11 @@ test("a website mapped with accented letters is written as a valid address", () 
   assert.equal(lodging({ website: "https://aviles.es/pedro-solís" }).properties.contact?.url, "https://aviles.es/pedro-sol%C3%ADs");
 });
 
+test("the first of several websites is the one given", () => {
+  assert.equal(lodging({ website: "https://ut.no/hytte/10792;https://frich.no/" }).properties.contact?.url, "https://ut.no/hytte/10792");
+  assert.equal(lodging({ website: "frich.no; https://frich.no/" }).properties.contact?.url, "https://frich.no/");
+});
+
 test("a website that is already valid stays as it was mapped", () => {
   assert.equal(lodging({ website: "https://example.org" }).properties.contact?.url, "https://example.org");
 });
@@ -390,4 +395,25 @@ test("the last bed before a hand-checked stretch says when it was checked", () =
 test("a checked stretch whose last bed is no longer listed is reported", () => {
   const stretches = [{ after: "node/9", checkedOn: "2026-12-26", note: "Nothing until Dos", sources: ["https://example.org/"] }];
   assert.deepEqual(listLodging([element({})], [], LINE, STAGES, { stretches }, "test-route").unmatched, ["node/9"]);
+});
+
+test("a dead website goes even where a person had written it in", () => {
+  const curated = {
+    deadWebsites: ["http://gone.example/"],
+    places: { "node/1": { set: { contact: { phone: "+34948760031", url: "http://gone.example/" }, checkedOn: "2026-12-26" } } },
+    added: [{ id: "dos", name: "Albergue Dos", subtype: "hostel", coordinates: [0.03, 42] as Position, facts: { contact: { url: "http://gone.example/" } }, sources: [] }],
+  };
+  const { places } = listLodging([element({})], [], LINE, STAGES, curated, "test-route");
+  assert.deepEqual(places.map(({ properties }) => properties.contact), [{ phone: "+34948760031" }, undefined]);
+});
+
+test("a walk that ends across a ferry reaches its last town", () => {
+  const quay: Position = [0.012, 42];
+  const { line, legs } = walkBetween([[0, 42], [0.006, 42], quay], [[0, 42], [0.006, 42], [0.06, 42]]);
+  assert.deepEqual(line.slice(-2), [quay, [0.06, 42]]);
+  assert.equal(Math.round(legs[1] / 100), 45);
+});
+
+test("a stage town with no path near it stops the build", () => {
+  assert.throws(() => walkBetween([[0, 42], [0.006, 42], [0.012, 42]], [[0, 42], [0.006, 42.05], [0.012, 42]]), /5\.6 km from any mapped path/);
 });

@@ -28,7 +28,7 @@ test("a domain for sale, or one now selling gambling, is dead", () => {
 });
 
 test("ordinary legal text and site-builder code are not mistaken for either", () => {
-  for (const body of ["tutela judicial efectiva", "casino de Santander a 200 m", '{"status":"Suspended"}']) {
+  for (const body of ["Book your time slot online", "tutela judicial efectiva", "casino de Santander a 200 m", '{"status":"Suspended"}']) {
     assert.equal(page({ body }), "works", body);
   }
 });

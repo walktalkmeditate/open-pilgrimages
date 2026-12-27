@@ -14,6 +14,8 @@ const SECTION_METERS = 32_000;
 const MAX_OFF_ROUTE_METERS = 1000;
 /** Neighbouring points of one path are closer than this; a longer step is where two paths were stitched together. */
 const STITCH_METERS = 800;
+/** Some stage towns are pinned a kilometre or so from the path through them. Further than this, the path is missing. */
+const UNMAPPED_METERS = 2_000;
 const SAME_PLACE_METERS = 150;
 
 /**
@@ -113,8 +115,17 @@ export function walkBetween(stitched: Position[], anchors: Position[]): { line: 
     if (haversineMeters(stitched[i - 1], stitched[i]) > STITCH_METERS) paths.push([stitched[i]]);
     else paths[paths.length - 1].push(stitched[i]);
   }
-  const { line, legs, missing } = mainLine(paths, anchors);
+  const { line, legs, missing, snaps } = mainLine(paths, anchors);
   if (missing.length > 0) throw new Error(missing.join("; "));
+  const end = anchors[anchors.length - 1];
+  const ferry = snaps[snaps.length - 1] > UNMAPPED_METERS;
+  const lost = snaps.slice(0, -1).findIndex((meters) => meters > UNMAPPED_METERS);
+  if (lost !== -1) throw new Error(`${anchors[lost].join(",")} is ${(snaps[lost] / 1000).toFixed(1)} km from any mapped path`);
+  // The coastal Portugués ends across the Minho from its last mapped step, so the crossing is a straight line.
+  if (ferry) {
+    legs[legs.length - 1] += haversineMeters(line[line.length - 1], end);
+    line.push(end);
+  }
   return { line, legs };
 }
 
@@ -214,8 +225,9 @@ function phoneOf(tags: Record<string, string>, countries: string[]): string | un
 }
 
 function websiteOf(tags: Record<string, string>): string | undefined {
-  const url = tags["contact:website"] ?? tags.website;
-  if (!url || !/^https?:\/\//.test(url) || !URL.canParse(url)) return undefined;
+  const listed = (tags["contact:website"] ?? tags.website ?? "").split(/;\s*/);
+  const url = listed.find((value) => /^https?:\/\//.test(value) && URL.canParse(value));
+  if (!url) return undefined;
   return /^[\x21-\x7e]+$/.test(url) ? url : new URL(url).href;
 }
 
@@ -406,7 +418,9 @@ function fillGaps(kept: Lodging, other: Lodging): Lodging {
 /**
  * Distance alone never merges two places: albergues stand next door to each
  * other all along a village street. The kind of night has to match as well,
- * because a hotel and an albergue under one name are two different nights.
+ * because "Hotel San Antón" and "Albergue San Antón" are two different nights.
+ * Only a name that is the same to the word is one place whatever OSM calls it:
+ * mappers disagree on the type far more often than neighbors share a full name.
  */
 export function mergeDuplicates(lodgings: Lodging[], checkedIds: ReadonlySet<string> = new Set()): Lodging[] {
   const weight = (lodging: Lodging) =>
@@ -439,29 +453,26 @@ export function addedLodging({ added = [] }: CuratedLodging, routeId: string): L
   });
 }
 
+function withoutDeadWebsite(lodging: Lodging, deadWebsites: string[] = []): Lodging {
+  const { contact, ...facts } = lodging.properties;
+  if (!contact?.url || !deadWebsites.includes(contact.url)) return lodging;
+  const { url: _, ...reachable } = contact;
+  return { ...lodging, properties: { ...facts, ...(Object.keys(reachable).length > 0 && { contact: reachable }) } };
+}
+
 export function applyCurated(
   lodgings: Lodging[],
   { places = {}, deadWebsites = [] }: CuratedLodging,
 ): { places: Lodging[]; unmatched: string[] } {
-  const dead = new Set(deadWebsites);
   const listed = new Set(lodgings.map(({ properties }) => properties.osmId));
   return {
     places: lodgings
       .filter(({ properties }) => !places[properties.osmId ?? ""]?.hide)
       .map((lodging) => {
-        const { contact, ...facts } = lodging.properties;
-        const { url, ...reachable } = contact ?? {};
-        const kept = url && !dead.has(url) ? { ...reachable, url } : reachable;
-        return {
-          ...lodging,
-          properties: {
-            ...facts,
-            ...(Object.keys(kept).length > 0 && { contact: kept }),
-            ...(places[facts.osmId ?? ""]?.name && { name: places[facts.osmId ?? ""].name }),
-            ...places[facts.osmId ?? ""]?.set,
-          },
-        };
-      }),
+        const { name, set } = places[lodging.properties.osmId ?? ""] ?? {};
+        return { ...lodging, properties: { ...lodging.properties, ...(name && { name }), ...set } };
+      })
+      .map((lodging) => withoutDeadWebsite(lodging, deadWebsites)),
     unmatched: Object.keys(places).filter((osmId) => !listed.has(osmId)),
   };
 }
@@ -478,7 +489,7 @@ export function listLodging(
 ): { places: Lodging[]; unmatched: string[] } {
   const found = elements.map((element) => toLodging(element, routeId, countries)).filter((lodging) => lodging !== null);
   const { places, unmatched } = applyCurated(found, curated);
-  const added = addedLodging(curated, routeId);
+  const added = addedLodging(curated, routeId).map((lodging) => withoutDeadWebsite(lodging, curated.deadWebsites));
   const checkedIds = new Set([
     ...added.map(({ id }) => id),
     ...places.filter(({ properties }) => curated.places?.[properties.osmId ?? ""]?.set).map(({ id }) => id),

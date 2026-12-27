@@ -7,6 +7,7 @@ import type { CuratedLodging, Lodging } from "./lodging.js";
 const ROOT = join(import.meta.dirname, "../..");
 const TIMEOUT_MS = 8_000;
 const AT_ONCE = 24;
+const KNOWN_SITE = "https://example.org/";
 
 export interface Answer {
   status: number;
@@ -19,7 +20,7 @@ type Verdict = "works" | "dead" | "look";
 
 const TAKEN_OVER = new RegExp([
   "domain (name )?is for sale", "buy this domain", "dominio en venta", "dom[ií]nio [àa] venda", "売り出し中",
-  "slot gacor", "situs (slot|judi)", "judi online", "slot online", "hugedomains", "sedoparking", "parkingcrew",
+  "slot gacor", "situs (slot|judi)", "judi online", "hugedomains", "sedoparking", "parkingcrew",
 ].join("|"), "i");
 const RESELLERS = /(^|\.)(sedo|dan|afternic|hugedomains|nicsell|godaddy|above|bodis|parklogic)\.com$/;
 
@@ -44,7 +45,10 @@ async function visit(url: string): Promise<Answer | Failure> {
     } catch (error) {
       const code = (error as NodeJS.ErrnoException).code;
       if (code !== "ENOTFOUND") return "no answer";
-      if (attempt === 3) return "no such address";
+      if (attempt === 3) {
+        await lookup(new URL(KNOWN_SITE).hostname).catch(() => { throw new Error("The internet connection dropped partway, so nothing was recorded."); });
+        return "no such address";
+      }
       await new Promise((resolve) => setTimeout(resolve, 1500));
     }
   }
@@ -65,30 +69,36 @@ async function main() {
   const routeDir = join(ROOT, "routes", path);
   const curatedPath = join(routeDir, "lodging.curated.json");
 
-  const online = await visit("https://example.org/");
+  const online = await visit(KNOWN_SITE);
   if (typeof online === "string") throw new Error("No internet connection, so every site would look dead.");
 
   const places: Lodging[] = JSON.parse(readFileSync(join(routeDir, "lodging.geojson"), "utf-8")).features;
   const names = new Map(places.flatMap(({ properties: { contact, name } }) => (contact?.url ? [[contact.url, name] as const] : [])));
-  const waiting = [...names.keys()];
+  const curated: CuratedLodging = existsSync(curatedPath) ? JSON.parse(readFileSync(curatedPath, "utf-8")) : { schemaVersion: "1.0.0" };
+  const known = new Set(curated.deadWebsites);
+  const waiting = [...new Set([...names.keys(), ...known])];
   const verdicts = new Map<string, Verdict>();
+  const answered = new Set<string>();
   const moved: string[] = [];
   await Promise.all(Array.from({ length: AT_ONCE }, async () => {
     for (let url = waiting.pop(); url; url = waiting.pop()) {
       const answer = await visit(url);
       const verdict = judge(url, answer);
       verdicts.set(url, verdict);
-      if (verdict === "look" && typeof answer !== "string") moved.push(`${names.get(url)}: ${url} -> ${answer.finalUrl}`);
+      if (typeof answer !== "string" && answer.status < 400) answered.add(url);
+      if (verdict === "look" && typeof answer !== "string" && names.has(url)) moved.push(`${names.get(url)}: ${url} -> ${answer.finalUrl}`);
     }
   }));
 
-  const dead = [...verdicts].filter(([, verdict]) => verdict === "dead").map(([url]) => url);
-  const curated: CuratedLodging = existsSync(curatedPath) ? JSON.parse(readFileSync(curatedPath, "utf-8")) : { schemaVersion: "1.0.0" };
-  const all = [...new Set([...(curated.deadWebsites ?? []), ...dead])].sort(byCodepoint);
+  const dead = [...verdicts].filter(([url, verdict]) => verdict === "dead" && !known.has(url)).map(([url]) => url);
+  // Some were recorded by hand after a takeover this check cannot see, so a person decides which are really back.
+  const back = [...known].filter((url) => answered.has(url) && verdicts.get(url) === "works");
+  const all = [...known, ...dead].sort(byCodepoint);
   writeFileSync(curatedPath, JSON.stringify({ ...curated, deadWebsites: all }, null, 2) + "\n");
 
   console.log(`${path}: ${verdicts.size} websites, ${dead.length} newly dead, ${moved.length} moved`);
   for (const line of moved.sort(byCodepoint)) console.log(`  ? ${line}`);
+  for (const url of back.sort(byCodepoint)) console.log(`  ↩ ${url} was recorded as dead and answers again`);
 }
 
 if (import.meta.filename === resolveInvokedPath(process.argv[1])) {
