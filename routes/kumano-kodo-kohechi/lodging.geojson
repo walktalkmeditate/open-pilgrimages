@@ -274,7 +274,10 @@
         "amenities": [
           "wifi"
         ],
-        "checkedOn": "2026-09-22",
+        "checkedOn": "2026-12-26",
+        "contact": {
+          "phone": "+81736562411"
+        },
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 720,
@@ -777,7 +780,7 @@
       },
       "properties": {
         "routeId": "kumano-kodo-kohechi",
-        "name": "光明院",
+        "name": "Kōmyōin",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -793,32 +796,6 @@
         "stageIndex": 0,
         "kmFromStart": 0,
         "offRouteMeters": 640,
-        "locality": "Kōya"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way514883211",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.5796342,
-          34.214382
-        ]
-      },
-      "properties": {
-        "routeId": "kumano-kodo-kohechi",
-        "name": "Saizen-in",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "way/514883211",
-        "contact": {
-          "phone": "+81736562411"
-        },
-        "stageIndex": 0,
-        "kmFromStart": 0,
-        "offRouteMeters": 720,
         "locality": "Kōya"
       }
     },
@@ -924,7 +901,39 @@
         "stageIndex": 0,
         "kmFromStart": 0.1,
         "offRouteMeters": 670,
-        "locality": "Kōya"
+        "locality": "Kōya",
+        "nextBedCheckedOn": "2026-12-26"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-minshuku-kawarabi-so",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.615982,
+          34.117901
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Minshuku Kawarabi-sō",
+        "nameLocalized": {
+          "ja": "民宿かわらび荘"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81747380157",
+          "url": "https://www.kumano-travel.com/en/accommodations/minshuku-kawarabi-so"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 0,
+        "kmFromStart": 14.2,
+        "offRouteMeters": 660,
+        "locality": "Kitaimanishi"
       }
     },
     {
@@ -939,7 +948,7 @@
       },
       "properties": {
         "routeId": "kumano-kodo-kohechi",
-        "name": "奥高野 野迫川温泉 ホテルのせ川",
+        "name": "Hotel Nosegawa",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -969,7 +978,7 @@
       },
       "properties": {
         "routeId": "kumano-kodo-kohechi",
-        "name": "宮の向いキャンプ場",
+        "name": "Miya no Mukai Campsite",
         "type": "accommodation",
         "subtype": "campsite",
         "source": "osm",
@@ -995,7 +1004,7 @@
       },
       "properties": {
         "routeId": "kumano-kodo-kohechi",
-        "name": "北今西キャンプ場",
+        "name": "Kitaimanishi Campsite",
         "type": "accommodation",
         "subtype": "campsite",
         "source": "osm",
@@ -1006,7 +1015,8 @@
         "stageIndex": 0,
         "kmFromStart": 14.7,
         "offRouteMeters": 510,
-        "locality": "Kitaimanishi"
+        "locality": "Kitaimanishi",
+        "nextBedCheckedOn": "2026-12-26"
       }
     },
     {
@@ -1037,6 +1047,53 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-minshuku-yamamoto-miura",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.720245,
+          34.044949
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Minshuku Yamamoto",
+        "nameLocalized": {
+          "ja": "民宿山本"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "contact": {
+          "phone": "+81746670076",
+          "url": "https://www.kumano-travel.com/en/accommodations/minshuku-yamamoto"
+        },
+        "capacity": 6,
+        "hours": "Mar-Nov",
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 2,
+        "kmFromStart": 30.8,
+        "offRouteMeters": 1930,
+        "locality": "Uchino",
+        "nextBedCheckedOn": "2026-12-26"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-way454894832",
       "geometry": {
         "type": "Point",
@@ -1047,7 +1104,7 @@
       },
       "properties": {
         "routeId": "kumano-kodo-kohechi",
-        "name": "ホテル昴",
+        "name": "Hotel Subaru",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -1062,7 +1119,7 @@
         "stageIndex": 2,
         "kmFromStart": 47.9,
         "offRouteMeters": 50,
-        "locality": "真砂瀬"
+        "locality": "Totsukawa Onsen"
       }
     },
     {
@@ -1077,7 +1134,7 @@
       },
       "properties": {
         "routeId": "kumano-kodo-kohechi",
-        "name": "山水",
+        "name": "Sansui",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -1088,7 +1145,68 @@
         "stageIndex": 2,
         "kmFromStart": 48.2,
         "offRouteMeters": 650,
-        "locality": "真砂瀬"
+        "locality": "Totsukawa Onsen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-gyoja-minshuku-taiyo-no-yu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.76252,
+          33.938635
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Gyōja Minshuku Taiyō-no-Yu",
+        "nameLocalized": {
+          "ja": "行者民宿 太陽の湯"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81746640048",
+          "url": "https://www.taiyo-ace-kk.com/"
+        },
+        "rooms": 10,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 48.6,
+        "offRouteMeters": 440,
+        "locality": "Warabio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-minshuku-matsunoya-totsukawa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.762816,
+          33.938651
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Minshuku Matsunoya",
+        "nameLocalized": {
+          "ja": "民宿 松乃家"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81746640111",
+          "url": "https://www.yado-matsunoya.com/"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 48.6,
+        "offRouteMeters": 460,
+        "locality": "Warabio"
       }
     },
     {
@@ -1103,7 +1221,7 @@
       },
       "properties": {
         "routeId": "kumano-kodo-kohechi",
-        "name": "民宿やまとや",
+        "name": "Minshuku Yamatoya",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -1115,6 +1233,192 @@
         "kmFromStart": 48.6,
         "offRouteMeters": 900,
         "locality": "Kaito"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-ryokan-tabanakan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.761414,
+          33.940746
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Ryokan Tabanakan",
+        "nameLocalized": {
+          "ja": "田花館"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81746640014",
+          "url": "https://www.kumano-travel.com/en/accommodations/ryokan-tabanakan"
+        },
+        "capacity": 25,
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 48.6,
+        "offRouteMeters": 520,
+        "locality": "Warabio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-yakiohouse-kirihata",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.758219,
+          33.876194
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "YAKIOHOUSE",
+        "nameLocalized": {
+          "ja": "YAKIOHOUSE"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+818034809879"
+        },
+        "capacity": 8,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 57.7,
+        "offRouteMeters": 70,
+        "locality": "Yakio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-kumano-hagi-matsumiya",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.758642,
+          33.867481
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Kumano Hagi Matsumiya",
+        "nameLocalized": {
+          "ja": "熊野萩まつみや"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735430002"
+        },
+        "capacity": 10,
+        "rooms": 7,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 58.8,
+        "offRouteMeters": 60,
+        "locality": "Hongucho-Fushiogami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-blue-sky-guesthouse-hongu-kohechi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.770453,
+          33.834594
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Blue Sky Guesthouse",
+        "nameLocalized": {
+          "ja": "蒼空げすとはうす"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735420800"
+        },
+        "capacity": 16,
+        "rooms": 4,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 63.1,
+        "offRouteMeters": 650,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-j-hoppers-kumano-yunomine-kohechi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.758215,
+          33.829714
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "J-Hoppers Kumano Yunomine",
+        "nameLocalized": {
+          "ja": "ジェイホッパーズ熊野湯峰ゲストハウス"
+        },
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735297666"
+        },
+        "capacity": 30,
+        "rooms": 8,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 63.1,
+        "offRouteMeters": 1810,
+        "locality": "Hongucho-Yunomine"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-minshuku-yamane-yunomine-kohechi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.757974,
+          33.829793
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Minshuku Yamane",
+        "nameLocalized": {
+          "ja": "やまね"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735420113"
+        },
+        "capacity": 13,
+        "rooms": 5,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 63.1,
+        "offRouteMeters": 1820,
+        "locality": "Hongucho-Yunomine"
       }
     },
     {
@@ -1145,6 +1449,223 @@
         "kmFromStart": 63.1,
         "offRouteMeters": 400,
         "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-ryokan-adumaya-yunomine-kohechi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.757349,
+          33.828825
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Ryokan Adumaya",
+        "nameLocalized": {
+          "ja": "旅館あづまや"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735420012"
+        },
+        "capacity": 50,
+        "rooms": 22,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 63.1,
+        "offRouteMeters": 1930,
+        "locality": "Hongucho-Yunomine"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-watarase-onsen-hotel-yamayuri-kohechi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.765085,
+          33.817775
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Watarase Onsen Hotel Yamayuri",
+        "nameLocalized": {
+          "ja": "ホテルやまゆり"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735421185"
+        },
+        "capacity": 67,
+        "rooms": 19,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 63.1,
+        "offRouteMeters": 2580,
+        "locality": "Hongucho-Wataze"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-yoshinoya-ryokan-yunomine-kohechi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.757852,
+          33.829479
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Yoshinoya Ryokan",
+        "nameLocalized": {
+          "ja": "よしのや"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735420101"
+        },
+        "capacity": 20,
+        "rooms": 8,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 63.1,
+        "offRouteMeters": 1850,
+        "locality": "Hongucho-Yunomine"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-fujiya-ryokan-kawayu-kohechi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.775182,
+          33.81292
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Fujiya Ryokan",
+        "nameLocalized": {
+          "ja": "川湯温泉 冨士屋"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735420007"
+        },
+        "capacity": 146,
+        "rooms": 31,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 3000,
+        "locality": "Hongucho-Kawayu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-kawayu-midoriya-kohechi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.770032,
+          33.813064
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Kawayu Midoriya",
+        "nameLocalized": {
+          "ja": "山水館 川湯みどりや"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735421011"
+        },
+        "capacity": 390,
+        "rooms": 90,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 3000,
+        "locality": "Hongucho-Kawayu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-minshuku-omuraya-kawayu-kohechi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.771633,
+          33.813348
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Minshuku Omuraya",
+        "nameLocalized": {
+          "ja": "大村屋"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735421066"
+        },
+        "capacity": 24,
+        "rooms": 8,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 2960,
+        "locality": "Hongucho-Kawayu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-minshuku-sumiya-kawayu-kohechi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.773247,
+          33.812934
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Minshuku Sumiya",
+        "nameLocalized": {
+          "ja": "民宿すみ家"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735420097"
+        },
+        "capacity": 15,
+        "rooms": 5,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 3000,
+        "locality": "Hongucho-Kawayu"
       }
     },
     {
@@ -1227,6 +1748,37 @@
         "amenities": [
           "wifi"
         ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-watarase-onsen-hotel-sasayuri-kohechi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.766133,
+          33.818335
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Watarase Onsen Hotel Sasayuri",
+        "nameLocalized": {
+          "ja": "ホテルささゆり"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81735421185"
+        },
+        "capacity": 169,
+        "rooms": 30,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 2490,
+        "locality": "Hongucho-Wataze"
       }
     }
   ]

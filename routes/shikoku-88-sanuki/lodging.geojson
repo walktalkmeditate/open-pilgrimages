@@ -3,31 +3,90 @@
   "features": [
     {
       "type": "Feature",
-      "id": "lodging-node11413648269",
+      "id": "lodging-ichinoya-ryokan-kanbun",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          133.6289346,
-          33.9863036
+          133.588501,
+          33.989086
         ]
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "Ohenro House Moriso",
+        "name": "Ichinoya Ryokan",
+        "nameLocalized": {
+          "ja": "一野屋旅館"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81896563179"
+        },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 0,
+        "kmFromStart": 2.3,
+        "offRouteMeters": 2100,
+        "locality": "Shikokuchuo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-minshuku-okada",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.692812,
+          34.01325
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "Minshuku Okada",
+        "nameLocalized": {
+          "ja": "民宿岡田"
+        },
         "type": "accommodation",
         "subtype": "guesthouse",
-        "source": "osm",
-        "osmId": "node/11413648269",
-        "nameLocalized": {
-          "ja": "お遍路ハウス毛利荘"
-        },
+        "source": "curated",
         "contact": {
-          "phone": "+81896595257"
+          "phone": "+81883741001"
         },
+        "notice": "Its place on the route is approximate, so ask the host for directions.",
+        "checkedOn": "2026-12-26",
         "stageIndex": 0,
-        "kmFromStart": 5.8,
-        "offRouteMeters": 30,
-        "locality": "Kawatakicho-Ryoke"
+        "kmFromStart": 15,
+        "offRouteMeters": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-ohanefu-no-yado",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7131,
+          34.05105
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "Ohanefu no Yado (sleeper-train inn)",
+        "nameLocalized": {
+          "ja": "四国遍路の駅 オハネフの宿"
+        },
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "url": "https://shikokuhenronoeki.jimdofree.com/"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 0,
+        "kmFromStart": 23,
+        "offRouteMeters": 1070,
+        "locality": "Onohara-cho Uchinono"
       }
     },
     {
@@ -42,7 +101,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "ファミリーロッジ旅籠屋　讃岐観音寺店",
+        "name": "Family Lodge Hatagoya Sanuki Kan'onji",
         "type": "accommodation",
         "subtype": "motel",
         "source": "osm",
@@ -68,7 +127,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "ホテルサニーイン",
+        "name": "Hotel Sunny Inn",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -94,7 +153,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "若松家本館",
+        "name": "Wakamatsuya Honkan",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -149,7 +208,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "古民家ゲストハウス 瀬戸内ベース",
+        "name": "Base-Setouchi",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
@@ -207,7 +266,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "BED N CHILL Shippoya 七宝屋",
+        "name": "BED N CHILL Shippoya",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
@@ -227,6 +286,35 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-henro-minshuku-tsurukichi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.75441,
+          34.23956
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "Henro Minshuku Tsurukichi",
+        "nameLocalized": {
+          "ja": "民宿鶴吉"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "url": "https://henrohouse.jp/en/houses/66"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 1,
+        "kmFromStart": 61.5,
+        "offRouteMeters": 1150,
+        "locality": "Zentsuji"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-node9491429062",
       "geometry": {
         "type": "Point",
@@ -237,7 +325,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "善通寺宿坊いろは会館",
+        "name": "Zentsūji Shukubō Iroha Kaikan",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -253,32 +341,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node9988256217",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.7750499,
-          34.2247409
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "Iroha-Kainan",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/9988256217",
-        "nameLocalized": {
-          "ja": "いろは会館"
-        },
-        "stageIndex": 1,
-        "kmFromStart": 63.8,
-        "offRouteMeters": 90,
-        "locality": "Zentsuji"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way672579672",
       "geometry": {
         "type": "Point",
@@ -289,7 +351,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "善通寺グランドホテル",
+        "name": "Zentsūji Grand Hotel",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -315,7 +377,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "善通寺ステーションホテルSAKURA",
+        "name": "Zentsūji Station Hotel SAKURA",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -344,7 +406,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "風のくぐる",
+        "name": "Kaze no Kuguru",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
@@ -377,7 +439,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "ホテルトヨタ",
+        "name": "Hotel Toyota",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -406,7 +468,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "ビジネスホテルフクシマ",
+        "name": "Business Hotel Fukushima",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -484,7 +546,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "丸亀プラザホテル",
+        "name": "Marugame Plaza Hotel",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -596,7 +658,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "ビジネスホテル青山",
+        "name": "Business Hotel Aoyama",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -625,7 +687,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "ホテルアネシス瀬戸大橋",
+        "name": "Hotel Anesis Seto Ōhashi",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -640,32 +702,6 @@
         "stageIndex": 2,
         "kmFromStart": 77.8,
         "offRouteMeters": 230,
-        "locality": "Utazu"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way565669103",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          133.8271866,
-          34.3084457
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "善根宿うたんぐら",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "source": "osm",
-        "osmId": "way/565669103",
-        "nameLocalized": {
-          "ja": "善根宿うたんぐら"
-        },
-        "stageIndex": 2,
-        "kmFromStart": 79.1,
-        "offRouteMeters": 10,
         "locality": "Utazu"
       }
     },
@@ -723,6 +759,35 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-ryokan-miki-sakaide",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.85175,
+          34.31724
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "Ryokan Miki",
+        "nameLocalized": {
+          "ja": "旅館 みき"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81877465441"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 2,
+        "kmFromStart": 81.7,
+        "offRouteMeters": 240,
+        "locality": "Sakaide"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-node13429879448",
       "geometry": {
         "type": "Point",
@@ -733,7 +798,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "ホテルニューセンチュリー坂出",
+        "name": "Hotel New Century Sakaide",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -753,6 +818,186 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-henro-house-yasoba",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.883683,
+          34.310333
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "Yasoba",
+        "nameLocalized": {
+          "ja": "八十場"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "url": "https://henrohouse.jp/en/houses/49"
+        },
+        "notice": "Open in spring and autumn only.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 84.8,
+        "offRouteMeters": 110,
+        "locality": "Sakaide"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-guesthouse-amane",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.94202,
+          34.30116
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "Guesthouse Amane",
+        "nameLocalized": {
+          "ja": "ゲストハウスあまね"
+        },
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81878848167",
+          "url": "https://guesthouse-amane.com/"
+        },
+        "capacity": 14,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 91.5,
+        "offRouteMeters": 20,
+        "locality": "Kokubunjicho-Kokubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-ebisuya-ryokan-kokubu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.94481,
+          34.30278
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "Ebisuya Ryokan",
+        "nameLocalized": {
+          "ja": "えびすや旅館"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81878740567"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 91.8,
+        "offRouteMeters": 60,
+        "locality": "Kokubunjicho-Kokubu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-henro-house-kappa-dojo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.95453,
+          34.34273
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "Kappa Dōjō",
+        "nameLocalized": {
+          "ja": "かっぱ道場"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "url": "https://henrohouse.jp/en/houses/24"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 102.7,
+        "offRouteMeters": 590,
+        "locality": "Nakayamacho"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-henro-house-kaeru",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.98027,
+          34.30644
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "Kaeru Guest House",
+        "nameLocalized": {
+          "ja": "かえるゲストハウス"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "url": "https://henrohouse.jp/en/houses/42"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 109.9,
+        "offRouteMeters": 1960,
+        "locality": "Mimayacho"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-farm-inn-kawanishien",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.99585,
+          34.29659
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "Farm Inn Kawanishien",
+        "nameLocalized": {
+          "ja": "農家民宿 河西園"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+818059517227",
+          "url": "https://kawanishien.hp.peraichi.com/"
+        },
+        "capacity": 2,
+        "notice": "Open on Saturday and Sunday nights only for now.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 112.8,
+        "offRouteMeters": 1670,
+        "locality": "Danshicho"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-way577606313",
       "geometry": {
         "type": "Point",
@@ -763,7 +1008,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "さぬき高松ゲストハウスそらうみ",
+        "name": "Sanuki Takamatsu Guesthouse Soraumi",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
@@ -796,7 +1041,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "ファミリーロッジ旅籠屋高松店",
+        "name": "Family Lodge Hatagoya Takamatsu",
         "type": "accommodation",
         "subtype": "motel",
         "source": "osm",
@@ -823,7 +1068,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "ビジネスホテルプリンス",
+        "name": "Business Hotel Prince",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -849,7 +1094,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "ホテルルートイン",
+        "name": "Hotel Route Inn",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -876,7 +1121,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "屋島ロイヤルホテル",
+        "name": "Yashima Royal Hotel",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -903,7 +1148,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "ひろせ旅館",
+        "name": "Hirose Ryokan",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -961,7 +1206,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "旅館桃太郎",
+        "name": "Ryokan Momotarō",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -977,6 +1222,35 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-henro-house-60-guest-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.126137,
+          34.356476
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "60 Guest House",
+        "nameLocalized": {
+          "ja": "60 Guest House"
+        },
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "url": "https://henrohouse.jp/en/houses/97"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 134.2,
+        "offRouteMeters": 470,
+        "locality": "Murecho-Mure"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-way1126844994",
       "geometry": {
         "type": "Point",
@@ -987,7 +1261,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "たいや旅館",
+        "name": "Taiya Ryokan",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -1062,6 +1336,36 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-takeyashiki-tawa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.185262,
+          34.176023
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "Ryokan Takeyashiki",
+        "nameLocalized": {
+          "ja": "旅館 竹屋敷"
+        },
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+81879562288",
+          "url": "https://takeyashiki.com/"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 5,
+        "kmFromStart": 162.5,
+        "offRouteMeters": 2540,
+        "locality": "Tawa"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-node11416744269",
       "geometry": {
         "type": "Point",
@@ -1090,6 +1394,36 @@
         "stageIndex": 5,
         "kmFromStart": 162.6,
         "offRouteMeters": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-gomyo-life-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.226852,
+          34.188131
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "Gomyo Life Hotel",
+        "nameLocalized": {
+          "ja": "GOMYO LIFE HOTEL"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+818050395340"
+        },
+        "notice": "Let as a whole house.",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 5,
+        "kmFromStart": 164.7,
+        "offRouteMeters": 330,
+        "nextBedCheckedOn": "2026-12-26"
       }
     },
     {
@@ -1126,6 +1460,36 @@
     },
     {
       "type": "Feature",
+      "id": "lodging-villa-aioi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4109,
+          34.21265
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-sanuki",
+        "name": "The Villa Aioi",
+        "nameLocalized": {
+          "ja": "The Villa AIOI"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81879491737"
+        },
+        "capacity": 4,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 5,
+        "kmFromStart": 186.3,
+        "offRouteMeters": 320,
+        "locality": "Kureha"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "lodging-way311053899",
       "geometry": {
         "type": "Point",
@@ -1136,7 +1500,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "民宿観梅苑",
+        "name": "Minshuku Kanbaien",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
@@ -1165,7 +1529,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "大鳥居苑",
+        "name": "Ōtoriien",
         "type": "accommodation",
         "subtype": "hotel",
         "source": "osm",
@@ -1184,35 +1548,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way311047630",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          134.5020265,
-          34.156886
-        ]
-      },
-      "properties": {
-        "routeId": "shikoku-88-sanuki",
-        "name": "かどや椿荘",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "way/311047630",
-        "nameLocalized": {
-          "ja": "かどや椿荘"
-        },
-        "contact": {
-          "phone": "+81886890705"
-        },
-        "stageIndex": 5,
-        "kmFromStart": 202.1,
-        "offRouteMeters": 230,
-        "locality": "Oasacho-Bando"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way311048677",
       "geometry": {
         "type": "Point",
@@ -1223,7 +1558,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "お遍路ハウス一番門前通り",
+        "name": "Ichiban-monzen-dori",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
@@ -1249,7 +1584,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "民宿つしまや",
+        "name": "Minshuku Tsushimaya",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
@@ -1257,13 +1592,13 @@
         "nameLocalized": {
           "ja": "民宿つしまや"
         },
+        "contact": {
+          "phone": "+81886891557"
+        },
         "stageIndex": 5,
         "kmFromStart": 202.1,
         "offRouteMeters": 160,
-        "locality": "Oasacho-Bando",
-        "contact": {
-          "phone": "+81886891557"
-        }
+        "locality": "Oasacho-Bando"
       }
     },
     {
@@ -1278,7 +1613,7 @@
       },
       "properties": {
         "routeId": "shikoku-88-sanuki",
-        "name": "民宿阿波",
+        "name": "Minshuku Awa",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
