@@ -47,7 +47,8 @@ export interface LodgingProperties {
   name: string;
   type: "accommodation";
   subtype: string;
-  osmId: string;
+  source: "osm" | "curated";
+  osmId?: string;
   stageIndex?: number;
   kmFromStart?: number;
   offRouteMeters?: number;
@@ -70,7 +71,20 @@ export interface Settlement {
   coordinates: Position;
 }
 
-export type CuratedPlaces = Record<string, { hide?: boolean; set?: Record<string, unknown>; sources?: string[] }>;
+/** What people have checked by hand, kept apart from OSM so that a refresh never erases it. */
+export interface CuratedLodging {
+  places?: Record<string, { hide?: boolean; note?: string; set?: Record<string, unknown>; sources?: string[] }>;
+  added?: Array<{
+    id: string;
+    name: string;
+    subtype: string;
+    coordinates: Position;
+    facts: Record<string, unknown>;
+    sources: string[];
+  }>;
+  /** Exact addresses, so a listing gets its link back as soon as OSM carries a new one. */
+  deadWebsites?: string[];
+}
 
 export function sectionBoxes(line: Position[], sections: number): Box[] {
   const size = Math.ceil((line.length - 1) / sections);
@@ -286,19 +300,38 @@ export function mergeDuplicates(lodgings: Lodging[]): Lodging[] {
   return kept;
 }
 
+export function addedLodging({ added = [] }: CuratedLodging, routeId: string): Lodging[] {
+  return added.map(({ id, name, subtype, coordinates, facts }) => ({
+    type: "Feature",
+    id: `lodging-${id}`,
+    geometry: { type: "Point", coordinates },
+    properties: { routeId, name, type: "accommodation", subtype, source: "curated", ...facts },
+  }));
+}
+
 export function applyCurated(
   lodgings: Lodging[],
-  curated: CuratedPlaces,
+  { places = {}, deadWebsites = [] }: CuratedLodging,
 ): { places: Lodging[]; unmatched: string[] } {
+  const dead = new Set(deadWebsites);
   const listed = new Set(lodgings.map(({ properties }) => properties.osmId));
   return {
     places: lodgings
-      .filter(({ properties }) => !curated[properties.osmId]?.hide)
-      .map((lodging) => ({
-        ...lodging,
-        properties: { ...lodging.properties, ...curated[lodging.properties.osmId]?.set },
-      })),
-    unmatched: Object.keys(curated).filter((osmId) => !listed.has(osmId)),
+      .filter(({ properties }) => !places[properties.osmId ?? ""]?.hide)
+      .map((lodging) => {
+        const { contact, ...facts } = lodging.properties as LodgingProperties & { contact?: { phone?: string; url?: string } };
+        const { url, ...reachable } = contact ?? {};
+        const kept = url && !dead.has(url) ? { ...reachable, url } : reachable;
+        return {
+          ...lodging,
+          properties: {
+            ...facts,
+            ...(Object.keys(kept).length > 0 && { contact: kept }),
+            ...places[facts.osmId ?? ""]?.set,
+          },
+        };
+      }),
+    unmatched: Object.keys(places).filter((osmId) => !listed.has(osmId)),
   };
 }
 
@@ -320,16 +353,15 @@ async function main() {
   const mainLine = existsSync(join(routeDir, "route.main.geojson")) ? "route.main.geojson" : "route.geojson";
   const line = walkedLine(read(mainLine));
   const { stages } = read("stages.json");
-  const curated: CuratedPlaces = existsSync(join(routeDir, "lodging.curated.json"))
-    ? read("lodging.curated.json").places
-    : {};
+  const curated: CuratedLodging = existsSync(join(routeDir, "lodging.curated.json")) ? read("lodging.curated.json") : {};
 
   const elements = await fetchLodging(line, routeId);
   const named = elements.map((element) => toLodging(element, routeId)).filter((lodging) => lodging !== null);
+  const candidates = [...named, ...addedLodging(curated, routeId)];
   const { places, unmatched } = applyCurated(
-    mergeDuplicates(placeLodging(named, line, stages, settlementsIn(elements))), curated);
+    mergeDuplicates(placeLodging(candidates, line, stages, settlementsIn(elements))), curated);
   places.sort((a, b) =>
-    a.properties.kmFromStart! - b.properties.kmFromStart! || byCodepoint(a.properties.osmId, b.properties.osmId));
+    a.properties.kmFromStart! - b.properties.kmFromStart! || byCodepoint(a.id, b.id));
 
   writeFileSync(
     join(routeDir, "lodging.geojson"),

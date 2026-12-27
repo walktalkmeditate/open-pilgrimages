@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import type { Position } from "../ways/types.js";
 import {
-  applyCurated, buildLodgingQuery, fetchLodging, hostOf, mergeDuplicates, openMonths,
+  addedLodging, applyCurated, buildLodgingQuery, fetchLodging, hostOf, mergeDuplicates, openMonths,
   placeLodging, sectionBoxes, toLodging, type Lodging, type OsmElement,
 } from "./lodging.js";
 
@@ -164,15 +164,39 @@ test("two places with the same generic name in different villages are both kept"
 });
 
 test("a hand-checked fact wins over the OSM one", () => {
-  const { places } = applyCurated([lodging({ beds: "20" })], { "node/1": { set: { capacity: 32, checkedOn: "2026-12-26" } } });
+  const { places } = applyCurated([lodging({ beds: "20" })], { places: { "node/1": { set: { capacity: 32, checkedOn: "2026-12-26" } } } });
   assert.equal(places[0].properties.capacity, 32);
   assert.equal(places[0].properties.checkedOn, "2026-12-26");
 });
 
 test("a hidden place is not listed", () => {
-  assert.equal(applyCurated([lodging({})], { "node/1": { hide: true } }).places.length, 0);
+  assert.equal(applyCurated([lodging({})], { places: { "node/1": { hide: true } } }).places.length, 0);
 });
 
 test("a hand-checked entry whose place has left OSM is reported", () => {
-  assert.deepEqual(applyCurated([lodging({})], { "node/9": { set: { capacity: 4 } } }).unmatched, ["node/9"]);
+  assert.deepEqual(applyCurated([lodging({})], { places: { "node/9": { set: { capacity: 4 } } } }).unmatched, ["node/9"]);
+});
+
+test("a website that no longer works is left out and the phone stays", () => {
+  const place = lodging({ phone: "+34948760031", website: "http://gone.example/" });
+  const { places } = applyCurated([place], { deadWebsites: ["http://gone.example/"] });
+  assert.deepEqual(places[0].properties.contact, { phone: "+34948760031" });
+});
+
+test("a place whose only contact was a dead website has no contact", () => {
+  const { places } = applyCurated([lodging({ website: "http://gone.example/" })], { deadWebsites: ["http://gone.example/"] });
+  assert.ok(!("contact" in places[0].properties));
+});
+
+test("a place OSM lacks is added as a curated one", () => {
+  const [place] = addedLodging({
+    added: [{
+      id: "albergue-nuevo", name: "Albergue Nuevo", subtype: "hostel", coordinates: [0.02, 42],
+      facts: { capacity: 14, checkedOn: "2026-12-26" }, sources: ["https://example.org/"],
+    }],
+  }, "test-route");
+  assert.equal(place.id, "lodging-albergue-nuevo");
+  assert.equal(place.properties.source, "curated");
+  assert.equal(place.properties.capacity, 14);
+  assert.ok(!("osmId" in place.properties));
 });

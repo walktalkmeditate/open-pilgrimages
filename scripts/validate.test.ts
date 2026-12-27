@@ -2298,7 +2298,7 @@ test("a still-drafted stage is not also reported as unticked", () => {
   }
 });
 
-function lodgingErrors(properties: Record<string, unknown>, curated?: unknown): string[] {
+function lodgingErrors(properties: Record<string, unknown>, curated?: Record<string, unknown>): string[] {
   const { root, routeDir } = makeFixtureRoute();
   try {
     writeJson(join(routeDir, "stages.json"), { stages: [{ index: 0 }, { index: 1 }] });
@@ -2314,7 +2314,7 @@ function lodgingErrors(properties: Record<string, unknown>, curated?: unknown): 
         },
       }],
     });
-    if (curated) writeJson(join(routeDir, "lodging.curated.json"), { places: curated });
+    if (curated) writeJson(join(routeDir, "lodging.curated.json"), curated);
     const errors: ValidationError[] = [];
     validateLodging(createValidator(), routeDir, errors);
     return errors.map(({ message }) => message);
@@ -2340,10 +2340,15 @@ test("a published email address is an error", () => {
 });
 
 test("a hand-checked fact with no date or source is an error", () => {
-  assert.match(lodgingErrors({}, { "node/1": { set: { capacity: 4 } } }).join(), /checkedOn.*sources|sources.*checkedOn/);
+  assert.match(lodgingErrors({}, { places: { "node/1": { set: { capacity: 4 } } } }).join(), /checkedOn.*sources|sources.*checkedOn/);
 });
 
 test("a hand-checked fact with its date and source passes", () => {
   const curated = { "node/1": { set: { capacity: 4, checkedOn: "2026-12-26" }, sources: ["https://example.org/"] } };
-  assert.deepEqual(lodgingErrors({}, curated), []);
+  assert.deepEqual(lodgingErrors({}, { places: curated }), []);
+});
+
+test("an added place with no date or source is an error", () => {
+  const added = [{ id: "albergue-nuevo", name: "Albergue Nuevo", facts: { capacity: 4 } }];
+  assert.match(lodgingErrors({}, { added }).join(), /albergue-nuevo.*checkedOn and sources/);
 });

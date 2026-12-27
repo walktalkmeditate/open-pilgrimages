@@ -266,9 +266,14 @@ export function validateLodging(ajv: Ajv, routeDir: string, errors: ValidationEr
     if (properties.contact?.email) report("lodging.geojson", `"${id}": publishes an email address`);
   }
 
-  for (const [osmId, entry] of Object.entries<any>(read("lodging.curated.json")?.places ?? {})) {
-    if (entry.set && !(entry.set.checkedOn && entry.sources?.length > 0)) {
-      report("lodging.curated.json", `"${osmId}": a hand-checked fact needs checkedOn and sources`);
+  const curated = read("lodging.curated.json");
+  const checked = [
+    ...Object.entries<any>(curated?.places ?? {}).filter(([, { set }]) => set).map(([id, { set, sources }]) => ({ id, facts: set, sources })),
+    ...(curated?.added ?? []),
+  ];
+  for (const { id, facts, sources } of checked) {
+    if (!facts?.checkedOn || !sources?.length) {
+      report("lodging.curated.json", `"${id}": a hand-checked fact needs checkedOn and sources`);
     }
   }
 }
