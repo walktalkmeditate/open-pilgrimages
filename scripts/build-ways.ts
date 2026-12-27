@@ -282,6 +282,16 @@ export interface RouteParts {
 }
 
 /**
+ * A variant's own food, shops and pharmacies. `enrich-waypoints` asks OSM for points only, and a small village's bars
+ * are mapped as buildings, so the services list has the ones its waypoints lack.
+ */
+function withServices({ waypoints, services = [] }: RouteParts): WaypointFeature[] {
+  const known = new Set(waypoints.map(({ properties: { osmId } }) => osmId));
+  return [...waypoints, ...services.filter(({ properties: { type, osmId, offRouteMeters = 0 } }) =>
+    ["food", "supply", "medical"].includes(type) && offRouteMeters <= MOMENT_DROP_METERS && !known.has(osmId))];
+}
+
+/**
  * One walk out of two: all of `first`, then `rest` without its first `replaced` stages. The app holds one route at a
  * time, so a winter road that covers a single day is only useful there with the other weeks behind it.
  */
@@ -297,7 +307,7 @@ export function joinRoutes(first: RouteParts, rest: RouteParts, replaced: number
   };
   return {
     stages: [...first.stages, ...rest.stages.slice(replaced)].map((stage, index) => ({ ...stage, index })),
-    waypoints: both(first.waypoints, later(rest.waypoints)),
+    waypoints: both(withServices(first), later(rest.waypoints)),
     lodging: both(first.lodging, later(rest.lodging)),
     services: both(first.services, later(rest.services)),
     routeGeoJson: { features: [{ geometry: { type: "LineString", coordinates: [...first.line, ...rest.line.slice(cut)] } }] },

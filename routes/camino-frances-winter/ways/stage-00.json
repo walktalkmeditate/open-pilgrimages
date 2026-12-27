@@ -1229,29 +1229,6 @@
   "theirActiveSeconds": 27000,
   "moments": [
     {
-      "id": "wp-osm-town-node256058518",
-      "frac": 0,
-      "kind": "waypoint",
-      "label": "Saint-Jean-Pied-de-Port",
-      "icon": "house.lodge",
-      "at": {
-        "lat": 43.162392,
-        "lon": -1.23721
-      },
-      "pin": {
-        "lat": 43.1629528,
-        "lon": -1.2380528
-      },
-      "text": "Village",
-      "names": {
-        "es": "San Juan de Pie de Puerto",
-        "eu": "Donibane Garazi",
-        "fr": "Saint-Jean-Pied-de-Port",
-        "oc": "Sent Joan deu Pè deu Pòrt",
-        "uk": "Сен-Жан-П'є-де-Пор"
-      }
-    },
-    {
       "id": "wp-sjpp",
       "frac": 0,
       "kind": "waypoint",
@@ -1262,8 +1239,8 @@
         "lon": -1.23721
       },
       "pin": {
-        "lat": 43.163,
-        "lon": -1.236
+        "lat": 43.162953,
+        "lon": -1.238053
       },
       "text": "172 m · stamp available · Traditional starting point. Pilgrim welcome office issues credentials.",
       "names": {
@@ -1394,26 +1371,6 @@
       "sitMinutes": 5
     },
     {
-      "id": "wp-roncesvalles",
-      "frac": 0.999724492,
-      "kind": "waypoint",
-      "label": "Roncesvalles",
-      "icon": "seal",
-      "at": {
-        "lat": 43.009977937,
-        "lon": -1.318918644
-      },
-      "pin": {
-        "lat": 43.01,
-        "lon": -1.319
-      },
-      "text": "945 m · stamp available",
-      "names": {
-        "es": "Roncesvalles",
-        "eu": "Orreaga"
-      }
-    },
-    {
       "id": "wp-roncesvalles-collegiate",
       "frac": 0.999724492,
       "kind": "waypoint",
@@ -1434,30 +1391,23 @@
       "sitMinutes": 5
     },
     {
-      "id": "wp-osm-town-node252274098",
+      "id": "wp-roncesvalles",
       "frac": 1,
       "kind": "waypoint",
-      "label": "Orreaga / Roncesvalles",
-      "icon": "house.lodge",
+      "label": "Roncesvalles",
+      "icon": "seal",
       "at": {
         "lat": 43.009924,
         "lon": -1.318946
       },
       "pin": {
-        "lat": 43.0091669,
-        "lon": -1.3201731
+        "lat": 43.009167,
+        "lon": -1.320173
       },
-      "text": "Village · 944 m",
+      "text": "945 m · stamp available",
       "names": {
-        "an": "Roncesvals",
-        "ca": "Roncesvalls",
         "es": "Roncesvalles",
-        "eu": "Orreaga",
-        "fr": "Roncevaux",
-        "gl": "Roncesvales",
-        "it": "Roncisvalle",
-        "oc": "Roncesvals",
-        "pt": "Roncesvales"
+        "eu": "Orreaga"
       }
     }
   ],
@@ -1661,6 +1611,28 @@
       "offLineMeters": 235.7
     },
     {
+      "id": "service-node10742067229",
+      "kind": "supply",
+      "name": "Les pizzas d'Aitatxi",
+      "at": {
+        "lat": 43.162729,
+        "lon": -1.237782
+      },
+      "frac": 0,
+      "offLineMeters": 59.6
+    },
+    {
+      "id": "service-node12643034464",
+      "kind": "food",
+      "name": "Lily Woks and Sushis",
+      "at": {
+        "lat": 43.164175,
+        "lon": -1.236355
+      },
+      "frac": 0,
+      "offLineMeters": 210.1
+    },
+    {
       "id": "service-node2131448815",
       "kind": "water",
       "name": "Unnamed",
@@ -1681,6 +1653,182 @@
       },
       "frac": 0,
       "offLineMeters": 17.6
+    },
+    {
+      "id": "service-node3398124325",
+      "kind": "medical",
+      "name": "Arreguy Olaizola",
+      "at": {
+        "lat": 43.163719,
+        "lon": -1.237183
+      },
+      "frac": 0,
+      "offLineMeters": 147.6
+    },
+    {
+      "id": "service-node3697213253",
+      "kind": "food",
+      "name": "Ziripot",
+      "at": {
+        "lat": 43.163879,
+        "lon": -1.237011
+      },
+      "frac": 0,
+      "offLineMeters": 166.1
+    },
+    {
+      "id": "service-node5051856021",
+      "kind": "food",
+      "name": "Pizza One Garaxi",
+      "at": {
+        "lat": 43.163767,
+        "lon": -1.236524
+      },
+      "frac": 0,
+      "offLineMeters": 162.7
+    },
+    {
+      "id": "service-node5051858157",
+      "kind": "food",
+      "name": "Bar du Trinquet",
+      "at": {
+        "lat": 43.164041,
+        "lon": -1.236687
+      },
+      "frac": 0,
+      "offLineMeters": 188.2
+    },
+    {
+      "id": "service-node5209321427",
+      "kind": "food",
+      "name": "Paxkal Oillarburu",
+      "at": {
+        "lat": 43.162814,
+        "lon": -1.237465
+      },
+      "frac": 0,
+      "offLineMeters": 51.3
+    },
+    {
+      "id": "service-node8725492469",
+      "kind": "food",
+      "name": "Kuka",
+      "at": {
+        "lat": 43.162422,
+        "lon": -1.237278
+      },
+      "frac": 0,
+      "offLineMeters": 6.5
+    },
+    {
+      "id": "service-node8727491091",
+      "kind": "food",
+      "name": "Restaurant Les Pyrénées",
+      "at": {
+        "lat": 43.163352,
+        "lon": -1.237704
+      },
+      "frac": 0,
+      "offLineMeters": 114
+    },
+    {
+      "id": "service-node8727756406",
+      "kind": "food",
+      "name": "La Vieille Auberge - Chez Dédé",
+      "at": {
+        "lat": 43.163477,
+        "lon": -1.236861
+      },
+      "frac": 0,
+      "offLineMeters": 123.9
+    },
+    {
+      "id": "service-node8727800395",
+      "kind": "food",
+      "name": "Ramuntcho",
+      "at": {
+        "lat": 43.163121,
+        "lon": -1.236523
+      },
+      "frac": 0,
+      "offLineMeters": 98.4
+    },
+    {
+      "id": "service-node8727812184",
+      "kind": "food",
+      "name": "Hurrup eta Klik",
+      "at": {
+        "lat": 43.162752,
+        "lon": -1.23709
+      },
+      "frac": 0,
+      "offLineMeters": 41.2
+    },
+    {
+      "id": "service-node8727835232",
+      "kind": "food",
+      "name": "Le Chat Perché",
+      "at": {
+        "lat": 43.162918,
+        "lon": -1.236849
+      },
+      "frac": 0,
+      "offLineMeters": 65.4
+    },
+    {
+      "id": "service-node8898716217",
+      "kind": "food",
+      "name": "Le Relais de la Nive",
+      "at": {
+        "lat": 43.162698,
+        "lon": -1.238007
+      },
+      "frac": 0,
+      "offLineMeters": 73.1
+    },
+    {
+      "id": "service-node9023161840",
+      "kind": "supply",
+      "name": "Les récoltes du monde",
+      "at": {
+        "lat": 43.162524,
+        "lon": -1.237222
+      },
+      "frac": 0,
+      "offLineMeters": 14.7
+    },
+    {
+      "id": "service-node9158376143",
+      "kind": "food",
+      "name": "Chez Luis",
+      "at": {
+        "lat": 43.163309,
+        "lon": -1.237804
+      },
+      "frac": 0,
+      "offLineMeters": 112.7
+    },
+    {
+      "id": "service-node9167586978",
+      "kind": "supply",
+      "name": "Etxea",
+      "at": {
+        "lat": 43.162512,
+        "lon": -1.237492
+      },
+      "frac": 0,
+      "offLineMeters": 26.5
+    },
+    {
+      "id": "wp-osm-food-node3398130453",
+      "kind": "food",
+      "name": "Amatto",
+      "at": {
+        "lat": 43.162803,
+        "lon": -1.237685
+      },
+      "frac": 0,
+      "offLineMeters": 59.8
     },
     {
       "id": "wp-osm-food-node4947440908",
@@ -1716,6 +1864,28 @@
       "offLineMeters": 138
     },
     {
+      "id": "service-node13081427240",
+      "kind": "medical",
+      "name": "Okabe",
+      "at": {
+        "lat": 43.163281,
+        "lon": -1.240363
+      },
+      "frac": 0.000429834,
+      "offLineMeters": 274
+    },
+    {
+      "id": "service-node13907677901",
+      "kind": "food",
+      "name": "Damico's",
+      "at": {
+        "lat": 43.163261,
+        "lon": -1.240675
+      },
+      "frac": 0.000949939,
+      "offLineMeters": 296.4
+    },
+    {
       "id": "lodging-node3335642213",
       "kind": "bed",
       "name": "Gîte Compostella",
@@ -1725,6 +1895,17 @@
       },
       "frac": 0.001240811,
       "offLineMeters": 282.7
+    },
+    {
+      "id": "service-node6618672847",
+      "kind": "supply",
+      "name": "Aguerria",
+      "at": {
+        "lat": 43.162002,
+        "lon": -1.237469
+      },
+      "frac": 0.002073996,
+      "offLineMeters": 2.2
     },
     {
       "id": "lodging-node8725433723",
@@ -1749,6 +1930,28 @@
       "offLineMeters": 102.3
     },
     {
+      "id": "service-node4795897783",
+      "kind": "food",
+      "name": "Café des Remparts",
+      "at": {
+        "lat": 43.162484,
+        "lon": -1.239268
+      },
+      "frac": 0.002432067,
+      "offLineMeters": 157.4
+    },
+    {
+      "id": "service-node10802611276",
+      "kind": "food",
+      "name": "Kantina",
+      "at": {
+        "lat": 43.162833,
+        "lon": -1.240425
+      },
+      "frac": 0.002485861,
+      "offLineMeters": 259
+    },
+    {
       "id": "lodging-node8788595111",
       "kind": "bed",
       "name": "Bidean",
@@ -1760,6 +1963,17 @@
       "offLineMeters": 7.5
     },
     {
+      "id": "service-node10802574265",
+      "kind": "food",
+      "name": "Pizza K",
+      "at": {
+        "lat": 43.162789,
+        "lon": -1.240364
+      },
+      "frac": 0.002599155,
+      "offLineMeters": 252.5
+    },
+    {
       "id": "wp-osm-supply-node2131448816",
       "kind": "supply",
       "name": "Unnamed",
@@ -1769,6 +1983,28 @@
       },
       "frac": 0.002893838,
       "offLineMeters": 177.1
+    },
+    {
+      "id": "service-node9189943775",
+      "kind": "supply",
+      "name": "Relai des Mousquetaires",
+      "at": {
+        "lat": 43.161803,
+        "lon": -1.237603
+      },
+      "frac": 0.003133066,
+      "offLineMeters": 3.5
+    },
+    {
+      "id": "service-node3351941947",
+      "kind": "food",
+      "name": "Café de la Paix",
+      "at": {
+        "lat": 43.162113,
+        "lon": -1.238893
+      },
+      "frac": 0.003548083,
+      "offLineMeters": 113.2
     },
     {
       "id": "lodging-node2417775370",
@@ -1793,6 +2029,17 @@
       "offLineMeters": 149
     },
     {
+      "id": "service-node2950581892",
+      "kind": "supply",
+      "name": "Le Relais des Mousquetaires",
+      "at": {
+        "lat": 43.161516,
+        "lon": -1.237749
+      },
+      "frac": 0.004596138,
+      "offLineMeters": 1.8
+    },
+    {
       "id": "service-node11089034234",
       "kind": "water",
       "name": "Unnamed",
@@ -1815,6 +2062,28 @@
       "offLineMeters": 105.6
     },
     {
+      "id": "service-node3780979403",
+      "kind": "food",
+      "name": "Le Navarre",
+      "at": {
+        "lat": 43.16171,
+        "lon": -1.238787
+      },
+      "frac": 0.005173307,
+      "offLineMeters": 87.7
+    },
+    {
+      "id": "service-node6815261020",
+      "kind": "food",
+      "name": "L'étape gourmande",
+      "at": {
+        "lat": 43.161406,
+        "lon": -1.237836
+      },
+      "frac": 0.005203161,
+      "offLineMeters": 3.4
+    },
+    {
       "id": "service-node6749392170",
       "kind": "water",
       "name": "Unnamed",
@@ -1824,6 +2093,28 @@
       },
       "frac": 0.005375415,
       "offLineMeters": 115.3
+    },
+    {
+      "id": "service-node12782842251",
+      "kind": "supply",
+      "name": "Gurmantia'K",
+      "at": {
+        "lat": 43.161316,
+        "lon": -1.237751
+      },
+      "frac": 0.005479169,
+      "offLineMeters": 6.9
+    },
+    {
+      "id": "service-node7232637085",
+      "kind": "supply",
+      "name": "Labeak",
+      "at": {
+        "lat": 43.161349,
+        "lon": -1.238823
+      },
+      "frac": 0.006810917,
+      "offLineMeters": 74.5
     },
     {
       "id": "wp-osm-supply-node13174942728",
@@ -1846,6 +2137,39 @@
       },
       "frac": 0.007885838,
       "offLineMeters": 4.6
+    },
+    {
+      "id": "service-node7232636987",
+      "kind": "supply",
+      "name": "Eztika",
+      "at": {
+        "lat": 43.161146,
+        "lon": -1.238955
+      },
+      "frac": 0.007889375,
+      "offLineMeters": 75.4
+    },
+    {
+      "id": "service-node4947441453",
+      "kind": "supply",
+      "name": "Ogitegia",
+      "at": {
+        "lat": 43.160877,
+        "lon": -1.238148
+      },
+      "frac": 0.007960749,
+      "offLineMeters": 3.5
+    },
+    {
+      "id": "service-node10742081968",
+      "kind": "food",
+      "name": "Zuharpeta",
+      "at": {
+        "lat": 43.161066,
+        "lon": -1.238989
+      },
+      "frac": 0.008286132,
+      "offLineMeters": 74.5
     },
     {
       "id": "lodging-node4507874008",
@@ -1892,6 +2216,28 @@
       "offLineMeters": 53.1
     },
     {
+      "id": "service-node7232506785",
+      "kind": "food",
+      "name": "Le chaudron",
+      "at": {
+        "lat": 43.161371,
+        "lon": -1.240048
+      },
+      "frac": 0.022652819,
+      "offLineMeters": 141.5
+    },
+    {
+      "id": "service-node9169627033",
+      "kind": "food",
+      "name": "Kukibatx Kafe",
+      "at": {
+        "lat": 43.162059,
+        "lon": -1.240151
+      },
+      "frac": 0.024639676,
+      "offLineMeters": 203.1
+    },
+    {
       "id": "lodging-maison-joangi-uhart-cize",
       "kind": "bed",
       "name": "Maison Joangi",
@@ -1901,6 +2247,50 @@
       },
       "frac": 0.06171869,
       "offLineMeters": 30.3
+    },
+    {
+      "id": "service-node7526775878",
+      "kind": "supply",
+      "name": "Benta Biok",
+      "at": {
+        "lat": 43.117445,
+        "lon": -1.270852
+      },
+      "frac": 0.295426262,
+      "offLineMeters": 16.8
+    },
+    {
+      "id": "service-node4054671230",
+      "kind": "supply",
+      "name": "Benta Peio",
+      "at": {
+        "lat": 43.11701,
+        "lon": -1.270808
+      },
+      "frac": 0.297429966,
+      "offLineMeters": 21.1
+    },
+    {
+      "id": "service-node7793419502",
+      "kind": "supply",
+      "name": "Venta BIOK",
+      "at": {
+        "lat": 43.117117,
+        "lon": -1.271461
+      },
+      "frac": 0.297996771,
+      "offLineMeters": 30.7
+    },
+    {
+      "id": "service-way82846068",
+      "kind": "food",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.110425,
+        "lon": -1.279915
+      },
+      "frac": 0.343067492,
+      "offLineMeters": 42.6
     },
     {
       "id": "lodging-node3370085839",
@@ -1936,6 +2326,17 @@
       "offLineMeters": 28.8
     },
     {
+      "id": "service-node3370095411",
+      "kind": "food",
+      "name": "Venta Española",
+      "at": {
+        "lat": 43.108856,
+        "lon": -1.282707
+      },
+      "frac": 0.356775494,
+      "offLineMeters": 9.4
+    },
+    {
       "id": "lodging-node10846158217",
       "kind": "bed",
       "name": "Apartamentos Mendiola",
@@ -1969,6 +2370,28 @@
       "offLineMeters": 109.8
     },
     {
+      "id": "service-node3370154968",
+      "kind": "supply",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.093128,
+        "lon": -1.301148
+      },
+      "frac": 0.482123145,
+      "offLineMeters": 108.1
+    },
+    {
+      "id": "service-node3370161581",
+      "kind": "food",
+      "name": "Benta Ardandegia",
+      "at": {
+        "lat": 43.093099,
+        "lon": -1.301934
+      },
+      "frac": 0.482123145,
+      "offLineMeters": 124.9
+    },
+    {
       "id": "lodging-way383757927",
       "kind": "bed",
       "name": "Albergue Municipal de Valcarlos",
@@ -1991,6 +2414,39 @@
       "offLineMeters": 5.6
     },
     {
+      "id": "service-node3370154956",
+      "kind": "food",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.092105,
+        "lon": -1.302364
+      },
+      "frac": 0.489897015,
+      "offLineMeters": 33.5
+    },
+    {
+      "id": "service-node3370157816",
+      "kind": "food",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.09216,
+        "lon": -1.302407
+      },
+      "frac": 0.490126036,
+      "offLineMeters": 38.1
+    },
+    {
+      "id": "service-node13096964064",
+      "kind": "food",
+      "name": "Ardi Beltza",
+      "at": {
+        "lat": 43.091595,
+        "lon": -1.302558
+      },
+      "frac": 0.491553072,
+      "offLineMeters": 24.2
+    },
+    {
       "id": "lodging-way383757908",
       "kind": "bed",
       "name": "Hostal Ardi Beltza",
@@ -2002,6 +2458,17 @@
       "offLineMeters": 18.2
     },
     {
+      "id": "service-node13096964063",
+      "kind": "food",
+      "name": "El rincón de Karrikaburu",
+      "at": {
+        "lat": 43.091642,
+        "lon": -1.303
+      },
+      "frac": 0.492309349,
+      "offLineMeters": 9.3
+    },
+    {
       "id": "lodging-pension-etxeale-valcarlos",
       "kind": "bed",
       "name": "Pensión Etxeale",
@@ -2011,6 +2478,17 @@
       },
       "frac": 0.492441489,
       "offLineMeters": 17.7
+    },
+    {
+      "id": "service-node4984230321",
+      "kind": "food",
+      "name": "Azkena",
+      "at": {
+        "lat": 43.091096,
+        "lon": -1.303331
+      },
+      "frac": 0.496113768,
+      "offLineMeters": 4.6
     },
     {
       "id": "service-node5963559833",
@@ -2110,6 +2588,17 @@
       },
       "frac": 1,
       "offLineMeters": 215.2
+    },
+    {
+      "id": "service-node9248850929",
+      "kind": "food",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.010001,
+        "lon": -1.319834
+      },
+      "frac": 1,
+      "offLineMeters": 72.7
     },
     {
       "id": "service-node959121600",

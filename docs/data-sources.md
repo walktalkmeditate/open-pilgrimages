@@ -285,7 +285,7 @@ Credit is due under CC BY 4.0 to the Federación Española de Asociaciones de Am
 - **Bars** count as food in Spain, Portugal and France, where they open for breakfast, and not in Japan or Norway.
 - **Cash** is a machine, or a bank not said to lack one. In Japan it is a post office or a 7-Eleven (`hasCash`), the two whose machines are sure to take a foreign card. Couriers' depots are mapped as post offices too, and a 簡易郵便局 is most often a counter with no machine, so both are left out.
 
-The Valcarlos variant takes the food, shops and pharmacy in its `waypoints.geojson` from here too. `enrich-waypoints` asks OpenStreetMap for points only, and the bars in that valley are mapped as buildings, so a refresh would lose them.
+The app's marks for food and shops come from `waypoints.geojson`, and `enrich-waypoints` asks OpenStreetMap for points only. On a route joined from a variant, `build-ways` adds what the variant's `services.geojson` has besides, because the bars in Valcarlos are mapped as buildings.
 
 A missing tap is the safe mistake here, since a walker then carries more. A tap that is not there is the dangerous one, so when a tag is in doubt, leave the water out.
 

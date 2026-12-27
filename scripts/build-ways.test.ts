@@ -648,11 +648,15 @@ test("a day shows the beds of the town it ends in, though the next day starts am
 const DETOUR = { type: "Feature", geometry: { type: "LineString", coordinates: [[0, 0], [0.005, -0.002], [0.01, 0]] } };
 const place = (id: string, type: string, stageIndex: number, coordinates: [number, number]): WaypointFeature =>
   ({ id, type: "Feature", geometry: { type: "Point", coordinates }, properties: { type, name: id, stageIndex, offRouteMeters: 0 } });
+const mapped = (id: string, type: string, lon: number, osmId = id): WaypointFeature => {
+  const feature = place(id, type, 0, [lon, -0.0018]);
+  return { ...feature, properties: { ...feature.properties, osmId } };
+};
 const detourStage = (): DatasetStage => ({ ...passingStages()[0], name: { en: "Start Town to Middle by the river" }, distanceKm: 1.2 });
 
 test("a side road and the rest of its parent make one walk", () => {
   const joined = joinRoutes(
-    { stages: [detourStage()], line: DETOUR.geometry.coordinates as [number, number][], waypoints: [place("river-cafe", "food", 0, [0.005, -0.002])], lodging: [place("inn", "accommodation", 0, [0.01, 0.0002])] },
+    { stages: [detourStage()], line: DETOUR.geometry.coordinates as [number, number][], waypoints: [mapped("river-cafe", "food", 0.005)], services: [mapped("river-cafe-again", "food", 0.005, "river-cafe"), mapped("river-bar", "food", 0.006), mapped("river-cash", "money", 0.006)], lodging: [place("inn", "accommodation", 0, [0.01, 0.0002])] },
     {
       stages: passingStages(), line: [[0, 0], [0.01, 0], [0.02, 0], [0.02, 0.01], [0.02, 0.02]], waypoints: fixture("waypoints.geojson").features,
       lodging: [place("inn", "accommodation", 1, [0.01, 0.0002]), place("high-hut", "accommodation", 0, [0.005, 0])],
@@ -667,7 +671,7 @@ test("a side road and the rest of its parent make one walk", () => {
   assert.deepEqual(route.stages.map(({ index, name }) => [index, name]), [[0, "Start Town to Middle by the river"], [1, "Middle to Bend"], [2, "Bend to End Town"]]);
   assert.deepEqual(ways.map(({ id, stage }) => [id, stage.count]), [0, 1, 2].map((i) => [`pilgrimage:fixture-winter:${i}`, 3]));
   const marks = (stage: number) => ways[stage].marks.map(({ id }) => id);
-  assert.deepEqual(marks(0), ["river-cafe", "inn"]);
+  assert.deepEqual(marks(0), ["river-cafe", "river-bar", "inn"]);
   assert.deepEqual(marks(1), ["inn", "wp-cafe"]);
 });
 

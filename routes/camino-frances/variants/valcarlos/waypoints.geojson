@@ -7,8 +7,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.236,
-          43.163,
+          -1.238053,
+          43.162953,
           172
         ]
       },
@@ -59,35 +59,6 @@
         "tags": [
           "credential"
         ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-town-node256058518",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.2380528,
-          43.1629528
-        ]
-      },
-      "properties": {
-        "routeId": "valcarlos",
-        "name": "Saint-Jean-Pied-de-Port",
-        "nameLocalized": {
-          "es": "San Juan de Pie de Puerto",
-          "eu": "Donibane Garazi",
-          "fr": "Saint-Jean-Pied-de-Port",
-          "oc": "Sent Joan deu Pè deu Pòrt",
-          "uk": "Сен-Жан-П'є-де-Пор"
-        },
-        "type": "town",
-        "subtype": "village",
-        "stageIndex": 0,
-        "kmFromStart": 0,
-        "icon": "village",
-        "source": "osm",
-        "osmId": "node/256058518"
       }
     },
     {
@@ -177,7 +148,8 @@
         "kmFromStart": 0,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/3335642213"
+        "osmId": "node/3335642213",
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -201,6 +173,54 @@
         "source": "osm",
         "osmId": "node/3398123563",
         "hours": "Feb 5-Nov 24"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wp-osm-food-node3398130453",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2376849,
+          43.1628032
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Amatto",
+        "nameLocalized": {
+          "eu": "Amatto"
+        },
+        "type": "food",
+        "subtype": "restaurant",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "icon": "restaurant",
+        "source": "osm",
+        "osmId": "node/3398130453"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wp-osm-accommodation-node4507848851",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2383413,
+          43.1627901
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Central Hotel",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "icon": "hotel",
+        "source": "osm",
+        "osmId": "node/4507848851",
+        "hours": "Apr-Nov"
       }
     },
     {
@@ -238,7 +258,7 @@
       },
       "properties": {
         "routeId": "valcarlos",
-        "name": "Esponda",
+        "name": "Villa Esponda",
         "nameLocalized": {
           "fr": "Villa Esponda"
         },
@@ -248,7 +268,8 @@
         "kmFromStart": 0,
         "icon": "hotel",
         "source": "osm",
-        "osmId": "node/5209301918"
+        "osmId": "node/5209301918",
+        "hours": "Jan-Dec"
       }
     },
     {
@@ -336,7 +357,8 @@
         "kmFromStart": 0.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/2417759212"
+        "osmId": "node/2417759212",
+        "hours": "Apr-Oct"
       }
     },
     {
@@ -358,7 +380,8 @@
         "kmFromStart": 0.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/2417775370"
+        "osmId": "node/2417775370",
+        "hours": "Mar 16-Oct 20"
       }
     },
     {
@@ -403,7 +426,8 @@
         "kmFromStart": 0.1,
         "icon": "hostel",
         "source": "osm",
-        "osmId": "node/4507874008"
+        "osmId": "node/4507874008",
+        "hours": "Mar-Oct"
       }
     },
     {
@@ -486,12 +510,13 @@
         "routeId": "valcarlos",
         "name": "Clementenia",
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "guesthouse",
         "stageIndex": 0,
         "kmFromStart": 6.7,
-        "icon": "hotel",
+        "icon": "guesthouse",
         "source": "osm",
-        "osmId": "node/3370085839"
+        "osmId": "node/3370085839",
+        "hours": "Mar-Dec"
       }
     },
     {
@@ -578,42 +603,14 @@
       },
       "properties": {
         "routeId": "valcarlos",
-        "name": "Apartamentos De Montaña Mendiola - Casa Ferran",
+        "name": "Apartamentos Mendiola",
         "type": "accommodation",
-        "subtype": "hostel",
+        "subtype": "guesthouse",
         "stageIndex": 0,
         "kmFromStart": 9.2,
-        "icon": "hostel",
+        "icon": "guesthouse",
         "source": "osm",
         "osmId": "node/10846158217"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-accommodation-node2417877410",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.3015794,
-          43.0929729
-        ]
-      },
-      "properties": {
-        "routeId": "valcarlos",
-        "name": "Luzaideko aterpea",
-        "nameLocalized": {
-          "es": "Albergue Municipal de Valcarlos",
-          "eu": "Luzaideko aterpea",
-          "fr": "Auberge municipale de Luzaide"
-        },
-        "type": "accommodation",
-        "subtype": "hostel",
-        "stageIndex": 0,
-        "kmFromStart": 10.4,
-        "icon": "hostel",
-        "source": "osm",
-        "osmId": "node/2417877410",
-        "hours": "12:00+"
       }
     },
     {
@@ -835,20 +832,20 @@
       },
       "properties": {
         "routeId": "valcarlos",
-        "name": "Erromesen aterpetxea",
+        "name": "Albergue de Peregrinos de Roncesvalles",
         "nameLocalized": {
           "es": "Albergue de Peregrinos",
           "eu": "Erromesen aterpetxea",
           "fr": "Auberge des pélerins"
         },
         "type": "accommodation",
-        "subtype": "hotel",
+        "subtype": "hostel",
         "stageIndex": 0,
         "kmFromStart": 23.3,
-        "icon": "hotel",
+        "icon": "hostel",
         "source": "osm",
         "osmId": "node/1896340970",
-        "hours": "Mar-Oct: 13:00-22:00"
+        "hours": "Jan-Dec"
       }
     },
     {
@@ -857,8 +854,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.319,
-          43.01,
+          -1.320173,
+          43.009167,
           945
         ]
       },
@@ -910,40 +907,6 @@
           "blessing",
           "historic"
         ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "wp-osm-town-node252274098",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.3201731,
-          43.0091669
-        ]
-      },
-      "properties": {
-        "routeId": "valcarlos",
-        "name": "Orreaga / Roncesvalles",
-        "nameLocalized": {
-          "an": "Roncesvals",
-          "ca": "Roncesvalls",
-          "es": "Roncesvalles",
-          "eu": "Orreaga",
-          "fr": "Roncevaux",
-          "gl": "Roncesvales",
-          "it": "Roncisvalle",
-          "oc": "Roncesvals",
-          "pt": "Roncesvales"
-        },
-        "type": "town",
-        "subtype": "village",
-        "stageIndex": 0,
-        "kmFromStart": 23.5,
-        "icon": "village",
-        "source": "osm",
-        "osmId": "node/252274098",
-        "elevation": 944
       }
     },
     {
@@ -1037,6 +1000,28 @@
         "icon": "hotel",
         "source": "osm",
         "osmId": "node/4289488213"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wp-osm-food-node4883632854",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.320694,
+          43.0093587
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Casa Sabina",
+        "type": "food",
+        "subtype": "restaurant",
+        "stageIndex": 0,
+        "kmFromStart": 23.5,
+        "icon": "restaurant",
+        "source": "osm",
+        "osmId": "node/4883632854"
       }
     },
     {
