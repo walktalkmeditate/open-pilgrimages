@@ -16,6 +16,8 @@ const MAX_OFF_ROUTE_METERS = 1000;
 const STITCH_METERS = 800;
 /** Some stage towns are pinned a kilometre or so from the path through them. Further than this, the path is missing. */
 const UNMAPPED_METERS = 2_000;
+/** The Minho at Caminha is 4 km across to A Guarda. A wider gap at the end of a walk is missing map, not water. */
+const LONGEST_FERRY_METERS = 5_000;
 const SAME_PLACE_METERS = 150;
 
 /**
@@ -120,11 +122,11 @@ export function walkBetween(stitched: Position[], anchors: Position[]): { line: 
   const { line, legs, missing, snaps } = mainLine(paths, anchors);
   if (missing.length > 0) throw new Error(missing.join("; "));
   const end = anchors[anchors.length - 1];
-  const ferry = snaps[snaps.length - 1] > UNMAPPED_METERS;
-  const lost = snaps.slice(0, -1).findIndex((meters) => meters > UNMAPPED_METERS);
+  const lastGap = snaps[snaps.length - 1];
+  const lost = snaps.findIndex((meters, i) => meters > (i === snaps.length - 1 ? LONGEST_FERRY_METERS : UNMAPPED_METERS));
   if (lost !== -1) throw new Error(`${anchors[lost].join(",")} is ${(snaps[lost] / 1000).toFixed(1)} km from any mapped path`);
   // The coastal Portugués ends across the Minho from its last mapped step, so the crossing is a straight line.
-  if (ferry) {
+  if (lastGap > UNMAPPED_METERS) {
     legs[legs.length - 1] += haversineMeters(line[line.length - 1], end);
     line.push(end);
   }
@@ -227,7 +229,7 @@ function phoneOf(tags: Record<string, string>, countries: string[]): string | un
 }
 
 function websiteOf(tags: Record<string, string>): string | undefined {
-  const listed = (tags["contact:website"] ?? tags.website ?? "").split(/;\s*/);
+  const listed = (tags["contact:website"] ?? tags.website ?? "").split(/;\s*(?=https?:\/\/)/);
   const url = listed.find((value) => /^https?:\/\//.test(value) && URL.canParse(value));
   if (!url) return undefined;
   return /^[\x21-\x7e]+$/.test(url) ? url : new URL(url).href;

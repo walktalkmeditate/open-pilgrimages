@@ -196,6 +196,7 @@ test("a website mapped with accented letters is written as a valid address", () 
 
 test("the first of several websites is the one given", () => {
   assert.equal(lodging({ website: "https://ut.no/hytte/10792;https://frich.no/" }).properties.contact?.url, "https://ut.no/hytte/10792");
+  assert.equal(lodging({ website: "https://example.org/room?lang=es;id=42" }).properties.contact?.url, "https://example.org/room?lang=es;id=42");
   assert.equal(lodging({ website: "frich.no; https://frich.no/" }).properties.contact?.url, "https://frich.no/");
 });
 
@@ -412,6 +413,10 @@ test("a walk that ends across a ferry reaches its last town", () => {
   const { line, legs } = walkBetween([[0, 42], [0.006, 42], quay], [[0, 42], [0.006, 42], [0.06, 42]]);
   assert.deepEqual(line.slice(-2), [quay, [0.06, 42]]);
   assert.equal(Math.round(legs[1] / 100), 45);
+});
+
+test("a walk whose mapped path ends far short of its last town stops the build", () => {
+  assert.throws(() => walkBetween([[0, 42], [0.006, 42], [0.012, 42]], [[0, 42], [0.2, 42]]), /15\.\d km from any mapped path/);
 });
 
 test("a stage town with no path near it stops the build", () => {
