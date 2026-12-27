@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "1.0.0",
+  "routeId": "camino-frances",
+  "places": {
+    "node/13207538801": {
+      "hide": true,
+      "note": "Le Refuge Orisson again, under a misspelled name"
+    },
+    "node/6684322557": {
+      "hide": true,
+      "note": "Pension Mavi again, misspelled, 2 m away"
+    },
+    "node/4835225368": {
+      "hide": true,
+      "note": "Hostal la Numantina again, 5 m away"
+    },
+    "node/9814819217": {
+      "hide": true,
+      "note": "El Descanso de San Juan again, 1 m away"
+    },
+    "node/3785764198": {
+      "hide": true,
+      "note": "Albergue Turístico Salceda again, 27 m away"
+    },
+    "node/3569889281": {
+      "hide": true,
+      "note": "Albergue International again, 88 m away"
+    },
+    "node/10126258439": {
+      "hide": true,
+      "note": "Hostal Santiago again, 79 m away"
+    },
+    "node/6480667185": {
+      "hide": true,
+      "note": "Pensión Casa Pérez again, 94 m away"
+    },
+    "node/2453298270": {
+      "hide": true,
+      "note": "Albergue de Itero del Castillo again: the village has one municipal albergue, with the phone number and 12 beds of node/3218416172"
+    },
+    "node/3218416172": {
+      "set": {
+        "host": "municipal",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.caminosantiagoburgos.com/albergues/"
+      ]
+    }
+  },
+  "added": [
+    {
+      "id": "albergue-de-lorca",
+      "name": "Albergue de Lorca (José Ramón)",
+      "subtype": "hostel",
+      "coordinates": [
+        -1.9459353,
+        42.6722872
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 14,
+        "contact": {
+          "phone": "+34948541190"
+        },
+        "hours": "Apr-Oct: 11:00-23:00",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "reservable": true,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "http://www.caminosantiago.org/cpperegrino/caminos/ifralbficha.asp?AlbergueId=41&PoblacionId=96&CaminoId=1&Via=albergues.asp&AsociacionId=114"
+      ]
+    },
+    {
+      "id": "albergue-san-blas-columbrianos",
+      "name": "Albergue San Blas",
+      "subtype": "hostel",
+      "coordinates": [
+        -6.6123975,
+        42.574391
+      ],
+      "facts": {
+        "capacity": 26,
+        "contact": {
+          "phone": "+34611614149"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://turisleon.com/lugares/columbrianos/"
+      ]
+    }
+  ],
+  "deadWebsites": [
+    "http://alberguejardindemuruzabal.com/",
+    "http://alberguenajera.es/albergue-el-peregrino-najera/",
+    "http://alberguepilgrims.com/",
+    "http://alberguerem.com",
+    "http://defloriana.com/",
+    "http://gitezuharpeta.wifeo.com/",
+    "http://hostalburgoscaminodesantiago.blogspot.it/",
+    "http://hostallagallega.galeon.com/",
+    "http://hostalsanpedrodefromista.com/",
+    "http://hostalsantiago2.es/index.html",
+    "http://hotel-les-pyrenees.com/en/",
+    "http://hotelhorreo.net/",
+    "http://lacasadelabuelohornillos.webnode.es/",
+    "http://numanciapension.es/",
+    "http://pensionmiguel.com/",
+    "http://ponsminea.es/",
+    "http://www.ac-hoteles.com",
+    "http://www.acuariosantiago.com/",
+    "http://www.alberguecallemayor.com/",
+    "http://www.alberguecaminante.es/",
+    "http://www.alberguecaminoyleyenda.com/",
+    "http://www.albergueestrelladelcamino.com/",
+    "http://www.albergueizar.com/",
+    "http://www.alberguekarlleisner.com/",
+    "http://www.alberguelogrono.es/",
+    "http://www.alberguemayor.es/",
+    "http://www.alberguemunicipalelcorro.es/",
+    "http://www.albergueobradoirosarria.es/",
+    "http://www.albergueoribio.netai.net/",
+    "http://www.albergueparroquialtrabadelo.com/",
+    "http://www.albergueperegrinosfromista.com/",
+    "http://www.alberguepuentevillarente.com/",
+    "http://www.albergueruralastrar.com/",
+    "http://www.alberguesanmiguel.com/",
+    "http://www.alberguevieira.es/",
+    "http://www.alberguevilladangos.es/",
+    "http://www.alberguevillamartin.es/",
+    "http://www.aldacascoantiguo.es/",
+    "http://www.amanecerencampos.com/",
+    "http://www.amigoscaminobierzo.org/en",
+    "http://www.azofra.org/Albergue-Municipal.5823.0.html",
+    "http://www.badalada.es/",
+    "http://www.baralberguesantafe.com/inicio.php",
+    "http://www.barpancho.com/hotel.php",
+    "http://www.burgosturismorural.com/",
+    "http://www.cardenahoteles.com/index.es.html",
+    "http://www.casa-rectoral-lestedo.com/",
+    "http://www.casadebeneficiados.com",
+    "http://www.casanovaderente.com/",
+    "http://www.casas-aurea.es/Albergue%20Villasirga.htm",
+    "http://www.casaverdeancho.com/index.html",
+    "http://www.casavictoriarural.com/casavictoria/Bienvenidos.html",
+    "http://www.cister-lacalzada.com/albergue.asp",
+    "http://www.corazonpuro.es/",
+    "http://www.ctrpiedrasblancas.com/",
+    "http://www.cvacaciones-montedogozo.com/ES/inicio.html",
+    "http://www.das-animas.com",
+    "http://www.donjaureguideburguete.com/",
+    "http://www.ebernat.com/",
+    "http://www.elalberguedemaribel.com/",
+    "http://www.elchocolatero.es/",
+    "http://www.galeon.com/laveleta/",
+    "http://www.hogardelperegrino.com/",
+    "http://www.hospederiafernandoi.com/hospederia.htm",
+    "http://www.hospederiasantacruz.net/",
+    "http://www.hostalalfonsovi.com/",
+    "http://www.hostalezequiel.com/",
+    "http://www.hostalhiltonburgos.com/",
+    "http://www.hostallascantigas.es/",
+    "http://www.hostalrestaurantelamontana.es/",
+    "http://www.hostalsantamaria.net/",
+    "http://www.hostalvialactea.com/",
+    "http://www.hostalvilladenavarrete.com/index2.htm",
+    "http://www.hostelbideederra.com/",
+    "http://www.hostelcoventgarden.com/",
+    "http://www.hosteriacasaflor.com/",
+    "http://www.hotelasturplaza.es/",
+    "http://www.hotelcampustavern.es/",
+    "http://www.hoteles-silken.com/hoteles/gran-teatro-burgos/",
+    "http://www.hotelinfantasdeleon.com/en/",
+    "http://www.hotellostemplarios.info",
+    "http://www.hotelredecilladelcamino.com/",
+    "http://www.hotelvillajardin.com/",
+    "http://www.hstamaria.degalicia.info/",
+    "http://www.iacobuscastrojeriz.com/",
+    "http://www.laposadadeardogi.com/",
+    "http://www.laposadadegaspar.com/",
+    "http://www.laposadademuriel.com/",
+    "http://www.loftgarden.es/",
+    "http://www.palomaylena.com/",
+    "http://www.parquedelebro.com/es",
+    "http://www.pensionasolaina.com/",
+    "http://www.pensiondonaurraca.com/",
+    "http://www.pensionelcamino.com/",
+    "http://www.pensionlavialactea.com",
+    "http://www.pensionperegrinolarrasoana.com",
+    "http://www.pensionsanpedro.com/",
+    "http://www.pensionvilarino.com/",
+    "http://www.rootsandboots.es/en/",
+    "http://www.sangalo.net/",
+    "http://www.scjpuente.edu.es/puente/albergue",
+    "http://www.turwl.com/caminoreal/index.html",
+    "http://www.ultreia64.fr/",
+    "http://www.xn--hostaltemio-beb.es/",
+    "http://www.zentrichostel.com/",
+    "http://wwwlapartahotelsagasta.com",
+    "http://xarmahostel.com/",
+    "https://albergue-virgendeguadalupe.webnode.es/",
+    "https://alberguelacasadelassonrisas.com/",
+    "https://cuentameevolucion.hotelescuentame.com/",
+    "https://hostalsanfroilan.com/",
+    "https://hotel-restaurante-la-huella-del-camino.business.site/",
+    "https://hotelcuentamelapuebla.hotelescuentame.com/",
+    "https://lazkotzenea.negocio.site/",
+    "https://www.HSuiza.com",
+    "https://www.albergueelcantero.com/inicio",
+    "https://www.alberguemonterrey.es/",
+    "https://www.aldahotels.es/hoteles/navarra/pamplona/hotel-alda-centro-pamplona",
+    "https://www.centroruralsantelmo.com",
+    "https://www.compostelawelcome.com/mafer/es/",
+    "https://www.essentiacamino.com/",
+    "https://www.hospederiachapitel.com/",
+    "https://www.hostalnumantina.com",
+    "https://www.las-almas.es/",
+    "https://www.meiga-backpackers.es/welcome",
+    "https://www.plazahostal.es/"
+  ]
+}
