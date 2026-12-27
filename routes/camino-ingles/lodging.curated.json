@@ -1,5 +1,28 @@
 {
   "schemaVersion": "1.0.0",
+  "places": {
+    "node/4337988592": {
+      "hide": true,
+      "note": "Pensión Luis (way/695705288) again, mapped by its bar, 3 m away"
+    },
+    "node/14094995601": {
+      "hide": true,
+      "note": "Albergue de Miño (node/837172368) again, in the wrong place: the town has one public albergue, and the federation of Camino associations puts it here"
+    },
+    "node/837172368": {
+      "set": {
+        "host": "public",
+        "contact": {
+          "phone": "+34689233678"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.xn--turismodemio-khb.com/es/4960/camino-ingles-a-santiago/-",
+        "https://www.caminosantiago.org/cpperegrino/caminos/ifralbficha.asp?AlbergueId=740&PoblacionId=921&AsociacionId=114&CaminoId=6&Via=albergues.asp"
+      ]
+    }
+  },
   "deadWebsites": [
     "http://hotelhorreo.net/",
     "http://www.acuariosantiago.com/",

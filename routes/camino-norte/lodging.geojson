@@ -4924,33 +4924,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node12653978998",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.2303476,
-          43.3025532
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Agote Aundi",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "source": "osm",
-        "osmId": "node/12653978998",
-        "rooms": 6,
-        "contact": {
-          "phone": "+34943140455"
-        },
-        "stageIndex": 2,
-        "kmFromStart": 53.2,
-        "offRouteMeters": 30,
-        "locality": "Askizu"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node2442654165",
       "geometry": {
         "type": "Point",
@@ -5706,37 +5679,18 @@
       },
       "properties": {
         "routeId": "camino-norte",
-        "name": "Alerbgue Usandi",
+        "name": "Albergue Usandi",
         "type": "accommodation",
         "subtype": "hostel",
         "source": "osm",
         "osmId": "way/619115035",
+        "contact": {
+          "url": "https://albergueusandi.com/"
+        },
+        "checkedOn": "2026-12-26",
         "stageIndex": 4,
         "kmFromStart": 98.3,
         "offRouteMeters": 60,
-        "locality": "Ziortza-Bolibar"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node7354799685",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.5496661,
-          43.2494992
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Usandi",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/7354799685",
-        "stageIndex": 4,
-        "kmFromStart": 98.4,
-        "offRouteMeters": 30,
         "locality": "Ziortza-Bolibar"
       }
     },
@@ -8392,33 +8346,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node702562090",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9442894,
-          43.2640077
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Illunion Bilbao",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "node/702562090",
-        "contact": {
-          "phone": "+34944413100",
-          "url": "https://www.ilunionbilbao.com"
-        },
-        "stageIndex": 7,
-        "kmFromStart": 150.2,
-        "offRouteMeters": 690,
-        "locality": "Bilbao"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way166746583",
       "geometry": {
         "type": "Point",
@@ -8558,33 +8485,6 @@
         "stageIndex": 7,
         "kmFromStart": 150.5,
         "offRouteMeters": 280,
-        "locality": "Bilbao"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node11760350286",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.9502515,
-          43.2609731
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Hotel Ilunion San Mamés",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "node/11760350286",
-        "contact": {
-          "phone": "+34902424242",
-          "url": "https://www.ilunionsanmames.com"
-        },
-        "stageIndex": 7,
-        "kmFromStart": 150.8,
-        "offRouteMeters": 220,
         "locality": "Bilbao"
       }
     },
@@ -16363,32 +16263,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node5029421124",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.749839,
-          43.4204155
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Miraolas",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "node/5029421124",
-        "contact": {
-          "phone": "+34985400828"
-        },
-        "stageIndex": 15,
-        "kmFromStart": 386.2,
-        "offRouteMeters": 360,
-        "locality": "Llanes"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way113837417",
       "geometry": {
         "type": "Point",
@@ -16591,29 +16465,6 @@
         "stageIndex": 15,
         "kmFromStart": 386.4,
         "offRouteMeters": 10,
-        "locality": "Llanes"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way115995583",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.7541225,
-          43.4206971
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Posada del Rey",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "source": "osm",
-        "osmId": "way/115995583",
-        "stageIndex": 15,
-        "kmFromStart": 386.4,
-        "offRouteMeters": 70,
         "locality": "Llanes"
       }
     },
@@ -18247,36 +18098,6 @@
         "stageIndex": 17,
         "kmFromStart": 417.3,
         "offRouteMeters": 20,
-        "locality": "Ribadesella / Ribeseya"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way503251033",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.0682484,
-          43.464501
-        ]
-      },
-      "properties": {
-        "routeId": "camino-norte",
-        "name": "Hotel Villa Rosario Edificio moderno",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "way/503251033",
-        "amenities": [
-          "wifi"
-        ],
-        "contact": {
-          "phone": "+34985860090",
-          "url": "https://www.hotelvillarosario.com/es/villa-rosario-edificio-moderno"
-        },
-        "stageIndex": 17,
-        "kmFromStart": 417.3,
-        "offRouteMeters": 80,
         "locality": "Ribadesella / Ribeseya"
       }
     },

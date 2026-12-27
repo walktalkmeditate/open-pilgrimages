@@ -1,5 +1,47 @@
 {
   "schemaVersion": "1.0.0",
+  "places": {
+    "node/12653978998": {
+      "hide": true,
+      "note": "Agote Haundi (node/2442654165) again, misspelled, with the same phone number, 15 m away"
+    },
+    "node/7354799685": {
+      "hide": true,
+      "note": "Alerbgue Usandi (way/619115035) again, 100 m away"
+    },
+    "node/702562090": {
+      "hide": true,
+      "note": "Hotel Ilunion Bilbao (way/166746583) again, with the same phone number, 28 m away"
+    },
+    "node/11760350286": {
+      "hide": true,
+      "note": "Hotel ILUNION San Mamés (way/53753545) again, 173 m away"
+    },
+    "node/5029421124": {
+      "hide": true,
+      "note": "Mira Olas (way/113837417) again, with the same phone number, 14 m away"
+    },
+    "way/115995583": {
+      "hide": true,
+      "note": "La Posada del rey (node/1784531148) again, 7 m away"
+    },
+    "way/503251033": {
+      "hide": true,
+      "note": "Hotel Villa Rosario (way/429543958) again: its second building, with the same phone number"
+    },
+    "way/619115035": {
+      "set": {
+        "contact": {
+          "url": "https://albergueusandi.com/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://albergueusandi.com/"
+      ],
+      "name": "Albergue Usandi"
+    }
+  },
   "deadWebsites": [
     "http://centralbilbao.com/a/en/ostatu-in-bilbao/",
     "http://downtownriverhostel.es/",

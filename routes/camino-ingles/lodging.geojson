@@ -297,8 +297,7 @@
         "source": "osm",
         "osmId": "node/2007218135",
         "contact": {
-          "phone": "+34981359772",
-          "url": "https://residenciaportanova.com/"
+          "phone": "+34981359772"
         },
         "stageIndex": 0,
         "kmFromStart": 1.5,
@@ -871,29 +870,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node4337988592",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.1700262,
-          43.4065092
-        ]
-      },
-      "properties": {
-        "routeId": "camino-ingles",
-        "name": "Bar Luis",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "node/4337988592",
-        "stageIndex": 1,
-        "kmFromStart": 27.7,
-        "offRouteMeters": 60,
-        "locality": "Pontedeume"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node9788116917",
       "geometry": {
         "type": "Point",
@@ -1193,12 +1169,13 @@
         "kmFromStart": 36.5,
         "offRouteMeters": 270,
         "locality": "Telle",
-        "host": "municipal",
+        "host": "public",
         "capacity": 22,
         "hours": "13:00-22:00",
         "contact": {
-          "phone": "+34607803569"
-        }
+          "phone": "+34689233678"
+        },
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -1252,32 +1229,6 @@
         "kmFromStart": 36.6,
         "offRouteMeters": 650,
         "locality": "Loios"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node14094995601",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.2081749,
-          43.3503624
-        ]
-      },
-      "properties": {
-        "routeId": "camino-ingles",
-        "name": "Albergue de peregrinos de Miño",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/14094995601",
-        "contact": {
-          "phone": "+34689233678"
-        },
-        "stageIndex": 2,
-        "kmFromStart": 36.6,
-        "offRouteMeters": 250,
-        "locality": "O Covo"
       }
     },
     {
@@ -2048,8 +1999,7 @@
           "laundry"
         ],
         "contact": {
-          "phone": "+34981575438",
-          "url": "http://www.acuariosantiago.com/"
+          "phone": "+34981575438"
         },
         "stageIndex": 5,
         "kmFromStart": 109.9,
@@ -2252,8 +2202,7 @@
           "wifi"
         ],
         "contact": {
-          "phone": "+34981587557",
-          "url": "https://www.alberguemonterrey.es/"
+          "phone": "+34981587557"
         },
         "stageIndex": 5,
         "kmFromStart": 110.3,
@@ -2496,8 +2445,7 @@
         ],
         "checkedOn": "2025-07-28",
         "contact": {
-          "phone": "+34981570846",
-          "url": "https://www.meiga-backpackers.es/welcome"
+          "phone": "+34981570846"
         },
         "stageIndex": 5,
         "kmFromStart": 110.7,
@@ -3598,8 +3546,7 @@
           "wifi"
         ],
         "contact": {
-          "phone": "+34981572618",
-          "url": "http://www.badalada.es/"
+          "phone": "+34981572618"
         },
         "stageIndex": 5,
         "kmFromStart": 111.5,
@@ -4286,8 +4233,7 @@
           "wifi"
         ],
         "contact": {
-          "phone": "+34981937761",
-          "url": "http://hotelhorreo.net/"
+          "phone": "+34981937761"
         },
         "stageIndex": 5,
         "kmFromStart": 111.6,
@@ -4383,9 +4329,6 @@
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "url": "http://www.rootsandboots.es/en/"
-        },
         "stageIndex": 5,
         "kmFromStart": 111.6,
         "offRouteMeters": 510,
@@ -4443,8 +4386,7 @@
         "source": "osm",
         "osmId": "node/4225629894",
         "contact": {
-          "phone": "+34981584322",
-          "url": "https://www.compostelawelcome.com/mafer/es/"
+          "phone": "+34981584322"
         },
         "stageIndex": 5,
         "kmFromStart": 111.6,

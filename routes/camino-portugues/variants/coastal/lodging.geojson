@@ -768,8 +768,7 @@
         "hours": "24/7",
         "checkedOn": "2024-06-06",
         "contact": {
-          "phone": "+351223392300",
-          "url": "https://www.legendaryportohotel.com/EN/hotel.html"
+          "phone": "+351223392300"
         },
         "stageIndex": 0,
         "kmFromStart": 0,
@@ -1555,8 +1554,7 @@
         ],
         "checkedOn": "2026-07-28",
         "contact": {
-          "phone": "+351223258071",
-          "url": "https://www.premiumportodowntown.com/"
+          "phone": "+351223258071"
         },
         "stageIndex": 0,
         "kmFromStart": 0,
@@ -2683,8 +2681,7 @@
         "source": "osm",
         "osmId": "node/10824494175",
         "contact": {
-          "phone": "+351222011989",
-          "url": "http://www.bthegest.com"
+          "phone": "+351222011989"
         },
         "stageIndex": 0,
         "kmFromStart": 0.2,
@@ -3228,8 +3225,7 @@
         ],
         "checkedOn": "2026-09-27",
         "contact": {
-          "phone": "+351225311000",
-          "url": "https://abrasileiraporto.com/ohotel.php"
+          "phone": "+351225311000"
         },
         "stageIndex": 0,
         "kmFromStart": 0.2,
@@ -3255,8 +3251,7 @@
         "source": "osm",
         "osmId": "node/4698953652",
         "contact": {
-          "phone": "+351913301107",
-          "url": "http://www.shiadu.pt/casa-dos-loios-overview/"
+          "phone": "+351913301107"
         },
         "stageIndex": 0,
         "kmFromStart": 0.2,
@@ -4509,8 +4504,7 @@
           "wheelchair"
         ],
         "contact": {
-          "phone": "+351222458030",
-          "url": "https://www.hoteloneshotaliadosgoldsmith12.com/en/"
+          "phone": "+351222458030"
         },
         "stageIndex": 0,
         "kmFromStart": 0.3,
@@ -5086,35 +5080,6 @@
         "stageIndex": 0,
         "kmFromStart": 0.5,
         "offRouteMeters": 390,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node8432867984",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6234043,
-          41.1443829
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Happy Porto Hostel & Apartments",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/8432867984",
-        "amenities": [
-          "wifi"
-        ],
-        "contact": {
-          "url": "https://www.happyporto.com"
-        },
-        "stageIndex": 0,
-        "kmFromStart": 0.5,
-        "offRouteMeters": 660,
         "locality": "Porto"
       }
     },
@@ -6594,30 +6559,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node9993451454",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6142698,
-          41.1496894
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Selina",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "node/9993451454",
-        "checkedOn": "2022-09-01",
-        "stageIndex": 0,
-        "kmFromStart": 1,
-        "offRouteMeters": 190,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way1209787068",
       "geometry": {
         "type": "Point",
@@ -6641,29 +6582,6 @@
         "stageIndex": 0,
         "kmFromStart": 1,
         "offRouteMeters": 460,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way229316613",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6158634,
-          41.1490609
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Residencial São Marino",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "source": "osm",
-        "osmId": "way/229316613",
-        "stageIndex": 0,
-        "kmFromStart": 1,
-        "offRouteMeters": 40,
         "locality": "Porto"
       }
     },
@@ -6719,29 +6637,6 @@
         "stageIndex": 0,
         "kmFromStart": 1.1,
         "offRouteMeters": 750,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node11422651761",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6143905,
-          41.1508616
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "A Portuguesa Guest House",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "source": "osm",
-        "osmId": "node/11422651761",
-        "stageIndex": 0,
-        "kmFromStart": 1.1,
-        "offRouteMeters": 220,
         "locality": "Porto"
       }
     },
@@ -7034,7 +6929,7 @@
       },
       "properties": {
         "routeId": "coastal",
-        "name": "Residencial Portuguesa",
+        "name": "A Portuguesa Guest House",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
@@ -7813,9 +7708,6 @@
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "url": "http://www.seminariodevilar.pt.vu/"
-        },
         "stageIndex": 0,
         "kmFromStart": 1.4,
         "offRouteMeters": 950,
@@ -8168,29 +8060,6 @@
         "stageIndex": 0,
         "kmFromStart": 1.8,
         "offRouteMeters": 960,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way1247686551",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6147582,
-          41.1576491
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Lapa II Porto Renaissance Hotel",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "way/1247686551",
-        "stageIndex": 0,
-        "kmFromStart": 1.8,
-        "offRouteMeters": 430,
         "locality": "Porto"
       }
     },
@@ -8665,8 +8534,7 @@
         ],
         "checkedOn": "2026-07-01",
         "contact": {
-          "phone": "+351910986532",
-          "url": "https://www.nayaporto.pt/pt/"
+          "phone": "+351910986532"
         },
         "stageIndex": 0,
         "kmFromStart": 2.2,
@@ -8768,30 +8636,6 @@
         "stageIndex": 0,
         "kmFromStart": 2.4,
         "offRouteMeters": 730,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node8586055019",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6281647,
-          41.1604246
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "ABC Hotel - Porto Boavista",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "node/8586055019",
-        "checkedOn": "2026-07-24",
-        "stageIndex": 0,
-        "kmFromStart": 2.5,
-        "offRouteMeters": 440,
         "locality": "Porto"
       }
     },
@@ -8997,33 +8841,6 @@
         "stageIndex": 0,
         "kmFromStart": 11.6,
         "offRouteMeters": 370,
-        "locality": "Moreira"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node14174987501",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6623623,
-          41.236274
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "1 AirPorto Hostel",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/14174987501",
-        "contact": {
-          "phone": "+351229427397",
-          "url": "https://pedrasrubrascity.com/negocios/airporto-hostel.html"
-        },
-        "stageIndex": 0,
-        "kmFromStart": 11.7,
-        "offRouteMeters": 10,
         "locality": "Moreira"
       }
     },
@@ -9750,8 +9567,7 @@
           "kitchen"
         ],
         "contact": {
-          "phone": "+351252104717",
-          "url": "https://www.cm-viladoconde.pt/pages/861"
+          "phone": "+351252104717"
         },
         "stageIndex": 1,
         "kmFromStart": 27.6,
@@ -11103,29 +10919,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-way185990018",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.8194229,
-          41.7026042
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Axis Viana",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "way/185990018",
-        "stageIndex": 2,
-        "kmFromStart": 76,
-        "offRouteMeters": 810,
-        "locality": "Viana do Castelo"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node13085077801",
       "geometry": {
         "type": "Point",
@@ -11477,8 +11270,7 @@
           "wifi"
         ],
         "contact": {
-          "phone": "+351965415431",
-          "url": "https://a-vianesa-guest-house.webnode.pt/"
+          "phone": "+351965415431"
         },
         "stageIndex": 2,
         "kmFromStart": 77,
@@ -11615,8 +11407,7 @@
           "wheelchair"
         ],
         "contact": {
-          "phone": "+351258800100",
-          "url": "https://hotelflordesal.com/"
+          "phone": "+351258800100"
         },
         "stageIndex": 3,
         "kmFromStart": 78,
@@ -11867,9 +11658,6 @@
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "url": "https://www.businessoverborders.com/"
-        },
         "stageIndex": 3,
         "kmFromStart": 89.1,
         "offRouteMeters": 260,
@@ -12172,8 +11960,7 @@
         ],
         "reservable": true,
         "contact": {
-          "phone": "+351258921295",
-          "url": "https://www.orbitur.pt/destinations/region-north/orbitur-caminha"
+          "phone": "+351258921295"
         },
         "stageIndex": 3,
         "kmFromStart": 102.8,
@@ -12286,29 +12073,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node2952376419",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.8363737,
-          41.873885
-        ]
-      },
-      "properties": {
-        "routeId": "coastal",
-        "name": "Arca Nova",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/2952376419",
-        "stageIndex": 4,
-        "kmFromStart": 106.3,
-        "offRouteMeters": 300,
-        "locality": "Caminha"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-node1563113593",
       "geometry": {
         "type": "Point",
@@ -12358,8 +12122,7 @@
         ],
         "reservable": true,
         "contact": {
-          "phone": "+351968939660",
-          "url": "http://www.caminhahostelandsuites.pt"
+          "phone": "+351968939660"
         },
         "stageIndex": 4,
         "kmFromStart": 106.9,

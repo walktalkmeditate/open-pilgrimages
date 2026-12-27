@@ -932,8 +932,7 @@
         "hours": "24/7",
         "checkedOn": "2024-06-06",
         "contact": {
-          "phone": "+351223392300",
-          "url": "https://www.legendaryportohotel.com/EN/hotel.html"
+          "phone": "+351223392300"
         },
         "stageIndex": 0,
         "kmFromStart": 0,
@@ -1747,8 +1746,7 @@
         ],
         "checkedOn": "2026-07-28",
         "contact": {
-          "phone": "+351223258071",
-          "url": "https://www.premiumportodowntown.com/"
+          "phone": "+351223258071"
         },
         "stageIndex": 0,
         "kmFromStart": 0,
@@ -3681,8 +3679,7 @@
         "source": "osm",
         "osmId": "node/10824494175",
         "contact": {
-          "phone": "+351222011989",
-          "url": "http://www.bthegest.com"
+          "phone": "+351222011989"
         },
         "stageIndex": 0,
         "kmFromStart": 0.6,
@@ -4215,8 +4212,7 @@
         ],
         "checkedOn": "2026-09-27",
         "contact": {
-          "phone": "+351225311000",
-          "url": "https://abrasileiraporto.com/ohotel.php"
+          "phone": "+351225311000"
         },
         "stageIndex": 0,
         "kmFromStart": 0.6,
@@ -4242,8 +4238,7 @@
         "source": "osm",
         "osmId": "node/4698953652",
         "contact": {
-          "phone": "+351913301107",
-          "url": "http://www.shiadu.pt/casa-dos-loios-overview/"
+          "phone": "+351913301107"
         },
         "stageIndex": 0,
         "kmFromStart": 0.6,
@@ -4544,8 +4539,7 @@
           "wheelchair"
         ],
         "contact": {
-          "phone": "+351222458030",
-          "url": "https://www.hoteloneshotaliadosgoldsmith12.com/en/"
+          "phone": "+351222458030"
         },
         "stageIndex": 0,
         "kmFromStart": 0.6,
@@ -5366,35 +5360,6 @@
         "stageIndex": 0,
         "kmFromStart": 0.9,
         "offRouteMeters": 330,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node8432867984",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6234043,
-          41.1443829
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Happy Porto Hostel & Apartments",
-        "type": "accommodation",
-        "subtype": "hostel",
-        "source": "osm",
-        "osmId": "node/8432867984",
-        "amenities": [
-          "wifi"
-        ],
-        "contact": {
-          "url": "https://www.happyporto.com"
-        },
-        "stageIndex": 0,
-        "kmFromStart": 0.9,
-        "offRouteMeters": 620,
         "locality": "Porto"
       }
     },
@@ -6635,30 +6600,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-node9993451454",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6142698,
-          41.1496894
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Selina",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "node/9993451454",
-        "checkedOn": "2022-09-01",
-        "stageIndex": 0,
-        "kmFromStart": 1.3,
-        "offRouteMeters": 190,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way1209787068",
       "geometry": {
         "type": "Point",
@@ -6682,29 +6623,6 @@
         "stageIndex": 0,
         "kmFromStart": 1.3,
         "offRouteMeters": 460,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way229316613",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6158634,
-          41.1490609
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Residencial São Marino",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "source": "osm",
-        "osmId": "way/229316613",
-        "stageIndex": 0,
-        "kmFromStart": 1.3,
-        "offRouteMeters": 40,
         "locality": "Porto"
       }
     },
@@ -6760,29 +6678,6 @@
         "stageIndex": 0,
         "kmFromStart": 1.4,
         "offRouteMeters": 750,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node11422651761",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6143905,
-          41.1508616
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "A Portuguesa Guest House",
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "source": "osm",
-        "osmId": "node/11422651761",
-        "stageIndex": 0,
-        "kmFromStart": 1.4,
-        "offRouteMeters": 220,
         "locality": "Porto"
       }
     },
@@ -7070,7 +6965,7 @@
       },
       "properties": {
         "routeId": "camino-portugues",
-        "name": "Residencial Portuguesa",
+        "name": "A Portuguesa Guest House",
         "type": "accommodation",
         "subtype": "guesthouse",
         "source": "osm",
@@ -7877,9 +7772,6 @@
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "url": "http://www.seminariodevilar.pt.vu/"
-        },
         "stageIndex": 0,
         "kmFromStart": 1.7,
         "offRouteMeters": 950,
@@ -8209,29 +8101,6 @@
         "stageIndex": 0,
         "kmFromStart": 2.1,
         "offRouteMeters": 960,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-way1247686551",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6147582,
-          41.1576491
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "Lapa II Porto Renaissance Hotel",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "way/1247686551",
-        "stageIndex": 0,
-        "kmFromStart": 2.1,
-        "offRouteMeters": 430,
         "locality": "Porto"
       }
     },
@@ -8729,8 +8598,7 @@
         ],
         "checkedOn": "2026-07-01",
         "contact": {
-          "phone": "+351910986532",
-          "url": "https://www.nayaporto.pt/pt/"
+          "phone": "+351910986532"
         },
         "stageIndex": 0,
         "kmFromStart": 2.5,
@@ -8832,30 +8700,6 @@
         "stageIndex": 0,
         "kmFromStart": 2.7,
         "offRouteMeters": 730,
-        "locality": "Porto"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lodging-node8586055019",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -8.6281647,
-          41.1604246
-        ]
-      },
-      "properties": {
-        "routeId": "camino-portugues",
-        "name": "ABC Hotel - Porto Boavista",
-        "type": "accommodation",
-        "subtype": "hotel",
-        "source": "osm",
-        "osmId": "node/8586055019",
-        "checkedOn": "2026-07-24",
-        "stageIndex": 0,
-        "kmFromStart": 2.8,
-        "offRouteMeters": 440,
         "locality": "Porto"
       }
     },
@@ -9598,8 +9442,7 @@
           "breakfast"
         ],
         "contact": {
-          "phone": "+351932912575",
-          "url": "http://www.barcelosguesthouse.com/"
+          "phone": "+351932912575"
         },
         "stageIndex": 1,
         "kmFromStart": 54.2,
@@ -10134,8 +9977,7 @@
         "rooms": 6,
         "hours": "06:30-20:00",
         "contact": {
-          "phone": "+351961574929",
-          "url": "http://www.oldvillagehostel.com"
+          "phone": "+351961574929"
         },
         "stageIndex": 2,
         "kmFromStart": 86.6,
@@ -11010,8 +10852,7 @@
           "wifi"
         ],
         "contact": {
-          "phone": "+351251800260",
-          "url": "https://www.pousadavalenca.pt"
+          "phone": "+351251800260"
         },
         "stageIndex": 4,
         "kmFromStart": 123.6,
@@ -11536,7 +11377,7 @@
         "osmId": "node/1077534931",
         "contact": {
           "phone": "+34986330901",
-          "url": "https://hostalmaracaibo.webnode.es/el-restaurante/"
+          "url": "https://hostalmaracaibo.webnode.es/alojamiento/"
         },
         "stageIndex": 5,
         "kmFromStart": 142.5,
@@ -12041,8 +11882,7 @@
           "wifi"
         ],
         "contact": {
-          "phone": "+34673414752",
-          "url": "http://www.redondelaalbergue.com/"
+          "phone": "+34673414752"
         },
         "stageIndex": 6,
         "kmFromStart": 157.4,
@@ -12462,8 +12302,7 @@
           "dinner"
         ],
         "contact": {
-          "phone": "+34601165977",
-          "url": "http://www.hostel-redondela.com/"
+          "phone": "+34601165977"
         },
         "stageIndex": 7,
         "kmFromStart": 160.6,
@@ -12718,8 +12557,7 @@
           "wifi"
         ],
         "contact": {
-          "phone": "+34986700721",
-          "url": "https://hotel-isape.com/"
+          "phone": "+34986700721"
         },
         "stageIndex": 7,
         "kmFromStart": 165.5,
@@ -13242,8 +13080,7 @@
         "source": "osm",
         "osmId": "way/1160427535",
         "contact": {
-          "phone": "+34986851217",
-          "url": "https://www.hotelcomerciopontevedra.com/"
+          "phone": "+34986851217"
         },
         "stageIndex": 7,
         "kmFromStart": 179.9,
@@ -13380,8 +13217,7 @@
         "source": "osm",
         "osmId": "node/3689060460",
         "contact": {
-          "phone": "+34986105265",
-          "url": "http://www.hotelboavila.es/"
+          "phone": "+34986105265"
         },
         "stageIndex": 8,
         "kmFromStart": 180.2,
@@ -13464,8 +13300,7 @@
         ],
         "checkedOn": "2026-11-30",
         "contact": {
-          "phone": "+34986846416",
-          "url": "http://www.hotelruas.net/en/"
+          "phone": "+34986846416"
         },
         "stageIndex": 8,
         "kmFromStart": 180.2,
@@ -14508,9 +14343,6 @@
         "source": "osm",
         "osmId": "way/620639520",
         "hours": "24/7",
-        "contact": {
-          "url": "https://area-de-descanso-buen-camino.negocio.site/"
-        },
         "stageIndex": 9,
         "kmFromStart": 213.6,
         "offRouteMeters": 10,
@@ -15076,8 +14908,7 @@
         ],
         "reservable": true,
         "contact": {
-          "phone": "+34981811555",
-          "url": "https://albergueriosar.es/"
+          "phone": "+34981811555"
         },
         "stageIndex": 10,
         "kmFromStart": 218.5,
@@ -15129,8 +14960,7 @@
         "source": "osm",
         "osmId": "node/13744789501",
         "contact": {
-          "phone": "+34618245456",
-          "url": "http://casamaia-iriaflavia.com.es"
+          "phone": "+34618245456"
         },
         "stageIndex": 10,
         "kmFromStart": 219.3,
@@ -15187,8 +15017,7 @@
         "source": "osm",
         "osmId": "node/11626781269",
         "contact": {
-          "phone": "+34638166530",
-          "url": "https://www.casadameixida.com/"
+          "phone": "+34638166530"
         },
         "stageIndex": 10,
         "kmFromStart": 222.9,
@@ -15510,8 +15339,7 @@
           "dinner"
         ],
         "contact": {
-          "phone": "+34619544966",
-          "url": "https://www.casaaldeadapedreira.com/"
+          "phone": "+34619544966"
         },
         "stageIndex": 10,
         "kmFromStart": 231.9,
@@ -15843,9 +15671,6 @@
         "subtype": "guesthouse",
         "source": "osm",
         "osmId": "node/13574004562",
-        "contact": {
-          "url": "https://www.hospederiavialucis.com/"
-        },
         "stageIndex": 10,
         "kmFromStart": 241.9,
         "offRouteMeters": 340,
@@ -16385,8 +16210,7 @@
           "wifi"
         ],
         "contact": {
-          "phone": "+34981937761",
-          "url": "http://hotelhorreo.net/"
+          "phone": "+34981937761"
         },
         "stageIndex": 10,
         "kmFromStart": 242.7,
@@ -16445,8 +16269,7 @@
         "source": "osm",
         "osmId": "node/4225629894",
         "contact": {
-          "phone": "+34981584322",
-          "url": "https://www.compostelawelcome.com/mafer/es/"
+          "phone": "+34981584322"
         },
         "stageIndex": 10,
         "kmFromStart": 242.7,
@@ -17053,8 +16876,7 @@
           "wifi"
         ],
         "contact": {
-          "phone": "+34981572618",
-          "url": "http://www.badalada.es/"
+          "phone": "+34981572618"
         },
         "stageIndex": 10,
         "kmFromStart": 242.9,
@@ -17595,9 +17417,6 @@
         "amenities": [
           "wifi"
         ],
-        "contact": {
-          "url": "http://www.rootsandboots.es/en/"
-        },
         "stageIndex": 10,
         "kmFromStart": 243,
         "offRouteMeters": 390,
@@ -18022,8 +17841,7 @@
         ],
         "checkedOn": "2025-07-28",
         "contact": {
-          "phone": "+34981570846",
-          "url": "https://www.meiga-backpackers.es/welcome"
+          "phone": "+34981570846"
         },
         "stageIndex": 10,
         "kmFromStart": 243,
