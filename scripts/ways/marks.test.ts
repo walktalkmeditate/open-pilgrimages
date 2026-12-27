@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "fs";
 import { join } from "path";
-import { buildMarks, MARK_KIND_BY_TYPE, MARK_NAME_MAX, MAX_MARKS } from "./marks.js";
+import { buildMarks, MARK_KIND_BY_TYPE, MARK_NAME_MAX, markedPlaces, MAX_MARKS } from "./marks.js";
 import { walkedLine, cumulativeMeters, simplify, roundLine, RDP_TOLERANCE_METERS, projectOnLine } from "./geo.js";
 import type { SectionContext, WaypointFeature } from "./moments.js";
 import type { Position } from "./types.js";
@@ -194,4 +194,32 @@ test("a waypoint with no mapped kind is skipped without a warning", () => {
   });
   assert.deepEqual(marks, []);
   assert.deepEqual(dropped, []);
+});
+
+const place = (id: string, type: string, over: Partial<WaypointFeature["properties"]> = {}): WaypointFeature => ({
+  id, type: "Feature", geometry: { type: "Point", coordinates: [0.005, 0] }, properties: { type, name: id, stageIndex: 0, ...over },
+});
+
+test("the beds come from the checked list and the water from the list of safe water, where a route has them", () => {
+  const waypoints = [place("old-bed", "accommodation"), place("old-tap", "water_source"), place("cafe", "food"), place("town", "town")];
+  const lodging = [place("bed", "accommodation"), place("bed-in-the-next-valley", "accommodation", { offRouteMeters: 900 })];
+  const services = [place("tap", "water_source"), place("shop", "supply")];
+  assert.deepEqual(markedPlaces(waypoints, lodging, services).map(({ id }) => id), ["cafe", "town", "bed", "tap"]);
+  assert.deepEqual(markedPlaces(waypoints).map(({ id }) => id), ["cafe", "town", "old-bed", "old-tap"]);
+});
+
+test("over the app's mark limit, hotels and cafes go before water, medicine and hostels", () => {
+  const line: Position[] = [[0, 0], [0.01, 0]];
+  const at = (id: string, type: string, i: number, subtype?: string): WaypointFeature =>
+    ({ ...place(id, type, { subtype }), geometry: { type: "Point", coordinates: [0.005, i * 0.0000005] } });
+  const waypoints = [
+    ...Array.from({ length: MAX_MARKS }, (_, i) => at(`cafe-${String(i).padStart(4, "0")}`, "food", i)),
+    at("far-tap", "water_source", 2000), at("far-pharmacy", "medical", 2000), at("far-albergue", "accommodation", 2000, "hostel"),
+    at("far-hotel", "accommodation", 2000, "hotel"),
+  ];
+  const { marks, trimmed } = buildMarks({ line, cumulative: cumulativeMeters(line), waypoints, section: wholeLineIsTheStage(line) });
+  const kept = new Set(marks.map(({ id }) => id));
+  assert.equal(marks.length, MAX_MARKS);
+  assert.equal(trimmed, 4);
+  assert.deepEqual(["far-tap", "far-pharmacy", "far-albergue", "far-hotel", "cafe-0399"].map((id) => kept.has(id)), [true, true, true, false, false]);
 });

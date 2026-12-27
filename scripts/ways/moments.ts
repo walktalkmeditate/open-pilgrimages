@@ -14,6 +14,7 @@ export interface WaypointProperties {
   kmFromStart?: number;
   /** A bed that has shut with no reopening in sight. */
   closed?: boolean;
+  offRouteMeters?: number;
   templeNumber?: number;
   tradition?: string;
   denomination?: string;

@@ -22,7 +22,7 @@ import {
   type Boundary,
 } from "./ways/geo.js";
 import { buildMoments, MOMENT_TYPES, type WaypointFeature } from "./ways/moments.js";
-import { buildMarks } from "./ways/marks.js";
+import { buildMarks, markedPlaces } from "./ways/marks.js";
 import { buildStageBlock, midpointHours, type DatasetStage } from "./ways/stage.js";
 import { wholeSecondISO } from "./ways/text.js";
 import {
@@ -44,6 +44,9 @@ export interface RouteWaysInput {
   metadata: RouteMetadata & { lastUpdated: string };
   stages: DatasetStage[];
   waypoints: WaypointFeature[];
+  /** lodging.geojson and services.geojson, on a route that has them. */
+  lodging?: WaypointFeature[];
+  services?: WaypointFeature[];
   routeGeoJson: unknown;
   walkedLineSource: "route.main.geojson" | "route.geojson";
   hasCover: boolean;
@@ -125,6 +128,7 @@ export function buildRouteWays(input: RouteWaysInput): RouteWaysResult {
         ];
   });
 
+  const marked = markedPlaces(input.waypoints, input.lodging, input.services);
   const line = walkedLine(input.routeGeoJson);
   const cumulative = cumulativeMeters(line);
   const boundaries = boundariesForStages(line, cumulative, input.stages);
@@ -201,7 +205,7 @@ export function buildRouteWays(input: RouteWaysInput): RouteWaysResult {
     const marks = buildMarks({
       line: slice,
       cumulative: sliceCumulative,
-      waypoints: stageWaypoints,
+      waypoints: marked.filter((w) => w.properties.stageIndex === stage.index),
       section,
     });
     const block = buildStageBlock(input.routeId, input.stages.length, stage);
@@ -326,11 +330,16 @@ function buildRouteDirectory(routeDir: string, ajv: Ajv, failures: string[]): vo
   const stagesFile = loadJson(stagesPath) as { stages?: unknown };
   const waypointsFile = loadJson(waypointsPath) as { features?: unknown };
 
+  const features = (file: string) =>
+    existsSync(join(routeDir, file)) ? (loadJson(join(routeDir, file)) as { features: WaypointFeature[] }).features : undefined;
+
   const result = buildRouteWays({
     routeId: metadata.id,
     metadata,
     stages: stagesFile.stages as DatasetStage[],
     waypoints: waypointsFile.features as WaypointFeature[],
+    lodging: features("lodging.geojson"),
+    services: features("services.geojson"),
     routeGeoJson: loadJson(geoPath),
     walkedLineSource: source,
     hasCover: existsSync(join(routeDir, "cover.jpg")),
