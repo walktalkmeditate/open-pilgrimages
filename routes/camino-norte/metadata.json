@@ -225,6 +225,79 @@
   },
 
   "logistics": {
+    "accommodationPrices": [
+      {
+        "kind": "public-albergue",
+        "per": "person",
+        "currency": "EUR",
+        "min": 8,
+        "max": 10,
+        "notes": {
+          "en": "Every Xunta albergue in Galicia is 10 EUR. The association albergue in Santander is 15 EUR, and many others ask for a donation instead."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.deba.eus/es/turismo/organiza-tu-estancia/camino-de-santiago",
+          "https://aviles.es/albergue-de-peregrinos-pedro-sol%C3%ADs-de-avil%C3%A9s",
+          "https://www.alberguesotodeluina.es/",
+          "https://www.monasteriodesobrado.org/albergue/",
+          "https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos"
+        ]
+      },
+      {
+        "kind": "private-albergue",
+        "per": "person",
+        "currency": "EUR",
+        "min": 13,
+        "max": 27,
+        "notes": {
+          "en": "For a bunk in a shared room. High season in Zarautz costs more."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.grancampingzarautz.com/hostel/",
+          "https://www.andiketxe.com/",
+          "https://lamiabbkhostel.com/",
+          "https://islareshostel.com/",
+          "https://lamagiadelcamino.es/tarifas/",
+          "https://alberguelaestacionllanes.com/tarifas/",
+          "https://www.alberguevillaviciosa.com/habitaciones.html",
+          "https://www.albergueelcongreso.com/",
+          "https://www.casacarminahostel.com/habitaciones/chiringuito-gallinero/",
+          "https://albergueoxistral.com/habitaciones/",
+          "https://alberguesanfrancisco.com/tarifas/",
+          "http://oalberguedeselmo.com/",
+          "https://www.crucedecaminosarzua.com"
+        ]
+      },
+      {
+        "kind": "double-room",
+        "per": "room",
+        "currency": "EUR",
+        "min": 45,
+        "max": 95,
+        "notes": {
+          "en": "In pensions, guesthouses and small hotels. Beach towns can cost more in August."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.agroturismosantaklara.com/tarifas",
+          "https://albergueusandi.com/habitaciones-usandi/",
+          "https://www.montebaserria.com/albergue-rural",
+          "https://www.hotelrestaurantearenillas.com/habitacion-doble",
+          "https://www.hostallamexicana.com/habitaciones/doble/",
+          "https://hotelsanmillan.es/habitaciones-en-santander/",
+          "https://hotelpuertorico.es/",
+          "https://www.hotelmontemarllanes.com/habitaciones/",
+          "https://www.hotellaportilla.com/es/rooms",
+          "https://hotelcastillodegauzon.es/",
+          "https://www.casacarminahostel.com/habitaciones/habitacion-1/",
+          "https://cantalarrana.com/estancia-rural-ribadeo-galicia",
+          "https://albergueoxistral.com/habitaciones/",
+          "https://lapuertadearzua.es/precios/"
+        ]
+      }
+    ],
     "seasonalAvailability": {
       "openMonths": [4, 5, 6, 7, 8, 9, 10],
       "notes": {
@@ -233,7 +306,7 @@
     },
     "accommodationTypes": ["albergue", "hotel", "pension", "casa_rural", "hostel"],
     "accommodationNotes": {
-      "en": "Albergue density is significantly lower than on the Francés or Portugués. Some stages have only one or two pilgrim-specific beds. The Basque coast has abundant tourism infrastructure (pensiones, hotels, Airbnb) that supplements the albergue network. In Asturias the small coastal villages can be very limited — book ahead. The Galician inland section (Ribadeo → Arzúa) has more albergues because it is the 100-km qualifying section for many pilgrims."
+      "en": "Albergue density is significantly lower than on the Francés or Portugués. Some stages have only one or two pilgrim-specific beds. The Basque coast has abundant tourism infrastructure (pensiones, hotels, Airbnb) that supplements the albergue network. In Asturias the small coastal villages can be very limited — book ahead. The Galician inland section (Ribadeo → Arzúa) has more albergues because it is the 100-km qualifying section for many pilgrims. Public albergues: 8-10 EUR, 15 EUR in Santander, or a donation; most take no bookings. Private albergues: 13-27 EUR for a bunk. Double rooms in pensions, guesthouses and small hotels: 45-95 EUR, and more in some beach towns in August."
     },
     "currency": "EUR",
     "languages": ["es", "eu", "gl", "ast"],

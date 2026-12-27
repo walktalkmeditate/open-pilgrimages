@@ -214,6 +214,77 @@
   },
 
   "logistics": {
+    "accommodationPrices": [
+      {
+        "kind": "public-albergue",
+        "per": "person",
+        "currency": "EUR",
+        "min": 8,
+        "max": 10,
+        "notes": {
+          "en": "Tineo and Borres are 8 EUR and every Xunta albergue in Galicia is 10 EUR. Grado asks for a donation."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.tineo.es/albergues-de-peregrinos",
+          "https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos",
+          "https://ficscaminodesantiago.com/albergue-grado/"
+        ]
+      },
+      {
+        "kind": "private-albergue",
+        "per": "person",
+        "currency": "EUR",
+        "min": 14,
+        "max": 26,
+        "notes": {
+          "en": "For a bunk in a shared room."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.alberguelaquintana.com/",
+          "https://alberguevallenonaya.com/",
+          "https://www.casaherminiatineo.com/reservar/",
+          "https://alojamientoloshospitales.com/horarios.html",
+          "https://portadegrandas.es/el-albergue/",
+          "https://alberguedecastro.com/",
+          "https://www.albergueportasanta.com/",
+          "https://www.alberguesanmateo.com/",
+          "https://www.apocinademuniz.es/habitaciones/",
+          "https://ocandido.com/albergue",
+          "https://www.anavedeferreira.com/tarifas/",
+          "https://ocandil.gal/es",
+          "https://albergueocruceiro.es/"
+        ]
+      },
+      {
+        "kind": "double-room",
+        "per": "room",
+        "currency": "EUR",
+        "min": 40,
+        "max": 70,
+        "notes": {
+          "en": "In pensions, guesthouses and small hotels."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://hotelcarreno.com/",
+          "https://www.alberguelaquintana.com/",
+          "https://alberguevallenonaya.com/",
+          "https://www.casaherminiatineo.com/reservar/",
+          "https://alojamientoloshospitales.com/horarios.html",
+          "https://portadegrandas.es/el-albergue/",
+          "http://cantabricofonsagrada.com/pension-a-fonsagrada/reserva-y-precio-pension/",
+          "https://www.pension-casamanolo.es/pension-casa-manolo.html",
+          "https://www.albergueportasanta.com/",
+          "https://www.alberguesanmateo.com/",
+          "https://www.apocinademuniz.es/habitaciones/",
+          "https://lafincalugo.com/habitaciones-hotel-la-finca/",
+          "https://ocandido.com/albergue",
+          "https://www.anavedeferreira.com/tarifas/"
+        ]
+      }
+    ],
     "seasonalAvailability": {
       "openMonths": [4, 5, 6, 7, 8, 9, 10],
       "notes": {
@@ -222,7 +293,7 @@
     },
     "accommodationTypes": ["albergue", "hotel", "pension", "casa_rural", "hostel"],
     "accommodationNotes": {
-      "en": "Albergue density is significantly lower than on the Francés or Portugués. Some stages have only one or two albergues — book ahead in peak season. Pola de Allande, La Mesa, A Fonsagrada, and O Cádavo all have limited beds. Lugo has hotels in addition to albergues; once on the shared Francés section after Melide, the density rises sharply."
+      "en": "Albergue density is significantly lower than on the Francés or Portugués. Some stages have only one or two albergues — book ahead in peak season. Pola de Allande, La Mesa, A Fonsagrada, and O Cádavo all have limited beds. Lugo has hotels in addition to albergues; once on the shared Francés section after Melide, the density rises sharply. Public albergues: 8-10 EUR or a donation; most take no bookings. Private albergues: 14-26 EUR for a bunk. Double rooms in pensions, guesthouses and small hotels: 40-70 EUR."
     },
     "currency": "EUR",
     "languages": ["es", "ast", "gl"],

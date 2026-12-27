@@ -57,6 +57,50 @@
   },
 
   "logistics": {
+    "accommodationPrices": [
+      {
+        "kind": "temple-lodging",
+        "per": "person",
+        "currency": "JPY",
+        "min": 13200,
+        "max": 23000,
+        "notes": {
+          "en": "On Kōyasan, with dinner and breakfast, for two sharing a room. One person alone often pays more."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://koyasan-shukubo.net/en/provider/search?kw=Temple&providerType=2&r=1&roomUsage=010000000&un=on&unguest=on",
+          "https://koyasan-shukubo.net/en/hotel?planId=41",
+          "https://www.kumano-travel.com/en/accommodations/nan-in-temple",
+          "https://tabichat.jp/engine/hotels/kumagaiji",
+          "https://tabichat.jp/engine/hotels/rengejoin",
+          "https://shojoshinin.jp/language/engi_en/",
+          "https://koyasanmitsugoninn.wixsite.com/website/%E3%81%8A%E9%A3%9F%E4%BA%8B",
+          "https://www.wakayama-kanko.or.jp/features/detail_519.html"
+        ]
+      },
+      {
+        "kind": "inn",
+        "per": "person",
+        "currency": "JPY",
+        "min": 7700,
+        "max": 20500,
+        "notes": {
+          "en": "With dinner and breakfast, for two sharing a room."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.yado-matsunoya.com/%E6%96%99%E9%87%91/",
+          "https://taiyounoyu-totsukawa.com/content3.html",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-kawarabi-so",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-mandokoro",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-yamamoto",
+          "https://www.kumano-travel.com/en/accommodations/ryokan-tabanakan",
+          "https://www.kumano-travel.com/en/accommodations/hotel-subaru",
+          "https://www.kumano-travel.com/en/accommodations/hotel-nosegawa"
+        ]
+      }
+    ],
     "seasonalAvailability": {
       "openMonths": [3, 4, 5, 6, 7, 8, 9, 10, 11],
       "notes": {

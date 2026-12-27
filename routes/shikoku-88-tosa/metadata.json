@@ -555,6 +555,87 @@
     }
   },
   "logistics": {
+    "accommodationPrices": [
+      {
+        "kind": "temple-lodging",
+        "per": "person",
+        "currency": "JPY",
+        "min": 8000,
+        "max": 12100,
+        "notes": {
+          "en": "With dinner and breakfast. Several temples have stopped taking guests, so call first."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://jyuurakuji.com/stay/",
+          "https://www.tatsueji.com/stay",
+          "https://www.city.muroto.kochi.jp/pbfile/m003718/pbf20260904135658_3QBHjCdtdrL1.pdf",
+          "https://at40010.jp/post_experience/67/",
+          "http://www.shikoku88-58senyuji.com/facility.html",
+          "https://zentsuji.com/shukubou/yoyaku/"
+        ]
+      },
+      {
+        "kind": "inn",
+        "per": "person",
+        "currency": "JPY",
+        "min": 6500,
+        "max": 9240,
+        "notes": {
+          "en": "With dinner and breakfast."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.minshuku-kotobuki.com/plan.php",
+          "https://www.sudachian.com/",
+          "https://www.ikumiten.com/general-6",
+          "https://www.city.muroto.kochi.jp/pbfile/m000328/pbf20260626144428_jF9JH7NZvhaa.pdf",
+          "https://www.urashima.net/",
+          "https://m-tounohama.com/",
+          "http://www.tosa40010.net/doc/01-room.html",
+          "https://www.minsyuku-tamura.net/doc/rooms.html",
+          "https://seiyojikan.jp/stay/%e3%81%be%e3%81%a4%e3%81%a1%e3%82%84%e6%97%85%e9%a4%a8/",
+          "http://www.8-cho-zaka.jp/inn.html",
+          "https://chouchinya.wixsite.com/hotel/%E5%AE%A2%E5%AE%A4%E6%96%99%E9%87%91",
+          "https://henrohouse.jp/en/houses/66",
+          "https://misakishokudo.jp/staytroom/plan/ohenro/",
+          "https://nagaozi.com/price/",
+          "https://www.yasokubo.com/stay.php"
+        ]
+      },
+      {
+        "kind": "guesthouse",
+        "per": "person",
+        "currency": "JPY",
+        "min": 3500,
+        "max": 6600,
+        "notes": {
+          "en": "Without meals."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://henrohouse.jp/en/houses/20",
+          "https://henrohouse.jp/en/houses/86",
+          "https://henrohouse.jp/en/houses/52",
+          "https://henrohouse.jp/en/houses/68",
+          "https://henrohouse.jp/en/houses/80",
+          "https://www.city.muroto.kochi.jp/pbfile/m000328/pbf20260626144428_jF9JH7NZvhaa.pdf",
+          "https://henrohouse.jp/en/houses/10",
+          "https://henrohouse.jp/en/houses/45",
+          "https://henrohouse.jp/en/houses/81",
+          "https://henrohouse.jp/en/houses/53",
+          "https://henrohouse.jp/en/houses/78",
+          "https://henrohouse.jp/en/houses/3",
+          "https://henrohouse.jp/en/houses/44",
+          "https://henrohouse.jp/en/houses/58",
+          "https://henrohouse.jp/en/houses/30",
+          "https://henrohouse.jp/en/houses/7",
+          "https://henrohouse.jp/en/houses/82",
+          "https://henrohouse.jp/en/houses/66",
+          "https://henrohouse.jp/en/houses/77"
+        ]
+      }
+    ],
     "seasonalAvailability": {
       "openMonths": [
         1,
@@ -582,7 +663,7 @@
       "hostel"
     ],
     "accommodationNotes": {
-      "en": "Shukubo (temple lodging): 6,000-8,500 JPY with meals. Minshuku: 5,500-7,500 JPY with meals. Business hotels: 3,000-8,000 JPY without meals. Cash is essential — credit cards rarely accepted at traditional lodging. Advance reservations recommended. Book well ahead in Kochi, where the gaps between temples are longest: five of this section's sixteen legs run over 30 km."
+      "en": "Shukubo (temple lodging): 8,000-12,100 JPY with dinner and breakfast. Minshuku and ryokan: 6,500-9,240 JPY with dinner and breakfast. Guesthouses and henro houses: 3,500-6,600 JPY without meals. Business hotels: 3,000-8,000 JPY without meals. Cash is essential — credit cards rarely accepted at traditional lodging. Advance reservations recommended. Book well ahead in Kochi, where the gaps between temples are longest: five of this section's sixteen legs run over 30 km."
     },
     "currency": "JPY",
     "languages": [

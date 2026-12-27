@@ -138,6 +138,77 @@
   },
 
   "logistics": {
+    "accommodationPrices": [
+      {
+        "kind": "inn",
+        "per": "person",
+        "currency": "JPY",
+        "min": 9600,
+        "max": 22500,
+        "notes": {
+          "en": "With dinner and breakfast, for two sharing a room. One person alone often pays more."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://guesthousehiyodori.com/price-plans/",
+          "https://www.kumano-travel.com/en/accommodations/mitaki-sanso",
+          "https://www.kumano-travel.com/en/accommodations/ryokan-adumaya",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-yamane",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-3rd-place-kumano-kodo",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-yunosato",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-yunotaniso",
+          "https://www.kumano-travel.com/en/accommodations/yoshinoya-ryokan",
+          "https://www.kumano-travel.com/en/accommodations/guest-house-mui",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-kuraya",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-teruteya",
+          "https://www.kumano-travel.com/en/accommodations/ryokan-yunomineso",
+          "https://www.kumano-travel.com/en/accommodations/kodo-no-mori-anchan",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-omuraya",
+          "https://www.kumano-travel.com/en/accommodations/fujiya-ryokan",
+          "https://www.kumano-travel.com/en/accommodations/kumano-kodo-inn-hagi",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-takiyoshi",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-tateishi",
+          "https://www.kumano-travel.com/en/accommodations/onsen-minshuku-wadama",
+          "https://www.kumano-travel.com/en/accommodations/kawayu-midoriya",
+          "https://www.kumano-travel.com/en/accommodations/hatago-masara",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-adumayaso",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-wago",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-sumiya",
+          "https://www.kumano-travel.com/en/accommodations/kumano-kodo-inn-hagi-annex-1111"
+        ]
+      },
+      {
+        "kind": "guesthouse",
+        "per": "person",
+        "currency": "JPY",
+        "min": 4000,
+        "max": 10400,
+        "notes": {
+          "en": "Without meals."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.kumano-travel.com/en/accommodations/minshuku-nakano",
+          "https://www.kumano-travel.com/en/accommodations/iseya",
+          "https://www.kumano-travel.com/en/accommodations/yoshinoya-ryokan",
+          "https://www.kumano-travel.com/en/accommodations/j-hoppers-kumano-yunomine-guesthouse",
+          "https://www.kumano-travel.com/en/accommodations/minpaku-kodo",
+          "https://www.kumano-travel.com/en/accommodations/minshuku-tateishi",
+          "https://www.kumano-travel.com/en/accommodations/koguchi",
+          "https://www.kumano-travel.com/en/accommodations/kawayu-matsuya",
+          "https://www.kumano-travel.com/en/accommodations/kumano-kodo-yado-g-chikatsuyu",
+          "https://www.kumano-travel.com/en/accommodations/chikatsuyu-cherry-garden-sakura-no-sono",
+          "https://www.kumano-travel.com/en/accommodations/nuruminoie-rental-house",
+          "https://www.kumano-travel.com/en/accommodations/guest-house-yui",
+          "https://www.kumano-travel.com/en/accommodations/yamazakura-annex",
+          "https://www.kumano-travel.com/en/accommodations/rei-kumano-kodo-rental-house",
+          "https://www.kumano-travel.com/en/accommodations/minpaku-stream-ishiburi",
+          "https://www.kumano-travel.com/en/accommodations/nullm-sora-rental-house",
+          "https://www.kumano-travel.com/en/accommodations/kodo-no-miyako",
+          "https://www.kumano-travel.com/en/accommodations/guest-house-sun"
+        ]
+      }
+    ],
     "seasonalAvailability": {
       "openMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
       "notes": { "en": "Open year-round. The Kii Peninsula is one of the wettest regions in mainland Japan. Rainy season (June-July) and typhoon season (August-September) bring heavy rain and possible trail closures. Winter is cold but walkable on the Nakahechi. The Kohechi mountain route closes in winter due to snow." }
