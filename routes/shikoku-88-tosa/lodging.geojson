@@ -1,0 +1,3256 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "lodging-node11350962171",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5321621,
+          33.7320949
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Guest House Sakura-an",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11350962171",
+        "nameLocalized": {
+          "ja": "Guest house さくら庵"
+        },
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+818078172258",
+          "url": "http://guesthousesakura-an.com"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.3,
+        "offRouteMeters": 280,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11544133470",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5322219,
+          33.7323097
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "壱 THE HOSTEL",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/11544133470",
+        "nameLocalized": {
+          "ja": "壱 THE HOSTEL"
+        },
+        "contact": {
+          "phone": "+817044125317",
+          "url": "https://ichithehostel.com/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.3,
+        "offRouteMeters": 300,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5044547321",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5339966,
+          33.7329679
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Hiwasa guest house",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5044547321",
+        "stageIndex": 0,
+        "kmFromStart": 0.3,
+        "offRouteMeters": 480,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way286692854",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5317205,
+          33.7319293
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ふなつき旅館",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/286692854",
+        "nameLocalized": {
+          "ja": "ふなつき旅館"
+        },
+        "contact": {
+          "phone": "+81884770168"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.3,
+        "offRouteMeters": 240,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way286692945",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5317054,
+          33.7322091
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "きよ美旅館",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/286692945",
+        "nameLocalized": {
+          "ja": "きよ美旅館"
+        },
+        "contact": {
+          "phone": "+81884770550"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.3,
+        "offRouteMeters": 260,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313515267",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5365551,
+          33.7340388
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "弘陽荘",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313515267",
+        "nameLocalized": {
+          "ja": "弘陽荘"
+        },
+        "contact": {
+          "phone": "+81884771006"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.3,
+        "offRouteMeters": 740,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way286614179",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5314403,
+          33.7298813
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "喜久栄",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/286614179",
+        "nameLocalized": {
+          "ja": "喜久栄"
+        },
+        "contact": {
+          "phone": "+81884770159"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.4,
+        "offRouteMeters": 140,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way286616156",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.532958,
+          33.7300627
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "平しげ旅館",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/286616156",
+        "nameLocalized": {
+          "ja": "平しげ旅館"
+        },
+        "contact": {
+          "phone": "+81884770072"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.4,
+        "offRouteMeters": 280,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way286616228",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5310716,
+          33.7288868
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ビジネスホテル．ケアンズ",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/286616228",
+        "nameLocalized": {
+          "ja": "ビジネスホテル．ケアンズ"
+        },
+        "contact": {
+          "phone": "+81884771211",
+          "url": "http://www.hotel-cairns.net/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.5,
+        "offRouteMeters": 90,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313514339",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5312995,
+          33.7273546
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "むらかみ旅館",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/313514339",
+        "nameLocalized": {
+          "ja": "むらかみ旅館"
+        },
+        "contact": {
+          "phone": "+81884770083"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.7,
+        "offRouteMeters": 70,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313355657",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4190949,
+          33.6714756
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "あづま民宿",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313355657",
+        "nameLocalized": {
+          "ja": "あづま民宿"
+        },
+        "contact": {
+          "phone": "+81884720141"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 15.3,
+        "offRouteMeters": 10,
+        "locality": "Mugi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313356762",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4206216,
+          33.6704551
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "杉本民宿",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313356762",
+        "nameLocalized": {
+          "ja": "杉本民宿"
+        },
+        "contact": {
+          "phone": "+81884720237"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 15.4,
+        "offRouteMeters": 180,
+        "locality": "Mugi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313354323",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4157875,
+          33.6598092
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿船戸荘",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313354323",
+        "nameLocalized": {
+          "ja": "民宿船戸荘"
+        },
+        "contact": {
+          "phone": "+81884721010"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 16.8,
+        "offRouteMeters": 300,
+        "locality": "Nakamura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313501988",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4062091,
+          33.6600313
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "やさか民宿",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313501988",
+        "nameLocalized": {
+          "ja": "やさか民宿"
+        },
+        "contact": {
+          "phone": "+81884721090"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 17.9,
+        "offRouteMeters": 40,
+        "locality": "Uchizuma"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313503475",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4050523,
+          33.6601253
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "サーフィン内妻",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313503475",
+        "nameLocalized": {
+          "ja": "サーフィン内妻"
+        },
+        "contact": {
+          "phone": "+81884720733"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 18,
+        "offRouteMeters": 30,
+        "locality": "Uchizuma"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313504933",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4030989,
+          33.6606637
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "しらきや",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313504933",
+        "nameLocalized": {
+          "ja": "しらきや"
+        },
+        "contact": {
+          "phone": "+81884720788",
+          "url": "http://www4.plala.or.jp/shirakiya/index.htm"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 18.2,
+        "offRouteMeters": 20,
+        "locality": "Uchizuma"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313501213",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4003098,
+          33.6593929
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "内妻荘",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313501213",
+        "nameLocalized": {
+          "ja": "内妻荘"
+        },
+        "contact": {
+          "phone": "+81884721674"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 18.5,
+        "offRouteMeters": 10,
+        "locality": "Uchizuma"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11406395669",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3809839,
+          33.6403353
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Ozuna Camp & Lodge",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11406395669",
+        "nameLocalized": {
+          "ja": "Osuna-so 大砂荘"
+        },
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+81884730505",
+          "url": "https://ozunacamplodge.com/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 21.4,
+        "offRouteMeters": 60,
+        "locality": "Asakawa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313646569",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3776538,
+          33.639235
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿 大砂荘",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313646569",
+        "nameLocalized": {
+          "ja": "民宿 大砂荘"
+        },
+        "contact": {
+          "phone": "+81884701265"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 21.7,
+        "offRouteMeters": 20,
+        "locality": "Asakawa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313645776",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.374915,
+          33.6334273
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿 吉田",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313645776",
+        "nameLocalized": {
+          "ja": "民宿 吉田"
+        },
+        "contact": {
+          "phone": "+81884731326"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 22.3,
+        "offRouteMeters": 280
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11531413869",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3690634,
+          33.6235541
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Camp Site Mazeno-oka",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/11531413869",
+        "nameLocalized": {
+          "ja": "まぜのおか"
+        },
+        "contact": {
+          "phone": "+81884743111",
+          "url": "https://www.kaiyo-kankou.jp/spots/spots-1226/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 24.6,
+        "offRouteMeters": 480,
+        "locality": "Asakawa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313768611",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3524825,
+          33.6027412
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "村上旅館",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/313768611",
+        "nameLocalized": {
+          "ja": "村上旅館"
+        },
+        "contact": {
+          "phone": "+81884730067"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 27.9,
+        "offRouteMeters": 140,
+        "locality": "Tara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313631653",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3533014,
+          33.5941621
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿かいふ",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313631653",
+        "nameLocalized": {
+          "ja": "民宿かいふ"
+        },
+        "contact": {
+          "phone": "+81884734522"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 28.7,
+        "offRouteMeters": 30,
+        "locality": "Okuura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313632027",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3557512,
+          33.5937708
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "旅館みなみ",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/313632027",
+        "nameLocalized": {
+          "ja": "旅館みなみ"
+        },
+        "contact": {
+          "phone": "+81884731373"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 28.8,
+        "offRouteMeters": 260,
+        "locality": "Okuura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313632353",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3560806,
+          33.5937971
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "生本旅館",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/313632353",
+        "nameLocalized": {
+          "ja": "生本旅館"
+        },
+        "contact": {
+          "phone": "+81884731350"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 28.8,
+        "offRouteMeters": 290,
+        "locality": "Okuura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313631552",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3537763,
+          33.5879648
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ふれあいの宿 遊遊NASA",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/313631552",
+        "nameLocalized": {
+          "ja": "ふれあいの宿 遊遊NASA"
+        },
+        "contact": {
+          "phone": "+81884730300",
+          "url": "http://www.uu-nasa.co.jp"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 29.4,
+        "offRouteMeters": 220,
+        "locality": "Tomoura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node7618163285",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3533666,
+          33.5871429
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Isaribinomori Camping Ground",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/7618163285",
+        "stageIndex": 0,
+        "kmFromStart": 29.5,
+        "offRouteMeters": 200,
+        "locality": "Tomoura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313643927",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3360535,
+          33.5858967
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ホテル那佐",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/313643927",
+        "nameLocalized": {
+          "ja": "ホテル那佐"
+        },
+        "contact": {
+          "phone": "+81884763480"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 31,
+        "offRouteMeters": 20,
+        "locality": "Kaiyo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11535055772",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.325783,
+          33.582208
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Haryugetu Guesthouse",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11535055772",
+        "nameLocalized": {
+          "ja": "波流月ゲストハウス"
+        },
+        "contact": {
+          "phone": "+818063770011"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 32.1,
+        "offRouteMeters": 20,
+        "locality": "Kaiyo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313639097",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3237638,
+          33.581898
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "しおさい荘",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313639097",
+        "nameLocalized": {
+          "ja": "しおさい荘"
+        },
+        "contact": {
+          "phone": "+81884762406"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 32.3,
+        "offRouteMeters": 20,
+        "locality": "Kaiyo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313635810",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3070983,
+          33.5685545
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "HOTEL RIVIERA Shishikui",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/313635810",
+        "nameLocalized": {
+          "ja": "ホテル リビエラししくい"
+        },
+        "contact": {
+          "phone": "+81884763300",
+          "url": "http://www.hotel-riviera.co.jp"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 35,
+        "offRouteMeters": 70,
+        "locality": "Shishikuiura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313636599",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3050631,
+          33.5670226
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "辨天屋旅館",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/313636599",
+        "nameLocalized": {
+          "ja": "辨天屋旅館"
+        },
+        "contact": {
+          "phone": "+81884762010",
+          "url": "http://wwwb.pikara.ne.jp/bentenya/"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 35.3,
+        "offRouteMeters": 20,
+        "locality": "Shishikuiura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313634527",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3031464,
+          33.5659067
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "愛宕旅館",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/313634527",
+        "nameLocalized": {
+          "ja": "愛宕旅館"
+        },
+        "contact": {
+          "phone": "+81884762037",
+          "url": "http://wwwa.pikara.ne.jp/atago/index.html"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 35.4,
+        "offRouteMeters": 180,
+        "locality": "Shishikuiura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node10810973431",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3041245,
+          33.5643753
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kitchen Mitsuka",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/10810973431",
+        "stageIndex": 1,
+        "kmFromStart": 35.6,
+        "offRouteMeters": 70,
+        "locality": "Shishikuiura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313636868",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3041492,
+          33.5614162
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿ぬしま",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313636868",
+        "nameLocalized": {
+          "ja": "民宿ぬしま"
+        },
+        "contact": {
+          "phone": "+81884762885"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 35.9,
+        "offRouteMeters": 50,
+        "locality": "Shishikuiura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way313637591",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3084711,
+          33.5587412
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿えびす",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/313637591",
+        "nameLocalized": {
+          "ja": "民宿えびす"
+        },
+        "contact": {
+          "phone": "+81884762769",
+          "url": "http://wwwb.pikara.ne.jp/ebisu/"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 36.4,
+        "offRouteMeters": 80,
+        "locality": "Shishikuiura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node7618162986",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3096528,
+          33.5501679
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Shishikuiura Shrine",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/7618162986",
+        "stageIndex": 1,
+        "kmFromStart": 37.2,
+        "offRouteMeters": 400,
+        "locality": "Kaname"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11531758569",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2957938,
+          33.5432612
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Shirahama Camping Ground",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/11531758569",
+        "nameLocalized": {
+          "ja": "白浜キャンプ場"
+        },
+        "contact": {
+          "phone": "+81887293395"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 38.8,
+        "offRouteMeters": 290,
+        "locality": "Shirahama"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1250299942",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.295957,
+          33.5436089
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "東洋白浜リゾートホテル",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1250299942",
+        "nameLocalized": {
+          "ja": "東洋白浜リゾートホテル"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 38.8,
+        "offRouteMeters": 270,
+        "locality": "Shirahama"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1252324377",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2821877,
+          33.5295027
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿谷口",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1252324377",
+        "nameLocalized": {
+          "ja": "民宿谷口"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 41.4,
+        "offRouteMeters": 20,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1252324381",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2826826,
+          33.529016
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿いくみ",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1252324381",
+        "nameLocalized": {
+          "ja": "民宿いくみ"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 41.5,
+        "offRouteMeters": 20,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1391529799",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2830781,
+          33.5284316
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "宿泊みなみか",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1391529799",
+        "nameLocalized": {
+          "ja": "宿泊みなみか"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 41.5,
+        "offRouteMeters": 50,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1252324396",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2832575,
+          33.5279464
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Hotel Nalu",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1252324396",
+        "stageIndex": 1,
+        "kmFromStart": 41.6,
+        "offRouteMeters": 80,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1252324397",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2828967,
+          33.5279494
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "みちしお",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1252324397",
+        "nameLocalized": {
+          "ja": "みちしお"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 41.6,
+        "offRouteMeters": 50,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1252324406",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2824109,
+          33.527716
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "stay & cafe mana",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1252324406",
+        "stageIndex": 1,
+        "kmFromStart": 41.6,
+        "offRouteMeters": 30,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1252324407",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2825612,
+          33.5277525
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "South Shore",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1252324407",
+        "stageIndex": 1,
+        "kmFromStart": 41.6,
+        "offRouteMeters": 40,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1252371485",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2814992,
+          33.527056
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿サーフポイント",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1252371485",
+        "nameLocalized": {
+          "ja": "民宿サーフポイント"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 41.7,
+        "offRouteMeters": 10,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1252371488",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.281249,
+          33.526483
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿むろと",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1252371488",
+        "nameLocalized": {
+          "ja": "民宿むろと"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 41.8,
+        "offRouteMeters": 10,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1255608867",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2815289,
+          33.5242098
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿とさ",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1255608867",
+        "nameLocalized": {
+          "ja": "民宿とさ"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 42,
+        "offRouteMeters": 10,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1255625128",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2816507,
+          33.5234743
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿南国苑",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1255625128",
+        "nameLocalized": {
+          "ja": "民宿南国苑"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 42.1,
+        "offRouteMeters": 10,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1255625140",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2820306,
+          33.5235828
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿中尾",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1255625140",
+        "nameLocalized": {
+          "ja": "民宿中尾"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 42.1,
+        "offRouteMeters": 30,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node10810952434",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2045341,
+          33.3655675
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tokumasu Minshuku",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/10810952434",
+        "nameLocalized": {
+          "ja": "民宿徳増"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 62.9,
+        "offRouteMeters": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1393141616",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1825796,
+          33.2577178
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Hoshino Resort Utoco Auberge and Spa",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1393141616",
+        "nameLocalized": {
+          "ja": "星野リゾート ウトコ オーベルジュ＆スパ"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 75.5,
+        "offRouteMeters": 120
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5549153732",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1815737,
+          33.2549986
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ホテル あけのほし",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5549153732",
+        "nameLocalized": {
+          "ja": "ホテル あけのほし"
+        },
+        "amenities": [
+          "wifi"
+        ],
+        "stageIndex": 2,
+        "kmFromStart": 75.9,
+        "offRouteMeters": 40
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node599495993",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1797033,
+          33.2499133
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "6610 Geopark Muroto",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/599495993",
+        "nameLocalized": {
+          "ja": "ホテル ジオパーク夢路灯",
+          "ja-Hira": "みさきかんこうホテル"
+        },
+        "contact": {
+          "phone": "+81887340866"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 76.5,
+        "offRouteMeters": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5547739722",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1791872,
+          33.2489847
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Misaki Kanko Hotel",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5547739722",
+        "nameLocalized": {
+          "ja": "岬観光ホテル"
+        },
+        "contact": {
+          "phone": "+81887220541",
+          "url": "http://www.misakikankohotel.co.jp/"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 76.6,
+        "offRouteMeters": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way372253770",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1769257,
+          33.2458825
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "室戸荘",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/372253770",
+        "nameLocalized": {
+          "ja": "室戸荘"
+        },
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+81887220409"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 76.9,
+        "offRouteMeters": 180
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5552357722",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1722793,
+          33.2501845
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "まぜの宿",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/5552357722",
+        "nameLocalized": {
+          "ja": "まぜの宿"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 79.3,
+        "offRouteMeters": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node14157497101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1493125,
+          33.2874375
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ホテル冨士",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/14157497101",
+        "nameLocalized": {
+          "ja": "ホテル冨士"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 84.1,
+        "offRouteMeters": 80,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way655417334",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1421598,
+          33.2944917
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ファミリーロッジ旅籠屋",
+        "type": "accommodation",
+        "subtype": "motel",
+        "source": "osm",
+        "osmId": "way/655417334",
+        "nameLocalized": {
+          "ja": "ファミリーロッジ旅籠屋"
+        },
+        "contact": {
+          "url": "https://ssl.hatagoya.co.jp/052_Muroto/"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 85.4,
+        "offRouteMeters": 20,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5552567223",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1276393,
+          33.3003414
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Minshuku Ueashima Muroto",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5552567223",
+        "nameLocalized": {
+          "ja": "民宿うらしま"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 86.9,
+        "offRouteMeters": 10,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5558320721",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0979373,
+          33.3317107
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "和の宿 角屋",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/5558320721",
+        "nameLocalized": {
+          "ja": "和の宿 角屋"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 92.9,
+        "offRouteMeters": 10,
+        "locality": "Kiragawacho"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node10810922829",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0577757,
+          33.3680834
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Shidao",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/10810922829",
+        "nameLocalized": {
+          "ja": "しだお"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 98.6,
+        "offRouteMeters": 20,
+        "locality": "Hanecho"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node12886682767",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0107798,
+          33.4313951
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tabi no Yado Misono",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/12886682767",
+        "nameLocalized": {
+          "ja": "旅の宿美園"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 107.9,
+        "offRouteMeters": 460,
+        "locality": "Tano"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11400102069",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9285958,
+          33.4910612
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Ioki Station Guesthouse",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11400102069",
+        "nameLocalized": {
+          "ja": "伊尾木ステーションゲストハウス"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 127.8,
+        "offRouteMeters": 110,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node10810974250",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9101047,
+          33.5018617
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kochi-no-ya",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/10810974250",
+        "nameLocalized": {
+          "ja": "東風ノ家"
+        },
+        "contact": {
+          "phone": "+817041411004",
+          "url": "https://kochinoya.com/"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 129.9,
+        "offRouteMeters": 160,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way413951727",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9086304,
+          33.5020118
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "HOTEL TAMAI",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/413951727",
+        "stageIndex": 4,
+        "kmFromStart": 130,
+        "offRouteMeters": 150,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node12888076526",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9061635,
+          33.5020784
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Seigetsu Ryokan",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/12888076526",
+        "nameLocalized": {
+          "ja": "清月旅館"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 130.3,
+        "offRouteMeters": 110,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4734251031",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.8354236,
+          33.5138188
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Free camp",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/4734251031",
+        "hours": "24/7",
+        "stageIndex": 4,
+        "kmFromStart": 137.6,
+        "offRouteMeters": 30,
+        "locality": "Akano-ko"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node13628868701",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.8052055,
+          33.5173228
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Free Camp",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/13628868701",
+        "nameLocalized": {
+          "fr": "Air de camping gratuit",
+          "ja": "無料キャンプ"
+        },
+        "hours": "24/7",
+        "stageIndex": 4,
+        "kmFromStart": 140.6,
+        "offRouteMeters": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way406772851",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7854264,
+          33.5227512
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "土佐ロイヤルホテル",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/406772851",
+        "nameLocalized": {
+          "ja": "土佐ロイヤルホテル"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 142.6,
+        "offRouteMeters": 560,
+        "locality": "西分"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1651256522",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7467654,
+          33.5419872
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tukimiyama-camp_site",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/1651256522",
+        "nameLocalized": {
+          "ja": "月見山こどもの森キャンプ場"
+        },
+        "contact": {
+          "phone": "+81887551682"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 148,
+        "offRouteMeters": 490,
+        "locality": "Yasucho-Tsuboi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1124329624",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7145023,
+          33.5527059
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ラビックホテル NOCO",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1124329624",
+        "nameLocalized": {
+          "ja": "ラビックホテル NOCO"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 151.3,
+        "offRouteMeters": 40,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1762646861",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7050083,
+          33.5584009
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "黒潮温泉ホテル",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1762646861",
+        "nameLocalized": {
+          "ja": "黒潮温泉ホテル"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 152.4,
+        "offRouteMeters": 60,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node10810976849",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6964213,
+          33.5747043
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "水仙",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/10810976849",
+        "nameLocalized": {
+          "ja": "水仙"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 154.5,
+        "offRouteMeters": 540,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1122204093",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5946594,
+          33.6024555
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ホテル ルアナ",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1122204093",
+        "nameLocalized": {
+          "ja": "ホテル ルアナ"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 169.6,
+        "offRouteMeters": 920,
+        "locality": "岡豊町滝本"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1120352280",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5740856,
+          33.5903051
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ペンションホテル 32",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1120352280",
+        "nameLocalized": {
+          "ja": "ペンションホテル 32"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 171.5,
+        "offRouteMeters": 260,
+        "locality": "一宮しなね一丁目"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11544133269",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5778418,
+          33.5896263
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Inn kacho-Fugetsu",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11544133269",
+        "nameLocalized": {
+          "ja": "お宿 花鳥風月"
+        },
+        "contact": {
+          "url": "https://pilgrims-guest-house.com/"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 171.6,
+        "offRouteMeters": 80,
+        "locality": "一宮東町五丁目"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way658664594",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5631413,
+          33.579109
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ホテル ワンナイン",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/658664594",
+        "nameLocalized": {
+          "ja": "ホテル ワンナイン"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 173,
+        "offRouteMeters": 830,
+        "locality": "Kochi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way654102223",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.576306,
+          33.5692967
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "サンピア　セリーズ",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/654102223",
+        "nameLocalized": {
+          "ja": "サンピア　セリーズ"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 174.2,
+        "offRouteMeters": 160,
+        "locality": "高須砂地"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node12895661763",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5733855,
+          33.516827
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "海老庄",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/12895661763",
+        "nameLocalized": {
+          "ja": "海老庄"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 188.1,
+        "offRouteMeters": 250,
+        "locality": "仁井田"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1120352286",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5706721,
+          33.5055213
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "HOTEL MYTH K2",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1120352286",
+        "stageIndex": 6,
+        "kmFromStart": 189.2,
+        "offRouteMeters": 330,
+        "locality": "種崎"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11531758573",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5696384,
+          33.5028573
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tanezakisenmatsu Park Camping Ground",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/11531758573",
+        "nameLocalized": {
+          "ja": "種崎千松公園キャンプ場"
+        },
+        "contact": {
+          "phone": "+81888239853"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 189.5,
+        "offRouteMeters": 440,
+        "locality": "種崎"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1120384359",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5576019,
+          33.4920563
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ホテル 太平洋アネックス",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1120384359",
+        "nameLocalized": {
+          "ja": "ホテル 太平洋アネックス"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 190.9,
+        "offRouteMeters": 1000,
+        "locality": "浦戸"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1121177322",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5518507,
+          33.492432
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ホテル ラ・メール",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1121177322",
+        "nameLocalized": {
+          "ja": "ホテル ラ・メール"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 191.3,
+        "offRouteMeters": 970,
+        "locality": "長浜"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1541037742",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.549739,
+          33.4970653
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "英光旅館",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/1541037742",
+        "nameLocalized": {
+          "ja": "英光旅館"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 191.3,
+        "offRouteMeters": 470,
+        "locality": "長浜"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11416984469",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5456523,
+          33.4996041
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Ohenro House 33 (Women-only guest house)",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11416984469",
+        "nameLocalized": {
+          "ja": "お遍路ハウス３３（女性専用ゲストハウス）"
+        },
+        "contact": {
+          "url": "http://ohenrohouse.com"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 191.9,
+        "offRouteMeters": 150,
+        "locality": "長浜"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11416936769",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4565403,
+          33.5016936
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Haruno Guest House",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11416936769",
+        "nameLocalized": {
+          "ja": "はるのゲストハウス"
+        },
+        "hours": "24/7",
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+81888942536",
+          "url": "http://henro-guesthouse.com"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 202.3,
+        "offRouteMeters": 570,
+        "locality": "Tosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11416889469",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4077182,
+          33.510008
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Minshuku Onko-sha",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11416889469",
+        "nameLocalized": {
+          "ja": "温古社"
+        },
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+81888217488",
+          "url": "https://onkosya.amebaownd.com/"
+        },
+        "stageIndex": 7,
+        "kmFromStart": 208.1,
+        "offRouteMeters": 320,
+        "locality": "Tosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node12897978736",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4411271,
+          33.4361499
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民泊汐風",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/12897978736",
+        "nameLocalized": {
+          "ja": "民泊汐風"
+        },
+        "stageIndex": 7,
+        "kmFromStart": 220.3,
+        "offRouteMeters": 350,
+        "locality": "Usacho-Inoshiri"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way391968479",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4540473,
+          33.4245379
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Villa Santorini",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/391968479",
+        "nameLocalized": {
+          "ja": "ヴィラ・サントリーニ"
+        },
+        "contact": {
+          "url": "https://www.villa-santorini.com/"
+        },
+        "stageIndex": 7,
+        "kmFromStart": 222.7,
+        "offRouteMeters": 270,
+        "locality": "Usacho-Ryu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way391968480",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4540518,
+          33.4241001
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "国民宿舎　土佐",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/391968480",
+        "nameLocalized": {
+          "ja": "国民宿舎　土佐"
+        },
+        "stageIndex": 7,
+        "kmFromStart": 222.7,
+        "offRouteMeters": 310,
+        "locality": "Usacho-Ryu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11372865970",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4356326,
+          33.4388003
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Ohenro Guest House Lilian",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11372865970",
+        "nameLocalized": {
+          "ja": "りり庵"
+        },
+        "hours": "Mo-Su 17:00-10:00",
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+819037869914",
+          "url": "https://lilian-guesthouse.studio.site/"
+        },
+        "stageIndex": 7,
+        "kmFromStart": 226.4,
+        "offRouteMeters": 20,
+        "locality": "Usacho-Fukushima"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way710681742",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2907654,
+          33.4114032
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "須崎プリンスホテル",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/710681742",
+        "nameLocalized": {
+          "ja": "須崎プリンスホテル"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 246.2,
+        "offRouteMeters": 670,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11544719969",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2900259,
+          33.3899141
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kurashi no Nekko",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11544719969",
+        "nameLocalized": {
+          "ja": "暮らしのねっこ"
+        },
+        "contact": {
+          "phone": "+815088086388"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 248.1,
+        "offRouteMeters": 960,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1481642665",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.279557,
+          33.3871389
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ビジネスホテルマルトミ",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1481642665",
+        "nameLocalized": {
+          "ja": "ビジネスホテルマルトミ"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 249.2,
+        "offRouteMeters": 450,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1124322599",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2602731,
+          33.3705978
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Resort Inn KoJo",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1124322599",
+        "stageIndex": 8,
+        "kmFromStart": 252.2,
+        "offRouteMeters": 30,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node12898846612",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2575734,
+          33.3635277
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿あわの里",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/12898846612",
+        "nameLocalized": {
+          "ja": "民宿あわの里"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 253,
+        "offRouteMeters": 210,
+        "locality": "Awa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6140762427",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1485711,
+          33.2296476
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "旅籠屋四万十店",
+        "type": "accommodation",
+        "subtype": "motel",
+        "source": "osm",
+        "osmId": "node/6140762427",
+        "nameLocalized": {
+          "ja": "旅籠屋四万十店"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 277.9,
+        "offRouteMeters": 20,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1317150632",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1365397,
+          33.2125658
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Sou Town Hostel",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "way/1317150632",
+        "stageIndex": 9,
+        "kmFromStart": 280.3,
+        "offRouteMeters": 20,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6905122286",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1362018,
+          33.2116432
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "まるか旅館",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/6905122286",
+        "nameLocalized": {
+          "ja": "まるか旅館"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 280.4,
+        "offRouteMeters": 60,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node13649940801",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1278002,
+          33.2118675
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Free camp",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/13649940801",
+        "hours": "24/7",
+        "stageIndex": 9,
+        "kmFromStart": 280.6,
+        "offRouteMeters": 640,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node12901241596",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1343662,
+          33.2101144
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "木のホテル",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/12901241596",
+        "nameLocalized": {
+          "ja": "木のホテル"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 280.7,
+        "offRouteMeters": 10,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1462967528",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.125068,
+          33.1374076
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tosa Saga Onsen",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1462967528",
+        "nameLocalized": {
+          "ja": "土佐佐賀温泉"
+        },
+        "contact": {
+          "url": "https://kobushinosato-kuroshio.jp/"
+        },
+        "stageIndex": 10,
+        "kmFromStart": 291,
+        "offRouteMeters": 20,
+        "locality": "Kaina"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11377475869",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0764324,
+          33.0357481
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Henro House Maaru",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11377475869",
+        "nameLocalized": {
+          "ja": "ゲストハウスまぁる"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 309.1,
+        "offRouteMeters": 40,
+        "locality": "Ida"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11531835669",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0399343,
+          33.0378493
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Ukitsu Camping Ground",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/11531835669",
+        "nameLocalized": {
+          "ja": "浮津キャンプ場"
+        },
+        "contact": {
+          "phone": "+81880430881",
+          "url": "https://kuroshio-kanko.net/info/ukitsucampjyo/"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 312.9,
+        "offRouteMeters": 90,
+        "locality": "Ukibuchi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node10810960648",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0233938,
+          33.0376669
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Surf House Realista",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/10810960648",
+        "stageIndex": 11,
+        "kmFromStart": 314.3,
+        "offRouteMeters": 480,
+        "locality": "Ukibuchi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11377109969",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0231131,
+          33.0304926
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Irinomatsubara Camping Ground",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/11377109969",
+        "nameLocalized": {
+          "ja": "入野松原キャンプ場"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 314.9,
+        "offRouteMeters": 60,
+        "locality": "Irino"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way297158470",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0122154,
+          33.0188594
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ネスト・ウエストガーデン土佐",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/297158470",
+        "nameLocalized": {
+          "ja": "ネスト・ウエストガーデン土佐"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 316.8,
+        "offRouteMeters": 190,
+        "locality": "Kuroshio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node12908978212",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.9546005,
+          32.846256
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿いさりび",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/12908978212",
+        "nameLocalized": {
+          "ja": "民宿いさりび"
+        },
+        "stageIndex": 12,
+        "kmFromStart": 342.7,
+        "offRouteMeters": 10,
+        "locality": "Kumomo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node12911869507",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.9523488,
+          32.8439925
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "民宿くもも",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/12911869507",
+        "nameLocalized": {
+          "ja": "民宿くもも"
+        },
+        "stageIndex": 12,
+        "kmFromStart": 343.1,
+        "offRouteMeters": 10,
+        "locality": "Kumomo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node10819508622",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.9562957,
+          32.8306682
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Ōkinohama",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/10819508622",
+        "nameLocalized": {
+          "ja": "民宿大岐の浜"
+        },
+        "contact": {
+          "phone": "+81880828304"
+        },
+        "stageIndex": 12,
+        "kmFromStart": 345,
+        "offRouteMeters": 90,
+        "locality": "Oki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1404095643",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.954799,
+          32.8267347
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kaiyu-Inn 海癒",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1404095643",
+        "nameLocalized": {
+          "ja": "Kaiyu-Inn 海癒"
+        },
+        "stageIndex": 12,
+        "kmFromStart": 345.8,
+        "offRouteMeters": 30,
+        "locality": "Oki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node10819478832",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.9518499,
+          32.8260583
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "大岐マリン",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/10819478832",
+        "nameLocalized": {
+          "ja": "大岐マリン"
+        },
+        "contact": {
+          "phone": "+81880828410"
+        },
+        "stageIndex": 12,
+        "kmFromStart": 346.1,
+        "offRouteMeters": 20,
+        "locality": "Oki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node9444928782",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0172427,
+          32.724986
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "金剛福寺宿坊",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/9444928782",
+        "nameLocalized": {
+          "ja": "金剛福寺宿坊"
+        },
+        "stageIndex": 13,
+        "kmFromStart": 363.6,
+        "offRouteMeters": 140,
+        "locality": "Ashizurimisaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11380474069",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0092653,
+          32.7261802
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Minshuku Tamura",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11380474069",
+        "nameLocalized": {
+          "ja": "民宿 田村"
+        },
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+81880880605",
+          "url": "https://minsyuku-tamura.net/"
+        },
+        "stageIndex": 13,
+        "kmFromStart": 363.7,
+        "offRouteMeters": 870,
+        "locality": "Ashizurimisaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11535055771",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.8920954,
+          32.8921798
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Ocean, River, Mountain Retreat",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/11535055771",
+        "contact": {
+          "phone": "+818029902948"
+        },
+        "stageIndex": 13,
+        "kmFromStart": 399.4,
+        "offRouteMeters": 20,
+        "locality": "Yoshii"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node13172201001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.8873415,
+          32.8875731
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "三原キャンプ場",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/13172201001",
+        "nameLocalized": {
+          "ja": "三原キャンプ場"
+        },
+        "stageIndex": 14,
+        "kmFromStart": 400,
+        "offRouteMeters": 140,
+        "locality": "Yoshii"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node12912519902",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.8745222,
+          32.8949177
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Guest House Kurousagi",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/12912519902",
+        "nameLocalized": {
+          "ja": "農家民宿　くろうさぎ"
+        },
+        "stageIndex": 14,
+        "kmFromStart": 402.2,
+        "offRouteMeters": 200,
+        "locality": "Shimonagatani"
+      }
+    }
+  ]
+}

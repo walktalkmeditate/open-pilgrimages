@@ -1,0 +1,1355 @@
+{
+  "schemaVersion": "1.0.0",
+  "routeId": "st-olav-ways-gudbrandsdalsleden",
+  "places": {
+    "node/1401414895": {
+      "hide": true,
+      "note": "duplicate of way/28473177 Ekeberg Camping, which carries the phone and web address (https://topcamp.no/topcamp-ekeberg)"
+    },
+    "way/255632490": {
+      "hide": true,
+      "note": "not lodging: the function and meeting hall of Nermo Hotell, already listed as node/2689605721 (https://www.nermohotell.no/kurs-og-konferanse/motelokaler/laven)"
+    },
+    "node/1356459193": {
+      "hide": true,
+      "note": "duplicate of way/294787632 Toftemo Turiststasjon, 55 m away, which carries the phone and own website (https://www.toftemo.no/no/priser)"
+    },
+    "node/1356457924": {
+      "hide": true,
+      "note": "duplicate of way/310909592 Hageseter Turisthytte, 33 m away, which carries the phone and own website (https://www.hageseter.no/no/rom-og-hytter)"
+    },
+    "way/477680933": {
+      "hide": true,
+      "note": "duplicate of node/6817570379 IMI Stølen, 88 m away, same place and website (https://imistolen.no/)"
+    },
+    "way/529802397": {
+      "hide": true,
+      "note": "duplicate of way/75923474 Øysand Camping, which carries the phone and website (https://oysandcamping.no/)"
+    },
+    "way/302341453": {
+      "hide": true,
+      "note": "closed: the national pilgrim office says it no longer offers lodging or the boat (https://www.pilegrimsleden.no/en/interest-points/sundet-gard)"
+    },
+    "node/156719783": {
+      "hide": true,
+      "note": "old name of a closed hotel; the building at Nordre gate 24 is now City Living Sentrum, already listed as node/956343622 (https://www.adressa.no/okonomi/i/ePgglg/na-blir-det-hotell-igjen-i-denne-bygarden)"
+    },
+    "node/2248480444": {
+      "name": "Kvam Inn"
+    },
+    "node/9851317250": {
+      "name": "Savoy 1918"
+    }
+  },
+  "added": [
+    {
+      "id": "fuglesang-herberge",
+      "name": "Fuglesang herberge",
+      "subtype": "hostel",
+      "coordinates": [
+        10.636528,
+        59.923862
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4798835675"
+        },
+        "hours": "Jun 1-Sep 12",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/fuglesang-herberge-2"
+      ]
+    },
+    {
+      "id": "gardlaus-markastue",
+      "name": "Gardlaus Markastue og pilegrimsherberge",
+      "subtype": "hostel",
+      "coordinates": [
+        10.553913,
+        59.933822
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4794332409"
+        },
+        "capacity": 4,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/garlaus-markastue-og-pilegrimsherberge"
+      ]
+    },
+    {
+      "id": "saeteren-gard",
+      "name": "Sæteren Gård",
+      "subtype": "hut",
+      "coordinates": [
+        10.562164,
+        59.94794
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4722822832",
+          "url": "https://www.dnt.no/en/Cabins/staffed-cabins/seteren-gard/english/"
+        },
+        "capacity": 20,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/saeteren-gard",
+        "https://www.dnt.no/en/Cabins/staffed-cabins/seteren-gard/english/",
+        "https://www.dnt.no/hytter/betjente/seteren-gard/priser/"
+      ]
+    },
+    {
+      "id": "gjesvold-gard",
+      "name": "Gjesvold Gård",
+      "subtype": "hostel",
+      "coordinates": [
+        10.279299,
+        60.07363
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4797081624"
+        },
+        "capacity": 4,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/gjesvold-gard"
+      ]
+    },
+    {
+      "id": "bryggerhuset-nordre-ullern",
+      "name": "Bryggerhuset Nordre Ullern",
+      "subtype": "hostel",
+      "coordinates": [
+        10.220334,
+        60.08235
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4790188139",
+          "url": "https://www.nordreullern.no"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/bryggerhuset-nordre-ullern",
+        "https://www.nordreullern.no"
+      ]
+    },
+    {
+      "id": "skomakerstua-royse",
+      "name": "Skomakerstua",
+      "subtype": "hostel",
+      "coordinates": [
+        10.202619,
+        60.088373
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4748285346"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/skomakerstuen-1"
+      ]
+    },
+    {
+      "id": "stall-lisletta",
+      "name": "Stall Lisletta",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.292387,
+        60.148127
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4799608604"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/stall-lisletta"
+      ]
+    },
+    {
+      "id": "saetrangsgata-37",
+      "name": "Sætrangsgata 37",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.299347,
+        60.16025
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4791854649"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/saetrangsgata-37"
+      ]
+    },
+    {
+      "id": "aurdal-gard",
+      "name": "Aurdal Gård",
+      "subtype": "hostel",
+      "coordinates": [
+        10.367226,
+        60.190083
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4795775199"
+        },
+        "capacity": 3,
+        "hours": "May-Aug",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/aurdal-gard"
+      ]
+    },
+    {
+      "id": "gamleveien-60-asbygda",
+      "name": "Gamleveien 60",
+      "subtype": "hostel",
+      "coordinates": [
+        10.375953,
+        60.215343
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4791245210"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/gamleveien-60"
+      ]
+    },
+    {
+      "id": "rudsodegarden",
+      "name": "Rudsødegården",
+      "subtype": "hostel",
+      "coordinates": [
+        10.456034,
+        60.328985
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4747343166"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/rudsodegarden"
+      ]
+    },
+    {
+      "id": "jomfruburet-drengstua",
+      "name": "Jomfruburet & Drengstua",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.536793,
+        60.365617
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4761333300",
+          "url": "https://www.sanner-hotell.no"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/jomfruburet-drengstua"
+      ]
+    },
+    {
+      "id": "helgaker-gard",
+      "name": "Helgaker Gård",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.534963,
+        60.379109
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4761331000",
+          "url": "https://helgaker-gard.no"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/helgaker-gard"
+      ]
+    },
+    {
+      "id": "nordre-helgaker-gard",
+      "name": "Nordre Helgaker Gård",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.535626,
+        60.379871
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4740242487"
+        },
+        "capacity": 3,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/nordre-helgaker-gard"
+      ]
+    },
+    {
+      "id": "majors-alm-gard",
+      "name": "Majors-Alm Gård",
+      "subtype": "hostel",
+      "coordinates": [
+        10.518966,
+        60.387508
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4741621944"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/steinkjelleren"
+      ]
+    },
+    {
+      "id": "bryggerhuset-pa-lander",
+      "name": "Bryggerhuset på Lander",
+      "subtype": "hostel",
+      "coordinates": [
+        10.510991,
+        60.389723
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4790276926"
+        },
+        "capacity": 4,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/bryggerhuset-pa-lander"
+      ]
+    },
+    {
+      "id": "brurbakkvegen-79",
+      "name": "Brurbakkvegen 79",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.510774,
+        60.408384
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4797024757"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/brurbakkvegen-79"
+      ]
+    },
+    {
+      "id": "huset-i-skogen",
+      "name": "Huset i skogen",
+      "subtype": "hut",
+      "coordinates": [
+        10.575225,
+        60.470022
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4791120403"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/huset-i-skogen"
+      ]
+    },
+    {
+      "id": "skysstasjonen-hogkorsplassen",
+      "name": "Skysstasjonen Høgkorsplassen",
+      "subtype": "hostel",
+      "coordinates": [
+        10.596691,
+        60.494761
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4799708060"
+        },
+        "hours": "Jun-Sep",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/skysstasjonen-hogkorsplassen"
+      ]
+    },
+    {
+      "id": "engen-kloster-kolbu",
+      "name": "Engen kloster i Kolbu",
+      "subtype": "hostel",
+      "coordinates": [
+        10.719738,
+        60.589502
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4747341874"
+        },
+        "capacity": 3,
+        "rooms": 3,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/engen-kloster-i-kolbu-overnatting"
+      ]
+    },
+    {
+      "id": "betania-kolbu",
+      "name": "Betania Kolbu",
+      "subtype": "hostel",
+      "coordinates": [
+        10.767696,
+        60.612733
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4795981251"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/betania-kolbu"
+      ]
+    },
+    {
+      "id": "majer-gard",
+      "name": "Majer Gård",
+      "subtype": "hostel",
+      "coordinates": [
+        10.838894,
+        60.660965
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4795011207"
+        },
+        "capacity": 5,
+        "rooms": 2,
+        "hours": "Jun 15-Aug 31",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/majer-gard"
+      ]
+    },
+    {
+      "id": "hajen-herberge",
+      "name": "Håjen herberge",
+      "subtype": "hostel",
+      "coordinates": [
+        10.813316,
+        60.668134
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4741280552"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/hajen-herberge"
+      ]
+    },
+    {
+      "id": "hoffsvangen-bygdestue",
+      "name": "Hoffsvangen Bygdestue",
+      "subtype": "hostel",
+      "coordinates": [
+        10.843593,
+        60.685032
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4741373378"
+        },
+        "hours": "May-Sep",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/hoffsvangen"
+      ]
+    },
+    {
+      "id": "stensveen",
+      "name": "Stensveen",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.860761,
+        60.71619
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4799108293"
+        },
+        "rooms": 1,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/stensveen"
+      ]
+    },
+    {
+      "id": "bakinn-gard",
+      "name": "Båkinn Gård",
+      "subtype": "hostel",
+      "coordinates": [
+        10.829366,
+        60.736599
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4795281235"
+        },
+        "capacity": 3,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/bakinn-gard"
+      ]
+    },
+    {
+      "id": "slettum-gard",
+      "name": "Slettum Gård",
+      "subtype": "hostel",
+      "coordinates": [
+        10.686005,
+        60.876575
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4795334977"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/slettum-gard"
+      ]
+    },
+    {
+      "id": "indal-forest-retreat",
+      "name": "Indal Forest Retreat",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.661853,
+        60.880775
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4792300449",
+          "url": "https://www.forestretreat.no"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/indal-forest-retreat",
+        "https://www.forestretreat.no/booking"
+      ]
+    },
+    {
+      "id": "stokke-nedre",
+      "name": "Stokke Nedre",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.676751,
+        60.886235
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4793092021",
+          "url": "https://www.stokkenedre.no"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/stokke-nedre"
+      ]
+    },
+    {
+      "id": "honne-hotell",
+      "name": "Honne Hotell og Konferansesenter",
+      "subtype": "hotel",
+      "coordinates": [
+        10.636332,
+        60.945963
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4797508100",
+          "url": "http://www.honne.no"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/honne-hotell-og-konferansesenter"
+      ]
+    },
+    {
+      "id": "husmannsstuggua-biri",
+      "name": "Husmannsstuggua",
+      "subtype": "hostel",
+      "coordinates": [
+        10.611138,
+        60.951789
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4791142611"
+        },
+        "capacity": 8,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/husmannstugua"
+      ]
+    },
+    {
+      "id": "audenhus",
+      "name": "Audenhus",
+      "subtype": "hostel",
+      "coordinates": [
+        10.440368,
+        61.029634
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4795992309"
+        },
+        "capacity": 10,
+        "rooms": 4,
+        "hours": "Jun 1-Sep 1",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/audenhus-pilegrimsherberge-pa-vingrom"
+      ]
+    },
+    {
+      "id": "kaldor-gard",
+      "name": "Kaldor Gård",
+      "subtype": "hostel",
+      "coordinates": [
+        10.46146,
+        61.23446
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4790677251",
+          "url": "https://www.kaldor.no"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/kaldor-gard-overnatting-og-utsikt-i-hafjell"
+      ]
+    },
+    {
+      "id": "nermo-herberge",
+      "name": "Nermo Herberge",
+      "subtype": "hostel",
+      "coordinates": [
+        10.457756,
+        61.244197
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4761275580",
+          "url": "https://www.nermohotell.no/"
+        },
+        "hours": "Jun 1-Sep 20",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/nermo-herberge-idyllisk-herberge-tilknyttet-nermo-hotell-i-oyer"
+      ]
+    },
+    {
+      "id": "skjonsberg-gard",
+      "name": "Skjønsberg Gard",
+      "subtype": "hostel",
+      "coordinates": [
+        10.374913,
+        61.288834
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4748060879"
+        },
+        "capacity": 6,
+        "rooms": 2,
+        "hours": "Jun 1-Oct 15",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/skjonsberg-gard-pilegrimsovernatting-i-oyer"
+      ]
+    },
+    {
+      "id": "stalsbergsvea",
+      "name": "Stalsbergsvea",
+      "subtype": "hostel",
+      "coordinates": [
+        10.320153,
+        61.299656
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4797052320"
+        },
+        "hours": "May 15-Oct 15",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/stalsbergsvea"
+      ]
+    },
+    {
+      "id": "glomstad-gjestehus",
+      "name": "Glomstad Gjestehus",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.307185,
+        61.356544
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4741468015",
+          "url": "http://glomstadgjestehus.no"
+        },
+        "hours": "May-Oct",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/glomstad-gjestehus",
+        "http://glomstadgjestehus.no"
+      ]
+    },
+    {
+      "id": "nordrum-gard",
+      "name": "Nordrum Gård",
+      "subtype": "hostel",
+      "coordinates": [
+        10.213994,
+        61.454075
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4797406380",
+          "url": "https://www.nordrumgard.no"
+        },
+        "capacity": 18,
+        "rooms": 7,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/nordrum-gard"
+      ]
+    },
+    {
+      "id": "klokkargarden-halstad",
+      "name": "Klokkargården Halstad",
+      "subtype": "hostel",
+      "coordinates": [
+        10.177417,
+        61.505886
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4797687950"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/klokkargarden-halstad"
+      ]
+    },
+    {
+      "id": "bittes-gjestehus",
+      "name": "Bittes Gjestehus",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.134754,
+        61.527529
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4741041853"
+        },
+        "capacity": 4,
+        "rooms": 2,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/bittes-gjestehus"
+      ]
+    },
+    {
+      "id": "hos-margit",
+      "name": "Hos Margit",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.125009,
+        61.541305
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4797075492"
+        },
+        "capacity": 5,
+        "rooms": 2,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/hos-margit-herberge-ovenfor-ringebu-sentrum"
+      ]
+    },
+    {
+      "id": "pilegrimssenter-dale-gudbrand",
+      "name": "Pilegrimssenter Dale-Gudbrand",
+      "subtype": "hostel",
+      "coordinates": [
+        9.966552,
+        61.548533
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4745604608"
+        },
+        "hours": "Jun 1-Sep 1",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/pilegrimssenter-dale-gudbrands-gard",
+        "https://www.pilegrimsleden.no/pilegrimspass-og-olavsbrevet"
+      ]
+    },
+    {
+      "id": "ovre-skar",
+      "name": "Øvre Skar",
+      "subtype": "hostel",
+      "coordinates": [
+        9.840654,
+        61.59088
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4745604608"
+        },
+        "capacity": 6,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/ovre-skar"
+      ]
+    },
+    {
+      "id": "dalum-herberge",
+      "name": "Dalum herberge",
+      "subtype": "hostel",
+      "coordinates": [
+        9.567826,
+        61.68054
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4747240271"
+        },
+        "hours": "Jun 1-Sep 1",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/dalum-herberge-tilbyr-enkel-overnatting-til-pilegrimer"
+      ]
+    },
+    {
+      "id": "killi-pensjonat",
+      "name": "Killi Pensjonat",
+      "subtype": "guesthouse",
+      "coordinates": [
+        9.524929,
+        61.771977
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4795217275"
+        },
+        "hours": "May-Sep",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/killi-pensjonat-tilbyr-overnatting-i-otta-sentrum"
+      ]
+    },
+    {
+      "id": "jorundgard-middelaldersenter",
+      "name": "Jørundgard Middelaldersenter",
+      "subtype": "hostel",
+      "coordinates": [
+        9.43461,
+        61.84548
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4761233700",
+          "url": "https://www.jorundgard.no"
+        },
+        "hours": "May 8-Oct 1",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/jorundgard-middelaldersenter"
+      ]
+    },
+    {
+      "id": "oygarden-pilegrimsherberge",
+      "name": "Øygarden pilegrimsherberge",
+      "subtype": "guesthouse",
+      "coordinates": [
+        9.408615,
+        61.839352
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4795759678",
+          "url": "https://www.kulturgard.no"
+        },
+        "capacity": 12,
+        "rooms": 6,
+        "hours": "May-Oct",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/oygarden-pilegrimsherberge",
+        "https://www.kulturgard.no/produkter/overnatting"
+      ]
+    },
+    {
+      "id": "dovreskogen-camping",
+      "name": "Dovreskogen Camping",
+      "subtype": "campsite",
+      "coordinates": [
+        9.316878,
+        61.928677
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4799223773",
+          "url": "https://dovreskogencamping.no/"
+        },
+        "hours": "Jun 20-Sep 10",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/dovreskogen-camping",
+        "https://dovreskogencamping.no/hyttene"
+      ]
+    },
+    {
+      "id": "fokstugu-fjellstue",
+      "name": "Fokstugu Fjellstue",
+      "subtype": "hostel",
+      "coordinates": [
+        9.287109,
+        62.114081
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4797190491",
+          "url": "https://www.fokstugu.no/"
+        },
+        "capacity": 25,
+        "hours": "Jun 19-Aug 30",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/fokstugu-fjellstue",
+        "https://kulturminnefondet.no/prosjekt/fokstugu-fjellstue/"
+      ]
+    },
+    {
+      "id": "basecamp-frichs-hjerkinn",
+      "name": "Basecamp Frich's Hjerkinn",
+      "subtype": "hostel",
+      "coordinates": [
+        9.54418,
+        62.22083
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4746420102",
+          "url": "https://frich.no/overnatting/basecamp-frich-s-hjerkinn"
+        },
+        "hours": "Jun-Oct",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/hjerkinnhus-vandrerhjem"
+      ]
+    },
+    {
+      "id": "ryphusan",
+      "name": "Ryphusan",
+      "subtype": "hostel",
+      "coordinates": [
+        9.702516,
+        62.420966
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4791858093"
+        },
+        "capacity": 8,
+        "hours": "Jun 10-Oct 1",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/ryphusan"
+      ]
+    },
+    {
+      "id": "risjaere-herberge",
+      "name": "Risjære herberge",
+      "subtype": "hostel",
+      "coordinates": [
+        9.625084,
+        62.521779
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4741853308"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/risjaere-herberge"
+      ]
+    },
+    {
+      "id": "vekve-hyttetun",
+      "name": "Vekve Hyttetun",
+      "subtype": "guesthouse",
+      "coordinates": [
+        9.690099,
+        62.596525
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4791387743",
+          "url": "https://vekvehyttetun.no/"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/vekve-hyttetun",
+        "https://vekvehyttetun.no/"
+      ]
+    },
+    {
+      "id": "stugguhaugen-fagerhaug",
+      "name": "Stugguhaugen",
+      "subtype": "hostel",
+      "coordinates": [
+        9.884605,
+        62.658694
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4795025431"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/stabbur-i-oppdal-sentrum"
+      ]
+    },
+    {
+      "id": "langklopp-fjellgard",
+      "name": "Langklopp Fjellgård",
+      "subtype": "guesthouse",
+      "coordinates": [
+        9.935817,
+        62.726818
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4793626803"
+        },
+        "hours": "May 1-Aug 30",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/langklopp-fjellgard"
+      ]
+    },
+    {
+      "id": "meslo-herberge",
+      "name": "Meslo Herberge",
+      "subtype": "hostel",
+      "coordinates": [
+        9.882616,
+        62.847695
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4790960190"
+        },
+        "capacity": 20,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/meslo-herberge"
+      ]
+    },
+    {
+      "id": "grindal-salmon-lodge",
+      "name": "Grindal Salmon Lodge",
+      "subtype": "guesthouse",
+      "coordinates": [
+        9.76967,
+        62.936858
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4795069674",
+          "url": "https://www.grindalsalmonlodge.no"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/grindal-salomon-lodge"
+      ]
+    },
+    {
+      "id": "segard-hoel",
+      "name": "Segard Hoel",
+      "subtype": "hostel",
+      "coordinates": [
+        9.765472,
+        62.991397
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4795102720"
+        },
+        "capacity": 18,
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/segard-hoel"
+      ]
+    },
+    {
+      "id": "ner-grefstad-gard",
+      "name": "Ner-Grefstad gard",
+      "subtype": "hostel",
+      "coordinates": [
+        9.710916,
+        63.046591
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4799573502"
+        },
+        "hours": "May 17-Sep 1",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/ner-grefstad-gard"
+      ]
+    },
+    {
+      "id": "skogheim-pilegrimsherberge",
+      "name": "Skogheim Pilegrimsherberge",
+      "subtype": "hostel",
+      "coordinates": [
+        9.697623,
+        63.088038
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4794891671"
+        },
+        "hours": "May-Oct",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/skogheim-pilegrimsherberge"
+      ]
+    },
+    {
+      "id": "svorkmo-skytterhus",
+      "name": "Svorkmo skytterhus",
+      "subtype": "hostel",
+      "coordinates": [
+        9.798112,
+        63.181788
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4791324518"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/svorkmo-skytterhus"
+      ]
+    },
+    {
+      "id": "skaun-menighetshus",
+      "name": "Skaun menighetshus",
+      "subtype": "hostel",
+      "coordinates": [
+        10.052445,
+        63.250568
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4794859515"
+        },
+        "capacity": 16,
+        "hours": "Jun 1-Sep 15",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/skaun-menighetshus",
+        "https://www.pilegrimsleden.no/en/interest-points/skaun-menighetshus"
+      ]
+    },
+    {
+      "id": "kleivan-gard",
+      "name": "Kleivan gård",
+      "subtype": "hostel",
+      "coordinates": [
+        10.159076,
+        63.299086
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4797698715"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/kleivan"
+      ]
+    },
+    {
+      "id": "strandheimen-gjestehus",
+      "name": "Strandheimen Gjestehus",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.214319,
+        63.325602
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4748105515",
+          "url": "https://strandheimen.no"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/strandheimen-pilegrimsovernatting",
+        "https://strandheimen.no"
+      ]
+    },
+    {
+      "id": "lerfald-gard",
+      "name": "Lerfald gård",
+      "subtype": "hostel",
+      "coordinates": [
+        10.253915,
+        63.345187
+      ],
+      "facts": {
+        "contact": {
+          "phone": "+4799634181"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/lerfald-gard"
+      ]
+    },
+    {
+      "id": "stabburet-pa-skjefstad",
+      "name": "Stabburet på Skjefstad",
+      "subtype": "hostel",
+      "coordinates": [
+        10.285977,
+        63.344802
+      ],
+      "facts": {
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/stabburdet-pa-skjefstad"
+      ]
+    },
+    {
+      "id": "mjuklia",
+      "name": "Mjuklia",
+      "subtype": "guesthouse",
+      "coordinates": [
+        10.000992,
+        62.834278
+      ],
+      "facts": {
+        "contact": {
+          "url": "https://www.pilegrimsleden.no/interessepunkter/mjuklia-overnatting-i-rennebu"
+        },
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://www.pilegrimsleden.no/interessepunkter/mjuklia-overnatting-i-rennebu"
+      ]
+    }
+  ],
+  "deadWebsites": [
+    "http://skaaden-gaard.no/",
+    "http://www.heimtuncamping.no/",
+    "http://www.ulvolden.no",
+    "http://www.xn--halsetlkka-6cb.no/",
+    "https://frich.no/dale-gudbrandsgard",
+    "https://frich.no/overnatting/basecamp-frich-s-hjerkinn",
+    "https://p-hotels.no/photels/english/",
+    "https://stasjonen.no/hostel/",
+    "https://stasjonen.no/hotell_lillehammer/",
+    "https://superstayhotel.no/",
+    "https://theapartmentscompany.no/vare-apartments-i-oslo/josefinesgate/",
+    "https://www.compass-group.no/helse-og-omsorg/vare-sentre-og-hotell/mediinn-hotel-oslo/",
+    "https://www.ellingsenspensjonat.no/",
+    "https://www.endencamping.no/",
+    "https://www.nordicchoicehotels.com/hotels/norway/oslo/clarion-collection-hotel-savoy/",
+    "https://www.rudigard.no/hotell/",
+    "https://www.thonhotels.no/hoteller/land/norge/oslo/bristol/",
+    "https://www.thonhotels.no/hoteller/land/norge/oslo/thon-hotel-europa/",
+    "https://www.thonhotels.no/hoteller/land/norge/oslo/thon-hotel-stefan/"
+  ]
+}

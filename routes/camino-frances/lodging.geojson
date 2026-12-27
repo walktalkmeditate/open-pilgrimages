@@ -5646,12 +5646,6 @@
         "type": "accommodation",
         "subtype": "hostel",
         "source": "curated",
-        "host": "private",
-        "capacity": 14,
-        "contact": {
-          "phone": "+34948541190"
-        },
-        "hours": "Apr-Oct: 11:00-23:00",
         "seasonalAvailability": {
           "openMonths": [
             4,
@@ -5663,6 +5657,12 @@
             10
           ]
         },
+        "host": "private",
+        "capacity": 14,
+        "contact": {
+          "phone": "+34948541190"
+        },
+        "hours": "Apr-Oct: 11:00-23:00",
         "reservable": true,
         "checkedOn": "2026-12-26",
         "stageIndex": 4,

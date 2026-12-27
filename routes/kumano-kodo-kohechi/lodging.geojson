@@ -1,0 +1,1236 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "lodging-node12737811921",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5918615,
+          34.2128382
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Henjoko-in",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/12737811921",
+        "contact": {
+          "phone": "+81736562124",
+          "url": "https://eng-shukubo.net/shukubo/henjoko-in/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 430,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node14014983901",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5932047,
+          34.2119516
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Koasan Shukubo Daimoo-in",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/14014983901",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 550,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node2508059058",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5848344,
+          34.2159297
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Fukuchi-in",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/2508059058",
+        "nameLocalized": {
+          "fr": "Fukuchiin",
+          "ja": "福智院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 440,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node2695380668",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.594637,
+          34.2136829
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Shojoshin-in",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/2695380668",
+        "nameLocalized": {
+          "es": "Shojoshin-in",
+          "fr": "Temple Shōjōshin-in",
+          "ja": "清浄心院",
+          "ja-Hira": "しょうじょうしんいん"
+        },
+        "contact": {
+          "url": "https://shojoshinin.jp/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 700,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node313229523",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5940689,
+          34.2125026
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Keikō-in Temple",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/313229523",
+        "nameLocalized": {
+          "es": "Keiko-in",
+          "fr": "Temple Keikō-in",
+          "ja": "恵光院",
+          "ja-Hira": "けいこういん"
+        },
+        "contact": {
+          "url": "https://www.ekoin.jp/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 630,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3446436276",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5947639,
+          34.2125601
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Kumagaiji",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/3446436276",
+        "nameLocalized": {
+          "es": "Kumagaiji",
+          "ja": "高野山 熊谷寺"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 690,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3696771536",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5872302,
+          34.2153366
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Hongakuin Temple",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/3696771536",
+        "nameLocalized": {
+          "ja": "本覚院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 320,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4198573943",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5903393,
+          34.2124563
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Jimyo-in Shukubo",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/4198573943",
+        "nameLocalized": {
+          "es": "Jimyo-in",
+          "ja": "持明院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 290,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4780805021",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5864419,
+          34.2149759
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Muryoko-in",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/4780805021",
+        "nameLocalized": {
+          "es": "Muryoko-in",
+          "fr": "Muryoko-in",
+          "ja": "無量光院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 290,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4795891626",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5796274,
+          34.2143394
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Koyasan Saizenin",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/4795891626",
+        "nameLocalized": {
+          "es": "Saizenin",
+          "ja": "高野山 西禅院"
+        },
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-09-22",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 720,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4868685806",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5816384,
+          34.2181268
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Rengejoin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/4868685806",
+        "nameLocalized": {
+          "ja": "蓮華定院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 810,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5025094923",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5860281,
+          34.2142932
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Ichijo-in",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5025094923",
+        "nameLocalized": {
+          "es": "Ichijo-in",
+          "fr": "Ichijo-in",
+          "ja": "一乗院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 230,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470091",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5840161,
+          34.2120395
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Tentoku-in",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470091",
+        "nameLocalized": {
+          "ja": "天徳院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 260,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470092",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5821225,
+          34.2113164
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Jojuin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470092",
+        "nameLocalized": {
+          "ja": "成就院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 370,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470093",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5825275,
+          34.2117334
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Shakamonin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470093",
+        "nameLocalized": {
+          "ja": "釈迦文院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 350,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470094",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.58146,
+          34.2124676
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Zofuku-in",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470094",
+        "nameLocalized": {
+          "es": "Zofuku-in",
+          "ja": "増福院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 480,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470095",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5830103,
+          34.2129777
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Jokiin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470095",
+        "nameLocalized": {
+          "es": "Jokiin"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 380,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470096",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5801377,
+          34.2118864
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Henjosonin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470096",
+        "nameLocalized": {
+          "ja": "遍照尊院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 560,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470099",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5818355,
+          34.2137585
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Sojiin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470099",
+        "nameLocalized": {
+          "es": "Sojiin",
+          "ja": "總持院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 510,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470100",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5813634,
+          34.2138117
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Shinnoin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470100",
+        "nameLocalized": {
+          "es": "Shinnoin",
+          "ja": "親王院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 550,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5810201,
+          34.2142731
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Ryukoin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470101",
+        "nameLocalized": {
+          "es": "Ryukoin",
+          "ja": "龍光院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 600,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470102",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5806178,
+          34.2147699
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Myooin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470102",
+        "nameLocalized": {
+          "ja": "明王院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 650,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470103",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5794376,
+          34.2150716
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Hojoin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470103",
+        "nameLocalized": {
+          "es": "Hojoin",
+          "ja": "宝城院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 770,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470104",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5787027,
+          34.214659
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Shochiin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470104",
+        "nameLocalized": {
+          "es": "Shochiin",
+          "ja": "正智院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 810,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5092538151",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5867455,
+          34.2144129
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Fumon-in",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5092538151",
+        "nameLocalized": {
+          "es": "Fumon-in",
+          "ja": "普門院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 220,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5306287934",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5942394,
+          34.2132912
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Sekishoin",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/5306287934",
+        "nameLocalized": {
+          "es": "Sekishoin"
+        },
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+81736562734"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 650,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5629787721",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5869612,
+          34.2116732
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Koyasan Guesthouse Kiminoya",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/5629787721",
+        "amenities": [
+          "wifi"
+        ],
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 10,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6852828607",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5907217,
+          34.211597
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Fudo-in",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/6852828607",
+        "nameLocalized": {
+          "es": "Fudo-in",
+          "ja": "不動院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 330,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1367669894",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5941021,
+          34.2114694
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "光明院",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1367669894",
+        "nameLocalized": {
+          "ja": "光明院"
+        },
+        "checkedOn": "2025-03-15",
+        "contact": {
+          "phone": "+81736562149",
+          "url": "http://www.komyouin.jp/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 640,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way514883211",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5796342,
+          34.214382
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Saizen-in",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/514883211",
+        "contact": {
+          "phone": "+81736562411"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 720,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node14038600801",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5764723,
+          34.2120622
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Guest House Suzumeno Kakurembo",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/14038600801",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 890,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4746923021",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5774837,
+          34.2121519
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Hoon-in",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/4746923021",
+        "nameLocalized": {
+          "ja": "報恩院"
+        },
+        "contact": {
+          "phone": "+81736562350",
+          "url": "https://www.hoon-in.com/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 800,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470105",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5782494,
+          34.2114539
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Hokiin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470105",
+        "nameLocalized": {
+          "ja": "御衣寺 宝亀院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 710,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5046470106",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5788341,
+          34.2116713
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Yochiin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5046470106",
+        "nameLocalized": {
+          "ja": "宿坊 桜池院"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 670,
+        "locality": "Kōya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1217445336",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6159814,
+          34.1175193
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "奥高野 野迫川温泉 ホテルのせ川",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1217445336",
+        "nameLocalized": {
+          "ja": "奥高野 野迫川温泉 ホテルのせ川"
+        },
+        "contact": {
+          "phone": "+81747380011",
+          "url": "https://hotel-nosegawa.jp/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 14.4,
+        "offRouteMeters": 670,
+        "locality": "Kitaimanishi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4432308138",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6146171,
+          34.1170399
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "宮の向いキャンプ場",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/4432308138",
+        "nameLocalized": {
+          "ja": "宮の向いキャンプ場"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 14.5,
+        "offRouteMeters": 800,
+        "locality": "Kitaimanishi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4432308137",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6177611,
+          34.1159295
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "北今西キャンプ場",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/4432308137",
+        "nameLocalized": {
+          "ja": "北今西キャンプ場"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 14.7,
+        "offRouteMeters": 510,
+        "locality": "Kitaimanishi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5517964451",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.6947762,
+          34.0348528
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Mandokoro",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/5517964451",
+        "nameLocalized": {
+          "ja": "農家民宿　政所"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 29.8,
+        "offRouteMeters": 20,
+        "locality": "Imoze"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way454894832",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7528517,
+          33.9386936
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "ホテル昴",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/454894832",
+        "nameLocalized": {
+          "ja": "ホテル昴"
+        },
+        "contact": {
+          "phone": "+81746641111",
+          "url": "https://www.hotel-subaru.jp/"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 47.9,
+        "offRouteMeters": 50,
+        "locality": "真砂瀬"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5162307704",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7499203,
+          33.9336344
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "山水",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5162307704",
+        "nameLocalized": {
+          "ja": "山水"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 48.2,
+        "offRouteMeters": 650,
+        "locality": "真砂瀬"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5162319335",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7666019,
+          33.941101
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "民宿やまとや",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5162319335",
+        "nameLocalized": {
+          "ja": "民宿やまとや"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 48.6,
+        "offRouteMeters": 900,
+        "locality": "Kaito"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node13143056108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7717997,
+          33.83659
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Guesthouse Yui",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/13143056108",
+        "nameLocalized": {
+          "ja": "ゲストハウス結"
+        },
+        "contact": {
+          "phone": "+819025981284",
+          "url": "http://yuihouse.net/"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 63.1,
+        "offRouteMeters": 400,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11807104108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7752508,
+          33.8396414
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Kumano Backpackers",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/11807104108",
+        "contact": {
+          "url": "https://kumano-experience.com/bb/"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 130,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node14007548801",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.773036,
+          33.8373761
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Guesthouse Trailhead",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/14007548801",
+        "checkedOn": "2026-07-13",
+        "contact": {
+          "url": "https://trailhead590hongu.wixsite.com/home"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 280,
+        "locality": "Hongucho-Hongu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node7595302589",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7720702,
+          33.8358923
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Lemon guest house",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/7595302589",
+        "stageIndex": 3,
+        "kmFromStart": 63.2,
+        "offRouteMeters": 470,
+        "locality": "Hongucho-Hongu",
+        "nameLocalized": {
+          "ja": "宿屋れもん"
+        },
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "url": "https://abnb.me/3V2YADTow6"
+        }
+      }
+    }
+  ]
+}

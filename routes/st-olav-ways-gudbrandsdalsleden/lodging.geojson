@@ -1,0 +1,6076 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "lodging-way727490344",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.75701,
+          59.9077425
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Clarion Hotel Oslo",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/727490344",
+        "checkedOn": "2026-03-07",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 590,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way8874969",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7533012,
+          59.9095276
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Thon Hotel Opera",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/8874969",
+        "rooms": 480,
+        "amenities": [
+          "wifi",
+          "breakfast",
+          "wheelchair"
+        ],
+        "contact": {
+          "phone": "+4724103000",
+          "url": "https://www.thonhotels.no/hoteller/norge/oslo/thon-hotel-opera/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 880,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way28473177",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7714197,
+          59.898241
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Ekeberg Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/28473177",
+        "amenities": [
+          "wifi",
+          "laundry",
+          "wheelchair"
+        ],
+        "contact": {
+          "phone": "+4722198568",
+          "url": "https://topcamp.no/topcamp-ekeberg"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.2,
+        "offRouteMeters": 710,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way111439490",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7773758,
+          59.9139218
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Super Stay Hotel",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/111439490",
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2025-06-16",
+        "contact": {
+          "phone": "+4723244386"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 1.9,
+        "offRouteMeters": 20,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1509499373",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.756377,
+          59.9124666
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Radisson Blu Plaza Hotel, Oslo",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/1509499373",
+        "nameLocalized": {
+          "ko": "래디슨 블루 플라자 호텔"
+        },
+        "rooms": 694,
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
+        "checkedOn": "2026-09-26",
+        "contact": {
+          "phone": "+4722058000",
+          "url": "https://www.radissonblu.com/plazahotel-oslo"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 2.9,
+        "offRouteMeters": 770,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6235965895",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7557581,
+          59.9140173
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Thon Hotel Spectrum",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/6235965895",
+        "checkedOn": "2025-06-26",
+        "contact": {
+          "phone": "+4723362700",
+          "url": "https://www.thonhotels.no/hoteller/norge/oslo/thon-hotel-spectrum/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 3,
+        "offRouteMeters": 700,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node2790244101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7668559,
+          59.9273168
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Bunks at Rode",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/2790244101",
+        "hours": "24/7",
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
+        "checkedOn": "2025-05-31",
+        "contact": {
+          "phone": "+4722993000",
+          "url": "https://www.bunks.no"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 3.4,
+        "offRouteMeters": 780,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node475861368",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.758035,
+          59.917593
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Anker Hotel",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/475861368",
+        "rooms": 296,
+        "amenities": [
+          "wifi",
+          "breakfast",
+          "wheelchair"
+        ],
+        "checkedOn": "2025-06-23",
+        "contact": {
+          "url": "https://anker-hotel.no/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 3.5,
+        "offRouteMeters": 340,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node475861369",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.75765,
+          59.917048
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Anker Hostel",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/475861369",
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2025-06-23",
+        "stageIndex": 0,
+        "kmFromStart": 3.5,
+        "offRouteMeters": 400,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node679406857",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.752801,
+          59.913363
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Thon Hotel Terminus",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/679406857",
+        "checkedOn": "2024-08-10",
+        "stageIndex": 0,
+        "kmFromStart": 4,
+        "offRouteMeters": 870,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4738519186",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7505941,
+          59.9139807
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Home Hotel Folketeateret",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/4738519186",
+        "amenities": [
+          "wheelchair"
+        ],
+        "checkedOn": "2025-02-14",
+        "contact": {
+          "url": "https://www.strawberry.no/hotell/norge/oslo/home-hotel-folketeateret/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.1,
+        "offRouteMeters": 810,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node9549423817",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7500425,
+          59.9124689
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Clarion Hotel The Hub",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/9549423817",
+        "nameLocalized": {
+          "ko": "로얄 크리스티아니아 호텔",
+          "no": "Clarion Hotel The Hub"
+        },
+        "checkedOn": "2025-05-12",
+        "contact": {
+          "url": "https://www.nordicchoicehotels.no/hotell/norge/oslo/clarion-hotel-the-hub/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.1,
+        "offRouteMeters": 980,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way112243882",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7495145,
+          59.91642
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Comfort Hotel Xpress",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/112243882",
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+4722031100"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.1,
+        "offRouteMeters": 550,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1694634845",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7510382,
+          59.9222489
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Scandic Hotel",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1694634845",
+        "amenities": [
+          "wheelchair"
+        ],
+        "checkedOn": "2025-07-22",
+        "contact": {
+          "url": "https://www.scandichotels.no/hotell/norge/oslo/scandic-vulkan"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.3,
+        "offRouteMeters": 50,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6836659194",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.751106,
+          59.922974
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "NH Kontrast",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/6836659194",
+        "checkedOn": "2026-07-26",
+        "stageIndex": 0,
+        "kmFromStart": 4.3,
+        "offRouteMeters": 90,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1437766224",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7403548,
+          59.9147106
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hotell Bondeheimen",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1437766224",
+        "amenities": [
+          "wheelchair"
+        ],
+        "checkedOn": "2026-08-14",
+        "contact": {
+          "url": "https://www.bondeheimen.com"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.9,
+        "offRouteMeters": 850,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1884362795",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.741273,
+          59.914377
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Scandic Grensen",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1884362795",
+        "hours": "24/7",
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-08-11",
+        "contact": {
+          "url": "https://www.scandichotels.com/hotels/norway/oslo/scandic-grensen"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.9,
+        "offRouteMeters": 890,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1929813126",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.739712,
+          59.915162
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hotel Bristol",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1929813126",
+        "rooms": 251,
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
+        "checkedOn": "2026-08-14",
+        "contact": {
+          "phone": "+4722826000"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.9,
+        "offRouteMeters": 810,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node25715271",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7397121,
+          59.918222
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Scandic St. Olavs plass",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/25715271",
+        "checkedOn": "2026-04-18",
+        "stageIndex": 0,
+        "kmFromStart": 4.9,
+        "offRouteMeters": 470,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node2785848162",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.738626,
+          59.914045
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Karl Johan hotell",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/2785848162",
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-08-14",
+        "contact": {
+          "phone": "+4723161700",
+          "url": "https://karljohanhotel.com/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.9,
+        "offRouteMeters": 940,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node307505492",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7394776,
+          59.9137334
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Grand Hotel",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/307505492",
+        "hours": "24/7",
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+4723212000",
+          "url": "http://www.grand.no/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.9,
+        "offRouteMeters": 970,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node376571925",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7405,
+          59.915673
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Thon Hotel Rosenkrantz",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/376571925",
+        "rooms": 150,
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
+        "checkedOn": "2022-12-25",
+        "contact": {
+          "phone": "+4723315500"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.9,
+        "offRouteMeters": 750,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node5015490124",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7408032,
+          59.9141673
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Scandic Karl Johan",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/5015490124",
+        "rooms": 90,
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-08-14",
+        "contact": {
+          "url": "https://www.scandichotels.no/hotell/norge/oslo/scandic-karl-johan"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.9,
+        "offRouteMeters": 910,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node60753744",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7420746,
+          59.9170003
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "MediInn Hotel Oslo",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/60753744",
+        "rooms": 122,
+        "checkedOn": "2025-03-28",
+        "stageIndex": 0,
+        "kmFromStart": 4.9,
+        "offRouteMeters": 600,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node864946066",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.741896,
+          59.914395
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "P-Hotels Oslo",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/864946066",
+        "amenities": [
+          "wheelchair"
+        ],
+        "contact": {
+          "phone": "+4780046835"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.9,
+        "offRouteMeters": 890,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node9851317250",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.738346,
+          59.916619
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Savoy 1918",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/9851317250",
+        "checkedOn": "2026-09-21",
+        "contact": {
+          "phone": "+4723354200"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 4.9,
+        "offRouteMeters": 660,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1884293696",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.733521,
+          59.91409
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hotel Continental",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1884293696",
+        "amenities": [
+          "wheelchair"
+        ],
+        "checkedOn": "2026-07-24",
+        "contact": {
+          "phone": "+4722824000",
+          "url": "http://www.hotelcontinental.no/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 5.1,
+        "offRouteMeters": 980,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node307504199",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.734939,
+          59.917907
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Thon Hotel Europa",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/307504199",
+        "rooms": 168,
+        "checkedOn": "2024-09-28",
+        "contact": {
+          "phone": "+4723256300"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 5.1,
+        "offRouteMeters": 550,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node33730394",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.734108,
+          59.918446
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Radisson Blu Scandinavia Hotel, Oslo",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/33730394",
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
+        "contact": {
+          "url": "https://www.radissonblu.com/scandinaviahotel-oslo"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 5.1,
+        "offRouteMeters": 510,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4131364916",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7365472,
+          59.9177567
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Smarthotel Oslo",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/4131364916",
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
+        "checkedOn": "2025-08-05",
+        "contact": {
+          "phone": "+4741536508",
+          "url": "https://smarthotel.no/no/oslo"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 5.1,
+        "offRouteMeters": 540,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node294016047",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.734408,
+          59.919641
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Scandic Holberg",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/294016047",
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-06-10",
+        "contact": {
+          "phone": "+4723157200",
+          "url": "https://www.scandichotels.no/hotell/norge/oslo/scandic-holberg"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 5.4,
+        "offRouteMeters": 380,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node973857863",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.732128,
+          59.918536
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Thon Hotel Slottsparken",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/973857863",
+        "amenities": [
+          "wheelchair"
+        ],
+        "checkedOn": "2025-09-02",
+        "stageIndex": 0,
+        "kmFromStart": 5.5,
+        "offRouteMeters": 490,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11816185322",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7245687,
+          59.9221971
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "The Sweet",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/11816185322",
+        "stageIndex": 0,
+        "kmFromStart": 5.9,
+        "offRouteMeters": 150,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6817579805",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7270162,
+          59.9202344
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Camillas hus",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/6817579805",
+        "checkedOn": "2025-08-21",
+        "stageIndex": 0,
+        "kmFromStart": 5.9,
+        "offRouteMeters": 330,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node973857205",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7281379,
+          59.9206895
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Cochs pensjonat",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/973857205",
+        "checkedOn": "2025-08-21",
+        "contact": {
+          "url": "https://www.cochspensjonat.no/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 5.9,
+        "offRouteMeters": 300,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node931907584",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7225571,
+          59.9253176
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Thon Hotel Gyldenløve",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/931907584",
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
+        "checkedOn": "2025-08-21",
+        "contact": {
+          "url": "https://www.thonhotels.no/hoteller/norge/oslo/thon-hotel-gyldenlove/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 6.2,
+        "offRouteMeters": 160,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node973872552",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7223842,
+          59.9229511
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Ellingsens Pensjonat",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/973872552",
+        "stageIndex": 0,
+        "kmFromStart": 6.2,
+        "offRouteMeters": 100,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node13393277501",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.718404,
+          59.9178284
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Numa Oslo Hotel",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/13393277501",
+        "stageIndex": 0,
+        "kmFromStart": 6.3,
+        "offRouteMeters": 680,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3712490725",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.720323,
+          59.922826
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Saga Hotel Oslo",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/3712490725",
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2025-05-03",
+        "contact": {
+          "phone": "+4722554490",
+          "url": "https://sagahoteloslo.no/saga-hotel/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 6.3,
+        "offRouteMeters": 120,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way88639599",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7196462,
+          59.9153362
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Sommerro",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/88639599",
+        "contact": {
+          "url": "https://www.sommerrohouse.com"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 6.3,
+        "offRouteMeters": 950,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way116386028",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.72039,
+          59.9246655
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Saga Apartments Oslo",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/116386028",
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+4722554490",
+          "url": "https://sagahoteloslo.no/saga-apartments/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 6.4,
+        "offRouteMeters": 60,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way133325958",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.706155,
+          59.918353
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Frogner House Apartments",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/133325958",
+        "rooms": 57,
+        "hours": "24/7",
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "url": "https://frognerhouse.no/adresser-oslo/bygdy-alle-53/"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 7.6,
+        "offRouteMeters": 500,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node417226389",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6828352,
+          59.9201938
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Scandic Sjølyst",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/417226389",
+        "amenities": [
+          "wheelchair"
+        ],
+        "checkedOn": "2024-08-10",
+        "stageIndex": 0,
+        "kmFromStart": 10.4,
+        "offRouteMeters": 630,
+        "locality": "Oslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-fuglesang-herberge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.636528,
+          59.923862
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Fuglesang herberge",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "contact": {
+          "phone": "+4798835675"
+        },
+        "hours": "Jun 1-Sep 12",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 0,
+        "kmFromStart": 14.1,
+        "offRouteMeters": 520
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-gardlaus-markastue",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.553913,
+          59.933822
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Gardlaus Markastue og pilegrimsherberge",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4794332409"
+        },
+        "capacity": 4,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 0,
+        "kmFromStart": 21.7,
+        "offRouteMeters": 280,
+        "locality": "Skotta"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-saeteren-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.562164,
+          59.94794
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Sæteren Gård",
+        "type": "accommodation",
+        "subtype": "hut",
+        "source": "curated",
+        "contact": {
+          "phone": "+4722822832",
+          "url": "https://www.dnt.no/en/Cabins/staffed-cabins/seteren-gard/english/"
+        },
+        "capacity": 20,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 1,
+        "kmFromStart": 23.4,
+        "offRouteMeters": 370
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way153309337",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3214745,
+          60.0467795
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Kleivstua",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/153309337",
+        "contact": {
+          "phone": "+4732161400",
+          "url": "https://www.kleivstua.no/"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 45.8,
+        "offRouteMeters": 830
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way697935467",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.311575,
+          60.0624806
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Sundvolden hotell",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/697935467",
+        "amenities": [
+          "wheelchair"
+        ],
+        "checkedOn": "2025-07-12",
+        "contact": {
+          "url": "https://www.sundvolden.no"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 47.9,
+        "offRouteMeters": 90,
+        "locality": "Sundvollen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-gjesvold-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.279299,
+          60.07363
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Gjesvold Gård",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4797081624"
+        },
+        "capacity": 4,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 2,
+        "kmFromStart": 50.8,
+        "offRouteMeters": 70,
+        "locality": "Gjesval"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-bryggerhuset-nordre-ullern",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.220334,
+          60.08235
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Bryggerhuset Nordre Ullern",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4790188139",
+          "url": "https://www.nordreullern.no"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 2,
+        "kmFromStart": 55.3,
+        "offRouteMeters": 10,
+        "locality": "Ullern"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1564373430",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1816864,
+          60.0939557
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Onsakervika Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/1564373430",
+        "contact": {
+          "phone": "+4732157333",
+          "url": "http://www.onsakervika.no"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 58.9,
+        "offRouteMeters": 910,
+        "locality": "Onsaker"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way612311647",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1843154,
+          60.0963173
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Odin Camping AS",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/612311647",
+        "capacity": 250,
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "url": "https://www.odincamping.com/"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 58.9,
+        "offRouteMeters": 990,
+        "locality": "Stadum"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-skomakerstua-royse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.202619,
+          60.088373
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Skomakerstua",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4748285346"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 2,
+        "kmFromStart": 59.5,
+        "offRouteMeters": 10,
+        "locality": "Frøyshov"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-stall-lisletta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.292387,
+          60.148127
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Stall Lisletta",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4799608604"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 2,
+        "kmFromStart": 70.5,
+        "offRouteMeters": 150
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-saetrangsgata-37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.299347,
+          60.16025
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Sætrangsgata 37",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4791854649"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 2,
+        "kmFromStart": 71.9,
+        "offRouteMeters": 20,
+        "locality": "Sætrang"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1259163400",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3252082,
+          60.1677374
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Klækken Hotell",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1259163400",
+        "stageIndex": 3,
+        "kmFromStart": 73.6,
+        "offRouteMeters": 580,
+        "locality": "Klekken"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-aurdal-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.367226,
+          60.190083
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Aurdal Gård",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "contact": {
+          "phone": "+4795775199"
+        },
+        "capacity": 3,
+        "hours": "May-Aug",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 78.2,
+        "offRouteMeters": 500,
+        "locality": "Stigsrud"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-gamleveien-60-asbygda",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.375953,
+          60.215343
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Gamleveien 60",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4791245210"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 80.7,
+        "offRouteMeters": 10,
+        "locality": "Gjørud"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-relation12765087",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4013617,
+          60.2417332
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Thorbjørnrud Hotel",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "relation/12765087",
+        "contact": {
+          "url": "https://thorbjornrudhotell.no/"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 83.9,
+        "offRouteMeters": 750,
+        "locality": "Jevnaker"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way984255607",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4103592,
+          60.2842601
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Sløvika camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/984255607",
+        "contact": {
+          "phone": "+4761315580",
+          "url": "https://www.slovikacamping.no/"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 91.1,
+        "offRouteMeters": 170,
+        "locality": "Sløvika"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-rudsodegarden",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.456034,
+          60.328985
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Rudsødegården",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4747343166"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 97.6,
+        "offRouteMeters": 910,
+        "locality": "Mjør"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-jomfruburet-drengstua",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.536793,
+          60.365617
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Jomfruburet & Drengstua",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4761333300",
+          "url": "https://www.sanner-hotell.no"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 3,
+        "kmFromStart": 104.4,
+        "offRouteMeters": 470,
+        "locality": "Granavollen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1902970226",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5281322,
+          60.3664794
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Granavolden Gjæstgiveri",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1902970226",
+        "rooms": 45,
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+4761337700",
+          "url": "https://granavolden.no/"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 104.5,
+        "offRouteMeters": 20,
+        "locality": "Granavollen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1902970232",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5384,
+          60.3657
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Sanner Hotell",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1902970232",
+        "contact": {
+          "phone": "+4761333300",
+          "url": "https://www.sanner-hotell.no/"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 104.5,
+        "offRouteMeters": 550,
+        "locality": "Gransbråten"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1902970230",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5328376,
+          60.3713318
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hotell Hadeland",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1902970230",
+        "stageIndex": 4,
+        "kmFromStart": 105,
+        "offRouteMeters": 220,
+        "locality": "Granavollen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-helgaker-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.534963,
+          60.379109
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Helgaker Gård",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4761331000",
+          "url": "https://helgaker-gard.no"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 105.7,
+        "offRouteMeters": 550,
+        "locality": "Hvattum"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-nordre-helgaker-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.535626,
+          60.379871
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Nordre Helgaker Gård",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4740242487"
+        },
+        "capacity": 3,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 105.7,
+        "offRouteMeters": 620,
+        "locality": "Hvattum"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-majors-alm-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.518966,
+          60.387508
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Majors-Alm Gård",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4741621944"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 107.1,
+        "offRouteMeters": 20,
+        "locality": "Tingelstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-bryggerhuset-pa-lander",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.510991,
+          60.389723
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Bryggerhuset på Lander",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4790276926"
+        },
+        "capacity": 4,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 107.5,
+        "offRouteMeters": 290,
+        "locality": "Tingelstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-brurbakkvegen-79",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.510774,
+          60.408384
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Brurbakkvegen 79",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4797024757"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 109.7,
+        "offRouteMeters": 30,
+        "locality": "Brandbu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-huset-i-skogen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.575225,
+          60.470022
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Huset i skogen",
+        "type": "accommodation",
+        "subtype": "hut",
+        "source": "curated",
+        "contact": {
+          "phone": "+4791120403"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 119.3,
+        "offRouteMeters": 260
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-skysstasjonen-hogkorsplassen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.596691,
+          60.494761
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Skysstasjonen Høgkorsplassen",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "contact": {
+          "phone": "+4799708060"
+        },
+        "hours": "Jun-Sep",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 122.4,
+        "offRouteMeters": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-engen-kloster-kolbu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.719738,
+          60.589502
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Engen kloster i Kolbu",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4747341874"
+        },
+        "capacity": 3,
+        "rooms": 3,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 137.3,
+        "offRouteMeters": 510
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-betania-kolbu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.767696,
+          60.612733
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Betania Kolbu",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4795981251"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 142,
+        "offRouteMeters": 300,
+        "locality": "Kvikstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-majer-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.838894,
+          60.660965
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Majer Gård",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8
+          ]
+        },
+        "contact": {
+          "phone": "+4795011207"
+        },
+        "capacity": 5,
+        "rooms": 2,
+        "hours": "Jun 15-Aug 31",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 151,
+        "offRouteMeters": 500,
+        "locality": "Skjefstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-hajen-herberge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.813316,
+          60.668134
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Håjen herberge",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4741280552"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 4,
+        "kmFromStart": 152.3,
+        "offRouteMeters": 80,
+        "locality": "Håjen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way928625231",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8429745,
+          60.6828105
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hoff Gjestgiveri",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/928625231",
+        "stageIndex": 5,
+        "kmFromStart": 155.1,
+        "offRouteMeters": 20,
+        "locality": "Lillo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-hoffsvangen-bygdestue",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.843593,
+          60.685032
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hoffsvangen Bygdestue",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "contact": {
+          "phone": "+4741373378"
+        },
+        "hours": "May-Sep",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 5,
+        "kmFromStart": 155.3,
+        "offRouteMeters": 90,
+        "locality": "Lillo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-stensveen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.860761,
+          60.71619
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Stensveen",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4799108293"
+        },
+        "rooms": 1,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 5,
+        "kmFromStart": 161.9,
+        "offRouteMeters": 20,
+        "locality": "Kapp"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way70034203",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.8496302,
+          60.7222357
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hekshusstranda Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/70034203",
+        "contact": {
+          "phone": "+4761169157",
+          "url": "https://www.hekshusstrandacamping.no/"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 162.9,
+        "offRouteMeters": 40,
+        "locality": "Heggshus"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-bakinn-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.829366,
+          60.736599
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Båkinn Gård",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4795281235"
+        },
+        "capacity": 3,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 5,
+        "kmFromStart": 165.1,
+        "offRouteMeters": 210,
+        "locality": "Båkinn"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6808271311",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6768388,
+          60.7915486
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Brusveen gård",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/6808271311",
+        "stageIndex": 5,
+        "kmFromStart": 177.6,
+        "offRouteMeters": 140,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node503690150",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6941497,
+          60.7944547
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Quality Hotel Strand",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/503690150",
+        "contact": {
+          "phone": "+4761132000",
+          "url": "https://www.strawberry.no/hotell/norge/gjovik/quality-hotel-strand/"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 178.4,
+        "offRouteMeters": 540,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-relation13438929",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6911775,
+          60.796722
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Home Hotel Grand",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "relation/13438929",
+        "checkedOn": "2026-11-03",
+        "contact": {
+          "url": "https://www.strawberry.no/hotell/norge/gjovik/home-hotel-grand-gjovik/"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 178.5,
+        "offRouteMeters": 290,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1478834689",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.671691,
+          60.797664
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Gjøvik HI Youth Hostel",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/1478834689",
+        "nameLocalized": {
+          "alt": "Hovdetun"
+        },
+        "checkedOn": "2025-05-06",
+        "contact": {
+          "url": "https://hihostels.no/vandrerhjem/gjovik-vandrerhjem/"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 179.2,
+        "offRouteMeters": 400,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node772338808",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6783425,
+          60.8050696
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Gjøvik Overnatting",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/772338808",
+        "checkedOn": "2026-11-03",
+        "contact": {
+          "url": "https://www.gjovik-overnatting.no"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 179.4,
+        "offRouteMeters": 450,
+        "locality": "Gjøvik"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-slettum-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.686005,
+          60.876575
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Slettum Gård",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4795334977"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 6,
+        "kmFromStart": 190.1,
+        "offRouteMeters": 170,
+        "locality": "Dalsjordet"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-indal-forest-retreat",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.661853,
+          60.880775
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Indal Forest Retreat",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4792300449",
+          "url": "https://www.forestretreat.no"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 6,
+        "kmFromStart": 191.1,
+        "offRouteMeters": 720,
+        "locality": "Våstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-stokke-nedre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.676751,
+          60.886235
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Stokke Nedre",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4793092021",
+          "url": "https://www.stokkenedre.no"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 6,
+        "kmFromStart": 191.4,
+        "offRouteMeters": 200,
+        "locality": "Stokke"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-relation8593719",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6741029,
+          60.8897696
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Sveastranda Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "relation/8593719",
+        "contact": {
+          "phone": "+4761181529",
+          "url": "https://www.sveastranda.no/"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 191.9,
+        "offRouteMeters": 300,
+        "locality": "Redalen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-honne-hotell",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.636332,
+          60.945963
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Honne Hotell og Konferansesenter",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4797508100",
+          "url": "http://www.honne.no"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 6,
+        "kmFromStart": 199.3,
+        "offRouteMeters": 1180
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-husmannsstuggua-biri",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.611138,
+          60.951789
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Husmannsstuggua",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4791142611"
+        },
+        "capacity": 8,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 6,
+        "kmFromStart": 200.6,
+        "offRouteMeters": 40,
+        "locality": "Biri"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6808271312",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6226125,
+          60.9573243
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Vertshuset V-E6",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/6808271312",
+        "stageIndex": 6,
+        "kmFromStart": 201,
+        "offRouteMeters": 690,
+        "locality": "Biri"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1192395534",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5000819,
+          61.0011197
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Flutua Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/1192395534",
+        "stageIndex": 7,
+        "kmFromStart": 211,
+        "offRouteMeters": 430,
+        "locality": "Ekren"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1192395517",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4572946,
+          61.0218718
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Furuodden Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/1192395517",
+        "contact": {
+          "phone": "+4761184821"
+        },
+        "stageIndex": 7,
+        "kmFromStart": 215,
+        "offRouteMeters": 220,
+        "locality": "Bjørnstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-audenhus",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.440368,
+          61.029634
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Audenhus",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "contact": {
+          "phone": "+4795992309"
+        },
+        "capacity": 10,
+        "rooms": 4,
+        "hours": "Jun 1-Sep 1",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 7,
+        "kmFromStart": 216.5,
+        "offRouteMeters": 40,
+        "locality": "Audenhus"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6808271322",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4677927,
+          61.1037506
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Suttestad gård",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/6808271322",
+        "checkedOn": "2025-05-15",
+        "stageIndex": 8,
+        "kmFromStart": 227.6,
+        "offRouteMeters": 610,
+        "locality": "Lillehammer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way38498761",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.463228,
+          61.1014805
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Lillehammer Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/38498761",
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+4761253333",
+          "url": "https://lillehammer-camping.no/"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 227.6,
+        "offRouteMeters": 780,
+        "locality": "Lillehammer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way124373775",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4635285,
+          61.114489
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "First Hotel Breiseth",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/124373775",
+        "rooms": 89,
+        "contact": {
+          "phone": "+4761247777",
+          "url": "https://www.firsthotels.com/hotels/norway/lillehammer/first-hotel-breiseth/"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 228.5,
+        "offRouteMeters": 30,
+        "locality": "Lillehammer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6808271336",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4615405,
+          61.1145019
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Lillehammer Vandrerhjem",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/6808271336",
+        "amenities": [
+          "wheelchair"
+        ],
+        "contact": {
+          "phone": "+4761260024"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 228.6,
+        "offRouteMeters": 130,
+        "locality": "Lillehammer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6808271337",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4615204,
+          61.1146218
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Stasjonen hotell Lillehammer",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/6808271337",
+        "contact": {
+          "phone": "+4761260024"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 228.6,
+        "offRouteMeters": 130,
+        "locality": "Lillehammer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way123984863",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.462264,
+          61.1171224
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Aksjemøllen - by Classic Norway Hotels",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/123984863",
+        "rooms": 58,
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+4761057080",
+          "url": "https://aksjemollen.no/"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 228.8,
+        "offRouteMeters": 60,
+        "locality": "Lillehammer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6808271314",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4710007,
+          61.1159835
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Øvergaard",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/6808271314",
+        "stageIndex": 8,
+        "kmFromStart": 228.9,
+        "offRouteMeters": 380,
+        "locality": "Lillehammer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6808271332",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4642804,
+          61.1170984
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Scandic Victoria Lillehammer",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/6808271332",
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2024-08-28",
+        "contact": {
+          "phone": "+4761271700"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 228.9,
+        "offRouteMeters": 20,
+        "locality": "Lillehammer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way123984864",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4767307,
+          61.1172962
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Scandic Lillehammer Hotel",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/123984864",
+        "rooms": 303,
+        "amenities": [
+          "wheelchair"
+        ],
+        "checkedOn": "2025-08-27",
+        "contact": {
+          "phone": "+4761286000",
+          "url": "https://www.scandichotels.com/en/hotels/scandic-lillehammer-hotel"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 229,
+        "offRouteMeters": 640,
+        "locality": "Lillehammer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1857875111",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4783233,
+          61.1204615
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Birkebeineren Hotel & Apartments",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1857875111",
+        "stageIndex": 8,
+        "kmFromStart": 229.2,
+        "offRouteMeters": 720,
+        "locality": "Lillehammer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6808271331",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4627831,
+          61.1194005
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Home Hotel Hammer",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/6808271331",
+        "amenities": [
+          "wheelchair"
+        ],
+        "contact": {
+          "url": "https://www.strawberry.no/hotell/norge/lillehammer/home-hotel-hammer"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 229.2,
+        "offRouteMeters": 120,
+        "locality": "Lillehammer"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node472707691",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.437032,
+          61.2202723
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hunderfossen Hotell & Resort",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/472707691",
+        "stageIndex": 8,
+        "kmFromStart": 243.4,
+        "offRouteMeters": 1000,
+        "locality": "Hunder"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663315347",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.439067,
+          61.222556
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hunderfossen Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663315347",
+        "contact": {
+          "phone": "+4761277300",
+          "url": "http://www.hunderfossen-camping.no"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 243.7,
+        "offRouteMeters": 990,
+        "locality": "Hunder"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6808271328",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4461715,
+          61.2214562
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Fossegården motel",
+        "type": "accommodation",
+        "subtype": "motel",
+        "source": "osm",
+        "osmId": "node/6808271328",
+        "stageIndex": 8,
+        "kmFromStart": 243.7,
+        "offRouteMeters": 590,
+        "locality": "Hunder"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-kaldor-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.46146,
+          61.23446
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Kaldor Gård",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4790677251",
+          "url": "https://www.kaldor.no"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 8,
+        "kmFromStart": 245.4,
+        "offRouteMeters": 40,
+        "locality": "Mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node2332802489",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.446329,
+          61.235584
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Aasletten Pensjonat og Hytter",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/2332802489",
+        "checkedOn": "2025-05-23",
+        "contact": {
+          "phone": "+4761277612",
+          "url": "https://aasletten.no/"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 245.6,
+        "offRouteMeters": 760,
+        "locality": "Hafjell"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way845289423",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4488711,
+          61.238867
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hafjell Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/845289423",
+        "contact": {
+          "phone": "+4761278752"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 246,
+        "offRouteMeters": 570,
+        "locality": "Hafjell"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-nermo-herberge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.457756,
+          61.244197
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Nermo Herberge",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "contact": {
+          "phone": "+4761275580",
+          "url": "https://www.nermohotell.no/"
+        },
+        "hours": "Jun 1-Sep 20",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 8,
+        "kmFromStart": 246.6,
+        "offRouteMeters": 130,
+        "locality": "Mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node2689605721",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.456669,
+          61.244555
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Nermo hotell",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/2689605721",
+        "contact": {
+          "phone": "+4761275580",
+          "url": "https://www.nermohotell.no/"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 246.7,
+        "offRouteMeters": 170,
+        "locality": "Mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1821221821",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4080501,
+          61.2839835
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Skåden Gard",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/1821221821",
+        "stageIndex": 9,
+        "kmFromStart": 253,
+        "offRouteMeters": 20,
+        "locality": "Skåe"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-skjonsberg-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.374913,
+          61.288834
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Skjønsberg Gard",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "contact": {
+          "phone": "+4748060879"
+        },
+        "capacity": 6,
+        "rooms": 2,
+        "hours": "Jun 1-Oct 15",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 9,
+        "kmFromStart": 256.6,
+        "offRouteMeters": 20,
+        "locality": "Skjønsberg"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663316166",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.360199,
+          61.279966
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Pluscamp Rustberg",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663316166",
+        "contact": {
+          "phone": "+4761277730",
+          "url": "https://www.rustberg.no/"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 257.5,
+        "offRouteMeters": 940,
+        "locality": "Gillebu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-stalsbergsvea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.320153,
+          61.299656
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Stalsbergsvea",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "contact": {
+          "phone": "+4797052320"
+        },
+        "hours": "May 15-Oct 15",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 9,
+        "kmFromStart": 260.8,
+        "offRouteMeters": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way1004842071",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3321305,
+          61.324839
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Pilegrimsloftet Borkerud",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "way/1004842071",
+        "stageIndex": 9,
+        "kmFromStart": 263.6,
+        "offRouteMeters": 430
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-glomstad-gjestehus",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.307185,
+          61.356544
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Glomstad Gjestehus",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "contact": {
+          "phone": "+4741468015",
+          "url": "http://glomstadgjestehus.no"
+        },
+        "hours": "May-Oct",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 9,
+        "kmFromStart": 267.9,
+        "offRouteMeters": 170,
+        "locality": "Glømme"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663315613",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.284694,
+          61.367198
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Camping Mageli",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663315613",
+        "nameLocalized": {
+          "de": "Mageli Campingplatz"
+        },
+        "checkedOn": "2024-08-23",
+        "contact": {
+          "phone": "+4761276322",
+          "url": "https://www.magelicamping.no/"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 270.4,
+        "offRouteMeters": 180,
+        "locality": "Mågåli"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663314987",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.227228,
+          61.410981
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Fåvang Turistsenter",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663314987",
+        "contact": {
+          "phone": "+4761281935"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 276.6,
+        "offRouteMeters": 360,
+        "locality": "Bråstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-nordrum-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.213994,
+          61.454075
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Nordrum Gård",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4797406380",
+          "url": "https://www.nordrumgard.no"
+        },
+        "capacity": 18,
+        "rooms": 7,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 10,
+        "kmFromStart": 282.7,
+        "offRouteMeters": 650,
+        "locality": "Nordrum"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663314586",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.168993,
+          61.501728
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Elstad Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663314586",
+        "contact": {
+          "phone": "+4761280071",
+          "url": "http://www.elstadcamping.no"
+        },
+        "stageIndex": 10,
+        "kmFromStart": 289.8,
+        "offRouteMeters": 470,
+        "locality": "Elstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-klokkargarden-halstad",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.177417,
+          61.505886
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Klokkargården Halstad",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4797687950"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 10,
+        "kmFromStart": 290.2,
+        "offRouteMeters": 50,
+        "locality": "Elstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way708001653",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1701593,
+          61.5091977
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Gildesvollen",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "way/708001653",
+        "stageIndex": 10,
+        "kmFromStart": 290.5,
+        "offRouteMeters": 180,
+        "locality": "Elstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-bittes-gjestehus",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.134754,
+          61.527529
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Bittes Gjestehus",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4741041853"
+        },
+        "capacity": 4,
+        "rooms": 2,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 10,
+        "kmFromStart": 294.2,
+        "offRouteMeters": 540,
+        "locality": "Ringebu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3051727920",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.138759,
+          61.530941
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Jonsgård Bed & Breakfast",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/3051727920",
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-07-08",
+        "contact": {
+          "phone": "+4740247797",
+          "url": "https://www.jonsgardbnb.no/"
+        },
+        "stageIndex": 10,
+        "kmFromStart": 294.2,
+        "offRouteMeters": 110,
+        "locality": "Ringebu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-hos-margit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.125009,
+          61.541305
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hos Margit",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4797075492"
+        },
+        "capacity": 5,
+        "rooms": 2,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 10,
+        "kmFromStart": 295.6,
+        "offRouteMeters": 290,
+        "locality": "Gunstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663314596",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.051702,
+          61.5517
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Enden Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663314596",
+        "contact": {
+          "phone": "+4791766403"
+        },
+        "stageIndex": 10,
+        "kmFromStart": 300.7,
+        "offRouteMeters": 180,
+        "locality": "Frya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663315296",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.048661,
+          61.550446
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Heimtun Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663315296",
+        "amenities": [
+          "wifi",
+          "kitchen"
+        ],
+        "contact": {
+          "phone": "+4761296231"
+        },
+        "stageIndex": 10,
+        "kmFromStart": 301,
+        "offRouteMeters": 250,
+        "locality": "Frya"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6808271341",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.9666797,
+          61.5484612
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Dale-Gudbrands gard",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/6808271341",
+        "stageIndex": 11,
+        "kmFromStart": 305.6,
+        "offRouteMeters": 140,
+        "locality": "Hove"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-pilegrimssenter-dale-gudbrand",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.966552,
+          61.548533
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Pilegrimssenter Dale-Gudbrand",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "contact": {
+          "phone": "+4745604608"
+        },
+        "hours": "Jun 1-Sep 1",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 11,
+        "kmFromStart": 305.6,
+        "offRouteMeters": 130,
+        "locality": "Hove"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node9017054989",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.908105,
+          61.575454
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Rudi gard",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/9017054989",
+        "contact": {
+          "phone": "+4791385388"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 310.4,
+        "offRouteMeters": 10,
+        "locality": "Rudi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node2687169421",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8922209,
+          61.5756919
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Sygard Grytting",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/2687169421",
+        "stageIndex": 11,
+        "kmFromStart": 311.1,
+        "offRouteMeters": 260,
+        "locality": "Grytting"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663315291",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.869384,
+          61.575975
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Heggerud Gård og Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663315291",
+        "contact": {
+          "phone": "+4799608339",
+          "url": "https://heggerud.no/"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 312.9,
+        "offRouteMeters": 770,
+        "locality": "Harpefoss"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-ovre-skar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.840654,
+          61.59088
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Øvre Skar",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4745604608"
+        },
+        "capacity": 6,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 11,
+        "kmFromStart": 314.9,
+        "offRouteMeters": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way475521239",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7680836,
+          61.5903704
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Kro & Motell",
+        "type": "accommodation",
+        "subtype": "motel",
+        "source": "osm",
+        "osmId": "way/475521239",
+        "checkedOn": "2026-08-01",
+        "stageIndex": 11,
+        "kmFromStart": 320.5,
+        "offRouteMeters": 440,
+        "locality": "Sødorp"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node2248480444",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7010574,
+          61.6658459
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Kvam Inn",
+        "type": "accommodation",
+        "subtype": "motel",
+        "source": "osm",
+        "osmId": "node/2248480444",
+        "hours": "Mo-Sa 07:00-03:30",
+        "stageIndex": 12,
+        "kmFromStart": 331.6,
+        "offRouteMeters": 410,
+        "locality": "Kvam"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663315384",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.694399,
+          61.666645
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Kirketeigen Ungdomssenter og Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663315384",
+        "contact": {
+          "phone": "+4761216090",
+          "url": "https://kirketeigen.com/"
+        },
+        "stageIndex": 12,
+        "kmFromStart": 331.9,
+        "offRouteMeters": 400,
+        "locality": "Kvam"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-dalum-herberge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.567826,
+          61.68054
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Dalum herberge",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "contact": {
+          "phone": "+4747240271"
+        },
+        "hours": "Jun 1-Sep 1",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 12,
+        "kmFromStart": 340.7,
+        "offRouteMeters": 120,
+        "locality": "Sjoa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663316796",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.552432,
+          61.707991
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Storrusten Gjestehus & Camping Sjoa",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663316796",
+        "contact": {
+          "phone": "+4761235220"
+        },
+        "stageIndex": 12,
+        "kmFromStart": 344.2,
+        "offRouteMeters": 30,
+        "locality": "Stanviki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663316378",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.551474,
+          61.708223
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Sjoa Raftingsenter NWR",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663316378",
+        "contact": {
+          "phone": "+4761230700",
+          "url": "https://www.sjoaraftingsenter.no/"
+        },
+        "stageIndex": 12,
+        "kmFromStart": 344.3,
+        "offRouteMeters": 60,
+        "locality": "Stanviki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663317143",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.544885,
+          61.72829
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Sæta Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663317143",
+        "contact": {
+          "phone": "+4799009658",
+          "url": "https://www.saeta.no/"
+        },
+        "stageIndex": 12,
+        "kmFromStart": 346.3,
+        "offRouteMeters": 830,
+        "locality": "Bu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663317744",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.546016,
+          61.728956
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Vangen Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663317744",
+        "contact": {
+          "phone": "+4741179525"
+        },
+        "stageIndex": 12,
+        "kmFromStart": 346.3,
+        "offRouteMeters": 820,
+        "locality": "Bu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1867588349",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.533231,
+          61.771624
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Thon Hotel Otta",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1867588349",
+        "checkedOn": "2026-09-11",
+        "stageIndex": 12,
+        "kmFromStart": 353.1,
+        "offRouteMeters": 620,
+        "locality": "Otta"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-killi-pensjonat",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.524929,
+          61.771977
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Killi Pensjonat",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "contact": {
+          "phone": "+4795217275"
+        },
+        "hours": "May-Sep",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 12,
+        "kmFromStart": 353.4,
+        "offRouteMeters": 1050,
+        "locality": "Otta"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663316162",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.551225,
+          61.794297
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Otta Turistsenter",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663316162",
+        "contact": {
+          "phone": "+4761230323"
+        },
+        "stageIndex": 12,
+        "kmFromStart": 355.8,
+        "offRouteMeters": 130,
+        "locality": "Kleivmellom"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-jorundgard-middelaldersenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.43461,
+          61.84548
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Jørundgard Middelaldersenter",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "contact": {
+          "phone": "+4761233700",
+          "url": "https://www.jorundgard.no"
+        },
+        "hours": "May 8-Oct 1",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 13,
+        "kmFromStart": 366.3,
+        "offRouteMeters": 40,
+        "locality": "Olstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-oygarden-pilegrimsherberge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.408615,
+          61.839352
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Øygarden pilegrimsherberge",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "contact": {
+          "phone": "+4795759678",
+          "url": "https://www.kulturgard.no"
+        },
+        "capacity": 12,
+        "rooms": 6,
+        "hours": "May-Oct",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 13,
+        "kmFromStart": 367.2,
+        "offRouteMeters": 1270,
+        "locality": "Sagdalen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node203142757",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.3605636,
+          61.912277
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Dovreskogen gjestegård",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/203142757",
+        "stageIndex": 13,
+        "kmFromStart": 378,
+        "offRouteMeters": 460
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way312329189",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.3583956,
+          61.9187386
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Vollheim Camping og Hytter",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/312329189",
+        "contact": {
+          "phone": "+4793039516",
+          "url": "https://www.vollheim.no/"
+        },
+        "stageIndex": 13,
+        "kmFromStart": 378.7,
+        "offRouteMeters": 40,
+        "locality": "Haugen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-dovreskogen-camping",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.316878,
+          61.928677
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Dovreskogen Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "contact": {
+          "phone": "+4799223773",
+          "url": "https://dovreskogencamping.no/"
+        },
+        "hours": "Jun 20-Sep 10",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 13,
+        "kmFromStart": 381.7,
+        "offRouteMeters": 1100,
+        "locality": "Stashaugen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way294787632",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.222671,
+          61.9989891
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Toftemo Turiststasjon",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/294787632",
+        "contact": {
+          "phone": "+4761240045",
+          "url": "https://www.toftemo.no/"
+        },
+        "stageIndex": 14,
+        "kmFromStart": 391.6,
+        "offRouteMeters": 880
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6808271323",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2236742,
+          62.0159495
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Pilgrimsgården Busjord",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/6808271323",
+        "stageIndex": 14,
+        "kmFromStart": 393.3,
+        "offRouteMeters": 60,
+        "locality": "Busjord"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-fokstugu-fjellstue",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.287109,
+          62.114081
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Fokstugu Fjellstue",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8
+          ]
+        },
+        "contact": {
+          "phone": "+4797190491",
+          "url": "https://www.fokstugu.no/"
+        },
+        "capacity": 25,
+        "hours": "Jun 19-Aug 30",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 14,
+        "kmFromStart": 406.5,
+        "offRouteMeters": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663314978",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.37032,
+          62.153582
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Furuhaugli Turisthytter",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663314978",
+        "contact": {
+          "phone": "+4761240000",
+          "url": "https://www.furuhaugli.no/"
+        },
+        "stageIndex": 15,
+        "kmFromStart": 414.4,
+        "offRouteMeters": 250,
+        "locality": "Furuhauglie"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6542721068",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4294012,
+          62.1746242
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Dovregubbens Hall",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/6542721068",
+        "checkedOn": "2024-07-28",
+        "stageIndex": 15,
+        "kmFromStart": 418.5,
+        "offRouteMeters": 540,
+        "locality": "Vålåsjøen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way310909592",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5468922,
+          62.1959038
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hageseter Turisthytte",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/310909592",
+        "contact": {
+          "phone": "+4761242960",
+          "url": "https://www.hageseter.no/"
+        },
+        "stageIndex": 15,
+        "kmFromStart": 426.4,
+        "offRouteMeters": 160,
+        "locality": "Gautåsætre"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1873483825",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5771009,
+          62.2220862
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hjerkinn fjellstue",
+        "type": "accommodation",
+        "subtype": "hut",
+        "source": "osm",
+        "osmId": "node/1873483825",
+        "capacity": 70,
+        "contact": {
+          "url": "https://www.hjerkinn.no/"
+        },
+        "stageIndex": 15,
+        "kmFromStart": 431,
+        "offRouteMeters": 20,
+        "locality": "Hjerkinn"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-basecamp-frichs-hjerkinn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.54418,
+          62.22083
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Basecamp Frich's Hjerkinn",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "contact": {
+          "phone": "+4746420102",
+          "url": "https://frich.no/overnatting/basecamp-frich-s-hjerkinn"
+        },
+        "hours": "Jun-Oct",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 16,
+        "kmFromStart": 431.7,
+        "offRouteMeters": 1080,
+        "locality": "Hjerkinn"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way202737478",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5490312,
+          62.2203617
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Snøhetta Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/202737478",
+        "contact": {
+          "phone": "+4791751556",
+          "url": "https://snohettacamping.no/"
+        },
+        "stageIndex": 16,
+        "kmFromStart": 431.7,
+        "offRouteMeters": 840,
+        "locality": "Hjerkinn"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node833725123",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6056457,
+          62.3033052
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Kongsvold Fjeldstue",
+        "type": "accommodation",
+        "subtype": "hut",
+        "source": "osm",
+        "osmId": "node/833725123",
+        "capacity": 70,
+        "contact": {
+          "url": "https://ut.no/hytte/10792/kongsvold-fjeldstue-by-frichs-hotel-spiseri;https://frich.no/"
+        },
+        "stageIndex": 16,
+        "kmFromStart": 443.7,
+        "offRouteMeters": 10,
+        "locality": "Kongsvoll"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-ryphusan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.702516,
+          62.420966
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Ryphusan",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "contact": {
+          "phone": "+4791858093"
+        },
+        "capacity": 8,
+        "hours": "Jun 10-Oct 1",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 17,
+        "kmFromStart": 465.2,
+        "offRouteMeters": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-risjaere-herberge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.625084,
+          62.521779
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Risjære herberge",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4741853308"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 17,
+        "kmFromStart": 477.9,
+        "offRouteMeters": 330,
+        "locality": "Risgrenda"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way202589748",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6260261,
+          62.5333176
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Smegarden Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/202589748",
+        "contact": {
+          "phone": "+4791674750",
+          "url": "https://www.smegarden.no/"
+        },
+        "stageIndex": 17,
+        "kmFromStart": 480.5,
+        "offRouteMeters": 100,
+        "locality": "Driva"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way202582264",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.629146,
+          62.5481729
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Granmo Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/202582264",
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+4799642947",
+          "url": "https://granmocamping.no/"
+        },
+        "stageIndex": 17,
+        "kmFromStart": 482.7,
+        "offRouteMeters": 300
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3388322556",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6876402,
+          62.5924936
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Oppdal Gjestetun",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/3388322556",
+        "stageIndex": 18,
+        "kmFromStart": 492.7,
+        "offRouteMeters": 930,
+        "locality": "Oppdal"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way244558275",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.688838,
+          62.5931755
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Quality Hotel Skifer",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/244558275",
+        "contact": {
+          "url": "https://www.skiferhotel.no/"
+        },
+        "stageIndex": 18,
+        "kmFromStart": 492.8,
+        "offRouteMeters": 860,
+        "locality": "Oppdal"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6817588293",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6928221,
+          62.5930544
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Oppdal Turisthotell",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/6817588293",
+        "contact": {
+          "url": "https://www.oppdalturisthotell.com/"
+        },
+        "stageIndex": 18,
+        "kmFromStart": 492.9,
+        "offRouteMeters": 930,
+        "locality": "Oppdal"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-vekve-hyttetun",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.690099,
+          62.596525
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Vekve Hyttetun",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4791387743",
+          "url": "https://vekvehyttetun.no/"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 18,
+        "kmFromStart": 492.9,
+        "offRouteMeters": 520,
+        "locality": "Oppdal"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6817570379",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7375962,
+          62.6117286
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "IMI Stølen",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/6817570379",
+        "contact": {
+          "url": "https://imistolen.no/"
+        },
+        "stageIndex": 18,
+        "kmFromStart": 495.7,
+        "offRouteMeters": 540,
+        "locality": "Stølen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node3663315261",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.749581,
+          62.613182
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Halsetløkka Oppdal Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "node/3663315261",
+        "contact": {
+          "phone": "+4772421361"
+        },
+        "stageIndex": 18,
+        "kmFromStart": 496.4,
+        "offRouteMeters": 730,
+        "locality": "Rønningsgrenda"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node944588936",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8820969,
+          62.6569793
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Oppdalsporten",
+        "type": "accommodation",
+        "subtype": "motel",
+        "source": "osm",
+        "osmId": "node/944588936",
+        "stageIndex": 18,
+        "kmFromStart": 505.5,
+        "offRouteMeters": 940,
+        "locality": "Fagerhaugen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-stugguhaugen-fagerhaug",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.884605,
+          62.658694
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Stugguhaugen",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4795025431"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 18,
+        "kmFromStart": 505.8,
+        "offRouteMeters": 890,
+        "locality": "Fagerhaugen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-langklopp-fjellgard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.935817,
+          62.726818
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Langklopp Fjellgård",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "contact": {
+          "phone": "+4793626803"
+        },
+        "hours": "May 1-Aug 30",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 18,
+        "kmFromStart": 513.9,
+        "offRouteMeters": 250
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way945271281",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.9541148,
+          62.7432385
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hæverstølen",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/945271281",
+        "stageIndex": 18,
+        "kmFromStart": 516.4,
+        "offRouteMeters": 30
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way454068583",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.9696628,
+          62.7640913
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Gjesteheim Havdal",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/454068583",
+        "contact": {
+          "phone": "+4797479593",
+          "url": "http://www.gjesteheimhavdal.com"
+        },
+        "stageIndex": 19,
+        "kmFromStart": 519.1,
+        "offRouteMeters": 110,
+        "locality": "Havdal"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-mjuklia",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.000992,
+          62.834278
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Mjuklia",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "url": "https://www.pilegrimsleden.no/interessepunkter/mjuklia-overnatting-i-rennebu"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 19,
+        "kmFromStart": 527.2,
+        "offRouteMeters": 1520,
+        "locality": "Berkåk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-meslo-herberge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.882616,
+          62.847695
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Meslo Herberge",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4790960190"
+        },
+        "capacity": 20,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 19,
+        "kmFromStart": 534.5,
+        "offRouteMeters": 30,
+        "locality": "Meslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way748647214",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.843187,
+          62.8719125
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Nørgar Voll",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "way/748647214",
+        "amenities": [
+          "wifi"
+        ],
+        "reservable": true,
+        "contact": {
+          "phone": "+4799542018",
+          "url": "https://www.vollalaks.no"
+        },
+        "stageIndex": 20,
+        "kmFromStart": 541.4,
+        "offRouteMeters": 610,
+        "locality": "Voll"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node9040020597",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7909076,
+          62.922821
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Ry Herberge",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/9040020597",
+        "stageIndex": 20,
+        "kmFromStart": 547.9,
+        "offRouteMeters": 20,
+        "locality": "Ry"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-grindal-salmon-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.76967,
+          62.936858
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Grindal Salmon Lodge",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4795069674",
+          "url": "https://www.grindalsalmonlodge.no"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 20,
+        "kmFromStart": 549.7,
+        "offRouteMeters": 500,
+        "locality": "Tverdal"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-segard-hoel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.765472,
+          62.991397
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Segard Hoel",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4795102720"
+        },
+        "capacity": 18,
+        "checkedOn": "2026-12-26",
+        "stageIndex": 20,
+        "kmFromStart": 556.5,
+        "offRouteMeters": 380,
+        "locality": "Hol"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-ner-grefstad-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.710916,
+          63.046591
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Ner-Grefstad gard",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "contact": {
+          "phone": "+4799573502"
+        },
+        "hours": "May 17-Sep 1",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 20,
+        "kmFromStart": 565.6,
+        "offRouteMeters": 170,
+        "locality": "Meldal"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-skogheim-pilegrimsherberge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.697623,
+          63.088038
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Skogheim Pilegrimsherberge",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "contact": {
+          "phone": "+4794891671"
+        },
+        "hours": "May-Oct",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 20,
+        "kmFromStart": 571.5,
+        "offRouteMeters": 10,
+        "locality": "Storsten"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6817588285",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7046801,
+          63.1242581
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Bergmannskroa",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/6817588285",
+        "stageIndex": 20,
+        "kmFromStart": 575.8,
+        "offRouteMeters": 10,
+        "locality": "Løkken Verk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node6817588286",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7037628,
+          63.1247746
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Orkla Gjestebolig",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/6817588286",
+        "contact": {
+          "url": "https://www.lokkenverk.no/orkla-gjestebolig"
+        },
+        "stageIndex": 20,
+        "kmFromStart": 575.9,
+        "offRouteMeters": 40,
+        "locality": "Løkken Verk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node12881707301",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.7726605,
+          63.176512
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Gumdal Farm",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "osm",
+        "osmId": "node/12881707301",
+        "contact": {
+          "url": "https://gumdal.no/"
+        },
+        "stageIndex": 21,
+        "kmFromStart": 583.6,
+        "offRouteMeters": 70,
+        "locality": "Gumdalen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-svorkmo-skytterhus",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.798112,
+          63.181788
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Svorkmo skytterhus",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4791324518"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 22,
+        "kmFromStart": 585.6,
+        "offRouteMeters": 20,
+        "locality": "Hongslo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-skaun-menighetshus",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.052445,
+          63.250568
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Skaun menighetshus",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "contact": {
+          "phone": "+4794859515"
+        },
+        "capacity": 16,
+        "hours": "Jun 1-Sep 15",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 22,
+        "kmFromStart": 603.7,
+        "offRouteMeters": 20,
+        "locality": "Venn"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-kleivan-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.159076,
+          63.299086
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Kleivan gård",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4797698715"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 22,
+        "kmFromStart": 613.2,
+        "offRouteMeters": 110,
+        "locality": "Snøfugl"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way75923474",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.2111229,
+          63.324647
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Øysand Camping",
+        "type": "accommodation",
+        "subtype": "campsite",
+        "source": "osm",
+        "osmId": "way/75923474",
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-07-21",
+        "contact": {
+          "phone": "+4772872415",
+          "url": "https://www.oysandcamping.no/"
+        },
+        "stageIndex": 22,
+        "kmFromStart": 619.1,
+        "offRouteMeters": 20,
+        "locality": "Heggen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-strandheimen-gjestehus",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.214319,
+          63.325602
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Strandheimen Gjestehus",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+4748105515",
+          "url": "https://strandheimen.no"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 22,
+        "kmFromStart": 619.3,
+        "offRouteMeters": 80,
+        "locality": "Heggen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-lerfald-gard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.253915,
+          63.345187
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Lerfald gård",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "contact": {
+          "phone": "+4799634181"
+        },
+        "checkedOn": "2026-12-26",
+        "stageIndex": 23,
+        "kmFromStart": 622.6,
+        "offRouteMeters": 140,
+        "locality": "Leinan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-stabburet-pa-skjefstad",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.285977,
+          63.344802
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Stabburet på Skjefstad",
+        "type": "accommodation",
+        "subtype": "hostel",
+        "source": "curated",
+        "checkedOn": "2026-12-26",
+        "stageIndex": 23,
+        "kmFromStart": 624.5,
+        "offRouteMeters": 40,
+        "locality": "Skjefstad"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node9153258063",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3892014,
+          63.4306834
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Pensjonat Jarlen",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "node/9153258063",
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+4773513218",
+          "url": "http://jarlen.no"
+        },
+        "stageIndex": 23,
+        "kmFromStart": 641.9,
+        "offRouteMeters": 320,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way315195450",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3954949,
+          63.4358588
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "P-Hotels Brattøra",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/315195450",
+        "rooms": 128,
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
+        "contact": {
+          "url": "https://p-hotels.no/en"
+        },
+        "stageIndex": 23,
+        "kmFromStart": 641.9,
+        "offRouteMeters": 970,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node156719791",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3929292,
+          63.4303457
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Thon Hotel Trondheim",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/156719791",
+        "stageIndex": 23,
+        "kmFromStart": 642.2,
+        "offRouteMeters": 370,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node156719797",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3911954,
+          63.4308664
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Quality Hotel Prinsen",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/156719797",
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
+        "checkedOn": "2024-10-09",
+        "contact": {
+          "phone": "+4773807000",
+          "url": "https://www.nordicchoicehotels.no/hotell/norge/trondheim/quality-hotel-prinsen"
+        },
+        "stageIndex": 23,
+        "kmFromStart": 642.2,
+        "offRouteMeters": 400,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1769499181",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.392571,
+          63.430803
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Quality Hotel Augustin",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1769499181",
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
+        "checkedOn": "2024-10-09",
+        "contact": {
+          "phone": "+4773547000",
+          "url": "https://www.nordicchoicehotels.com/quality/quality-hotel-augustin/"
+        },
+        "stageIndex": 23,
+        "kmFromStart": 642.2,
+        "offRouteMeters": 410,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way89943608",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3924825,
+          63.427648
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Comfort Hotel Park",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/89943608",
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
+        "checkedOn": "2022-10-02",
+        "contact": {
+          "phone": "+4773833900",
+          "url": "https://www.nordicchoicehotels.com/hotels/norway/trondheim/comfort-hotel-park/"
+        },
+        "stageIndex": 23,
+        "kmFromStart": 642.2,
+        "offRouteMeters": 150,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way60335614",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3912639,
+          63.4216709
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Hotell St. Olav",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/60335614",
+        "amenities": [
+          "wifi",
+          "wheelchair"
+        ],
+        "contact": {
+          "phone": "+4773872500",
+          "url": "https://norlandia.no/hotell/stolav"
+        },
+        "stageIndex": 23,
+        "kmFromStart": 642.6,
+        "offRouteMeters": 340,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4951143059",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.412854,
+          63.42412
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Singsaker Sommerhotell",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/4951143059",
+        "amenities": [
+          "wifi"
+        ],
+        "stageIndex": 23,
+        "kmFromStart": 642.8,
+        "offRouteMeters": 900,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node11373501344",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.402349,
+          63.4330281
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Comfort Hotel Trondheim",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/11373501344",
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "url": "https://trondheimhotell.no/hotell/comfort-hotel-trondheim/"
+        },
+        "stageIndex": 23,
+        "kmFromStart": 643,
+        "offRouteMeters": 750,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node13009857691",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4020075,
+          63.4343219
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Knirkenheimen",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/13009857691",
+        "stageIndex": 23,
+        "kmFromStart": 643,
+        "offRouteMeters": 880,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node156719769",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.403621,
+          63.4341701
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Home Hotel Grand Olav",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/156719769",
+        "amenities": [
+          "wheelchair"
+        ],
+        "checkedOn": "2026-01-18",
+        "stageIndex": 23,
+        "kmFromStart": 643,
+        "offRouteMeters": 900,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node1667274373",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4065282,
+          63.4321506
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Scandic Bakklandet",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/1667274373",
+        "amenities": [
+          "wheelchair"
+        ],
+        "checkedOn": "2024-10-09",
+        "stageIndex": 23,
+        "kmFromStart": 643,
+        "offRouteMeters": 790,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node2957446755",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.399777,
+          63.433968
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Thon Hotel Nidaros",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/2957446755",
+        "stageIndex": 23,
+        "kmFromStart": 643,
+        "offRouteMeters": 810,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node386579894",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.395648,
+          63.432076
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Villa Nord",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/386579894",
+        "rooms": 51,
+        "amenities": [
+          "wifi"
+        ],
+        "contact": {
+          "phone": "+4733292220",
+          "url": "https://villanord.no"
+        },
+        "stageIndex": 23,
+        "kmFromStart": 643,
+        "offRouteMeters": 580,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node4744954423",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3987305,
+          63.4317139
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Britannia Hotel",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/4744954423",
+        "rooms": 257,
+        "amenities": [
+          "wifi"
+        ],
+        "checkedOn": "2026-07-11",
+        "contact": {
+          "phone": "+4773800800",
+          "url": "https://britannia.no/"
+        },
+        "stageIndex": 23,
+        "kmFromStart": 643,
+        "offRouteMeters": 550,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node956343591",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3999152,
+          63.434361
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Chesterfield Hotel",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/956343591",
+        "checkedOn": "2024-09-11",
+        "stageIndex": 23,
+        "kmFromStart": 643,
+        "offRouteMeters": 850,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-node956343622",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.396893,
+          63.4337708
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "City Living Sentrum Hotel & Apartments",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "node/956343622",
+        "stageIndex": 23,
+        "kmFromStart": 643,
+        "offRouteMeters": 770,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way167823309",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4000195,
+          63.426608
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Nidaros Pilgrimsgård",
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "osm",
+        "osmId": "way/167823309",
+        "amenities": [
+          "wheelchair"
+        ],
+        "stageIndex": 23,
+        "kmFromStart": 643,
+        "offRouteMeters": 210,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way89482684",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.40533,
+          63.4336429
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Radisson Blu Royal Garden Hotel",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/89482684",
+        "amenities": [
+          "wheelchair"
+        ],
+        "stageIndex": 23,
+        "kmFromStart": 643,
+        "offRouteMeters": 890,
+        "locality": "Trondheim"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-way89485660",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4027609,
+          63.4340854
+        ]
+      },
+      "properties": {
+        "routeId": "st-olav-ways-gudbrandsdalsleden",
+        "name": "Bakeriet",
+        "type": "accommodation",
+        "subtype": "hotel",
+        "source": "osm",
+        "osmId": "way/89485660",
+        "stageIndex": 23,
+        "kmFromStart": 643,
+        "offRouteMeters": 870,
+        "locality": "Trondheim"
+      }
+    }
+  ]
+}
