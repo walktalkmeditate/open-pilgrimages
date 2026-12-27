@@ -16,7 +16,7 @@ routes/{route-id}/          # One directory per pilgrimage
   route.gpx                 # GPX 1.1 track, generated from route.geojson (npm run build-assets)
   stages.json               # Stage breakdowns with interior journey
   waypoints.geojson         # GeoJSON FeatureCollection (Point features)
-  lodging.geojson           # Every place to stay within 1 km of the walked line (npm run build-lodging)
+  lodging.geojson           # Every place to stay within 1 km of the walked line (npm run build-lodging, which also updates the beds in waypoints.geojson)
   lodging.curated.json      # Hand-checked lodging facts, added places and dead websites, laid over OSM by build-lodging
   route.main.geojson        # Walked line: main route with variants removed (npm run build-main-line)
   ways/                     # Stage packages for the Pilgrim app (npm run build-ways)

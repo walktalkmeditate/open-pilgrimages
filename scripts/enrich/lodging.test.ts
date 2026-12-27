@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import type { Position } from "../ways/types.js";
 import {
   addedLodging, applyCurated, buildLodgingQuery, cacheKey, fetchLodging, fetchSettlements, hostOf, listLodging,
-  mergeDuplicates, openMonths, placeLodging, sectionBoxes, sectionsFor, toLodging, walkBetween, type Lodging, type OsmElement,
+  mergeDuplicates, openMonths, placeLodging, sectionBoxes, sectionsFor, syncWaypoints, toLodging, walkBetween, type Lodging, type OsmElement,
 } from "./lodging.js";
 
 const LINE: Position[] = [[0, 42], [0.05, 42], [0.1, 42]];
@@ -192,8 +192,64 @@ test("a hand-checked fact wins over the OSM one", () => {
   assert.equal(places[0].properties.checkedOn, "2026-12-26");
 });
 
+const kindOfPlace = (tourism: string, name: string) => toLodging(element({ tourism, name }), "test-route")?.properties.subtype;
+
+test("a place that calls itself an albergue or a hostel is a hostel, whatever its mapper chose", () => {
+  assert.equal(kindOfPlace("hotel", "Albergue de Peregrinos"), "hostel");
+  assert.equal(kindOfPlace("hotel", "Erromesen aterpetxea"), "hostel");
+  assert.equal(kindOfPlace("guest_house", "Bilbao Central Hostel"), "hostel");
+});
+
+test("a Spanish hostal or a pension rents rooms, so it is a guesthouse and not a hostel", () => {
+  assert.equal(kindOfPlace("hostel", "Hostal Lar"), "guesthouse");
+  assert.equal(kindOfPlace("hostel", "Pensión Sarasate"), "guesthouse");
+  assert.equal(kindOfPlace("hostel", "Pensão Favorita"), "guesthouse");
+});
+
+test("a place that calls itself a hotel is not a hostel", () => {
+  assert.equal(kindOfPlace("hostel", "Hotel Álvaro"), "hotel");
+});
+
+test("a name that promises both bunks and rooms, or neither, keeps the mapped kind", () => {
+  assert.equal(kindOfPlace("hostel", "Albergue-Hostal Haizea"), "hostel");
+  assert.equal(kindOfPlace("hotel", "Hotel y Albergue El Congreso"), "hotel");
+  assert.equal(kindOfPlace("hostel", "Beilari"), "hostel");
+});
+
 test("a hidden place is not listed", () => {
   assert.equal(applyCurated([lodging({})], { places: { "node/1": { hide: true } } }).places.length, 0);
+});
+
+const bed = (over: Record<string, unknown> = {}): { properties: Record<string, unknown> } => ({
+  properties: { type: "accommodation", name: "Old Name", subtype: "hostel", icon: "hostel", osmId: "node/1", ...over },
+});
+
+test("a hidden place leaves the waypoints too", () => {
+  assert.deepEqual(syncWaypoints([bed()], [], { places: { "node/1": { hide: true } } }), []);
+});
+
+test("a bed among the waypoints takes the name, kind and hours the lodging list gives it", () => {
+  const listed = lodging({ name: "New Name", tourism: "guest_house", opening_hours: "Apr-Oct" });
+  const [{ properties }] = syncWaypoints([bed({ hours: "Mar-Nov" })], [listed], {});
+  assert.deepEqual(
+    [properties.name, properties.subtype, properties.icon, properties.hours],
+    ["New Name", "guesthouse", "guesthouse", "Apr-Oct"],
+  );
+});
+
+test("hours the lodging list no longer gives are not left among the waypoints", () => {
+  assert.equal("hours" in syncWaypoints([bed({ hours: "Mar-Nov" })], [lodging({})], {})[0].properties, false);
+});
+
+test("a waypoint keeps its name when that is the listed place's own Japanese name", () => {
+  const listed = lodging({ name: "Minshuku Kumomo" });
+  listed.properties.nameLocalized = { ja: "民宿くもも" };
+  assert.equal(syncWaypoints([bed({ name: "民宿くもも" })], [listed], {})[0].properties.name, "民宿くもも");
+});
+
+test("waypoints the lodging list says nothing about are left alone", () => {
+  const others = [bed({ osmId: "node/7" }), bed({ type: "food", name: "Bar" })];
+  assert.deepEqual(syncWaypoints(others, [lodging({})], {}), others);
 });
 
 test("a hand-checked entry whose place has left OSM is reported", () => {

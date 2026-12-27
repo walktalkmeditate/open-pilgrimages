@@ -282,12 +282,23 @@ function amenitiesOf(tags: Record<string, string>): string[] {
   ].filter((amenity) => amenity !== false);
 }
 
+/** Mappers mix these up often: a Spanish hostal is a small hotel, and an albergue has bunks however it is tagged. */
+function kindOf(mapped: string, name: string): string {
+  const hasBunks = /\b(albergue|hostel)\b|aterpetxe/i.test(name);
+  const isHotel = /\bhotel\b/i.test(name);
+  const hasRooms = isHotel || /\bhostal\b|\bpensi[oó]n\b|\bpens[aã]o\b|\bresidencial\b/iu.test(name);
+  if (hasBunks && !hasRooms && ["hotel", "guesthouse"].includes(mapped)) return "hostel";
+  if (hasRooms && !hasBunks && mapped === "hostel") return isHotel ? "hotel" : "guesthouse";
+  return mapped;
+}
+
 export function toLodging(element: OsmElement, routeId: string, countries: string[] = []): Lodging | null {
   const tags = element.tags ?? {};
-  const subtype = SUBTYPES[tags.tourism];
+  const mapped = SUBTYPES[tags.tourism];
   const name = nameOf(tags)?.split(";")[0].trim();
   const coordinates = positionOf(element);
-  if (!subtype || !name || !coordinates || isShut(tags)) return null;
+  if (!mapped || !name || !coordinates || isShut(tags)) return null;
+  const subtype = kindOf(mapped, name);
 
   const phone = phoneOf(tags, countries);
   const url = websiteOf(tags);
@@ -517,6 +528,34 @@ export function listLodging(
   return { places: listed, unmatched };
 }
 
+interface Waypoint {
+  properties: { type?: string; osmId?: string; name?: string; [key: string]: unknown };
+}
+
+/** The walking packages take their beds from the waypoints, so what was checked here has to reach that file as well. */
+export function syncWaypoints<T extends Waypoint>(waypoints: T[], lodgings: Lodging[], { places = {} }: CuratedLodging): T[] {
+  const listed = new Map(lodgings.map(({ properties }) => [properties.osmId, properties]));
+  const isBed = ({ properties }: T) => properties.type === "accommodation" && properties.osmId !== undefined;
+  return waypoints
+    .filter((waypoint) => !(isBed(waypoint) && places[waypoint.properties.osmId!]?.hide))
+    .map((waypoint) => {
+      const bed = isBed(waypoint) ? listed.get(waypoint.properties.osmId) : undefined;
+      if (!bed) return waypoint;
+      const { hours: _, ...facts } = waypoint.properties;
+      const isNativeName = Object.values(bed.nameLocalized ?? {}).includes(facts.name);
+      return {
+        ...waypoint,
+        properties: {
+          ...facts,
+          name: isNativeName ? facts.name : bed.name,
+          subtype: bed.subtype,
+          icon: bed.subtype,
+          ...(bed.hours && { hours: bed.hours }),
+        },
+      };
+    });
+}
+
 async function main() {
   const path = process.argv[2];
   if (!path) throw new Error("Usage: npm run build-lodging <route-id>, or <route-id>/variants/<variant-id>");
@@ -541,6 +580,11 @@ async function main() {
     join(routeDir, "lodging.geojson"),
     JSON.stringify({ type: "FeatureCollection", features: places }, null, 2) + "\n",
   );
+  if (existsSync(join(routeDir, "waypoints.geojson"))) {
+    const waypoints = read("waypoints.geojson");
+    const features = syncWaypoints(waypoints.features, places, curated);
+    writeFileSync(join(routeDir, "waypoints.geojson"), JSON.stringify({ ...waypoints, features }, null, 2) + "\n");
+  }
   const declaredKm = stages.reduce((sum: number, stage: AnchoredStage) => sum + stage.distanceKm, 0);
   console.log(
     `${path}: ${places.length} places to stay, from ${elements.length} OSM elements, along ` +

@@ -260,16 +260,18 @@ The series itself is the Omotenashi Network's Henro Ambassador certificates (200
 
 `routes/*/lodging.geojson` is built by `npm run build-lodging <route-id>` from two layers:
 
-- **OpenStreetMap (ODbL)** — every hostel, guesthouse, hotel, motel, campsite and staffed hut within 1 km of the walked line. Places marked closed, abandoned or disused are left out, and no email address is published.
+- **OpenStreetMap (ODbL)** — every hostel, guesthouse, hotel, motel, campsite and staffed hut within 1 km of the walked line. Places marked closed, abandoned or disused are left out, and no email address is published. Mappers often mix up the kinds, so a name that says what a place is wins over its tag: a Spanish hostal is a small hotel, and an albergue has bunks.
 - **`lodging.curated.json`** — what was checked by hand: places OpenStreetMap lacks, duplicates and closed places to hide, corrected facts, notices, long stretches confirmed to have no bed, and websites that no longer work. Each fact carries the page it came from and the date it was read.
 
 Prices are ranges in `logistics.accommodationPrices`, taken from hosts' own published tariffs or an official one, each with its currency, date and sources. A price far outside the rest is named in the note, not used to stretch the range.
 
-Facts come from the host, the council, the regional government, an official tourism body or a pilgrim association. Do not copy from directories whose terms reserve their listings, such as Gronze or a booking site. Galicia's own lodging register is CC BY-SA 4.0, which does not mix with ODbL: read it to check whether a stretch is empty, but take no value from it.
+Facts come from the host, the council, the regional government, an official tourism body or a pilgrim association. Where none of them publishes it, a closure or a phone number is taken only when two independent guides agree, and a closure only one source reports becomes a notice. alberguescaminosantiago.com and the Federación's pages often share one record, so together they count as one. Do not copy from directories whose terms reserve their listings, such as Gronze or a booking site. Galicia's own lodging register is CC BY-SA 4.0, which does not mix with ODbL: read it to check whether a stretch is empty, but take no value from it.
 
 Credit is due under CC BY 4.0 to the Federación Española de Asociaciones de Amigos del Camino de Santiago, to Turismo Asturias (Principado de Asturias) and to Open Data Euskadi (Basque Government), and each has a `provenance` entry on the routes that use it.
 
-**Refreshing:** run `check-lodging-links`, then `build-lodging`, for each route. Notices carry dates, so read every one again at the start of each season.
+`build-lodging` also carries what was checked into `waypoints.geojson`, where the app's stage packages get their beds: hidden places leave it, and the rest take the listed name, kind and hours. Run `build-ways` after it.
+
+**Refreshing:** run `check-lodging-links`, then `build-lodging`, for each route. That check finds websites that no longer answer, not the ones someone else has taken over: read a site before trusting it, because lapsed addresses turn into gambling pages. Notices carry dates, so read every one again at the start of each season.
 
 ---
 
