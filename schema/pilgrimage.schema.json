@@ -20,6 +20,19 @@
       "pattern": "^[a-z0-9-]+$",
       "description": "For variants, references the parent route"
     },
+    "wholeRoute": {
+      "type": "object",
+      "required": ["id", "name", "description", "replacesFirstStages"],
+      "additionalProperties": false,
+      "description": "On a variant that takes the place of its parent's first stages: the route the two make together, from the parent's start to its end. `build-ways` joins them into `routes/{id}/ways/` for the app, which holds one route at a time.",
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "name": { "$ref": "#/$defs/LocalizedString" },
+        "description": { "$ref": "#/$defs/LocalizedString" },
+        "replacesFirstStages": { "type": "integer", "minimum": 1, "description": "How many of the parent's stages, from its first, the variant is walked instead of." },
+        "months": { "type": "array", "items": { "type": "integer", "minimum": 1, "maximum": 12 }, "minItems": 1, "description": "The months the route is for. Beds known to shut for most of them are left out of its package." }
+      }
+    },
     "metadataOnly": {
       "type": "string",
       "minLength": 1,

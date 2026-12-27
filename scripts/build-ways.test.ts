@@ -5,7 +5,7 @@ import { join } from "path";
 import { execFileSync } from "child_process";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
-import { buildRouteWays, stageFileName } from "./build-ways.js";
+import { buildRouteWays, joinRoutes, stageFileName } from "./build-ways.js";
 import type { DatasetStage } from "./ways/stage.js";
 import type { WaypointFeature } from "./ways/moments.js";
 
@@ -642,4 +642,86 @@ test("a day shows the beds of the town it ends in, though the next day starts am
   const beds = (stage: number) => ways[stage].marks.filter(({ kind }) => kind === "bed").map(({ id }) => id);
   assert.deepEqual(beds(0), ["in-the-square"]);
   assert.deepEqual(beds(1), ["in-the-square"]);
+});
+
+/** A one-day road that leaves from the fixture's first town and reaches "Middle" another way. */
+const DETOUR = { type: "Feature", geometry: { type: "LineString", coordinates: [[0, 0], [0.005, -0.002], [0.01, 0]] } };
+const place = (id: string, type: string, stageIndex: number, coordinates: [number, number]): WaypointFeature =>
+  ({ id, type: "Feature", geometry: { type: "Point", coordinates }, properties: { type, name: id, stageIndex, offRouteMeters: 0 } });
+const mapped = (id: string, type: string, lon: number, osmId = id): WaypointFeature => {
+  const feature = place(id, type, 0, [lon, -0.0018]);
+  return { ...feature, properties: { ...feature.properties, osmId } };
+};
+const detourStage = (): DatasetStage => ({ ...passingStages()[0], name: { en: "Start Town to Middle by the river" }, distanceKm: 1.2 });
+
+test("a side road and the rest of its parent make one walk", () => {
+  const joined = joinRoutes(
+    { stages: [detourStage()], line: DETOUR.geometry.coordinates as [number, number][], waypoints: [mapped("river-cafe", "food", 0.005)], services: [mapped("river-cafe-again", "food", 0.005, "river-cafe"), mapped("river-bar", "food", 0.006), mapped("river-cash", "money", 0.006)], lodging: [place("inn", "accommodation", 0, [0.01, 0.0002])] },
+    {
+      stages: passingStages(), line: [[0, 0], [0.01, 0], [0.02, 0], [0.02, 0.01], [0.02, 0.02]], waypoints: fixture("waypoints.geojson").features,
+      lodging: [place("inn", "accommodation", 1, [0.01, 0.0002]), place("high-hut", "accommodation", 0, [0.005, 0])],
+    },
+    1,
+  );
+  const { ways, route, emitted } = buildRouteWays({
+    ...joined, routeId: "fixture-winter", metadata: fixture("metadata.json"), walkedLineSource: "route.main.geojson", hasCover: false,
+  });
+
+  assert.equal(emitted, true);
+  assert.deepEqual(route.stages.map(({ index, name }) => [index, name]), [[0, "Start Town to Middle by the river"], [1, "Middle to Bend"], [2, "Bend to End Town"]]);
+  assert.deepEqual(ways.map(({ id, stage }) => [id, stage.count]), [0, 1, 2].map((i) => [`pilgrimage:fixture-winter:${i}`, 3]));
+  const marks = (stage: number) => ways[stage].marks.map(({ id }) => id);
+  assert.deepEqual(marks(0), ["river-cafe", "river-bar", "inn"]);
+  assert.deepEqual(marks(1), ["inn", "wp-cafe"]);
+});
+
+test("a variant that names a whole route gets that package too, and loses it with the name", () => {
+  const dir = tempRepo();
+  try {
+    const parent = addRoute(dir, "fixture-way");
+    const variant = join(parent, "variants", "river");
+    const writeVariant = (wholeRoute?: object) => {
+      mkdirSync(variant, { recursive: true });
+      const write = (name: string, value: object) => writeFileSync(join(variant, name), JSON.stringify(value));
+      write("metadata.json", { ...fixture("metadata.json"), id: "river", parentRouteId: "fixture-way", wholeRoute });
+      write("stages.json", { stages: [detourStage()] });
+      write("route.geojson", { type: "FeatureCollection", features: [DETOUR] });
+      write("waypoints.geojson", { type: "FeatureCollection", features: [] });
+    };
+    const ways = join(dir, "routes", "fixture-winter", "ways");
+
+    writeVariant({ id: "fixture-winter", name: { en: "Fixture, winter" }, description: { en: "By the river." }, replacesFirstStages: 1 });
+    assert.equal(runBuildWays(dir).status, 0);
+    assert.deepEqual(readdirSync(ways).sort(), EMITTED_PACKAGE);
+    const card = loadJson(join(ways, "route.json"));
+    assert.deepEqual([card.id, card.name, card.summary, card.stageCount], ["fixture-winter", "Fixture, winter", "By the river.", 3]);
+
+    writeVariant();
+    assert.equal(runBuildWays(dir).status, 0);
+    assert.equal(existsSync(ways), false);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("both days show the bus stop of the town where the side road ends", () => {
+  const bus = (stageIndex: number) => place("bus", "transport", stageIndex, [0.01, 0.0002]);
+  const { waypoints } = joinRoutes(
+    { stages: [detourStage()], line: [[0, 0], [0.01, 0]], waypoints: [bus(0)] },
+    { stages: passingStages(), line: [[0, 0], [0.01, 0], [0.02, 0], [0.02, 0.01], [0.02, 0.02]], waypoints: [bus(1)] },
+    1,
+  );
+  assert.deepEqual(waypoints.map(({ id, properties }) => [id, properties.stageIndex]), [["bus", 0], ["bus", 1]]);
+});
+
+test("a route for the winter leaves out a bed that is shut for most of it", () => {
+  const bed = (id: string, openMonths?: number[]): WaypointFeature => {
+    const feature = place(id, "accommodation", 0, [0.005, 0]);
+    return { ...feature, properties: { ...feature.properties, ...(openMonths && { seasonalAvailability: { openMonths } }) } };
+  };
+  const beds = [bed("all-year", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]), bed("says-nothing"), bed("closed-in-january", [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]), bed("easter-to-october", [3, 4, 5, 6, 7, 8, 9, 10])];
+  const parts = { stages: passingStages(), line: [[0, 0], [0.01, 0], [0.02, 0], [0.02, 0.01], [0.02, 0.02]] as [number, number][], waypoints: [] };
+  const listed = (months?: number[]) => joinRoutes({ ...parts, stages: [detourStage()], lodging: beds }, parts, 1, months).lodging.map(({ id }) => id);
+  assert.deepEqual(listed([11, 12, 1, 2, 3]), ["all-year", "says-nothing", "closed-in-january"]);
+  assert.equal(listed().length, 4);
 });

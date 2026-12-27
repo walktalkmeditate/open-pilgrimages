@@ -19,6 +19,7 @@ routes/{route-id}/          # One directory per pilgrimage
   lodging.geojson           # Every place to stay within 1 km of the walked line (npm run build-lodging, which also updates the beds in waypoints.geojson)
   lodging.curated.json      # Hand-checked lodging facts, added places and dead websites, laid over OSM by build-lodging
   services.geojson          # Water, food, shops, medicine and cash along the walked line (npm run build-services, which also drops unsafe taps from waypoints.geojson)
+  services.curated.json     # Places an official page names and OSM lacks, added by build-services
   route.main.geojson        # Walked line: main route with variants removed (npm run build-main-line)
   ways/                     # Stage packages for the Pilgrim app (npm run build-ways)
   variants/{variant-id}/    # Sub-routes with same file structure
@@ -146,6 +147,14 @@ would write. A moment is flat (`"kind": "waypoint"` with `label` and `icon` as
 siblings), a stage file carries no `source` field, and every field of the
 `stage` block is required. `schema/way.schema.json` is that contract; changing
 it changes the app.
+
+The app holds one route at a time and never looks inside `variants/`. So a
+variant that replaces the start of its parent can name a `wholeRoute` in its
+`metadata.json`: `build-ways` joins the variant to the rest of the parent and
+writes `routes/{wholeRoute.id}/ways/`, and `build-index` lists it with
+`packageOnly: true`. Nothing in that directory is edited by hand, and its stage
+numbers are public links like any other route's. With `months`, beds known to
+shut for most of them are left out, because the app's marks carry no season.
 
 Stages are cut from `route.main.geojson` when a route has one, never from
 `route.geojson`, which bundles optional variants: the Camino Francés' committed

@@ -47,8 +47,9 @@ export interface ServiceProperties {
   name: string;
   type: "water_source" | "food" | "supply" | "medical" | "money";
   subtype: string;
-  source: "osm";
-  osmId: string;
+  source: "osm" | "curated";
+  osmId?: string;
+  checkedOn?: string;
   stageIndex?: number;
   kmFromStart?: number;
   offRouteMeters?: number;
@@ -144,6 +145,24 @@ export function toService(element: OsmElement, routeId: string, countries: strin
   };
 }
 
+/** What services.curated.json holds: places the map lacks and an official page names, with that page beside them. */
+export interface CuratedServices {
+  added?: (Pick<ServiceProperties, "name" | "nameLocalized" | "type" | "subtype" | "hours" | "checkedOn"> & {
+    id: string;
+    coordinates: Position;
+    sources: string[];
+  })[];
+}
+
+export function addedServices({ added = [] }: CuratedServices, routeId: string): Service[] {
+  return added.map(({ id, coordinates, sources: _, ...facts }) => ({
+    type: "Feature",
+    id: `service-${id}`,
+    geometry: { type: "Point", coordinates },
+    properties: { routeId, ...facts, source: "curated" },
+  }));
+}
+
 function isListedTwice(kept: Service[], { geometry, properties: { name, subtype } }: Service): boolean {
   return name !== "Unnamed" && kept.some((other) =>
     other.properties.name === name && other.properties.subtype === subtype
@@ -182,8 +201,9 @@ export function listServices(
   stages: ReadonlyArray<AnchoredStage & { index: number }>,
   routeId: string,
   countries: string[],
+  added: Service[] = [],
 ): Service[] {
-  const found = elements.flatMap((element) => toService(element, routeId, countries) ?? []);
+  const found = [...elements.flatMap((element) => toService(element, routeId, countries) ?? []), ...added];
   const placed = new Map(placeAlong(found, line, stages, settlements).map((service) => [service.id, service]));
   for (const service of inStageTowns(found, settlements, line, stages)) {
     const beside = placed.get(service.id);
@@ -227,7 +247,8 @@ async function main() {
   const { elements } = await queryOverpass(query, cacheKey(`services-${name}`, query)) as { elements: OsmElement[] };
   if (elements.length === 0) throw new Error(`${path}: the map server returned nothing, so the files stay as they are`);
   const settlements = await fetchSettlements(line, name, queryOverpass, overview.countries);
-  const services = listServices(elements, readableTowns(settlements, readCurated(routeDir)), line, stages, routeId, overview.countries);
+  const added = existsSync(join(routeDir, "services.curated.json")) ? addedServices(read("services.curated.json"), routeId) : [];
+  const services = listServices(elements, readableTowns(settlements, readCurated(routeDir)), line, stages, routeId, overview.countries, added);
 
   writeFileSync(join(routeDir, "services.geojson"), JSON.stringify({ type: "FeatureCollection", features: services }, null, 2) + "\n");
   if (existsSync(join(routeDir, "waypoints.geojson"))) {

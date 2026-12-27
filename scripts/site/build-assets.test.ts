@@ -156,9 +156,10 @@ test("a page is written for each pilgrimage, listing its sections in order", () 
       join(root, "index.json"),
       JSON.stringify({
         pilgrimages: [
-          { id: "kumano-kodo", name: { en: "Kumano Kodō" }, kind: "alternatives", sections: ["kumano-kodo-nakahechi", "kumano-kodo-kohechi"] },
+          { id: "kumano-kodo", name: { en: "Kumano Kodō" }, kind: "alternatives", sections: ["kumano-kodo-nakahechi", "kumano-kodo-winter", "kumano-kodo-kohechi"] },
         ],
         routes: [
+          { id: "kumano-kodo-winter", name: { en: "Winter" }, distanceKm: 71, pilgrimage: "kumano-kodo", packageOnly: true },
           { id: "kumano-kodo-nakahechi", name: { en: "Nakahechi" }, distanceKm: 70, pilgrimage: "kumano-kodo" },
           { id: "kumano-kodo-kohechi", name: { en: "Kohechi" }, distanceKm: 70, pilgrimage: "kumano-kodo" },
         ],
@@ -180,6 +181,7 @@ test("a page is written for each pilgrimage, listing its sections in order", () 
     // The kind is the only thing that tells a reader whether these two links
     // are choices or legs, so the page has to say which.
     assert.match(html, /Each section below is its own way to the same destination/);
+    assert.equal(html.includes("Winter"), false, "a package for the app has no page to link to");
     // No other route's metadata rides along in the head.
     assert.match(html, /<link rel="canonical" href="https:\/\/open\.pilgrimag\.es\/kumano-kodo">/);
     assert.equal(html.includes("camino-frances"), false);

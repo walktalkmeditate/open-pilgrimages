@@ -3,6 +3,29 @@
   "features": [
     {
       "type": "Feature",
+      "id": "service-takijiri-machines",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.503971,
+          33.775371
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Drinks machines at Takijiri",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "checkedOn": "2026-12-27",
+        "source": "curated",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 30,
+        "locality": "Nakahechicho-Kurisugawa"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "service-node1423050068",
       "geometry": {
         "type": "Point",
@@ -55,6 +78,32 @@
         "kmFromStart": 3.4,
         "offRouteMeters": 790,
         "locality": "Nakahechicho-Kawai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-michi-no-eki-nakahechi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.5949938,
+          33.8122204
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Michi-no-eki Kumano Kodo Nakahechi",
+        "nameLocalized": {
+          "ja": "道の駅 熊野古道中辺路"
+        },
+        "type": "supply",
+        "subtype": "vending_machine",
+        "checkedOn": "2026-12-27",
+        "source": "curated",
+        "stageIndex": 1,
+        "kmFromStart": 11.2,
+        "offRouteMeters": 30,
+        "locality": "Nakahechicho-Chikatsuyu"
       }
     },
     {
@@ -310,6 +359,29 @@
         "kmFromStart": 16.1,
         "offRouteMeters": 20,
         "locality": "Nakahechicho-Nonaka"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-hosshinmon-oji-machines",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7234915,
+          33.8613869
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-nakahechi",
+        "name": "Drinks machines at the Hosshinmon-oji bus stop",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "checkedOn": "2026-12-27",
+        "source": "curated",
+        "stageIndex": 3,
+        "kmFromStart": 28.8,
+        "offRouteMeters": 10,
+        "locality": "Hongucho-Mikoshi"
       }
     },
     {

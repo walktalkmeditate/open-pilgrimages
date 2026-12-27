@@ -291,3 +291,27 @@ test("cli: a MAJOR bump still allows a route to lose its ways package", () => {
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test("cli: a package-only route is read from its stage files, and a moved day fails", () => {
+  const { dir, run } = createTempRepo({ tag: false, walkable: true });
+  try {
+    const waysDir = join(dir, "routes", "camino-frances-winter", "ways");
+    mkdirSync(waysDir, { recursive: true });
+    const writeDay = (start: { lat: number; lon: number }) =>
+      writeFileSync(join(waysDir, "stage-00.json"), JSON.stringify({ stage: { start: { at: start }, end: { at: { lat: 42, lon: -1 } } } }));
+    writeDay({ lat: 43, lon: -1 });
+    writeFileSync(join(waysDir, "route.json"), "{}");
+    const git = (...args: string[]) => execFileSync("git", args, { cwd: dir, stdio: "pipe" });
+    git("add", "-A");
+    git("commit", "-q", "-m", "a winter road");
+    git("tag", "v1.0.0");
+    git("commit", "-q", "--allow-empty", "-m", "work after the release");
+    assert.match(run(), /unchanged since v1\.0\.0 for 2 walkable routes/);
+
+    writeDay({ lat: 43.01, lon: -1 });
+    writeFileSync(join(dir, "package.json"), JSON.stringify({ type: "module", version: "1.1.0" }));
+    assert.match(stderrOf(run), /camino-frances-winter: stage 1 \(index 0\)'s start moved 1112 m/);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});

@@ -12,6 +12,19 @@
   "description": {
     "en": "The low road over the Pyrenees from Saint-Jean-Pied-de-Port to Roncesvalles, through Arnéguy, Valcarlos (Luzaide) and the Ibañeta pass. It replaces the first stage of the Camino Francés from November 1 to March 31, when the high Napoléon route is closed, and can be walked all year."
   },
+  "wholeRoute": {
+    "id": "camino-frances-winter",
+    "replacesFirstStages": 1,
+    "months": [11, 12, 1, 2, 3],
+    "name": {
+      "en": "Camino Francés, winter road",
+      "es": "Camino Francés, por Valcarlos",
+      "fr": "Voie française, par Valcarlos"
+    },
+    "description": {
+      "en": "The Camino Francés from November 1 to March 31, when the high road over the Pyrenees is closed. The first day goes from Saint-Jean-Pied-de-Port to Roncesvalles by Valcarlos. From there to Santiago every stage is the same as on the Camino Francés. Beds known to shut for most of the winter are left out."
+    }
+  },
   "overview": {
     "distanceKm": 23.5,
     "distanceNote": "Measured along the walked line in OpenStreetMap, relation 3526652. The Pyrénées-Atlantiques département gives 22.9 km.",
@@ -20,6 +33,12 @@
       "max": 2,
       "typical": 1
     },
+    "bbox": [
+      -1.34,
+      43.0,
+      -1.23,
+      43.17
+    ],
     "topology": "linear",
     "direction": "south",
     "startPoint": {

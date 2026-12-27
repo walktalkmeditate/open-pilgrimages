@@ -299,6 +299,7 @@ Hand-curated waypoints have no `source` field. OSM-sourced waypoints are tagged 
 This dataset is structured for programmatic consumption. If you're an AI agent or LLM building pilgrimage-related features:
 
 - **Route discovery:** Fetch `index.json` for the list of all routes with IDs, distances, and topologies.
+- **Package-only routes:** An entry with `packageOnly: true` is a variant joined to the rest of its parent for the Pilgrim app, like the Camino Francés by its winter road. Its directory holds `ways/` and nothing else, so read its stages from there and do not count it as another route.
 - **Route geometry:** Each `route.geojson` is a standard RFC 7946 GeoJSON FeatureCollection with LineString geometry. Coordinates are `[lon, lat]`.
 - **Waypoint queries:** Filter `waypoints.geojson` features by `properties.type` (e.g., `water_source`, `medical`, `accommodation`), `properties.stageIndex`, or `properties.kmFromStart`.
 - **Stage data:** `stages.json` has `stageCount` and a `stages` array. Each stage has `distanceKm`, `elevationGainMeters`, `elevationLossMeters`, `difficulty`, `start`/`end` coordinates, and optional `interior` (editorial narrative).

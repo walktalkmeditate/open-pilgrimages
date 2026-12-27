@@ -238,13 +238,13 @@ function pageTarget(root: string, id: string): string {
 export function buildPilgrimagePages(root: string): string[] {
   const index = JSON.parse(readFileSync(join(root, "index.json"), "utf8")) as {
     pilgrimages?: PilgrimageEntry[];
-    routes: { id: string; name: Record<string, string>; distanceKm?: number }[];
+    routes: { id: string; name: Record<string, string>; distanceKm?: number; packageOnly?: true }[];
   };
   const written: string[] = [];
 
   for (const pilgrimage of index.pilgrimages ?? []) {
     const sections = pilgrimage.sections
-      .map((id) => index.routes.find((r) => r.id === id))
+      .map((id) => index.routes.find((r) => r.id === id && !r.packageOnly))
       .filter((r): r is NonNullable<typeof r> => r !== undefined);
     // A section that hasn't been measured yet and a section measured at
     // exactly 0 km are different facts; falling back to 0 would report the

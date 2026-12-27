@@ -3,6 +3,7 @@ import { join, relative } from "path";
 import { byCodepoint, resolveInvokedPath } from "./cli.js";
 import { primaryCountry, regionOf } from "./region.js";
 import { readPilgrimage, groupSections, type PilgrimageBlock } from "./pilgrimage.js";
+import { wholeRoutes } from "./routes.js";
 
 const ROOT = join(import.meta.dirname, "..");
 
@@ -33,6 +34,8 @@ export interface RouteEntry {
   variants?: VariantEntry[];
   ways?: WaysEntry;
   pilgrimage?: string;
+  /** Only `ways/` is there: the stages and places live with the route and the variant it is made of. */
+  packageOnly?: true;
 }
 
 /** What the app needs to size a download, and to say how curated it is. */
@@ -222,6 +225,15 @@ export function scanSections(routesDir: string, root: string): ScannedSection[] 
   // An index missing a section is worse than no index: consumers read it from
   // @main and would see the route quietly disappear from the catalog.
   if (failures.length > 0) throw new Error(failures.join("\n"));
+
+  for (const { id, name, dir, parentDir } of wholeRoutes(root)) {
+    const parent = sections.find(({ entry }) => entry.path === relative(root, parentDir));
+    const ways = waysEntry(dir);
+    if (!parent || !ways) continue;
+    const { variants: _, ...shared } = parent.entry;
+    const { distanceKm } = loadJson(join(dir, "ways", "route.json")) as { distanceKm: number };
+    sections.push({ ...parent, entry: { ...shared, id, name, distanceKm, path: relative(root, dir), ways, packageOnly: true }, declaredDistanceKm: distanceKm });
+  }
 
   return sections.sort((a, b) => byIdThenPath(a.entry, b.entry));
 }
