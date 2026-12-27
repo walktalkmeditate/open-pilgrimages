@@ -261,6 +261,24 @@
           "items": { "$ref": "#/$defs/AccommodationType" }
         },
         "accommodationNotes": { "$ref": "#/$defs/LocalizedString" },
+        "accommodationPrices": {
+          "type": "array",
+          "description": "What a night costs by kind of lodging, as a range across places that publish their price",
+          "items": {
+            "type": "object",
+            "required": ["kind", "per", "min", "max", "checkedOn", "sources"],
+            "properties": {
+              "kind": { "type": "string", "enum": ["public-albergue", "private-albergue", "double-room"] },
+              "per": { "type": "string", "enum": ["person", "room"] },
+              "min": { "type": "number", "minimum": 0 },
+              "max": { "type": "number", "minimum": 0 },
+              "notes": { "$ref": "#/$defs/LocalizedString" },
+              "checkedOn": { "type": "string", "format": "date" },
+              "sources": { "type": "array", "minItems": 1, "items": { "type": "string", "format": "uri" } }
+            },
+            "additionalProperties": false
+          }
+        },
         "currency": {
           "type": "string",
           "pattern": "^[A-Z]{3}$",
