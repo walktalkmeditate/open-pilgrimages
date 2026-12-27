@@ -22,10 +22,6 @@
       "hide": true,
       "note": "Albergue Turístico Salceda again, 27 m away"
     },
-    "node/3569889281": {
-      "hide": true,
-      "note": "Albergue International again, 88 m away"
-    },
     "node/10126258439": {
       "hide": true,
       "note": "Hostal Santiago again, 79 m away"
@@ -45,6 +41,20 @@
       },
       "sources": [
         "https://www.caminosantiagoburgos.com/albergues/"
+      ]
+    },
+    "node/3072081842": {
+      "hide": true,
+      "note": "Albergue Outeiro again, 215 m from where the albergue's own map puts it. node/14028494704 stands in the right place"
+    },
+    "node/14028494704": {
+      "set": {
+        "capacity": 60,
+        "host": "private",
+        "checkedOn": "2026-12-26"
+      },
+      "sources": [
+        "https://albergueouteiro.com"
       ]
     }
   },
