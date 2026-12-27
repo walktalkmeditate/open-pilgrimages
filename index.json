@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "release": "v1.16.2",
-  "generatedAt": "2026-12-27T20:44:12.962Z",
+  "generatedAt": "2026-12-27T21:19:40.806Z",
   "pilgrimages": [
     {
       "id": "camino-de-santiago",
@@ -101,9 +101,22 @@
       "tradition": "christian",
       "path": "routes/camino-frances",
       "pilgrimage": "camino-de-santiago",
+      "variants": [
+        {
+          "id": "valcarlos",
+          "name": {
+            "en": "Camino Francés via Valcarlos (winter road)",
+            "es": "Camino Francés por Valcarlos",
+            "fr": "Camino Francés par Valcarlos",
+            "eu": "Frantziar Bidea Luzaidetik"
+          },
+          "distanceKm": 23.5,
+          "path": "routes/camino-frances/variants/valcarlos"
+        }
+      ],
       "ways": {
         "stageCount": 33,
-        "bytes": 1043465,
+        "bytes": 1176622,
         "placesPerStage": 0.1,
         "sparse": true
       }
@@ -155,7 +168,7 @@
       "pilgrimage": "camino-de-santiago",
       "ways": {
         "stageCount": 34,
-        "bytes": 1382597,
+        "bytes": 1492220,
         "placesPerStage": 4.1,
         "sparse": false
       }
@@ -271,7 +284,7 @@
       "pilgrimage": "kumano-kodo",
       "ways": {
         "stageCount": 4,
-        "bytes": 80961,
+        "bytes": 81892,
         "placesPerStage": 0.8,
         "sparse": false
       }
@@ -291,7 +304,7 @@
       "pilgrimage": "kumano-kodo",
       "ways": {
         "stageCount": 4,
-        "bytes": 65116,
+        "bytes": 70128,
         "placesPerStage": 2.5,
         "sparse": false
       }
@@ -324,7 +337,7 @@
       "pilgrimage": "shikoku-88",
       "ways": {
         "stageCount": 5,
-        "bytes": 176126,
+        "bytes": 188121,
         "placesPerStage": 5,
         "sparse": false
       }
@@ -343,7 +356,7 @@
       "pilgrimage": "shikoku-88",
       "ways": {
         "stageCount": 14,
-        "bytes": 481013,
+        "bytes": 489973,
         "placesPerStage": 2.1,
         "sparse": false
       }
@@ -362,7 +375,7 @@
       "pilgrimage": "shikoku-88",
       "ways": {
         "stageCount": 6,
-        "bytes": 260450,
+        "bytes": 263469,
         "placesPerStage": 4.7,
         "sparse": false
       }
@@ -381,7 +394,7 @@
       "pilgrimage": "shikoku-88",
       "ways": {
         "stageCount": 15,
-        "bytes": 388403,
+        "bytes": 404918,
         "placesPerStage": 1.6,
         "sparse": false
       }
@@ -401,7 +414,7 @@
       "pilgrimage": "st-olav-ways",
       "ways": {
         "stageCount": 24,
-        "bytes": 709520,
+        "bytes": 721704,
         "placesPerStage": 1.8,
         "sparse": false
       }

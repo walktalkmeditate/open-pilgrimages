@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import type { Position } from "../ways/types.js";
 import {
-  addedLodging, applyCurated, buildLodgingQuery, cacheKey, fetchLodging, fetchSettlements, hostOf, listLodging,
+  addedLodging, applyCurated, buildLodgingQuery, cacheKey, fetchLodging, fetchSettlements, hostOf, inheritCurated, listLodging,
   mergeDuplicates, openMonths, placeAlong, sectionBoxes, sectionsFor, syncWaypoints, toLodging, walkBetween, type Lodging, type OsmElement,
 } from "./lodging.js";
 
@@ -550,4 +550,17 @@ test("a town whose name OSM has only in its own script can be given one a visito
   const settlements = [{ name: "長浜", kind: "town", coordinates: [0.01, 42] as Position }];
   const { places } = listLodging([element({})], settlements, LINE, STAGES, { localities: { 長浜: "Nagahama" } }, "test-route");
   assert.equal(places[0].properties.locality, "Nagahama");
+});
+
+test("a side route knows what was checked on its parent, and its own facts win", () => {
+  const added = (id: string, lon: number) => ({ id, name: id, subtype: "hostel", coordinates: [lon, 42] as Position, facts: {}, sources: [] });
+  const parent = {
+    places: { "node/1": { hide: true }, "node/2": { set: { capacity: 4 } } }, added: [added("in-the-shared-town", 0.01), added("a-hundred-km-on", 1.2)],
+    localities: { "町": "Machi" }, deadWebsites: ["https://dead.example/"], stretches: [{ after: "node/1", checkedOn: "2026-12-26", note: "", sources: [] }],
+  };
+  const own = { places: { "node/2": { set: { capacity: 6 } } }, added: [added("in-the-valley", 0.05)] };
+  const curated = inheritCurated(own, parent, LINE);
+  assert.deepEqual(curated.places, { "node/1": { hide: true }, "node/2": { set: { capacity: 6 } } });
+  assert.deepEqual(curated.added?.map(({ id }) => id), ["in-the-valley", "in-the-shared-town"]);
+  assert.deepEqual([curated.localities, curated.deadWebsites, curated.stretches], [{ "町": "Machi" }, ["https://dead.example/"], undefined]);
 });

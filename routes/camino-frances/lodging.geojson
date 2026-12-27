@@ -1360,9 +1360,11 @@
           "phone": "+34948760000",
           "url": "https://alberguederoncesvalles.com/"
         },
-        "hours": "Mar-Oct: 13:00-22:00",
+        "hours": "Jan-Dec",
         "seasonalAvailability": {
           "openMonths": [
+            1,
+            2,
             3,
             4,
             5,
@@ -1370,13 +1372,16 @@
             7,
             8,
             9,
-            10
+            10,
+            11,
+            12
           ]
         },
         "amenities": [
           "wifi",
           "kitchen"
         ],
+        "notice": "From November to March it moves to a smaller building with 34 beds. Book ahead, and arrive before ten at night.",
         "checkedOn": "2026-12-27",
         "stageIndex": 1,
         "kmFromStart": 24.2,

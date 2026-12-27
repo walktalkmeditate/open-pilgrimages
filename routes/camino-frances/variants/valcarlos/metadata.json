@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "valcarlos",
+  "parentRouteId": "camino-frances",
+  "lastUpdated": "2026-12-27T00:00:00Z",
+  "name": {
+    "en": "Camino Francés via Valcarlos (winter road)",
+    "es": "Camino Francés por Valcarlos",
+    "fr": "Camino Francés par Valcarlos",
+    "eu": "Frantziar Bidea Luzaidetik"
+  },
+  "description": {
+    "en": "The low road over the Pyrenees from Saint-Jean-Pied-de-Port to Roncesvalles, through Arnéguy, Valcarlos (Luzaide) and the Ibañeta pass. It replaces the first stage of the Camino Francés from November 1 to March 31, when the high Napoléon route is closed, and can be walked all year."
+  },
+  "overview": {
+    "distanceKm": 23.5,
+    "distanceNote": "Measured along the walked line in OpenStreetMap, relation 3526652. The Pyrénées-Atlantiques département gives 22.9 km.",
+    "estimatedDays": {
+      "min": 1,
+      "max": 2,
+      "typical": 1
+    },
+    "topology": "linear",
+    "direction": "south",
+    "startPoint": {
+      "name": {
+        "en": "Saint-Jean-Pied-de-Port",
+        "fr": "Saint-Jean-Pied-de-Port",
+        "eu": "Donibane Garazi"
+      },
+      "coordinates": [
+        -1.236,
+        43.163,
+        172
+      ]
+    },
+    "endPoint": {
+      "name": {
+        "en": "Roncesvalles",
+        "es": "Roncesvalles",
+        "eu": "Orreaga"
+      },
+      "coordinates": [
+        -1.319,
+        43.01,
+        945
+      ]
+    },
+    "elevationRange": {
+      "minMeters": 170,
+      "maxMeters": 1060,
+      "totalAscentMeters": 1060,
+      "totalDescentMeters": 260,
+      "elevationNote": "Sampled from SRTM 30 m at every vertex of the walked line, with a 20 m hysteresis threshold, rounded to the nearest 10 m. The Pyrénées-Atlantiques département gives 1,037 m up and 231 m down."
+    },
+    "hoursNote": {
+      "en": "Naismith at two paces: 5 km/h and 600 m of climb an hour for the shorter time, 3.5 km/h and 500 m for the longer, in whole hours. The Pyrénées-Atlantiques département gives 7 hours."
+    },
+    "difficulty": "hard",
+    "terrainTypes": [
+      "paved",
+      "forest",
+      "mountain"
+    ],
+    "bestMonths": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "countries": [
+      "FR",
+      "ES"
+    ]
+  },
+  "tradition": {
+    "type": "christian",
+    "primaryFaith": "Roman Catholic",
+    "saint": {
+      "en": "Saint James the Great"
+    },
+    "origin": {
+      "en": "The twelfth-century pilgrims' guide in the Codex Calixtinus names this valley for Charlemagne, who is said to have camped here with his army, and says that many pilgrims to Santiago took it because they did not want to climb the mountain."
+    }
+  },
+  "logistics": {
+    "seasonalAvailability": {
+      "openMonths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "notes": {
+        "en": "The only way to Roncesvalles from November 1 to March 31. Navarra's Director General of the Interior closes the high route for those months and makes this one obligatory, by a resolution issued each autumn. In winter 2026-2027 it is 7001E/2026 of October 5."
+      }
+    },
+    "accommodationNotes": {
+      "en": "Most of the beds between Saint-Jean and Roncesvalles are in Valcarlos, 12 km before the end of the day, and there are none after it. Its municipal albergue opens all year. In winter the Collegiate albergue in Roncesvalles moves to a smaller building with 34 beds, so book it."
+    }
+  },
+  "provenance": {
+    "sources": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/relation/3526652",
+        "license": "ODbL-1.0",
+        "dataTypes": [
+          "geometry",
+          "lodging",
+          "services"
+        ],
+        "accessDate": "2026-12-27"
+      },
+      {
+        "name": "NASA SRTM 1 arc-second, through OpenTopoData",
+        "url": "https://www.opentopodata.org/datasets/srtm/",
+        "license": "Public domain",
+        "dataTypes": [
+          "elevation"
+        ],
+        "accessDate": "2026-12-27"
+      },
+      {
+        "name": "Gobierno de Navarra, Resolución 7001E/2026",
+        "url": "https://www.amcsantiago.com/wp-content/uploads/2026/10/Camino-de-Stgo-Resolucion_01_7001E-2026.pdf",
+        "license": "Facts only",
+        "dataTypes": [
+          "logistics"
+        ],
+        "accessDate": "2026-12-27",
+        "notes": "The winter closure of the high route. Read from the signed copy a pilgrim association hosts."
+      },
+      {
+        "name": "Les Amis du Chemin de Saint-Jacques, Pyrénées-Atlantiques",
+        "url": "https://www.compostelle.fr/actualites/article/la-section-st-jean-pied-de-port-roncevaux-fermee-le-1er-novembre",
+        "license": "Facts only",
+        "dataTypes": [
+          "logistics"
+        ],
+        "accessDate": "2026-12-27"
+      },
+      {
+        "name": "Ayuntamiento de Luzaide/Valcarlos",
+        "url": "https://luzaide-valcarlos.net/es/",
+        "license": "Facts only",
+        "dataTypes": [
+          "logistics"
+        ],
+        "accessDate": "2026-12-27"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "walk · talk · meditate",
+        "role": "initial_author",
+        "url": "https://github.com/walktalkmeditate"
+      }
+    ],
+    "license": "ODbL-1.0"
+  },
+  "osm": {
+    "relations": [
+      3526652
+    ]
+  }
+}

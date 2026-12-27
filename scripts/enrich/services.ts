@@ -4,7 +4,8 @@ import { byCodepoint, resolveInvokedPath } from "../cli.js";
 import { cumulativeMeters, haversineMeters, lineLengthMeters, projectOnLine, type AnchoredStage } from "../ways/geo.js";
 import type { Position } from "../ways/types.js";
 import {
-  cacheKey, fetchSettlements, MAX_OFF_ROUTE_METERS, nameOf, overpassQuery, phoneOf, placeAlong, positionOf, readWalk, SAME_PLACE_METERS,
+  cacheKey, fetchSettlements, MAX_OFF_ROUTE_METERS, nameOf, overpassQuery, phoneOf, placeAlong, positionOf, readableTowns,
+  readCurated, readWalk, SAME_PLACE_METERS,
   sectionBoxes, sectionsFor, type Box, type OsmElement, type Settlement,
 } from "./lodging.js";
 import { extractNameLocalized, queryOverpass } from "./osm.js";
@@ -172,7 +173,7 @@ async function main() {
   const query = buildServicesQuery(boxes);
   const { elements } = await queryOverpass(query, cacheKey(`services-${name}`, query)) as { elements: OsmElement[] };
   const settlements = await fetchSettlements(line, name, queryOverpass, overview.countries);
-  const services = listServices(elements, settlements, line, stages, routeId, overview.countries);
+  const services = listServices(elements, readableTowns(settlements, readCurated(routeDir)), line, stages, routeId, overview.countries);
 
   writeFileSync(join(routeDir, "services.geojson"), JSON.stringify({ type: "FeatureCollection", features: services }, null, 2) + "\n");
   if (existsSync(join(routeDir, "waypoints.geojson"))) {

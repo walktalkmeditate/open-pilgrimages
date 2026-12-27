@@ -514,6 +514,10 @@ export function applyCurated(
   };
 }
 
+export function readableTowns(settlements: Settlement[], { localities = {} }: CuratedLodging): Settlement[] {
+  return settlements.map((town) => ({ ...town, name: localities[town.name] ?? town.name }));
+}
+
 /** Hidden places leave and checked facts arrive before any merge, so a merge can undo neither. */
 export function listLodging(
   elements: OsmElement[],
@@ -531,8 +535,7 @@ export function listLodging(
     ...added.map(({ id }) => id),
     ...places.filter(({ properties }) => curated.places?.[properties.osmId ?? ""]?.set).map(({ id }) => id),
   ]);
-  const readable = settlements.map((town) => ({ ...town, name: curated.localities?.[town.name] ?? town.name }));
-  const listed = mergeDuplicates(placeAlong([...added, ...places], line, stages, readable), checkedIds);
+  const listed = mergeDuplicates(placeAlong([...added, ...places], line, stages, readableTowns(settlements, curated)), checkedIds);
   listed.sort((a, b) => a.properties.kmFromStart! - b.properties.kmFromStart! || byCodepoint(a.id, b.id));
   for (const { after, checkedOn } of curated.stretches ?? []) {
     const last = listed.find(({ id, properties }) => properties.osmId === after || id === `lodging-${after}`);
@@ -615,13 +618,35 @@ export function readWalk(path: string) {
   return { routeDir, read, line, stages: read("stages.json").stages as Array<AnchoredStage & { index: number }> };
 }
 
+/**
+ * A side route leaves from a town its parent already checked. Without the parent's facts it would list that town's
+ * closed doors again. A stretch with no bed belongs to one line, so those stay behind.
+ */
+export function inheritCurated(own: CuratedLodging, parent: CuratedLodging, line: Position[]): CuratedLodging {
+  const cumulative = cumulativeMeters(line);
+  const isNear = ({ coordinates }: { coordinates: Position }) => projectOnLine(line, cumulative, coordinates).offLineMeters <= MAX_OFF_ROUTE_METERS;
+  return {
+    ...own,
+    places: { ...parent.places, ...own.places },
+    added: [...(own.added ?? []), ...(parent.added ?? []).filter(isNear)],
+    localities: { ...parent.localities, ...own.localities },
+    deadWebsites: [...(own.deadWebsites ?? []), ...(parent.deadWebsites ?? [])],
+  };
+}
+
+export function readCurated(dir: string): CuratedLodging {
+  const file = join(dir, "lodging.curated.json");
+  return existsSync(file) ? JSON.parse(readFileSync(file, "utf-8")) : {};
+}
+
 async function main() {
   const path = process.argv[2];
   if (!path) throw new Error("Usage: npm run build-lodging <route-id>, or <route-id>/variants/<variant-id>");
 
   const { routeDir, read, line, stages } = readWalk(path);
-  const { id: routeId, overview } = read("metadata.json");
-  const curated: CuratedLodging = existsSync(join(routeDir, "lodging.curated.json")) ? read("lodging.curated.json") : {};
+  const { id: routeId, parentRouteId, overview } = read("metadata.json");
+  const own = readCurated(routeDir);
+  const curated = parentRouteId ? inheritCurated(own, readCurated(join(ROOT, "routes", parentRouteId)), line) : own;
 
   const settlements = await fetchSettlements(line, path.replaceAll("/", "-"), queryOverpass, overview.countries);
   const elements = await fetchLodging(line, path.replaceAll("/", "-"));
@@ -646,7 +671,8 @@ async function main() {
     `${path}: ${places.length} places to stay, from ${elements.length} OSM elements, along ` +
     `${(lineLengthMeters(line) / 1000).toFixed(0)} km (stages say ${declaredKm.toFixed(0)})`,
   );
-  for (const osmId of unmatched) console.warn(`  ⚠ ${osmId} is hand-checked but OSM no longer lists it as open`);
+  const ownIds = new Set([...Object.keys(own.places ?? {}), ...(own.stretches ?? []).map(({ after }) => after)]);
+  for (const osmId of unmatched.filter((id) => ownIds.has(id))) console.warn(`  ⚠ ${osmId} is hand-checked but OSM no longer lists it as open`);
 }
 
 if (import.meta.filename === resolveInvokedPath(process.argv[1])) {

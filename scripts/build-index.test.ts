@@ -124,7 +124,8 @@ test("attaches variants only to routes that have them", () => {
   // The Iseji was promoted from a kumano-kodo-nakahechi variant to its own
   // section (spec §4.3) — nakahechi carries no variants of its own now.
   assert.equal(byId.get("kumano-kodo-nakahechi")!.variants, undefined);
-  assert.equal(byId.get("camino-frances")!.variants, undefined);
+  assert.equal(byId.get("camino-primitivo")!.variants, undefined);
+  assert.deepEqual(byId.get("camino-frances")!.variants!.map((v) => v.id), ["valcarlos"]);
 });
 
 test("resolves paths relative to the repo root", () => {

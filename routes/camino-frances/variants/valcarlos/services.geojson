@@ -1,0 +1,1944 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "service-node10742067229",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2377825,
+          43.1627285
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Les pizzas d'Aitatxi",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/10742067229",
+        "hours": "24/7",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 60,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12311499820",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.233377,
+          43.1671295
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Caisse d'Épargne",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/12311499820",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 610,
+        "locality": "Lauribar"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12643034464",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2363546,
+          43.1641754
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Lily Woks and Sushis",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/12643034464",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 210,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13081427240",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2403634,
+          43.1632812
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Okabe",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/13081427240",
+        "contact": {
+          "phone": "+33559371014"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 270,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13907677901",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2406755,
+          43.1632607
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Damico's",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/13907677901",
+        "hours": "Tu-Su 11:45-14:00, 18:30-22:00",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 300,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1678352436",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2334483,
+          43.165839
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Banque Populaire",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1678352436",
+        "hours": "Tu-We 09:00-12:30,13:45-18:00; Th 09:00-12:30,14:45-18:00; Fr 09:00-12:30,13:45-18:00; Sa 09:00-12:30",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 490,
+        "locality": "Lauribar"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2131448815",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2346187,
+          43.1636509
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/2131448815",
+        "hours": "24/7",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 250,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2351129596",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2370943,
+          43.1625261
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/2351129596",
+        "hours": "24/7",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 20,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3398124325",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2371828,
+          43.1637191
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Arreguy Olaizola",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/3398124325",
+        "nameLocalized": {
+          "fr": "Pharmacie Arreguy Olaizola"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 150,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3398130453",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2376849,
+          43.1628032
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Amatto",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/3398130453",
+        "nameLocalized": {
+          "eu": "Amatto"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 60,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3697213253",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2370106,
+          43.1638789
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Ziripot",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/3697213253",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 170,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3697221796",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2381198,
+          43.1640195
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Crédit Agricole",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/3697221796",
+        "hours": "Mo 09:00-12:20,13:30-17:30; Tu-Fr 09:00-12:30,13:30-18:00; Sa 08:30-13:00",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 200,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4140983266",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2337478,
+          43.1671774
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Pharmacie Nafarroa Farmazia",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/4140983266",
+        "nameLocalized": {
+          "eu": "Nafarroa botika",
+          "fr": "Pharmacie Nafarroa"
+        },
+        "hours": "Mo-Fr 08:50-12:15,13:50-19:15; Sa 08:50-12:15",
+        "contact": {
+          "phone": "+33559370136"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 600,
+        "locality": "Lauribar"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4434073795",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2373897,
+          43.1668314
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Alimentation Paris",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/4434073795",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 490,
+        "locality": "Uganga"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4947440908",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2355595,
+          43.1634218
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Le Kawa",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/4947440908",
+        "hours": "Mo-Fr 14:00-18:00",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 180,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5051856021",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2365236,
+          43.1637669
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Pizza One Garaxi",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/5051856021",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 160,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5051858157",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.236687,
+          43.1640407
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Bar du Trinquet",
+        "type": "food",
+        "subtype": "bar",
+        "source": "osm",
+        "osmId": "node/5051858157",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 190,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5209321424",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2362686,
+          43.163089
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Comme a la maison",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/5209321424",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 110,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5209321427",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2374651,
+          43.1628144
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Paxkal Oillarburu",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/5209321427",
+        "nameLocalized": {
+          "eu": "Paxkal Oillarburu"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 50,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node6618672847",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2374686,
+          43.1620017
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Aguerria",
+        "type": "supply",
+        "subtype": "deli",
+        "source": "osm",
+        "osmId": "node/6618672847",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 0,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node8725492469",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2372783,
+          43.1624219
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Kuka",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/8725492469",
+        "nameLocalized": {
+          "eu": "Kuka krepategia",
+          "fr": "Kuka"
+        },
+        "hours": "Mo-Su 11:00-21:30",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 10,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node8727491091",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2377039,
+          43.1633521
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Restaurant Les Pyrénées",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/8727491091",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 110,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node8727756406",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2368612,
+          43.1634767
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "La Vieille Auberge - Chez Dédé",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/8727756406",
+        "nameLocalized": {
+          "eu": "La Vieille Auberge - Chez Dédé",
+          "fr": "Restaurant La Vieille Auberge - Chez Dédé"
+        },
+        "hours": "Seasonal",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 120,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node8727800395",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2365229,
+          43.1631213
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Ramuntcho",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/8727800395",
+        "nameLocalized": {
+          "eu": "Ramuntcho jatetxtea",
+          "fr": "Restaurant Ramuntcho"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 100,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node8727812184",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2370898,
+          43.1627523
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Hurrup eta Klik",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/8727812184",
+        "nameLocalized": {
+          "eu": "Hurrup eta Klik sagardotegia",
+          "fr": "Restaurant Cidrerie Hurrup eta Klik"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 40,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node8727835232",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2368489,
+          43.1629177
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Le Chat Perché",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/8727835232",
+        "nameLocalized": {
+          "eu": "Le Chat Perché jatetxea",
+          "fr": "Le Chat Perché"
+        },
+        "hours": "Tu-Su 12:00-14:00,19:00-20:45",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 70,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node8898716217",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2380074,
+          43.1626976
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Le Relais de la Nive",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/8898716217",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 70,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9023161840",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.237222,
+          43.1625235
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Les récoltes du monde",
+        "type": "supply",
+        "subtype": "deli",
+        "source": "osm",
+        "osmId": "node/9023161840",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 10,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9158376143",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.237804,
+          43.1633087
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Chez Luis",
+        "type": "food",
+        "subtype": "bar",
+        "source": "osm",
+        "osmId": "node/9158376143",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 110,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9167586978",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2374925,
+          43.1625119
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Etxea",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/9167586978",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 30,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way64594552",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.231895,
+          43.166463
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Carrefour Market",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/64594552",
+        "hours": "Mo-Sa 08:30-20:00; Su 08:00-13:00",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 630,
+        "locality": "Lauribar"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way82982083",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2287028,
+          43.1682711
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Intermarché",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/82982083",
+        "hours": "Mo-Sa 09:00-19:30",
+        "stageIndex": 0,
+        "kmFromStart": 0,
+        "offRouteMeters": 950,
+        "locality": "Ispoure"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10802574265",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.240364,
+          43.1627885
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Pizza K",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/10802574265",
+        "hours": "Mo-Tu,Fr-Su 18:00-22:00; We 19:00-22:00",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 250,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10802611276",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2404249,
+          43.1628333
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Kantina",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/10802611276",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 260,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11089034234",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.238972,
+          43.1618338
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/11089034234",
+        "hours": "24/7",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 110,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12292314379",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2401033,
+          43.1627026
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/12292314379",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 230,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12782842251",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2377507,
+          43.1613163
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Gurmantia'K",
+        "type": "supply",
+        "subtype": "deli",
+        "source": "osm",
+        "osmId": "node/12782842251",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 10,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2950581892",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.237749,
+          43.1615164
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Le Relais des Mousquetaires",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/2950581892",
+        "hours": "Mo, We-Sa 09:00-12:30, 15:30-19:15",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 0,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3351832510",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2386387,
+          43.1622966
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Café Ttipia",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/3351832510",
+        "hours": "Mo-Su 11:30-23:00; Tu 11:30-16:00; We off",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 100,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3351941947",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2388935,
+          43.1621127
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Café de la Paix",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/3351941947",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 120,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3780979403",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2387873,
+          43.1617102
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Le Navarre",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/3780979403",
+        "nameLocalized": {
+          "eu": "Le Navarre kafetegia",
+          "fr": "Le Navarre"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 90,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4795897783",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2392681,
+          43.1624835
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Café des Remparts",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/4795897783",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 160,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4795897975",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2401371,
+          43.1627977
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "CIC",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/4795897975",
+        "hours": "Tu 08:45-12:30,13:30-18:00; Th 08:45-12:30,13:30-18:00",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 240,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node6749392170",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2391232,
+          43.1617694
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/6749392170",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 120,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node6815261020",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2378363,
+          43.1614058
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "L'étape gourmande",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "node/6815261020",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 10,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7232644886",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2385208,
+          43.1619957
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Michel Inchauspé",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/7232644886",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 80,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7232646286",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2381237,
+          43.1615916
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "SG",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/7232646286",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 40,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9189943775",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2376029,
+          43.1618031
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Relai des Mousquetaires",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/9189943775",
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 10,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10742081968",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2389888,
+          43.161066
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Zuharpeta",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/10742081968",
+        "stageIndex": 0,
+        "kmFromStart": 0.2,
+        "offRouteMeters": 80,
+        "locality": "Larroinea"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4947441453",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.238148,
+          43.1608768
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Ogitegia",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "node/4947441453",
+        "nameLocalized": {
+          "fr": "Ogitegia"
+        },
+        "hours": "Mo, We-Su 06:00-13:30; Mo, We-Su 16:00-19:30",
+        "stageIndex": 0,
+        "kmFromStart": 0.2,
+        "offRouteMeters": 10,
+        "locality": "Larroinea"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7232636987",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2389551,
+          43.1611456
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Eztika",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/7232636987",
+        "hours": "Mo 09:00-13:00; Tu-Sa 09:00-13:00, 15:00-19:00",
+        "stageIndex": 0,
+        "kmFromStart": 0.2,
+        "offRouteMeters": 80,
+        "locality": "Larroinea"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7232637085",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2388227,
+          43.1613492
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Labeak",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "node/7232637085",
+        "hours": "Mo-Sa 07:00-19:00; Su 07:00-12:45",
+        "stageIndex": 0,
+        "kmFromStart": 0.2,
+        "offRouteMeters": 80,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4530847127",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2382759,
+          43.1603249
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/4530847127",
+        "stageIndex": 0,
+        "kmFromStart": 0.3,
+        "offRouteMeters": 10,
+        "locality": "Larroinea"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node8749819417",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.238943,
+          43.1591115
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/8749819417",
+        "stageIndex": 0,
+        "kmFromStart": 0.3,
+        "offRouteMeters": 50,
+        "locality": "Larroinea"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7232506785",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2400482,
+          43.161371
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Le chaudron",
+        "type": "food",
+        "subtype": "bar",
+        "source": "osm",
+        "osmId": "node/7232506785",
+        "stageIndex": 0,
+        "kmFromStart": 0.5,
+        "offRouteMeters": 130,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9169627033",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2401511,
+          43.1620591
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Kukibatx Kafe",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "node/9169627033",
+        "hours": "We-Su 19:00-21:30",
+        "stageIndex": 0,
+        "kmFromStart": 0.5,
+        "offRouteMeters": 200,
+        "locality": "Saint-Jean-Pied-de-Port"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9899614779",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2439159,
+          43.1652699
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Janogia",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "node/9899614779",
+        "stageIndex": 0,
+        "kmFromStart": 0.6,
+        "offRouteMeters": 560,
+        "locality": "Mougnouenia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way71260427",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2425273,
+          43.1648435
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Lidl",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/71260427",
+        "hours": "Mo-Sa 08:30-20:00; Su 08:30-12:15",
+        "stageIndex": 0,
+        "kmFromStart": 0.6,
+        "offRouteMeters": 490,
+        "locality": "Mougnouenia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7526775878",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2708524,
+          43.1174452
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Benta Biok",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/7526775878",
+        "stageIndex": 0,
+        "kmFromStart": 6.9,
+        "offRouteMeters": 20,
+        "locality": "Pertole"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4054671230",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2708082,
+          43.1170096
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Benta Peio",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/4054671230",
+        "hours": "Mo-Fr 08:30-19:00; Sa,Su,PH 08:30-19:30",
+        "stageIndex": 0,
+        "kmFromStart": 7,
+        "offRouteMeters": 20,
+        "locality": "Pertole"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7793419502",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2714611,
+          43.1171167
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Venta BIOK",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/7793419502",
+        "stageIndex": 0,
+        "kmFromStart": 7,
+        "offRouteMeters": 30,
+        "locality": "Pertole"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way82846068",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2799154,
+          43.1104247
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "way/82846068",
+        "stageIndex": 0,
+        "kmFromStart": 8,
+        "offRouteMeters": 50,
+        "locality": "Arnéguy"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4432613092",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2810597,
+          43.110366
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Xaindu",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/4432613092",
+        "stageIndex": 0,
+        "kmFromStart": 8.1,
+        "offRouteMeters": 10,
+        "locality": "Arnéguy"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3370095410",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2829726,
+          43.1088223
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/3370095410",
+        "stageIndex": 0,
+        "kmFromStart": 8.4,
+        "offRouteMeters": 30,
+        "locality": "Arnéguy"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3370095411",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2827072,
+          43.1088556
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Venta Española",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/3370095411",
+        "stageIndex": 0,
+        "kmFromStart": 8.4,
+        "offRouteMeters": 10,
+        "locality": "Arnéguy"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3370154968",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3011481,
+          43.0931284
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/3370154968",
+        "stageIndex": 0,
+        "kmFromStart": 11.3,
+        "offRouteMeters": 110,
+        "locality": "Luzaide / Valcarlos"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3370161581",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3019338,
+          43.0930994
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Benta Ardandegia",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/3370161581",
+        "hours": "Mo-Su 08:00-22:00",
+        "stageIndex": 0,
+        "kmFromStart": 11.3,
+        "offRouteMeters": 120,
+        "locality": "Luzaide / Valcarlos"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3910723215",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3019836,
+          43.0926726
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Caixabank",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/3910723215",
+        "stageIndex": 0,
+        "kmFromStart": 11.3,
+        "offRouteMeters": 90,
+        "locality": "Luzaide / Valcarlos"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13096964064",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.302558,
+          43.0915953
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Ardi Beltza",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/13096964064",
+        "hours": "Mo-Su 08:00-22:00",
+        "stageIndex": 0,
+        "kmFromStart": 11.5,
+        "offRouteMeters": 20,
+        "locality": "Luzaide / Valcarlos"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3370142003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3024749,
+          43.0918672
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/3370142003",
+        "stageIndex": 0,
+        "kmFromStart": 11.5,
+        "offRouteMeters": 10,
+        "locality": "Luzaide / Valcarlos"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3370154956",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3023645,
+          43.092105
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/3370154956",
+        "stageIndex": 0,
+        "kmFromStart": 11.5,
+        "offRouteMeters": 30,
+        "locality": "Luzaide / Valcarlos"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3370157816",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3024074,
+          43.0921598
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/3370157816",
+        "stageIndex": 0,
+        "kmFromStart": 11.5,
+        "offRouteMeters": 40,
+        "locality": "Luzaide / Valcarlos"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13096964063",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3029997,
+          43.0916421
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "El rincón de Karrikaburu",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/13096964063",
+        "stageIndex": 0,
+        "kmFromStart": 11.6,
+        "offRouteMeters": 10,
+        "locality": "Luzaide / Valcarlos"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4984230321",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3033311,
+          43.0910963
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Azkena",
+        "type": "food",
+        "subtype": "bar",
+        "source": "osm",
+        "osmId": "node/4984230321",
+        "stageIndex": 0,
+        "kmFromStart": 11.7,
+        "offRouteMeters": 10,
+        "locality": "Luzaide / Valcarlos"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5963559833",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3067667,
+          43.0672338
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/5963559833",
+        "stageIndex": 0,
+        "kmFromStart": 14.8,
+        "offRouteMeters": 160,
+        "locality": "Gañecoleta"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4984656415",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3334337,
+          43.028862
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/4984656415",
+        "stageIndex": 0,
+        "kmFromStart": 20.5,
+        "offRouteMeters": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5002920741",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3195722,
+          43.0125463
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Apez Iturria",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/5002920741",
+        "stageIndex": 0,
+        "kmFromStart": 23.2,
+        "offRouteMeters": 90,
+        "locality": "Orreaga / Roncesvalles"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4883632854",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.320694,
+          43.0093587
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Casa Sabina",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/4883632854",
+        "stageIndex": 0,
+        "kmFromStart": 23.5,
+        "offRouteMeters": 160,
+        "locality": "Orreaga / Roncesvalles"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node535186152",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3193049,
+          43.0080064
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/535186152",
+        "stageIndex": 0,
+        "kmFromStart": 23.5,
+        "offRouteMeters": 220,
+        "locality": "Orreaga / Roncesvalles"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9248850929",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3198344,
+          43.0100011
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/9248850929",
+        "stageIndex": 0,
+        "kmFromStart": 23.5,
+        "offRouteMeters": 70,
+        "locality": "Orreaga / Roncesvalles"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node959121600",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3214401,
+          43.0084594
+        ]
+      },
+      "properties": {
+        "routeId": "valcarlos",
+        "name": "Andre Mariaren iturria",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/959121600",
+        "nameLocalized": {
+          "es": "Fuente de la Virgen",
+          "eu": "Andre Mariaren iturria",
+          "fr": "Fontaine de la Vierge"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 23.5,
+        "offRouteMeters": 260,
+        "locality": "Orreaga / Roncesvalles"
+      }
+    }
+  ]
+}
