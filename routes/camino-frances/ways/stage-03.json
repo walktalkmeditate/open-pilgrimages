@@ -970,13 +970,13 @@
     },
     {
       "id": "wp-puente-la-reina",
-      "frac": 0.9999103661340175,
+      "frac": 0.999910366,
       "kind": "waypoint",
       "label": "Puente la Reina",
       "icon": "seal",
       "at": {
-        "lat": 42.672376129978964,
-        "lon": -1.8131722362781675
+        "lat": 42.67237613,
+        "lon": -1.813172236
       },
       "pin": {
         "lat": 42.672,
@@ -991,7 +991,7 @@
   ],
   "marks": [
     {
-      "id": "wp-osm-accommodation-node3646396991",
+      "id": "lodging-node3646396991",
       "kind": "bed",
       "name": "Hostal Arriazu",
       "at": {
@@ -1000,6 +1000,39 @@
       },
       "frac": 0,
       "offLineMeters": 210.4
+    },
+    {
+      "id": "service-node1371615872",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.815599,
+        "lon": -1.643801
+      },
+      "frac": 0,
+      "offLineMeters": 283.9
+    },
+    {
+      "id": "service-node799249323",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.816375,
+        "lon": -1.643062
+      },
+      "frac": 0,
+      "offLineMeters": 216.9
+    },
+    {
+      "id": "service-node807344181",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.817123,
+        "lon": -1.643343
+      },
+      "frac": 0,
+      "offLineMeters": 132.8
     },
     {
       "id": "wp-osm-food-node4866486706",
@@ -1024,28 +1057,6 @@
       "offLineMeters": 198.4
     },
     {
-      "id": "wp-osm-water_source-node1371615872",
-      "kind": "water",
-      "name": "Unnamed",
-      "at": {
-        "lat": 42.815599,
-        "lon": -1.643801
-      },
-      "frac": 0,
-      "offLineMeters": 283.9
-    },
-    {
-      "id": "wp-osm-water_source-node799249323",
-      "kind": "water",
-      "name": "Unnamed",
-      "at": {
-        "lat": 42.816375,
-        "lon": -1.643062
-      },
-      "frac": 0,
-      "offLineMeters": 216.9
-    },
-    {
       "id": "wp-osm-food-node13003952801",
       "kind": "food",
       "name": "Cafetería La Belena",
@@ -1053,18 +1064,18 @@
         "lat": 42.818343,
         "lon": -1.644755
       },
-      "frac": 0.0020613197946179156,
+      "frac": 0.00206132,
       "offLineMeters": 10
     },
     {
-      "id": "wp-osm-water_source-node819450738",
+      "id": "service-node819450738",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.818863,
         "lon": -1.644717
       },
-      "frac": 0.002612018500081579,
+      "frac": 0.002612019,
       "offLineMeters": 66.3
     },
     {
@@ -1075,7 +1086,7 @@
         "lat": 42.819728,
         "lon": -1.645811
       },
-      "frac": 0.0032096937613723623,
+      "frac": 0.003209694,
       "offLineMeters": 166.2
     },
     {
@@ -1086,7 +1097,7 @@
         "lat": 42.818982,
         "lon": -1.645575
       },
-      "frac": 0.003472564186559806,
+      "frac": 0.003472564,
       "offLineMeters": 82
     },
     {
@@ -1097,29 +1108,62 @@
         "lat": 42.818478,
         "lon": -1.645373
       },
-      "frac": 0.0037563197067659857,
+      "frac": 0.00375632,
       "offLineMeters": 24
     },
     {
-      "id": "wp-osm-accommodation-node3646409793",
+      "id": "lodging-way1412136430",
+      "kind": "bed",
+      "name": "Hotel Maisonnave",
+      "at": {
+        "lat": 42.817454,
+        "lon": -1.64517
+      },
+      "frac": 0.004985446,
+      "offLineMeters": 87.3
+    },
+    {
+      "id": "lodging-node13727484486",
+      "kind": "bed",
+      "name": "Pension Escaray",
+      "at": {
+        "lat": 42.81724,
+        "lon": -1.645303
+      },
+      "frac": 0.005794067,
+      "offLineMeters": 104.9
+    },
+    {
+      "id": "lodging-way1431941947",
+      "kind": "bed",
+      "name": "Soroeta Ostatua",
+      "at": {
+        "lat": 42.818914,
+        "lon": -1.646531
+      },
+      "frac": 0.006607499,
+      "offLineMeters": 105.6
+    },
+    {
+      "id": "lodging-node3646409793",
       "kind": "bed",
       "name": "Hotel Castillo de Javier",
       "at": {
         "lat": 42.816179,
         "lon": -1.644965
       },
-      "frac": 0.006665697774751912,
+      "frac": 0.006665698,
       "offLineMeters": 224.3
     },
     {
-      "id": "wp-osm-water_source-node5225614428",
+      "id": "service-node5225614428",
       "kind": "water",
       "name": "Fuente de Neptuno Niño",
       "at": {
         "lat": 42.816767,
         "lon": -1.645443
       },
-      "frac": 0.007099477218652876,
+      "frac": 0.007099477,
       "offLineMeters": 148.9
     },
     {
@@ -1130,7 +1174,7 @@
         "lat": 42.81904,
         "lon": -1.646788
       },
-      "frac": 0.007188944015502157,
+      "frac": 0.007188944,
       "offLineMeters": 126.7
     },
     {
@@ -1141,7 +1185,7 @@
         "lat": 42.817972,
         "lon": -1.646477
       },
-      "frac": 0.008154959711866154,
+      "frac": 0.00815496,
       "offLineMeters": 7.4
     },
     {
@@ -1152,7 +1196,7 @@
         "lat": 42.815666,
         "lon": -1.645393
       },
-      "frac": 0.008948836736252025,
+      "frac": 0.008948837,
       "offLineMeters": 263.1
     },
     {
@@ -1163,18 +1207,29 @@
         "lat": 42.816073,
         "lon": -1.645698
       },
-      "frac": 0.009168404913095377,
+      "frac": 0.009168405,
       "offLineMeters": 211.7
     },
     {
-      "id": "wp-osm-water_source-node7161913384",
+      "id": "service-node12135381781",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.817102,
+        "lon": -1.646323
+      },
+      "frac": 0.009257737,
+      "offLineMeters": 86.5
+    },
+    {
+      "id": "service-node7161913384",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.818257,
         "lon": -1.647024
       },
-      "frac": 0.009359235575112538,
+      "frac": 0.009359236,
       "offLineMeters": 54.1
     },
     {
@@ -1185,18 +1240,18 @@
         "lat": 42.817075,
         "lon": -1.646677
       },
-      "frac": 0.010422407478608597,
+      "frac": 0.010422407,
       "offLineMeters": 78
     },
     {
-      "id": "wp-osm-water_source-node3014526322",
+      "id": "service-node3014526322",
       "kind": "water",
       "name": "Fuente de la Calle descalzos",
       "at": {
         "lat": 42.819031,
         "lon": -1.647866
       },
-      "frac": 0.010601002967092984,
+      "frac": 0.010601003,
       "offLineMeters": 160.1
     },
     {
@@ -1207,7 +1262,7 @@
         "lat": 42.818398,
         "lon": -1.647698
       },
-      "frac": 0.011227665102261782,
+      "frac": 0.011227665,
       "offLineMeters": 89.9
     },
     {
@@ -1218,18 +1273,18 @@
         "lat": 42.816334,
         "lon": -1.64654
       },
-      "frac": 0.01134252252188497,
+      "frac": 0.011342523,
       "offLineMeters": 158.2
     },
     {
-      "id": "wp-osm-accommodation-node6161003887",
+      "id": "lodging-node6161003887",
       "kind": "bed",
       "name": "Pensión Sarasate",
       "at": {
         "lat": 42.815224,
         "lon": -1.646176
       },
-      "frac": 0.012221602895696798,
+      "frac": 0.012221603,
       "offLineMeters": 283.4
     },
     {
@@ -1240,7 +1295,7 @@
         "lat": 42.816723,
         "lon": -1.647677
       },
-      "frac": 0.014217380524634341,
+      "frac": 0.014217381,
       "offLineMeters": 82.1
     },
     {
@@ -1251,8 +1306,19 @@
         "lat": 42.817437,
         "lon": -1.648167
       },
-      "frac": 0.014456829572650886,
+      "frac": 0.01445683,
       "offLineMeters": 6.6
+    },
+    {
+      "id": "lodging-way1358172295",
+      "kind": "bed",
+      "name": "Hotel Ciudadela",
+      "at": {
+        "lat": 42.815265,
+        "lon": -1.647013
+      },
+      "frac": 0.014783145,
+      "offLineMeters": 252.6
     },
     {
       "id": "wp-osm-supply-node12065070669",
@@ -1262,7 +1328,7 @@
         "lat": 42.81547,
         "lon": -1.647282
       },
-      "frac": 0.015256304732340685,
+      "frac": 0.015256305,
       "offLineMeters": 222.9
     },
     {
@@ -1273,7 +1339,7 @@
         "lat": 42.818044,
         "lon": -1.648793
       },
-      "frac": 0.015319835935635184,
+      "frac": 0.015319836,
       "offLineMeters": 88.6
     },
     {
@@ -1284,40 +1350,73 @@
         "lat": 42.817552,
         "lon": -1.648821
       },
-      "frac": 0.016307109444849668,
+      "frac": 0.016307109,
       "offLineMeters": 39.3
     },
     {
-      "id": "wp-osm-water_source-node11229979590",
+      "id": "service-node11229979590",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.818361,
         "lon": -1.649899
       },
-      "frac": 0.017652123328964372,
+      "frac": 0.017652123,
       "offLineMeters": 158.4
     },
     {
-      "id": "wp-osm-water_source-node3678648284",
+      "id": "lodging-way1431564837",
+      "kind": "bed",
+      "name": "Hotel Alda Centro Pamplona",
+      "at": {
+        "lat": 42.818131,
+        "lon": -1.649742
+      },
+      "frac": 0.017681923,
+      "offLineMeters": 129.7
+    },
+    {
+      "id": "service-node6612489215",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.817088,
+        "lon": -1.64912
+      },
+      "frac": 0.018085145,
+      "offLineMeters": 3.6
+    },
+    {
+      "id": "lodging-node12124359602",
+      "kind": "bed",
+      "name": "Albergue Diocesano Betania",
+      "at": {
+        "lat": 42.81763,
+        "lon": -1.649546
+      },
+      "frac": 0.018185036,
+      "offLineMeters": 73.1
+    },
+    {
+      "id": "service-node3678648284",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.817228,
         "lon": -1.649486
       },
-      "frac": 0.01888517185644471,
+      "frac": 0.018885172,
       "offLineMeters": 31.3
     },
     {
-      "id": "wp-osm-water_source-node4867858084",
+      "id": "service-node4867858084",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.818513,
         "lon": -1.65057
       },
-      "frac": 0.019346727567935578,
+      "frac": 0.019346728,
       "offLineMeters": 199
     },
     {
@@ -1328,7 +1427,7 @@
         "lat": 42.816559,
         "lon": -1.649289
       },
-      "frac": 0.020183935637594404,
+      "frac": 0.020183936,
       "offLineMeters": 39.5
     },
     {
@@ -1339,29 +1438,51 @@
         "lat": 42.815394,
         "lon": -1.648254
       },
-      "frac": 0.021226831083552816,
+      "frac": 0.021226831,
       "offLineMeters": 192.1
     },
     {
-      "id": "wp-osm-water_source-node11076796589",
+      "id": "lodging-way170985578",
+      "kind": "bed",
+      "name": "Hotel Tres Reyes",
+      "at": {
+        "lat": 42.815974,
+        "lon": -1.649222
+      },
+      "frac": 0.02185539,
+      "offLineMeters": 91.2
+    },
+    {
+      "id": "service-node11076796589",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.816351,
         "lon": -1.650018
       },
-      "frac": 0.022683461768473245,
+      "frac": 0.022683462,
       "offLineMeters": 16.5
     },
     {
-      "id": "wp-osm-accommodation-node5880214577",
+      "id": "service-node11076795133",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.815933,
+        "lon": -1.65014
+      },
+      "frac": 0.024304101,
+      "offLineMeters": 44.1
+    },
+    {
+      "id": "lodging-node5880214577",
       "kind": "bed",
       "name": "Residencia Logística Militar (RLM) San Francisco Javier",
       "at": {
         "lat": 42.814602,
         "lon": -1.648642
       },
-      "frac": 0.02469828610767741,
+      "frac": 0.024698286,
       "offLineMeters": 235.9
     },
     {
@@ -1372,19 +1493,52 @@
         "lat": 42.815623,
         "lon": -1.650092
       },
-      "frac": 0.025157433429082627,
+      "frac": 0.025157433,
       "offLineMeters": 72.3
     },
     {
-      "id": "wp-osm-water_source-node3210801208",
+      "id": "service-node3210801208",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.816282,
         "lon": -1.651648
       },
-      "frac": 0.027023736993912757,
+      "frac": 0.027023737,
       "offLineMeters": 67.3
+    },
+    {
+      "id": "service-node11229979555",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.815598,
+        "lon": -1.652275
+      },
+      "frac": 0.030356701,
+      "offLineMeters": 46.6
+    },
+    {
+      "id": "service-node3210808560",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.816351,
+        "lon": -1.65448
+      },
+      "frac": 0.030356701,
+      "offLineMeters": 244.3
+    },
+    {
+      "id": "service-node6863080790",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.816466,
+        "lon": -1.653884
+      },
+      "frac": 0.030356701,
+      "offLineMeters": 209.5
     },
     {
       "id": "wp-osm-food-node6900902121",
@@ -1394,41 +1548,8 @@
         "lat": 42.816248,
         "lon": -1.653316
       },
-      "frac": 0.030356701289015388,
+      "frac": 0.030356701,
       "offLineMeters": 158
-    },
-    {
-      "id": "wp-osm-water_source-node11229979555",
-      "kind": "water",
-      "name": "Unnamed",
-      "at": {
-        "lat": 42.815598,
-        "lon": -1.652275
-      },
-      "frac": 0.030356701289015388,
-      "offLineMeters": 46.6
-    },
-    {
-      "id": "wp-osm-water_source-node3210808560",
-      "kind": "water",
-      "name": "Unnamed",
-      "at": {
-        "lat": 42.816351,
-        "lon": -1.65448
-      },
-      "frac": 0.030356701289015388,
-      "offLineMeters": 244.3
-    },
-    {
-      "id": "wp-osm-water_source-node6863080790",
-      "kind": "water",
-      "name": "Unnamed",
-      "at": {
-        "lat": 42.816466,
-        "lon": -1.653884
-      },
-      "frac": 0.030356701289015388,
-      "offLineMeters": 209.5
     },
     {
       "id": "wp-osm-transport-node985576057",
@@ -1438,29 +1559,29 @@
         "lat": 42.813608,
         "lon": -1.649222
       },
-      "frac": 0.03174371251237914,
+      "frac": 0.031743713,
       "offLineMeters": 253.8
     },
     {
-      "id": "wp-osm-water_source-node13023357286",
+      "id": "service-node13023357286",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.814411,
         "lon": -1.653022
       },
-      "frac": 0.036897693175736906,
+      "frac": 0.036897693,
       "offLineMeters": 52.3
     },
     {
-      "id": "wp-osm-water_source-node2700293129",
+      "id": "service-node2700293129",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.813985,
         "lon": -1.652608
       },
-      "frac": 0.03837867343266027,
+      "frac": 0.038378673,
       "offLineMeters": 6
     },
     {
@@ -1471,18 +1592,29 @@
         "lat": 42.813505,
         "lon": -1.655343
       },
-      "frac": 0.04327984153006272,
+      "frac": 0.043279842,
       "offLineMeters": 203.4
     },
     {
-      "id": "wp-osm-water_source-node13020597382",
+      "id": "service-node13023357297",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.812923,
+        "lon": -1.654808
+      },
+      "frac": 0.045332721,
+      "offLineMeters": 142.7
+    },
+    {
+      "id": "service-node13020597382",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.81292,
         "lon": -1.654817
       },
-      "frac": 0.04535473481820845,
+      "frac": 0.045354735,
       "offLineMeters": 143.3
     },
     {
@@ -1493,7 +1625,7 @@
         "lat": 42.812394,
         "lon": -1.655321
       },
-      "frac": 0.04637150949133439,
+      "frac": 0.046371509,
       "offLineMeters": 171
     },
     {
@@ -1504,7 +1636,7 @@
         "lat": 42.81179,
         "lon": -1.656669
       },
-      "frac": 0.04637150949133439,
+      "frac": 0.046371509,
       "offLineMeters": 287.2
     },
     {
@@ -1515,7 +1647,7 @@
         "lat": 42.811786,
         "lon": -1.655374
       },
-      "frac": 0.047196941979683445,
+      "frac": 0.047196942,
       "offLineMeters": 184.4
     },
     {
@@ -1526,7 +1658,7 @@
         "lat": 42.811311,
         "lon": -1.656356
       },
-      "frac": 0.04859740836293358,
+      "frac": 0.048597408,
       "offLineMeters": 274.3
     },
     {
@@ -1537,18 +1669,18 @@
         "lat": 42.811539,
         "lon": -1.650432
       },
-      "frac": 0.05817666457638541,
+      "frac": 0.058176665,
       "offLineMeters": 199.3
     },
     {
-      "id": "wp-osm-water_source-node2700293128",
+      "id": "service-node2700293128",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.809681,
         "lon": -1.652269
       },
-      "frac": 0.060658177692513554,
+      "frac": 0.060658178,
       "offLineMeters": 5.4
     },
     {
@@ -1559,7 +1691,7 @@
         "lat": 42.808674,
         "lon": -1.651575
       },
-      "frac": 0.06210770184868969,
+      "frac": 0.062107702,
       "offLineMeters": 121.5
     },
     {
@@ -1570,7 +1702,7 @@
         "lat": 42.809904,
         "lon": -1.653681
       },
-      "frac": 0.06343951675537046,
+      "frac": 0.063439517,
       "offLineMeters": 69.3
     },
     {
@@ -1581,7 +1713,7 @@
         "lat": 42.809394,
         "lon": -1.654178
       },
-      "frac": 0.06562722937957484,
+      "frac": 0.065627229,
       "offLineMeters": 83.9
     },
     {
@@ -1592,7 +1724,7 @@
         "lat": 42.808607,
         "lon": -1.652336
       },
-      "frac": 0.06735133282515245,
+      "frac": 0.067351333,
       "offLineMeters": 74.6
     },
     {
@@ -1603,7 +1735,7 @@
         "lat": 42.808526,
         "lon": -1.653096
       },
-      "frac": 0.06768038655927902,
+      "frac": 0.067680387,
       "offLineMeters": 35
     },
     {
@@ -1614,7 +1746,7 @@
         "lat": 42.810101,
         "lon": -1.655933
       },
-      "frac": 0.07045145475796513,
+      "frac": 0.070451455,
       "offLineMeters": 244.9
     },
     {
@@ -1625,7 +1757,7 @@
         "lat": 42.808664,
         "lon": -1.654209
       },
-      "frac": 0.07091424544000619,
+      "frac": 0.070914245,
       "offLineMeters": 32.4
     },
     {
@@ -1636,18 +1768,18 @@
         "lat": 42.807076,
         "lon": -1.652224
       },
-      "frac": 0.07122714291543929,
+      "frac": 0.071227143,
       "offLineMeters": 207.1
     },
     {
-      "id": "wp-osm-water_source-node6863080799",
+      "id": "service-node6863080799",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.806587,
         "lon": -1.652254
       },
-      "frac": 0.07289643137510297,
+      "frac": 0.072896431,
       "offLineMeters": 244.3
     },
     {
@@ -1658,8 +1790,19 @@
         "lat": 42.80786,
         "lon": -1.654111
       },
-      "frac": 0.07329367451067942,
+      "frac": 0.073293675,
       "offLineMeters": 37.1
+    },
+    {
+      "id": "service-node13868203378",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.806563,
+        "lon": -1.653617
+      },
+      "frac": 0.073435401,
+      "offLineMeters": 181.9
     },
     {
       "id": "wp-osm-transport-node985579303",
@@ -1669,7 +1812,7 @@
         "lat": 42.807317,
         "lon": -1.653672
       },
-      "frac": 0.07343540083981381,
+      "frac": 0.073435401,
       "offLineMeters": 106.2
     },
     {
@@ -1680,7 +1823,7 @@
         "lat": 42.809388,
         "lon": -1.655305
       },
-      "frac": 0.0739930187199656,
+      "frac": 0.073993019,
       "offLineMeters": 151.8
     },
     {
@@ -1691,7 +1834,7 @@
         "lat": 42.810188,
         "lon": -1.65657
       },
-      "frac": 0.0739930187199656,
+      "frac": 0.073993019,
       "offLineMeters": 279.9
     },
     {
@@ -1702,7 +1845,7 @@
         "lat": 42.808131,
         "lon": -1.655145
       },
-      "frac": 0.07538553951174391,
+      "frac": 0.07538554,
       "offLineMeters": 28.3
     },
     {
@@ -1713,7 +1856,7 @@
         "lat": 42.809581,
         "lon": -1.656815
       },
-      "frac": 0.07556363342838993,
+      "frac": 0.075563633,
       "offLineMeters": 239.3
     },
     {
@@ -1724,7 +1867,7 @@
         "lat": 42.8096,
         "lon": -1.657614
       },
-      "frac": 0.07763364476548817,
+      "frac": 0.077633645,
       "offLineMeters": 282
     },
     {
@@ -1735,7 +1878,7 @@
         "lat": 42.806497,
         "lon": -1.654363
       },
-      "frac": 0.0781055786151982,
+      "frac": 0.078105579,
       "offLineMeters": 153
     },
     {
@@ -1746,7 +1889,7 @@
         "lat": 42.809157,
         "lon": -1.657329
       },
-      "frac": 0.07817659347311859,
+      "frac": 0.078176593,
       "offLineMeters": 229.1
     },
     {
@@ -1757,7 +1900,7 @@
         "lat": 42.80629,
         "lon": -1.655249
       },
-      "frac": 0.08107047446927187,
+      "frac": 0.081070474,
       "offLineMeters": 125.4
     },
     {
@@ -1768,7 +1911,7 @@
         "lat": 42.807073,
         "lon": -1.656457
       },
-      "frac": 0.08198080576780664,
+      "frac": 0.081980806,
       "offLineMeters": 4.3
     },
     {
@@ -1779,7 +1922,7 @@
         "lat": 42.808864,
         "lon": -1.65857
       },
-      "frac": 0.08233557081196047,
+      "frac": 0.082335571,
       "offLineMeters": 267.6
     },
     {
@@ -1790,7 +1933,7 @@
         "lat": 42.80741,
         "lon": -1.657783
       },
-      "frac": 0.0836692603458754,
+      "frac": 0.08366926,
       "offLineMeters": 103.5
     },
     {
@@ -1801,7 +1944,7 @@
         "lat": 42.806633,
         "lon": -1.656782
       },
-      "frac": 0.08440373076568965,
+      "frac": 0.084403731,
       "offLineMeters": 10.3
     },
     {
@@ -1812,7 +1955,7 @@
         "lat": 42.806094,
         "lon": -1.656368
       },
-      "frac": 0.08521403776403286,
+      "frac": 0.085214038,
       "offLineMeters": 69.3
     },
     {
@@ -1823,7 +1966,7 @@
         "lat": 42.805471,
         "lon": -1.654559
       },
-      "frac": 0.08521403776403286,
+      "frac": 0.085214038,
       "offLineMeters": 230.1
     },
     {
@@ -1834,7 +1977,7 @@
         "lat": 42.807892,
         "lon": -1.65887
       },
-      "frac": 0.08661509306778727,
+      "frac": 0.086615093,
       "offLineMeters": 198
     },
     {
@@ -1845,7 +1988,7 @@
         "lat": 42.808065,
         "lon": -1.659989
       },
-      "frac": 0.09040304220569535,
+      "frac": 0.090403042,
       "offLineMeters": 261.9
     },
     {
@@ -1856,7 +1999,7 @@
         "lat": 42.807424,
         "lon": -1.65968
       },
-      "frac": 0.09040304220569535,
+      "frac": 0.090403042,
       "offLineMeters": 189
     },
     {
@@ -1867,18 +2010,18 @@
         "lat": 42.807242,
         "lon": -1.660692
       },
-      "frac": 0.09253240567677451,
+      "frac": 0.092532406,
       "offLineMeters": 231
     },
     {
-      "id": "wp-osm-accommodation-node796989934",
+      "id": "lodging-node796989934",
       "kind": "bed",
       "name": "Hotel Blanca de Navarra",
       "at": {
         "lat": 42.806637,
         "lon": -1.66088
       },
-      "frac": 0.09496835792717395,
+      "frac": 0.094968358,
       "offLineMeters": 193.7
     },
     {
@@ -1889,7 +2032,7 @@
         "lat": 42.807167,
         "lon": -1.661708
       },
-      "frac": 0.09526177905512484,
+      "frac": 0.095261779,
       "offLineMeters": 283.1
     },
     {
@@ -1900,7 +2043,7 @@
         "lat": 42.806664,
         "lon": -1.661868
       },
-      "frac": 0.09674632947885836,
+      "frac": 0.096746329,
       "offLineMeters": 252.7
     },
     {
@@ -1911,7 +2054,7 @@
         "lat": 42.806071,
         "lon": -1.66167
       },
-      "frac": 0.09680211412209519,
+      "frac": 0.096802114,
       "offLineMeters": 199.7
     },
     {
@@ -1922,7 +2065,7 @@
         "lat": 42.806323,
         "lon": -1.662288
       },
-      "frac": 0.0969260659124682,
+      "frac": 0.096926066,
       "offLineMeters": 257.3
     },
     {
@@ -1933,8 +2076,30 @@
         "lat": 42.80495,
         "lon": -1.659848
       },
-      "frac": 0.09791707408351441,
+      "frac": 0.097917074,
       "offLineMeters": 7.5
+    },
+    {
+      "id": "service-node4795897533",
+      "kind": "water",
+      "name": "Fuente del Hierro",
+      "at": {
+        "lat": 42.804756,
+        "lon": -1.659929
+      },
+      "frac": 0.098827263,
+      "offLineMeters": 1.7
+    },
+    {
+      "id": "service-node10824099348",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.804774,
+        "lon": -1.659971
+      },
+      "frac": 0.098833506,
+      "offLineMeters": 5.7
     },
     {
       "id": "wp-osm-transport-node985577065",
@@ -1944,7 +2109,7 @@
         "lat": 42.805965,
         "lon": -1.66274
       },
-      "frac": 0.10179918320961372,
+      "frac": 0.101799183,
       "offLineMeters": 256.9
     },
     {
@@ -1955,7 +2120,7 @@
         "lat": 42.805178,
         "lon": -1.663021
       },
-      "frac": 0.10307783056986072,
+      "frac": 0.103077831,
       "offLineMeters": 223.5
     },
     {
@@ -1966,7 +2131,7 @@
         "lat": 42.801241,
         "lon": -1.659968
       },
-      "frac": 0.1110901263321905,
+      "frac": 0.111090126,
       "offLineMeters": 226.6
     },
     {
@@ -1977,7 +2142,7 @@
         "lat": 42.801743,
         "lon": -1.66317
       },
-      "frac": 0.11699518359994576,
+      "frac": 0.116995184,
       "offLineMeters": 6.5
     },
     {
@@ -1988,7 +2153,7 @@
         "lat": 42.801318,
         "lon": -1.665053
       },
-      "frac": 0.12447058107287519,
+      "frac": 0.124470581,
       "offLineMeters": 7.5
     },
     {
@@ -1999,7 +2164,7 @@
         "lat": 42.801156,
         "lon": -1.668175
       },
-      "frac": 0.12887669629731363,
+      "frac": 0.128876696,
       "offLineMeters": 231
     },
     {
@@ -2010,8 +2175,19 @@
         "lat": 42.800302,
         "lon": -1.665508
       },
-      "frac": 0.12930123521793285,
+      "frac": 0.129301235,
       "offLineMeters": 6.2
+    },
+    {
+      "id": "lodging-way259660965",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos de la Orden de Malta",
+      "at": {
+        "lat": 42.788516,
+        "lon": -1.674444
+      },
+      "frac": 0.19669481,
+      "offLineMeters": 61.5
     },
     {
       "id": "wp-osm-transport-node985578685",
@@ -2021,19 +2197,30 @@
         "lat": 42.78797,
         "lon": -1.675721
       },
-      "frac": 0.19995379714037181,
+      "frac": 0.199953797,
       "offLineMeters": 12.9
     },
     {
-      "id": "wp-osm-water_source-node6687182491",
+      "id": "service-node6687182491",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.786403,
         "lon": -1.673921
       },
-      "frac": 0.20069907347800203,
+      "frac": 0.200699073,
       "offLineMeters": 239.5
+    },
+    {
+      "id": "service-node1914162231",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.788187,
+        "lon": -1.676197
+      },
+      "frac": 0.201967886,
+      "offLineMeters": 13.4
     },
     {
       "id": "wp-osm-food-node843512120",
@@ -2043,8 +2230,19 @@
         "lat": 42.787596,
         "lon": -1.676111
       },
-      "frac": 0.20428699012702134,
+      "frac": 0.20428699,
       "offLineMeters": 23.1
+    },
+    {
+      "id": "service-node6722828893",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.788062,
+        "lon": -1.67905
+      },
+      "frac": 0.20683002,
+      "offLineMeters": 214.6
     },
     {
       "id": "wp-osm-supply-node1914162205",
@@ -2054,29 +2252,29 @@
         "lat": 42.787874,
         "lon": -1.678632
       },
-      "frac": 0.20697801818640377,
+      "frac": 0.206978018,
       "offLineMeters": 174.8
     },
     {
-      "id": "wp-osm-water_source-node2700293127",
+      "id": "service-node2700293127",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.786637,
         "lon": -1.677317
       },
-      "frac": 0.2101342581568642,
+      "frac": 0.210134258,
       "offLineMeters": 17.3
     },
     {
-      "id": "wp-osm-water_source-node6687182492",
+      "id": "service-node6687182492",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.785334,
         "lon": -1.675477
       },
-      "frac": 0.21144438140593158,
+      "frac": 0.211444381,
       "offLineMeters": 174.4
     },
     {
@@ -2087,40 +2285,51 @@
         "lat": 42.784822,
         "lon": -1.677038
       },
-      "frac": 0.21324997435238355,
+      "frac": 0.213249974,
       "offLineMeters": 160.5
     },
     {
-      "id": "wp-osm-water_source-node2700293126",
+      "id": "service-node2700293126",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.786062,
         "lon": -1.677839
       },
-      "frac": 0.21406832708738283,
+      "frac": 0.214068327,
       "offLineMeters": 9.2
     },
     {
-      "id": "wp-osm-water_source-node6690337948",
+      "id": "service-node6690337948",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.78744,
         "lon": -1.679615
       },
-      "frac": 0.21631286345088124,
+      "frac": 0.216312863,
       "offLineMeters": 185.1
     },
     {
-      "id": "wp-osm-water_source-node6690342825",
+      "id": "service-node13057895157",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.78493,
+        "lon": -1.677991
+      },
+      "frac": 0.219253919,
+      "offLineMeters": 97.1
+    },
+    {
+      "id": "service-node6690342825",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.784783,
         "lon": -1.678113
       },
-      "frac": 0.22005009165806994,
+      "frac": 0.220050092,
       "offLineMeters": 99.5
     },
     {
@@ -2131,85 +2340,96 @@
         "lat": 42.780941,
         "lon": -1.686052
       },
-      "frac": 0.25231980619219607,
+      "frac": 0.252319806,
       "offLineMeters": 79
     },
     {
-      "id": "wp-osm-water_source-node536419929",
+      "id": "service-node2700293125",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.748607,
+        "lon": -1.722216
+      },
+      "frac": 0.456765728,
+      "offLineMeters": 3.4
+    },
+    {
+      "id": "service-node536419929",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.748389,
         "lon": -1.722684
       },
-      "frac": 0.45865841407539765,
+      "frac": 0.458658414,
       "offLineMeters": 7.2
     },
     {
-      "id": "wp-osm-water_source-node11260217614",
+      "id": "lodging-node2966223629",
+      "kind": "bed",
+      "name": "Albergue San Andrés",
+      "at": {
+        "lat": 42.748144,
+        "lon": -1.722925
+      },
+      "frac": 0.459997731,
+      "offLineMeters": 4.6
+    },
+    {
+      "id": "service-node11260217614",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.747175,
         "lon": -1.722374
       },
-      "frac": 0.46363189331714355,
+      "frac": 0.463631893,
       "offLineMeters": 81.4
     },
     {
-      "id": "wp-osm-water_source-node1670439458",
-      "kind": "water",
-      "name": "Fuente Reniega-Erreniegako iturria",
-      "at": {
-        "lat": 42.736396,
-        "lon": -1.739828
-      },
-      "frac": 0.5480784425420114,
-      "offLineMeters": 6.2
-    },
-    {
-      "id": "wp-osm-water_source-node2700293123",
+      "id": "service-node2700293123",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.710374,
         "lon": -1.759003
       },
-      "frac": 0.7015218353002514,
+      "frac": 0.701521835,
       "offLineMeters": 8.3
     },
     {
-      "id": "wp-osm-water_source-node536445153",
+      "id": "service-node536445153",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.710045,
         "lon": -1.759866
       },
-      "frac": 0.7046853426413877,
+      "frac": 0.704685343,
       "offLineMeters": 23.5
     },
     {
-      "id": "wp-osm-water_source-node1670439464",
-      "kind": "water",
-      "name": "sin garantia",
-      "at": {
-        "lat": 42.70947,
-        "lon": -1.760462
-      },
-      "frac": 0.7080226020083822,
-      "offLineMeters": 11.8
-    },
-    {
-      "id": "wp-osm-accommodation-node3814086082",
+      "id": "lodging-node3814086082",
       "kind": "bed",
       "name": "Albergue Casa Baztán",
       "at": {
         "lat": 42.708281,
         "lon": -1.761395
       },
-      "frac": 0.7146374655136454,
+      "frac": 0.714637466,
       "offLineMeters": 9.3
+    },
+    {
+      "id": "service-node3727257725",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.689918,
+        "lon": -1.769185
+      },
+      "frac": 0.812347601,
+      "offLineMeters": 121.6
     },
     {
       "id": "wp-osm-food-node3461184764",
@@ -2219,18 +2439,18 @@
         "lat": 42.690077,
         "lon": -1.769502
       },
-      "frac": 0.812347601128728,
+      "frac": 0.812347601,
       "offLineMeters": 90.5
     },
     {
-      "id": "wp-osm-water_source-node13157802702",
+      "id": "service-node13157802702",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.689994,
         "lon": -1.770622
       },
-      "frac": 0.8155774521343204,
+      "frac": 0.815577452,
       "offLineMeters": 26.8
     },
     {
@@ -2241,7 +2461,7 @@
         "lat": 42.689668,
         "lon": -1.771274
       },
-      "frac": 0.8179683268695584,
+      "frac": 0.817968327,
       "offLineMeters": 3.3
     },
     {
@@ -2252,18 +2472,18 @@
         "lat": 42.688643,
         "lon": -1.771515
       },
-      "frac": 0.8225811971034968,
+      "frac": 0.822581197,
       "offLineMeters": 32.5
     },
     {
-      "id": "wp-osm-water_source-node536446679",
+      "id": "service-node536446679",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.68141,
         "lon": -1.781599
       },
-      "frac": 0.8714493491058395,
+      "frac": 0.871449349,
       "offLineMeters": 2.3
     },
     {
@@ -2274,29 +2494,29 @@
         "lat": 42.681256,
         "lon": -1.786962
       },
-      "frac": 0.8866397227101143,
+      "frac": 0.886639723,
       "offLineMeters": 149.8
     },
     {
-      "id": "wp-osm-water_source-node2700293122",
+      "id": "service-node2700293122",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.680004,
         "lon": -1.78559
       },
-      "frac": 0.8903043957755306,
+      "frac": 0.890304396,
       "offLineMeters": 6.2
     },
     {
-      "id": "wp-osm-water_source-node1670321055",
+      "id": "service-node1670321055",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.679505,
         "lon": -1.784248
       },
-      "frac": 0.8907519732072184,
+      "frac": 0.890751973,
       "offLineMeters": 128.7
     },
     {
@@ -2307,18 +2527,18 @@
         "lat": 42.680105,
         "lon": -1.7867
       },
-      "frac": 0.8912860271225985,
+      "frac": 0.891286027,
       "offLineMeters": 82.1
     },
     {
-      "id": "wp-osm-water_source-node2700293121",
+      "id": "service-node2700293121",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.679799,
         "lon": -1.786236
       },
-      "frac": 0.8920211116193599,
+      "frac": 0.892021112,
       "offLineMeters": 34.2
     },
     {
@@ -2329,19 +2549,63 @@
         "lat": 42.679278,
         "lon": -1.785887
       },
-      "frac": 0.8933614470330424,
+      "frac": 0.893361447,
       "offLineMeters": 26
     },
     {
-      "id": "wp-osm-accommodation-node474811083",
+      "id": "service-node12352449829",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.67943,
+        "lon": -1.786549
+      },
+      "frac": 0.895316118,
+      "offLineMeters": 13.3
+    },
+    {
+      "id": "lodging-way1314899888",
+      "kind": "bed",
+      "name": "Hotel el Peregrino",
+      "at": {
+        "lat": 42.676897,
+        "lon": -1.805711
+      },
+      "frac": 0.964815535,
+      "offLineMeters": 36.1
+    },
+    {
+      "id": "lodging-way118913464",
+      "kind": "bed",
+      "name": "Albergue Jakue",
+      "at": {
+        "lat": 42.67629,
+        "lon": -1.806029
+      },
+      "frac": 0.966847216,
+      "offLineMeters": 16.2
+    },
+    {
+      "id": "lodging-node474811083",
       "kind": "bed",
       "name": "Hotel Jakue",
       "at": {
         "lat": 42.676215,
         "lon": -1.806393
       },
-      "frac": 0.967884835218821,
+      "frac": 0.967884835,
       "offLineMeters": 18.6
+    },
+    {
+      "id": "lodging-way154504486",
+      "kind": "bed",
+      "name": "Hostal Ilzarbe",
+      "at": {
+        "lat": 42.675334,
+        "lon": -1.807127
+      },
+      "frac": 0.972798766,
+      "offLineMeters": 38.5
     },
     {
       "id": "wp-osm-food-node1670320681",
@@ -2351,7 +2615,7 @@
         "lat": 42.675441,
         "lon": -1.807271
       },
-      "frac": 0.9729599037654012,
+      "frac": 0.972959904,
       "offLineMeters": 22.3
     },
     {
@@ -2362,8 +2626,30 @@
         "lat": 42.673552,
         "lon": -1.810368
       },
-      "frac": 0.9876813715046383,
+      "frac": 0.987681372,
       "offLineMeters": 5.6
+    },
+    {
+      "id": "lodging-way111225761",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos Padres Reparadores",
+      "at": {
+        "lat": 42.673436,
+        "lon": -1.810286
+      },
+      "frac": 0.988271943,
+      "offLineMeters": 8.9
+    },
+    {
+      "id": "lodging-way1332419031",
+      "kind": "bed",
+      "name": "Albergue Gares",
+      "at": {
+        "lat": 42.672216,
+        "lon": -1.812518
+      },
+      "frac": 0.998021622,
+      "offLineMeters": 34
     }
   ],
   "stage": {

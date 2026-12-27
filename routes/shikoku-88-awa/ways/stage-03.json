@@ -2198,7 +2198,7 @@
     },
     {
       "id": "temple-18",
-      "frac": 0.3436261693419022,
+      "frac": 0.343626169,
       "kind": "waypoint",
       "label": "Onzan-ji",
       "icon": "seal",
@@ -2218,7 +2218,7 @@
     },
     {
       "id": "temple-19",
-      "frac": 0.4261803831196033,
+      "frac": 0.426180383,
       "kind": "waypoint",
       "label": "Tatsue-ji",
       "icon": "seal",
@@ -2238,7 +2238,7 @@
     },
     {
       "id": "temple-20",
-      "frac": 0.6735444194558695,
+      "frac": 0.673544419,
       "kind": "waypoint",
       "label": "Kakurin-ji",
       "icon": "seal",
@@ -2258,7 +2258,7 @@
     },
     {
       "id": "temple-21",
-      "frac": 0.7776711032986295,
+      "frac": 0.777671103,
       "kind": "waypoint",
       "label": "Tairyu-ji",
       "icon": "seal",
@@ -2278,13 +2278,13 @@
     },
     {
       "id": "temple-22",
-      "frac": 0.9885464767532095,
+      "frac": 0.988546477,
       "kind": "waypoint",
       "label": "Byodo-ji",
       "icon": "seal",
       "at": {
-        "lat": 33.85184569874312,
-        "lon": 134.58235680043717
+        "lat": 33.851845699,
+        "lon": 134.5823568
       },
       "pin": {
         "lat": 33.852,
@@ -2321,7 +2321,7 @@
         "lat": 34.086322,
         "lon": 134.489105
       },
-      "frac": 0.008810085977836992,
+      "frac": 0.008810086,
       "offLineMeters": 120.6
     },
     {
@@ -2332,7 +2332,7 @@
         "lat": 34.085489,
         "lon": 134.494838
       },
-      "frac": 0.018492477335580244,
+      "frac": 0.018492477,
       "offLineMeters": 49
     },
     {
@@ -2343,7 +2343,7 @@
         "lat": 34.084074,
         "lon": 134.496836
       },
-      "frac": 0.022911541978028027,
+      "frac": 0.022911542,
       "offLineMeters": 21
     },
     {
@@ -2354,7 +2354,7 @@
         "lat": 34.080374,
         "lon": 134.506957
       },
-      "frac": 0.04218745277897137,
+      "frac": 0.042187453,
       "offLineMeters": 46.1
     },
     {
@@ -2365,7 +2365,7 @@
         "lat": 34.079025,
         "lon": 134.508158
       },
-      "frac": 0.04412124360942332,
+      "frac": 0.044121244,
       "offLineMeters": 187
     },
     {
@@ -2376,7 +2376,7 @@
         "lat": 34.08106,
         "lon": 134.50887
       },
-      "frac": 0.04554574003485265,
+      "frac": 0.04554574,
       "offLineMeters": 32.3
     },
     {
@@ -2387,7 +2387,7 @@
         "lat": 34.084281,
         "lon": 134.510822
       },
-      "frac": 0.053231719690855384,
+      "frac": 0.05323172,
       "offLineMeters": 279.3
     },
     {
@@ -2398,7 +2398,7 @@
         "lat": 34.083703,
         "lon": 134.517548
       },
-      "frac": 0.06323016969332577,
+      "frac": 0.06323017,
       "offLineMeters": 121.8
     },
     {
@@ -2409,7 +2409,7 @@
         "lat": 34.084011,
         "lon": 134.519147
       },
-      "frac": 0.06356371668896503,
+      "frac": 0.063563717,
       "offLineMeters": 183.3
     },
     {
@@ -2420,7 +2420,7 @@
         "lat": 34.083438,
         "lon": 134.518861
       },
-      "frac": 0.06356371668896503,
+      "frac": 0.063563717,
       "offLineMeters": 117
     },
     {
@@ -2431,8 +2431,19 @@
         "lat": 34.079392,
         "lon": 134.518672
       },
-      "frac": 0.07102475395303869,
+      "frac": 0.071024754,
       "offLineMeters": 141.3
+    },
+    {
+      "id": "lodging-way310191895",
+      "kind": "bed",
+      "name": "Taishōrō",
+      "at": {
+        "lat": 34.078781,
+        "lon": 134.519726
+      },
+      "frac": 0.072698969,
+      "offLineMeters": 61.7
     },
     {
       "id": "wp-osm-medical-node6092676286",
@@ -2442,7 +2453,7 @@
         "lat": 34.077111,
         "lon": 134.519399
       },
-      "frac": 0.07517049859058361,
+      "frac": 0.075170499,
       "offLineMeters": 139.6
     },
     {
@@ -2453,7 +2464,7 @@
         "lat": 34.075813,
         "lon": 134.518719
       },
-      "frac": 0.0757101313521303,
+      "frac": 0.075710131,
       "offLineMeters": 276.5
     },
     {
@@ -2464,8 +2475,19 @@
         "lat": 34.077912,
         "lon": 134.524207
       },
-      "frac": 0.08161540416534875,
+      "frac": 0.081615404,
       "offLineMeters": 24.8
+    },
+    {
+      "id": "lodging-henro-house-yado-bizan",
+      "kind": "bed",
+      "name": "Henro House Yado Bizan",
+      "at": {
+        "lat": 34.07867,
+        "lon": 134.52989
+      },
+      "frac": 0.091597751,
+      "offLineMeters": 68.8
     },
     {
       "id": "wp-osm-supply-node2088681160",
@@ -2475,8 +2497,52 @@
         "lat": 34.078657,
         "lon": 134.533542
       },
-      "frac": 0.0984465188506618,
+      "frac": 0.098446519,
       "offLineMeters": 173.3
+    },
+    {
+      "id": "lodging-way309855504",
+      "kind": "bed",
+      "name": "Business Hotel Eigetsu",
+      "at": {
+        "lat": 34.078721,
+        "lon": 134.538234
+      },
+      "frac": 0.106564425,
+      "offLineMeters": 247.6
+    },
+    {
+      "id": "lodging-way309843408",
+      "kind": "bed",
+      "name": "Sunshine Tokushima Annex",
+      "at": {
+        "lat": 34.077606,
+        "lon": 134.544504
+      },
+      "frac": 0.114004743,
+      "offLineMeters": 293.5
+    },
+    {
+      "id": "lodging-way309844576",
+      "kind": "bed",
+      "name": "Hotel Sunshine Tokushima",
+      "at": {
+        "lat": 34.077144,
+        "lon": 134.544432
+      },
+      "frac": 0.115888622,
+      "offLineMeters": 254.7
+    },
+    {
+      "id": "service-node14205373506",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 34.076662,
+        "lon": 134.544117
+      },
+      "frac": 0.115888622,
+      "offLineMeters": 196.5
     },
     {
       "id": "wp-osm-transport-node2981248037",
@@ -2486,7 +2552,7 @@
         "lat": 34.076589,
         "lon": 134.545002
       },
-      "frac": 0.115888622016138,
+      "frac": 0.115888622,
       "offLineMeters": 258.7
     },
     {
@@ -2497,7 +2563,7 @@
         "lat": 34.075632,
         "lon": 134.545107
       },
-      "frac": 0.1176798639931317,
+      "frac": 0.117679864,
       "offLineMeters": 218.5
     },
     {
@@ -2508,19 +2574,41 @@
         "lat": 34.074869,
         "lon": 134.546129
       },
-      "frac": 0.12081252967518999,
+      "frac": 0.12081253,
       "offLineMeters": 246.8
     },
     {
-      "id": "wp-osm-water_source-node7232491717",
+      "id": "service-node14205306712",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 34.074438,
+        "lon": 134.546708
+      },
+      "frac": 0.122156699,
+      "offLineMeters": 259.9
+    },
+    {
+      "id": "service-node7232491717",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 34.07186,
         "lon": 134.54352
       },
-      "frac": 0.123427273050917,
+      "frac": 0.123427273,
       "offLineMeters": 146.2
+    },
+    {
+      "id": "service-node14205288251",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 34.073698,
+        "lon": 134.547572
+      },
+      "frac": 0.12367118,
+      "offLineMeters": 279.1
     },
     {
       "id": "wp-osm-supply-node2981246631",
@@ -2530,7 +2618,7 @@
         "lat": 34.073577,
         "lon": 134.547813
       },
-      "frac": 0.12410568848119795,
+      "frac": 0.124105688,
       "offLineMeters": 291.4
     },
     {
@@ -2541,8 +2629,19 @@
         "lat": 34.071693,
         "lon": 134.546009
       },
-      "frac": 0.125907625997537,
+      "frac": 0.125907626,
       "offLineMeters": 42.1
+    },
+    {
+      "id": "lodging-way310004037",
+      "kind": "bed",
+      "name": "Business Hotel New Tōyō",
+      "at": {
+        "lat": 34.071835,
+        "lon": 134.547311
+      },
+      "frac": 0.126148461,
+      "offLineMeters": 160.7
     },
     {
       "id": "wp-osm-supply-node2993384575",
@@ -2552,8 +2651,19 @@
         "lat": 34.072091,
         "lon": 134.548706
       },
-      "frac": 0.1263526982956169,
+      "frac": 0.126352698,
       "offLineMeters": 291.8
+    },
+    {
+      "id": "lodging-node14239807376",
+      "kind": "bed",
+      "name": "guest house CYCLE&STAY",
+      "at": {
+        "lat": 34.071176,
+        "lon": 134.545636
+      },
+      "frac": 0.12661591,
+      "offLineMeters": 8.4
     },
     {
       "id": "wp-osm-food-node3761183054",
@@ -2563,7 +2673,7 @@
         "lat": 34.071011,
         "lon": 134.546138
       },
-      "frac": 0.12720934837821318,
+      "frac": 0.127209348,
       "offLineMeters": 30.4
     },
     {
@@ -2574,7 +2684,7 @@
         "lat": 34.071115,
         "lon": 134.547011
       },
-      "frac": 0.1274517418170173,
+      "frac": 0.127451742,
       "offLineMeters": 110.6
     },
     {
@@ -2585,7 +2695,7 @@
         "lat": 34.070175,
         "lon": 134.545003
       },
-      "frac": 0.1283142351478969,
+      "frac": 0.128314235,
       "offLineMeters": 97
     },
     {
@@ -2596,7 +2706,7 @@
         "lat": 34.070696,
         "lon": 134.547594
       },
-      "frac": 0.12918288684236073,
+      "frac": 0.129182887,
       "offLineMeters": 124.4
     },
     {
@@ -2607,8 +2717,19 @@
         "lat": 34.070378,
         "lon": 134.548968
       },
-      "frac": 0.13031390284688502,
+      "frac": 0.130313903,
       "offLineMeters": 234.1
+    },
+    {
+      "id": "lodging-way310009036",
+      "kind": "bed",
+      "name": "Avanti Business Hotel",
+      "at": {
+        "lat": 34.069473,
+        "lon": 134.546331
+      },
+      "frac": 0.130758955,
+      "offLineMeters": 27.9
     },
     {
       "id": "wp-osm-food-node3757641388",
@@ -2618,8 +2739,19 @@
         "lat": 34.06965,
         "lon": 134.547759
       },
-      "frac": 0.13115143620083783,
+      "frac": 0.131151436,
       "offLineMeters": 103.5
+    },
+    {
+      "id": "lodging-way310009671",
+      "kind": "bed",
+      "name": "Toyoko Inn Tokushima Bizanguchi",
+      "at": {
+        "lat": 34.068996,
+        "lon": 134.546953
+      },
+      "frac": 0.132051741,
+      "offLineMeters": 10.9
     },
     {
       "id": "wp-osm-food-node3761222562",
@@ -2629,8 +2761,19 @@
         "lat": 34.069079,
         "lon": 134.547295
       },
-      "frac": 0.1320618070986766,
+      "frac": 0.132061807,
       "offLineMeters": 43.7
+    },
+    {
+      "id": "lodging-way310009440",
+      "kind": "bed",
+      "name": "Alpha Hotel Tokushima",
+      "at": {
+        "lat": 34.068814,
+        "lon": 134.547063
+      },
+      "frac": 0.132477119,
+      "offLineMeters": 14.5
     },
     {
       "id": "wp-osm-supply-node13055161792",
@@ -2640,8 +2783,19 @@
         "lat": 34.068689,
         "lon": 134.546725
       },
-      "frac": 0.13255118916494957,
+      "frac": 0.132551189,
       "offLineMeters": 19.3
+    },
+    {
+      "id": "lodging-way310008668",
+      "kind": "bed",
+      "name": "Business Hotel Tokushima Higashisenba",
+      "at": {
+        "lat": 34.069357,
+        "lon": 134.549685
+      },
+      "frac": 0.132756639,
+      "offLineMeters": 263
     },
     {
       "id": "wp-osm-food-node3755457917",
@@ -2651,7 +2805,7 @@
         "lat": 34.069231,
         "lon": 134.549637
       },
-      "frac": 0.13298673435422928,
+      "frac": 0.132986734,
       "offLineMeters": 254.7
     },
     {
@@ -2662,7 +2816,7 @@
         "lat": 34.068362,
         "lon": 134.547543
       },
-      "frac": 0.1336425352905548,
+      "frac": 0.133642535,
       "offLineMeters": 41.7
     },
     {
@@ -2673,7 +2827,7 @@
         "lat": 34.067501,
         "lon": 134.547415
       },
-      "frac": 0.13531860927377723,
+      "frac": 0.135318609,
       "offLineMeters": 1.8
     },
     {
@@ -2684,7 +2838,7 @@
         "lat": 34.068147,
         "lon": 134.549988
       },
-      "frac": 0.13570137184177483,
+      "frac": 0.135701372,
       "offLineMeters": 240.9
     },
     {
@@ -2695,7 +2849,7 @@
         "lat": 34.068033,
         "lon": 134.550529
       },
-      "frac": 0.13570137184177483,
+      "frac": 0.135701372,
       "offLineMeters": 284.4
     },
     {
@@ -2706,7 +2860,7 @@
         "lat": 34.067504,
         "lon": 134.548084
       },
-      "frac": 0.13570137184177483,
+      "frac": 0.135701372,
       "offLineMeters": 51.7
     },
     {
@@ -2717,7 +2871,7 @@
         "lat": 34.067599,
         "lon": 134.549575
       },
-      "frac": 0.13570137184177483,
+      "frac": 0.135701372,
       "offLineMeters": 188.5
     },
     {
@@ -2728,7 +2882,7 @@
         "lat": 34.068597,
         "lon": 134.550199
       },
-      "frac": 0.13570137184177483,
+      "frac": 0.135701372,
       "offLineMeters": 279.9
     },
     {
@@ -2739,8 +2893,19 @@
         "lat": 34.067065,
         "lon": 134.548424
       },
-      "frac": 0.136276430688593,
+      "frac": 0.136276431,
       "offLineMeters": 82.1
+    },
+    {
+      "id": "lodging-way226504225",
+      "kind": "bed",
+      "name": "Tokushima Washington Hotel Plaza",
+      "at": {
+        "lat": 34.06696,
+        "lon": 134.547138
+      },
+      "frac": 0.136593998,
+      "offLineMeters": 35.9
     },
     {
       "id": "wp-osm-supply-node2982746814",
@@ -2750,7 +2915,7 @@
         "lat": 34.066849,
         "lon": 134.549013
       },
-      "frac": 0.13669001282475185,
+      "frac": 0.136690013,
       "offLineMeters": 137.2
     },
     {
@@ -2761,8 +2926,19 @@
         "lat": 34.066784,
         "lon": 134.550543
       },
-      "frac": 0.13671366576210353,
+      "frac": 0.136713666,
       "offLineMeters": 278.4
+    },
+    {
+      "id": "lodging-way310173328",
+      "kind": "bed",
+      "name": "Sauna Capsule Summit Plaza",
+      "at": {
+        "lat": 34.06684,
+        "lon": 134.54765
+      },
+      "frac": 0.136810028,
+      "offLineMeters": 11.9
     },
     {
       "id": "wp-osm-food-node13601966652",
@@ -2772,8 +2948,41 @@
         "lat": 34.06673,
         "lon": 134.547221
       },
-      "frac": 0.13707446039930554,
+      "frac": 0.13707446,
       "offLineMeters": 27.1
+    },
+    {
+      "id": "lodging-way310174105",
+      "kind": "bed",
+      "name": "Tokushima Grand Hotel Kairakuen",
+      "at": {
+        "lat": 34.066798,
+        "lon": 134.54459
+      },
+      "frac": 0.137126382,
+      "offLineMeters": 269.6
+    },
+    {
+      "id": "lodging-way310174900",
+      "kind": "bed",
+      "name": "Cozy Comforts Hotel",
+      "at": {
+        "lat": 34.066523,
+        "lon": 134.550683
+      },
+      "frac": 0.137256659,
+      "offLineMeters": 292.5
+    },
+    {
+      "id": "lodging-way314553457",
+      "kind": "bed",
+      "name": "First Inn Tokushima",
+      "at": {
+        "lat": 34.066341,
+        "lon": 134.549113
+      },
+      "frac": 0.137759588,
+      "offLineMeters": 148.9
     },
     {
       "id": "wp-osm-supply-node9905568401",
@@ -2783,8 +2992,30 @@
         "lat": 34.065844,
         "lon": 134.549808
       },
-      "frac": 0.13875990404398195,
+      "frac": 0.138759904,
       "offLineMeters": 215.2
+    },
+    {
+      "id": "lodging-way309866001",
+      "kind": "bed",
+      "name": "Business Hotel Shiraito",
+      "at": {
+        "lat": 34.065406,
+        "lon": 134.550364
+      },
+      "frac": 0.13964664,
+      "offLineMeters": 268.3
+    },
+    {
+      "id": "lodging-way310023425",
+      "kind": "bed",
+      "name": "ビジネス旅館七歩",
+      "at": {
+        "lat": 34.064744,
+        "lon": 134.550429
+      },
+      "frac": 0.141045076,
+      "offLineMeters": 277.4
     },
     {
       "id": "wp-osm-medical-node1423659797",
@@ -2794,7 +3025,7 @@
         "lat": 34.064502,
         "lon": 134.546705
       },
-      "frac": 0.14183237256253475,
+      "frac": 0.141832373,
       "offLineMeters": 64.1
     },
     {
@@ -2805,8 +3036,19 @@
         "lat": 34.063441,
         "lon": 134.544142
       },
-      "frac": 0.1440641556630156,
+      "frac": 0.144064156,
       "offLineMeters": 297
+    },
+    {
+      "id": "lodging-node13710645950",
+      "kind": "bed",
+      "name": "Coliberty",
+      "at": {
+        "lat": 34.061165,
+        "lon": 134.546454
+      },
+      "frac": 0.148867434,
+      "offLineMeters": 82.6
     },
     {
       "id": "wp-osm-food-node13710645943",
@@ -2816,7 +3058,7 @@
         "lat": 34.061158,
         "lon": 134.546621
       },
-      "frac": 0.14887960228083194,
+      "frac": 0.148879602,
       "offLineMeters": 67.3
     },
     {
@@ -2827,8 +3069,19 @@
         "lat": 34.060947,
         "lon": 134.547429
       },
-      "frac": 0.1493206605532566,
+      "frac": 0.149320661,
       "offLineMeters": 7.3
+    },
+    {
+      "id": "lodging-way310185370",
+      "kind": "bed",
+      "name": "Wakasa Ryokan",
+      "at": {
+        "lat": 34.060379,
+        "lon": 134.547978
+      },
+      "frac": 0.150519901,
+      "offLineMeters": 58.3
     },
     {
       "id": "wp-osm-transport-node265018777",
@@ -2838,7 +3091,7 @@
         "lat": 34.054565,
         "lon": 134.546704
       },
-      "frac": 0.16287456110741408,
+      "frac": 0.162874561,
       "offLineMeters": 69.5
     },
     {
@@ -2849,7 +3102,7 @@
         "lat": 34.014303,
         "lon": 134.561481
       },
-      "frac": 0.2629460752842988,
+      "frac": 0.262946075,
       "offLineMeters": 57.2
     },
     {
@@ -2860,7 +3113,7 @@
         "lat": 34.014377,
         "lon": 134.563661
       },
-      "frac": 0.2656250792860643,
+      "frac": 0.265625079,
       "offLineMeters": 82.6
     },
     {
@@ -2871,7 +3124,7 @@
         "lat": 34.013936,
         "lon": 134.563806
       },
-      "frac": 0.266472756848586,
+      "frac": 0.266472757,
       "offLineMeters": 58.1
     },
     {
@@ -2882,7 +3135,7 @@
         "lat": 34.013308,
         "lon": 134.564941
       },
-      "frac": 0.26855332457270964,
+      "frac": 0.268553325,
       "offLineMeters": 87.8
     },
     {
@@ -2893,7 +3146,7 @@
         "lat": 34.013464,
         "lon": 134.565547
       },
-      "frac": 0.2688922095656121,
+      "frac": 0.26889221,
       "offLineMeters": 143.5
     },
     {
@@ -2904,7 +3157,7 @@
         "lat": 34.011775,
         "lon": 134.5648
       },
-      "frac": 0.27107480714500987,
+      "frac": 0.271074807,
       "offLineMeters": 20.6
     },
     {
@@ -2915,7 +3168,7 @@
         "lat": 34.010385,
         "lon": 134.569601
       },
-      "frac": 0.27832520455364695,
+      "frac": 0.278325205,
       "offLineMeters": 253.5
     },
     {
@@ -2926,7 +3179,7 @@
         "lat": 34.003069,
         "lon": 134.568762
       },
-      "frac": 0.2899863838413086,
+      "frac": 0.289986384,
       "offLineMeters": 276.4
     },
     {
@@ -2937,7 +3190,7 @@
         "lat": 34.004318,
         "lon": 134.571143
       },
-      "frac": 0.29035699079528315,
+      "frac": 0.290356991,
       "offLineMeters": 20.4
     },
     {
@@ -2948,7 +3201,7 @@
         "lat": 34.005436,
         "lon": 134.573825
       },
-      "frac": 0.2920217849009497,
+      "frac": 0.292021785,
       "offLineMeters": 242.1
     },
     {
@@ -2959,7 +3212,7 @@
         "lat": 34.001868,
         "lon": 134.574932
       },
-      "frac": 0.29874201832014946,
+      "frac": 0.298742018,
       "offLineMeters": 33.2
     },
     {
@@ -2970,7 +3223,7 @@
         "lat": 33.993747,
         "lon": 134.581622
       },
-      "frac": 0.32080183292865366,
+      "frac": 0.320801833,
       "offLineMeters": 1.7
     },
     {
@@ -2981,7 +3234,7 @@
         "lat": 33.991498,
         "lon": 134.581772
       },
-      "frac": 0.32562987414155714,
+      "frac": 0.325629874,
       "offLineMeters": 5.6
     },
     {
@@ -2992,8 +3245,19 @@
         "lat": 33.988975,
         "lon": 134.581901
       },
-      "frac": 0.33116101006744575,
+      "frac": 0.33116101,
       "offLineMeters": 8.9
+    },
+    {
+      "id": "lodging-way311188716",
+      "kind": "bed",
+      "name": "Minshuku Chiba",
+      "at": {
+        "lat": 33.988041,
+        "lon": 134.581007
+      },
+      "frac": 0.33405126,
+      "offLineMeters": 17.1
     },
     {
       "id": "wp-osm-supply-node293930719",
@@ -3003,8 +3267,19 @@
         "lat": 33.985357,
         "lon": 134.577586
       },
-      "frac": 0.34570071428264376,
+      "frac": 0.345700714,
       "offLineMeters": 4.4
+    },
+    {
+      "id": "lodging-tatsueji-shukubo",
+      "kind": "bed",
+      "name": "Tatsueji Shukubo (temple 19)",
+      "at": {
+        "lat": 33.967773,
+        "lon": 134.606167
+      },
+      "frac": 0.426180383,
+      "offLineMeters": 23.8
     },
     {
       "id": "wp-osm-supply-node309597024",
@@ -3014,7 +3289,7 @@
         "lat": 33.948785,
         "lon": 134.552837
       },
-      "frac": 0.5463768843443625,
+      "frac": 0.546376884,
       "offLineMeters": 29.3
     },
     {
@@ -3025,7 +3300,7 @@
         "lat": 33.932136,
         "lon": 134.523081
       },
-      "frac": 0.6117316639274266,
+      "frac": 0.611731664,
       "offLineMeters": 112.6
     },
     {
@@ -3036,7 +3311,7 @@
         "lat": 33.932045,
         "lon": 134.522203
       },
-      "frac": 0.6130536563164103,
+      "frac": 0.613053656,
       "offLineMeters": 155.8
     },
     {
@@ -3047,7 +3322,7 @@
         "lat": 33.931641,
         "lon": 134.520793
       },
-      "frac": 0.6170376035605148,
+      "frac": 0.617037604,
       "offLineMeters": 162.7
     },
     {
@@ -3058,11 +3333,55 @@
         "lat": 33.906079,
         "lon": 134.518152
       },
-      "frac": 0.7110286642446326,
+      "frac": 0.711028664,
       "offLineMeters": 5.2
     },
     {
-      "id": "wp-osm-accommodation-node11342795169",
+      "id": "lodging-oyado-kiryu",
+      "kind": "bed",
+      "name": "Oyado Kiryū",
+      "at": {
+        "lat": 33.902742,
+        "lon": 134.51989
+      },
+      "frac": 0.722577646,
+      "offLineMeters": 2.3
+    },
+    {
+      "id": "lodging-hotaru-no-yado-anan",
+      "kind": "bed",
+      "name": "Minshuku Hotaru no Yado",
+      "at": {
+        "lat": 33.884464,
+        "lon": 134.546595
+      },
+      "frac": 0.856797616,
+      "offLineMeters": 4.6
+    },
+    {
+      "id": "lodging-pandaya-aratano",
+      "kind": "bed",
+      "name": "Minpaku Pandaya",
+      "at": {
+        "lat": 33.847397,
+        "lon": 134.576269
+      },
+      "frac": 0.973572089,
+      "offLineMeters": 2.8
+    },
+    {
+      "id": "lodging-way311211831",
+      "kind": "bed",
+      "name": "Sazanka",
+      "at": {
+        "lat": 33.851633,
+        "lon": 134.582863
+      },
+      "frac": 0.987865219,
+      "offLineMeters": 38.4
+    },
+    {
+      "id": "lodging-node11342795169",
       "kind": "bed",
       "name": "GuestHouse & Cafe Green House",
       "at": {

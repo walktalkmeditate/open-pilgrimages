@@ -1050,13 +1050,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.00001908657021521642,
+      "frac": 0.000019087,
       "kind": "waypoint",
       "label": "Henro House Maaru",
       "icon": "house.lodge",
       "at": {
-        "lat": 33.03606491410173,
-        "lon": 133.07665510113304
+        "lat": 33.036064914,
+        "lon": 133.076655101
       },
       "pin": {
         "lat": 33.0357481,
@@ -1065,13 +1065,13 @@
     },
     {
       "id": "wp-osm-viewpoint-node6851902953",
-      "frac": 0.26323307222457804,
+      "frac": 0.263233072,
       "kind": "waypoint",
       "label": "土佐西南大規模公園球技場",
       "icon": "eye",
       "at": {
-        "lat": 33.013648589666815,
-        "lon": 133.00312680746484
+        "lat": 33.01364859,
+        "lon": 133.003126807
       },
       "pin": {
         "lat": 33.0134817,
@@ -1085,7 +1085,7 @@
     },
     {
       "id": "wp-osm-town-node697489702",
-      "frac": 0.2772511255839983,
+      "frac": 0.277251126,
       "kind": "waypoint",
       "label": "Kuroshio",
       "icon": "house.lodge",
@@ -1108,13 +1108,13 @@
     },
     {
       "id": "stage-end",
-      "frac": 0.9998971674243711,
+      "frac": 0.999897167,
       "kind": "waypoint",
       "label": "民宿いさりび",
       "icon": "house.lodge",
       "at": {
-        "lat": 32.84623642547401,
-        "lon": 132.95472858765845
+        "lat": 32.846236425,
+        "lon": 132.954728588
       },
       "pin": {
         "lat": 32.846256,
@@ -1124,15 +1124,26 @@
   ],
   "marks": [
     {
-      "id": "wp-osm-accommodation-node11377475869",
+      "id": "lodging-node11377475869",
       "kind": "bed",
       "name": "Henro House Maaru",
       "at": {
         "lat": 33.035748,
         "lon": 133.076432
       },
-      "frac": 0.00001908657021521642,
+      "frac": 0.000019087,
       "offLineMeters": 40.9
+    },
+    {
+      "id": "lodging-henro-house-takahama",
+      "kind": "bed",
+      "name": "Takahama Guest House",
+      "at": {
+        "lat": 33.03777,
+        "lon": 133.07255
+      },
+      "frac": 0.01297708,
+      "offLineMeters": 27.2
     },
     {
       "id": "wp-osm-transport-node8383599023",
@@ -1142,8 +1153,19 @@
         "lat": 33.039041,
         "lon": 133.07103
       },
-      "frac": 0.018216776911604813,
+      "frac": 0.018216777,
       "offLineMeters": 69.5
+    },
+    {
+      "id": "lodging-henro-house-on-the-way",
+      "kind": "bed",
+      "name": "On the Way",
+      "at": {
+        "lat": 33.041447,
+        "lon": 133.058534
+      },
+      "frac": 0.057102688,
+      "offLineMeters": 87.9
     },
     {
       "id": "wp-osm-transport-node8383599024",
@@ -1153,7 +1175,7 @@
         "lat": 33.042996,
         "lon": 133.056095
       },
-      "frac": 0.06297976233592742,
+      "frac": 0.062979762,
       "offLineMeters": 231.6
     },
     {
@@ -1164,8 +1186,41 @@
         "lat": 33.040669,
         "lon": 133.047422
       },
-      "frac": 0.09215600264532647,
+      "frac": 0.092156003,
       "offLineMeters": 182.8
+    },
+    {
+      "id": "lodging-minshuku-kissa-miyako",
+      "kind": "bed",
+      "name": "Minshuku Miyako",
+      "at": {
+        "lat": 33.038988,
+        "lon": 133.042751
+      },
+      "frac": 0.104322484,
+      "offLineMeters": 26.6
+    },
+    {
+      "id": "lodging-node11531835669",
+      "kind": "bed",
+      "name": "Ukitsu Camping Ground",
+      "at": {
+        "lat": 33.037849,
+        "lon": 133.039934
+      },
+      "frac": 0.113665279,
+      "offLineMeters": 93.1
+    },
+    {
+      "id": "lodging-node11377109969",
+      "kind": "bed",
+      "name": "Irinomatsubara Camping Ground",
+      "at": {
+        "lat": 33.030493,
+        "lon": 133.023113
+      },
+      "frac": 0.17274776,
+      "offLineMeters": 57.1
     },
     {
       "id": "wp-osm-transport-node8383599028",
@@ -1175,8 +1230,19 @@
         "lat": 33.023883,
         "lon": 133.011606
       },
-      "frac": 0.22087639258446443,
+      "frac": 0.220876393,
       "offLineMeters": 278.3
+    },
+    {
+      "id": "lodging-way297158470",
+      "kind": "bed",
+      "name": "Nest West Garden Tosa",
+      "at": {
+        "lat": 33.018859,
+        "lon": 133.012215
+      },
+      "frac": 0.229336067,
+      "offLineMeters": 193.1
     },
     {
       "id": "wp-osm-transport-node9470907587",
@@ -1186,7 +1252,7 @@
         "lat": 33.011252,
         "lon": 132.999991
       },
-      "frac": 0.2764137190723502,
+      "frac": 0.276413719,
       "offLineMeters": 30.4
     },
     {
@@ -1197,8 +1263,19 @@
         "lat": 32.963973,
         "lon": 132.975265
       },
-      "frac": 0.4951888336418953,
+      "frac": 0.495188834,
       "offLineMeters": 58.8
+    },
+    {
+      "id": "lodging-inn-hotori-shimanto",
+      "kind": "bed",
+      "name": "Inn Hotori Shimanto",
+      "at": {
+        "lat": 32.943291,
+        "lon": 132.972565
+      },
+      "frac": 0.590017444,
+      "offLineMeters": 222.7
     },
     {
       "id": "wp-osm-supply-node10819478831",
@@ -1208,7 +1285,7 @@
         "lat": 32.93974,
         "lon": 132.971736
       },
-      "frac": 0.5999188038969526,
+      "frac": 0.599918804,
       "offLineMeters": 56.2
     },
     {
@@ -1219,7 +1296,7 @@
         "lat": 32.903435,
         "lon": 132.935062
       },
-      "frac": 0.7751075442310933,
+      "frac": 0.775107544,
       "offLineMeters": 60.8
     },
     {
@@ -1230,7 +1307,7 @@
         "lat": 32.902849,
         "lon": 132.935482
       },
-      "frac": 0.7773230349687864,
+      "frac": 0.777323035,
       "offLineMeters": 43.9
     }
   ],

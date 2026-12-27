@@ -255,13 +255,13 @@
     },
     {
       "id": "wp-nezu-oji",
-      "frac": 0.09337776493178551,
+      "frac": 0.093377765,
       "kind": "waypoint",
       "label": "Nezu-oji (remains)",
       "icon": "building.columns",
       "at": {
-        "lat": 33.77690880097721,
-        "lon": 135.50600774392973
+        "lat": 33.776908801,
+        "lon": 135.506007744
       },
       "pin": {
         "lat": 33.777,
@@ -275,13 +275,13 @@
     },
     {
       "id": "stage-end",
-      "frac": 0.9958660237654613,
+      "frac": 0.995866024,
       "kind": "waypoint",
       "label": "Takahara",
       "icon": "house.lodge",
       "at": {
-        "lat": 33.79440877109267,
-        "lon": 135.52927537496868
+        "lat": 33.794408771,
+        "lon": 135.529275375
       },
       "pin": {
         "lat": 33.7942677,
@@ -292,7 +292,52 @@
       }
     }
   ],
-  "marks": [],
+  "marks": [
+    {
+      "id": "lodging-kodo-no-mori-anchan",
+      "kind": "bed",
+      "name": "Kodō-no-Mori Anchan",
+      "at": {
+        "lat": 33.775371,
+        "lon": 135.503971
+      },
+      "frac": 0.006980931,
+      "offLineMeters": 43.1
+    },
+    {
+      "id": "lodging-hoshizora-no-yado-takahara",
+      "kind": "bed",
+      "name": "Hoshizora-no-Yado",
+      "at": {
+        "lat": 33.793002,
+        "lon": 135.524136
+      },
+      "frac": 0.879522836,
+      "offLineMeters": 136
+    },
+    {
+      "id": "lodging-sen-retreat-takahara",
+      "kind": "bed",
+      "name": "SEN.RETREAT Takahara",
+      "at": {
+        "lat": 33.79273,
+        "lon": 135.526324
+      },
+      "frac": 0.89022628,
+      "offLineMeters": 59.2
+    },
+    {
+      "id": "lodging-hatago-masara",
+      "kind": "bed",
+      "name": "Hatago MaSaRa",
+      "at": {
+        "lat": 33.794361,
+        "lon": 135.529028
+      },
+      "frac": 0.989276375,
+      "offLineMeters": 1.3
+    }
+  ],
   "stage": {
     "routeId": "kumano-kodo-nakahechi",
     "index": 0,

@@ -445,13 +445,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.0009730819083556074,
+      "frac": 0.000973082,
       "kind": "waypoint",
       "label": "Hosshinmon-oji",
       "icon": "house.lodge",
       "at": {
-        "lat": 33.8616352228858,
-        "lon": 135.7209794335485
+        "lat": 33.861635223,
+        "lon": 135.720979434
       },
       "pin": {
         "lat": 33.862,
@@ -463,13 +463,13 @@
     },
     {
       "id": "wp-mizunomi-oji",
-      "frac": 0.25663814878393326,
+      "frac": 0.256638149,
       "kind": "waypoint",
       "label": "Mizunomi-oji",
       "icon": "building.columns",
       "at": {
-        "lat": 33.858205702756095,
-        "lon": 135.7370633705981
+        "lat": 33.858205703,
+        "lon": 135.737063371
       },
       "pin": {
         "lat": 33.858,
@@ -483,13 +483,13 @@
     },
     {
       "id": "wp-fushiogami-oji",
-      "frac": 0.542114174290347,
+      "frac": 0.542114174,
       "kind": "waypoint",
       "label": "Fushiogami-oji",
       "icon": "seal",
       "at": {
-        "lat": 33.860214065878694,
-        "lon": 135.75702722584296
+        "lat": 33.860214066,
+        "lon": 135.757027226
       },
       "pin": {
         "lat": 33.86,
@@ -503,13 +503,13 @@
     },
     {
       "id": "wp-oyunohara",
-      "frac": 0.9187974753149596,
+      "frac": 0.918797475,
       "kind": "waypoint",
       "label": "Oyunohara",
       "icon": "building.columns",
       "at": {
-        "lat": 33.844119897921736,
-        "lon": 135.7719382528537
+        "lat": 33.844119898,
+        "lon": 135.771938253
       },
       "pin": {
         "lat": 33.843,
@@ -551,7 +551,7 @@
         "lat": 33.861387,
         "lon": 135.723492
       },
-      "frac": 0.03803960017092233,
+      "frac": 0.0380396,
       "offLineMeters": 8.8
     },
     {
@@ -562,7 +562,7 @@
         "lat": 33.861095,
         "lon": 135.729589
       },
-      "frac": 0.1365943682872851,
+      "frac": 0.136594368,
       "offLineMeters": 6.9
     },
     {
@@ -573,7 +573,7 @@
         "lat": 33.858613,
         "lon": 135.737563
       },
-      "frac": 0.2615650430180867,
+      "frac": 0.261565043,
       "offLineMeters": 55.3
     },
     {
@@ -584,8 +584,19 @@
         "lat": 33.859332,
         "lon": 135.74548
       },
-      "frac": 0.3730158156812242,
+      "frac": 0.373015816,
       "offLineMeters": 70.1
+    },
+    {
+      "id": "lodging-nouka-minshuku-haru",
+      "kind": "bed",
+      "name": "Farm Inn Haru",
+      "at": {
+        "lat": 33.860083,
+        "lon": 135.748806
+      },
+      "frac": 0.43523687,
+      "offLineMeters": 136.8
     },
     {
       "id": "wp-osm-supply-node10936209205",
@@ -595,8 +606,19 @@
         "lat": 33.855139,
         "lon": 135.763997
       },
-      "frac": 0.6865286129689694,
+      "frac": 0.686528613,
       "offLineMeters": 5.2
+    },
+    {
+      "id": "lodging-node14007548801",
+      "kind": "bed",
+      "name": "Guesthouse Trailhead",
+      "at": {
+        "lat": 33.837376,
+        "lon": 135.773036
+      },
+      "frac": 0.994232856,
+      "offLineMeters": 284.1
     },
     {
       "id": "wp-osm-supply-node7472478786",
@@ -606,7 +628,7 @@
         "lat": 33.837753,
         "lon": 135.774533
       },
-      "frac": 0.9942328564097773,
+      "frac": 0.994232856,
       "offLineMeters": 253.9
     },
     {
@@ -617,11 +639,11 @@
         "lat": 33.838992,
         "lon": 135.774154
       },
-      "frac": 0.9964980489681392,
+      "frac": 0.996498049,
       "offLineMeters": 112.6
     },
     {
-      "id": "wp-osm-accommodation-node11807104108",
+      "id": "lodging-node11807104108",
       "kind": "bed",
       "name": "Kumano Backpackers",
       "at": {

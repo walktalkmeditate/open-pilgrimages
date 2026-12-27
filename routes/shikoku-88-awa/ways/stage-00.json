@@ -1300,13 +1300,13 @@
     },
     {
       "id": "wp-osm-cultural_site-node5812294761",
-      "frac": 0.020156235757689087,
+      "frac": 0.020156236,
       "kind": "waypoint",
       "label": "The former Bando POW Camp",
       "icon": "book.closed",
       "at": {
-        "lat": 34.15767872387393,
-        "lon": 134.4974208943902
+        "lat": 34.157678724,
+        "lon": 134.497420894
       },
       "pin": {
         "lat": 34.1596687,
@@ -1320,13 +1320,13 @@
     },
     {
       "id": "wp-osm-cultural_site-node13958033489",
-      "frac": 0.023901688581785315,
+      "frac": 0.023901689,
       "kind": "waypoint",
       "label": "The Main Gate",
       "icon": "book.closed",
       "at": {
-        "lat": 34.157425484766634,
-        "lon": 134.49632556717611
+        "lat": 34.157425485,
+        "lon": 134.496325567
       },
       "pin": {
         "lat": 34.1583456,
@@ -1340,7 +1340,7 @@
     },
     {
       "id": "temple-2",
-      "frac": 0.04655384574532565,
+      "frac": 0.046553846,
       "kind": "waypoint",
       "label": "Gokuraku-ji",
       "icon": "seal",
@@ -1360,13 +1360,13 @@
     },
     {
       "id": "temple-3",
-      "frac": 0.14110917073204654,
+      "frac": 0.141109171,
       "kind": "waypoint",
       "label": "Konsen-ji",
       "icon": "seal",
       "at": {
-        "lat": 34.147157242700686,
-        "lon": 134.46851583094846
+        "lat": 34.147157243,
+        "lon": 134.468515831
       },
       "pin": {
         "lat": 34.147,
@@ -1381,13 +1381,13 @@
     },
     {
       "id": "wp-osm-town-node308115575",
-      "frac": 0.1692038800555059,
+      "frac": 0.16920388,
       "kind": "waypoint",
       "label": "Itano",
       "icon": "house.lodge",
       "at": {
-        "lat": 34.143539141122616,
-        "lon": 134.4623799650597
+        "lat": 34.143539141,
+        "lon": 134.462379965
       },
       "pin": {
         "lat": 34.1443632,
@@ -1406,7 +1406,7 @@
     },
     {
       "id": "temple-4",
-      "frac": 0.3233578531964421,
+      "frac": 0.323357853,
       "kind": "waypoint",
       "label": "Dainichi-ji",
       "icon": "seal",
@@ -1426,13 +1426,13 @@
     },
     {
       "id": "temple-5",
-      "frac": 0.38794145658575513,
+      "frac": 0.387941457,
       "kind": "waypoint",
       "label": "Jizo-ji",
       "icon": "seal",
       "at": {
-        "lat": 34.13699150651399,
-        "lon": 134.43210469156088
+        "lat": 34.136991507,
+        "lon": 134.432104692
       },
       "pin": {
         "lat": 34.137,
@@ -1446,13 +1446,13 @@
     },
     {
       "id": "temple-6",
-      "frac": 0.5778273793507964,
+      "frac": 0.577827379,
       "kind": "waypoint",
       "label": "Anraku-ji",
       "icon": "seal",
       "at": {
-        "lat": 34.11778645121588,
-        "lon": 134.3879773224254
+        "lat": 34.117786451,
+        "lon": 134.387977322
       },
       "pin": {
         "lat": 34.118,
@@ -1466,7 +1466,7 @@
     },
     {
       "id": "temple-7",
-      "frac": 0.6183212632059789,
+      "frac": 0.618321263,
       "kind": "waypoint",
       "label": "Juraku-ji",
       "icon": "seal",
@@ -1486,7 +1486,7 @@
     },
     {
       "id": "temple-8",
-      "frac": 0.7669328661832505,
+      "frac": 0.766932866,
       "kind": "waypoint",
       "label": "Kumadani-ji",
       "icon": "seal",
@@ -1506,13 +1506,13 @@
     },
     {
       "id": "temple-9",
-      "frac": 0.8532458250170678,
+      "frac": 0.853245825,
       "kind": "waypoint",
       "label": "Horin-ji",
       "icon": "seal",
       "at": {
-        "lat": 34.104008879462185,
-        "lon": 134.33412877325472
+        "lat": 34.104008879,
+        "lon": 134.334128773
       },
       "pin": {
         "lat": 34.104,
@@ -1547,6 +1547,17 @@
   ],
   "marks": [
     {
+      "id": "lodging-way311049421",
+      "kind": "bed",
+      "name": "Ōtoriien",
+      "at": {
+        "lat": 34.159722,
+        "lon": 134.501924
+      },
+      "frac": 0,
+      "offLineMeters": 56.8
+    },
+    {
       "id": "wp-osm-transport-node7759735034",
       "kind": "transport",
       "name": "霊山寺前(バスのりば)",
@@ -1554,8 +1565,41 @@
         "lat": 34.158907,
         "lon": 134.503222
       },
-      "frac": 0.0025128879125133523,
+      "frac": 0.002512888,
       "offLineMeters": 67.3
+    },
+    {
+      "id": "lodging-way311054467",
+      "kind": "bed",
+      "name": "Minshuku Awa",
+      "at": {
+        "lat": 34.157177,
+        "lon": 134.502391
+      },
+      "frac": 0.004909282,
+      "offLineMeters": 186.7
+    },
+    {
+      "id": "lodging-way311054110",
+      "kind": "bed",
+      "name": "Minshuku Tsushimaya",
+      "at": {
+        "lat": 34.157498,
+        "lon": 134.502161
+      },
+      "frac": 0.005259099,
+      "offLineMeters": 146.3
+    },
+    {
+      "id": "lodging-way311048677",
+      "kind": "bed",
+      "name": "Ichiban-monzen-dori",
+      "at": {
+        "lat": 34.156701,
+        "lon": 134.502037
+      },
+      "frac": 0.008272371,
+      "offLineMeters": 219.5
     },
     {
       "id": "wp-osm-transport-node12338374093",
@@ -1565,7 +1609,7 @@
         "lat": 34.148878,
         "lon": 134.483741
       },
-      "frac": 0.08841815327337327,
+      "frac": 0.088418153,
       "offLineMeters": 51
     },
     {
@@ -1576,7 +1620,7 @@
         "lat": 34.149011,
         "lon": 134.481788
       },
-      "frac": 0.09409004169354392,
+      "frac": 0.094090042,
       "offLineMeters": 2.7
     },
     {
@@ -1587,7 +1631,7 @@
         "lat": 34.146997,
         "lon": 134.468242
       },
-      "frac": 0.14203257222130602,
+      "frac": 0.142032572,
       "offLineMeters": 16.9
     },
     {
@@ -1598,7 +1642,7 @@
         "lat": 34.142059,
         "lon": 134.465768
       },
-      "frac": 0.1605603271597671,
+      "frac": 0.160560327,
       "offLineMeters": 195.9
     },
     {
@@ -1609,7 +1653,7 @@
         "lat": 34.141607,
         "lon": 134.464985
       },
-      "frac": 0.1618772914979952,
+      "frac": 0.161877291,
       "offLineMeters": 228.2
     },
     {
@@ -1620,7 +1664,7 @@
         "lat": 34.143614,
         "lon": 134.462185
       },
-      "frac": 0.1699004644243521,
+      "frac": 0.169900464,
       "offLineMeters": 3.5
     },
     {
@@ -1631,7 +1675,7 @@
         "lat": 34.14569,
         "lon": 134.461576
       },
-      "frac": 0.1716923841734178,
+      "frac": 0.171692384,
       "offLineMeters": 229.8
     },
     {
@@ -1642,7 +1686,7 @@
         "lat": 34.141157,
         "lon": 134.454709
       },
-      "frac": 0.19614051388299966,
+      "frac": 0.196140514,
       "offLineMeters": 99.4
     },
     {
@@ -1653,7 +1697,7 @@
         "lat": 34.141151,
         "lon": 134.451111
       },
-      "frac": 0.20996915048258816,
+      "frac": 0.20996915,
       "offLineMeters": 83.1
     },
     {
@@ -1664,8 +1708,19 @@
         "lat": 34.141303,
         "lon": 134.432346
       },
-      "frac": 0.3641757321951661,
+      "frac": 0.364175732,
       "offLineMeters": 111.9
+    },
+    {
+      "id": "lodging-way313779164",
+      "kind": "bed",
+      "name": "Morimotoya",
+      "at": {
+        "lat": 34.135701,
+        "lon": 134.432066
+      },
+      "frac": 0.393225372,
+      "offLineMeters": 9.7
     },
     {
       "id": "wp-osm-food-node4857721822",
@@ -1675,7 +1730,7 @@
         "lat": 34.134535,
         "lon": 134.432858
       },
-      "frac": 0.3976041800408789,
+      "frac": 0.39760418,
       "offLineMeters": 94.2
     },
     {
@@ -1686,7 +1741,7 @@
         "lat": 34.133675,
         "lon": 134.433093
       },
-      "frac": 0.3978837829610411,
+      "frac": 0.397883783,
       "offLineMeters": 151
     },
     {
@@ -1697,7 +1752,7 @@
         "lat": 34.134149,
         "lon": 134.433201
       },
-      "frac": 0.3978837829610411,
+      "frac": 0.397883783,
       "offLineMeters": 133.5
     },
     {
@@ -1708,18 +1763,18 @@
         "lat": 34.133793,
         "lon": 134.432079
       },
-      "frac": 0.3978837829610411,
+      "frac": 0.397883783,
       "offLineMeters": 86.4
     },
     {
-      "id": "wp-osm-accommodation-node13030776301",
+      "id": "lodging-node13030776301",
       "kind": "bed",
       "name": "Hotel Morimotoya",
       "at": {
         "lat": 34.132413,
         "lon": 134.426466
       },
-      "frac": 0.4175721061685061,
+      "frac": 0.417572106,
       "offLineMeters": 76.4
     },
     {
@@ -1730,8 +1785,19 @@
         "lat": 34.126989,
         "lon": 134.4082
       },
-      "frac": 0.49188926983726966,
+      "frac": 0.49188927,
       "offLineMeters": 8.2
+    },
+    {
+      "id": "lodging-minshuku-kotobuki-shokudo",
+      "kind": "bed",
+      "name": "Minshuku Kotobuki",
+      "at": {
+        "lat": 34.123873,
+        "lon": 134.40426
+      },
+      "frac": 0.516345361,
+      "offLineMeters": 144
     },
     {
       "id": "wp-osm-transport-node13083316001",
@@ -1741,8 +1807,30 @@
         "lat": 34.12011,
         "lon": 134.394523
       },
-      "frac": 0.552753939644025,
+      "frac": 0.55275394,
       "offLineMeters": 57.6
+    },
+    {
+      "id": "lodging-anrakuji-shukubo",
+      "kind": "bed",
+      "name": "Anrakuji Shukubo (temple 6)",
+      "at": {
+        "lat": 34.118,
+        "lon": 134.388
+      },
+      "frac": 0.577827379,
+      "offLineMeters": 23.8
+    },
+    {
+      "id": "lodging-jurakuji-komyo-kaikan",
+      "kind": "bed",
+      "name": "Jūrakuji Shukubo Kōmyō Kaikan (temple 7)",
+      "at": {
+        "lat": 34.121,
+        "lon": 134.378
+      },
+      "frac": 0.618321263,
+      "offLineMeters": 64.3
     },
     {
       "id": "wp-osm-supply-node9392203357",
@@ -1752,8 +1840,19 @@
         "lat": 34.118714,
         "lon": 134.361912
       },
-      "frac": 0.6758430653203515,
+      "frac": 0.675843065,
       "offLineMeters": 7.6
+    },
+    {
+      "id": "lodging-way312011190",
+      "kind": "bed",
+      "name": "Okudaya",
+      "at": {
+        "lat": 34.121216,
+        "lon": 134.35851
+      },
+      "frac": 0.685720363,
+      "offLineMeters": 297.4
     },
     {
       "id": "wp-osm-supply-node9392203345",
@@ -1763,7 +1862,7 @@
         "lat": 34.118349,
         "lon": 134.357122
       },
-      "frac": 0.6921562830658126,
+      "frac": 0.692156283,
       "offLineMeters": 0.3
     },
     {
@@ -1774,7 +1873,7 @@
         "lat": 34.119678,
         "lon": 134.353623
       },
-      "frac": 0.7030316058089168,
+      "frac": 0.703031606,
       "offLineMeters": 163.6
     },
     {
@@ -1785,7 +1884,7 @@
         "lat": 34.11819,
         "lon": 134.349996
       },
-      "frac": 0.7164073208547265,
+      "frac": 0.716407321,
       "offLineMeters": 4.3
     },
     {
@@ -1796,7 +1895,7 @@
         "lat": 34.117427,
         "lon": 134.339903
       },
-      "frac": 0.7898108746199859,
+      "frac": 0.789810875,
       "offLineMeters": 6.8
     },
     {
@@ -1807,7 +1906,7 @@
         "lat": 34.104715,
         "lon": 134.334243
       },
-      "frac": 0.8504771564027052,
+      "frac": 0.850477156,
       "offLineMeters": 17
     }
   ],

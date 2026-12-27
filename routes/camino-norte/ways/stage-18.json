@@ -840,13 +840,13 @@
   "moments": [
     {
       "id": "wp-osm-town-node29948100",
-      "frac": 0.00019199907328536548,
+      "frac": 0.000191999,
       "kind": "waypoint",
       "label": "Colunga",
       "icon": "house.lodge",
       "at": {
-        "lat": 43.485024761373474,
-        "lon": -5.270644160027294
+        "lat": 43.485024761,
+        "lon": -5.27064416
       },
       "pin": {
         "lat": 43.4851194,
@@ -856,13 +856,13 @@
     },
     {
       "id": "stage-end",
-      "frac": 0.9990992798707518,
+      "frac": 0.99909928,
       "kind": "waypoint",
       "label": "Villaviciosa",
       "icon": "house.lodge",
       "at": {
-        "lat": 43.48257373017222,
-        "lon": -5.432280086189021
+        "lat": 43.48257373,
+        "lon": -5.432280086
       },
       "pin": {
         "lat": 43.483,
@@ -872,6 +872,28 @@
   ],
   "marks": [
     {
+      "id": "service-node7569524471",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.484344,
+        "lon": -5.270608
+      },
+      "frac": 0.000986484,
+      "offLineMeters": 74.6
+    },
+    {
+      "id": "service-node5643665838",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.484781,
+        "lon": -5.270937
+      },
+      "frac": 0.001906598,
+      "offLineMeters": 21.4
+    },
+    {
       "id": "wp-osm-food-node1757366890",
       "kind": "food",
       "name": "Cafeteria Magovi",
@@ -879,7 +901,7 @@
         "lat": 43.484958,
         "lon": -5.271422
       },
-      "frac": 0.003924564017688224,
+      "frac": 0.003924564,
       "offLineMeters": 6.1
     },
     {
@@ -890,7 +912,7 @@
         "lat": 43.484111,
         "lon": -5.271491
       },
-      "frac": 0.0054449223722795,
+      "frac": 0.005444922,
       "offLineMeters": 84.6
     },
     {
@@ -901,8 +923,19 @@
         "lat": 43.484431,
         "lon": -5.272447
       },
-      "frac": 0.009109653460740533,
+      "frac": 0.009109653,
       "offLineMeters": 33.8
+    },
+    {
+      "id": "lodging-node5218646422",
+      "kind": "bed",
+      "name": "Hotel El Mesón",
+      "at": {
+        "lat": 43.484401,
+        "lon": -5.272935
+      },
+      "frac": 0.01098323,
+      "offLineMeters": 42.8
     },
     {
       "id": "wp-osm-food-node1757399336",
@@ -912,7 +945,7 @@
         "lat": 43.484081,
         "lon": -5.27334
       },
-      "frac": 0.013881981221488164,
+      "frac": 0.013881981,
       "offLineMeters": 73.7
     },
     {
@@ -923,63 +956,74 @@
         "lat": 43.482641,
         "lon": -5.282979
       },
-      "frac": 0.0641564149736921,
+      "frac": 0.064156415,
       "offLineMeters": 145
     },
     {
-      "id": "wp-osm-accommodation-node9727291738",
+      "id": "lodging-node9727291738",
       "kind": "bed",
       "name": "La Casona del Fraile",
       "at": {
         "lat": 43.48027,
         "lon": -5.325046
       },
-      "frac": 0.3020349495530973,
+      "frac": 0.30203495,
       "offLineMeters": 154
     },
     {
-      "id": "wp-osm-water_source-node3677255211",
+      "id": "service-node3677255211",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.484901,
         "lon": -5.355209
       },
-      "frac": 0.4690695390651315,
+      "frac": 0.469069539,
       "offLineMeters": 11.4
     },
     {
-      "id": "wp-osm-accommodation-node5310299923",
+      "id": "lodging-node5310299923",
       "kind": "bed",
       "name": "Albergue La Rectoral de Priesca",
       "at": {
         "lat": 43.48506,
         "lon": -5.358328
       },
-      "frac": 0.4841534832824031,
+      "frac": 0.484153483,
       "offLineMeters": 31.2
     },
     {
-      "id": "wp-osm-water_source-node3677252184",
+      "id": "service-node9833796617",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.485131,
+        "lon": -5.358399
+      },
+      "frac": 0.484675912,
+      "offLineMeters": 26.9
+    },
+    {
+      "id": "service-node3677252184",
       "kind": "water",
       "name": "Fuente Santagueda",
       "at": {
         "lat": 43.49038,
         "lon": -5.361947
       },
-      "frac": 0.5318073590382036,
+      "frac": 0.531807359,
       "offLineMeters": 8.8
     },
     {
-      "id": "wp-osm-water_source-node3677255194",
-      "kind": "water",
-      "name": "Unnamed",
+      "id": "lodging-way179218764",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos de Sebrayu",
       "at": {
-        "lat": 43.500422,
-        "lon": -5.383027
+        "lat": 43.499892,
+        "lon": -5.379764
       },
-      "frac": 0.673170102702152,
-      "offLineMeters": 16.4
+      "frac": 0.656468475,
+      "offLineMeters": 12.8
     },
     {
       "id": "wp-osm-food-node3084469606",
@@ -989,19 +1033,52 @@
         "lat": 43.500118,
         "lon": -5.394222
       },
-      "frac": 0.7342154745749203,
+      "frac": 0.734215475,
       "offLineMeters": 13
     },
     {
-      "id": "wp-osm-accommodation-node13819248902",
+      "id": "service-node6648057235",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.500037,
+        "lon": -5.394182
+      },
+      "frac": 0.734350316,
+      "offLineMeters": 22.3
+    },
+    {
+      "id": "lodging-node13819248902",
       "kind": "bed",
       "name": "Albergue La Casa de Montse",
       "at": {
         "lat": 43.491657,
         "lon": -5.424047
       },
-      "frac": 0.9213326203594333,
+      "frac": 0.92133262,
       "offLineMeters": 99.5
+    },
+    {
+      "id": "lodging-way425411803",
+      "kind": "bed",
+      "name": "La Alameda",
+      "at": {
+        "lat": 43.485518,
+        "lon": -5.429203
+      },
+      "frac": 0.97393327,
+      "offLineMeters": 18.8
+    },
+    {
+      "id": "lodging-node12132849902",
+      "kind": "bed",
+      "name": "AB Murias Blancas",
+      "at": {
+        "lat": 43.48361,
+        "lon": -5.433386
+      },
+      "frac": 0.997148081,
+      "offLineMeters": 142
     }
   ],
   "stage": {

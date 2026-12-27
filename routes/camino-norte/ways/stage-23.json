@@ -938,8 +938,19 @@
         "lat": 43.562191,
         "lon": -6.231571
       },
-      "frac": 0.0037554311072828233,
+      "frac": 0.003755431,
       "offLineMeters": 66.9
+    },
+    {
+      "id": "lodging-way195957011",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos de Soto de Luiña",
+      "at": {
+        "lat": 43.563297,
+        "lon": -6.23139
+      },
+      "frac": 0.013739333,
+      "offLineMeters": 43.1
     },
     {
       "id": "wp-osm-food-node7803924953",
@@ -949,8 +960,19 @@
         "lat": 43.563005,
         "lon": -6.232499
       },
-      "frac": 0.017366497154011312,
+      "frac": 0.017366497,
       "offLineMeters": 11.3
+    },
+    {
+      "id": "lodging-way380632696",
+      "kind": "bed",
+      "name": "Hotel Valle de las Luiñas",
+      "at": {
+        "lat": 43.562869,
+        "lon": -6.232499
+      },
+      "frac": 0.017489353,
+      "offLineMeters": 26.3
     },
     {
       "id": "wp-osm-transport-node11004503140",
@@ -960,18 +982,18 @@
         "lat": 43.563915,
         "lon": -6.242613
       },
-      "frac": 0.07290054855151959,
+      "frac": 0.072900549,
       "offLineMeters": 7.5
     },
     {
-      "id": "wp-osm-accommodation-node3782579674",
+      "id": "lodging-node3782579674",
       "kind": "bed",
       "name": "Cabo Vidio",
       "at": {
         "lat": 43.563976,
         "lon": -6.243569
       },
-      "frac": 0.07720357441119799,
+      "frac": 0.077203574,
       "offLineMeters": 8.4
     }
   ],

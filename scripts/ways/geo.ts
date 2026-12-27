@@ -351,6 +351,9 @@ export function roundLine(line: Position[]): Position[] {
   return rounded;
 }
 
+/** macOS and Linux disagree past the thirteenth digit, and CI compares every package byte for byte. */
+export const steady = (value: number): number => Math.round(value * 1e9) / 1e9;
+
 export function projectOnLine(
   line: Position[],
   cumulative: number[],

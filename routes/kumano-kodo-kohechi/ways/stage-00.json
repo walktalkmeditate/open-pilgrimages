@@ -1050,13 +1050,13 @@
     },
     {
       "id": "stage-end",
-      "frac": 0.999255300392512,
+      "frac": 0.9992553,
       "kind": "waypoint",
       "label": "Omata",
       "icon": "house.lodge",
       "at": {
-        "lat": 34.10485658804322,
-        "lon": 135.63134319105427
+        "lat": 34.104856588,
+        "lon": 135.631343191
       },
       "pin": {
         "lat": 34.1050563,
@@ -1069,7 +1069,7 @@
   ],
   "marks": [
     {
-      "id": "wp-osm-accommodation-node5046470091",
+      "id": "lodging-node5046470091",
       "kind": "bed",
       "name": "Tentoku-in",
       "at": {
@@ -1080,7 +1080,7 @@
       "offLineMeters": 263
     },
     {
-      "id": "wp-osm-accommodation-node5629787721",
+      "id": "lodging-node5629787721",
       "kind": "bed",
       "name": "Koyasan Guesthouse Kiminoya",
       "at": {

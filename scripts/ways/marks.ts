@@ -1,5 +1,5 @@
 import type { Position, WayMark, WayMarkKind } from "./types.js";
-import { projectOnLine } from "./geo.js";
+import { projectOnLine, steady } from "./geo.js";
 import { cap } from "./text.js";
 import {
   dropReason,
@@ -115,7 +115,7 @@ export function buildMarks(
       // fountain actually is, drawn off the trail; `frac` and `offLineMeters`
       // are what tell the walker how far and where along the way to find it.
       at: { lat: round6(point[1]), lon: round6(point[0]) },
-      frac: projection.frac,
+      frac: steady(projection.frac),
       offLineMeters: Math.round(projection.offLineMeters * 10) / 10,
     });
   }

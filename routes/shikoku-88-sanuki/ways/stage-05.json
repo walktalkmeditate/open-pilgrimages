@@ -2075,13 +2075,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.0000061718475531992755,
+      "frac": 0.000006172,
       "kind": "waypoint",
       "label": "Okubo-ji (Temple 88)",
       "icon": "house.lodge",
       "at": {
-        "lat": 34.19101782548321,
-        "lon": 134.2067937253582
+        "lat": 34.191017825,
+        "lon": 134.206793725
       },
       "pin": {
         "lat": 34.191,
@@ -2119,18 +2119,18 @@
         "lat": 34.190144,
         "lon": 134.206531
       },
-      "frac": 0.0019101500671428956,
+      "frac": 0.00191015,
       "offLineMeters": 27.9
     },
     {
-      "id": "wp-osm-accommodation-node11416744269",
+      "id": "lodging-node11416744269",
       "kind": "bed",
       "name": "Minshuku Yasokubo",
       "at": {
         "lat": 34.190573,
         "lon": 134.207928
       },
-      "frac": 0.004748433709028452,
+      "frac": 0.004748434,
       "offLineMeters": 9.7
     },
     {
@@ -2141,7 +2141,7 @@
         "lat": 34.211967,
         "lon": 134.424379
       },
-      "frac": 0.6270555346912445,
+      "frac": 0.627055535,
       "offLineMeters": 134.2
     },
     {
@@ -2152,7 +2152,7 @@
         "lat": 34.207716,
         "lon": 134.433724
       },
-      "frac": 0.653748718323069,
+      "frac": 0.653748718,
       "offLineMeters": 298.6
     },
     {
@@ -2163,8 +2163,63 @@
         "lat": 34.169489,
         "lon": 134.502095
       },
-      "frac": 0.9676751264126187,
+      "frac": 0.967675126,
       "offLineMeters": 12.3
+    },
+    {
+      "id": "lodging-way311053899",
+      "kind": "bed",
+      "name": "Minshuku Kanbaien",
+      "at": {
+        "lat": 34.166212,
+        "lon": 134.502136
+      },
+      "frac": 0.977360283,
+      "offLineMeters": 48.4
+    },
+    {
+      "id": "lodging-way311049421",
+      "kind": "bed",
+      "name": "Ōtoriien",
+      "at": {
+        "lat": 34.159722,
+        "lon": 134.501924
+      },
+      "frac": 0.995788105,
+      "offLineMeters": 23.6
+    },
+    {
+      "id": "lodging-way311048677",
+      "kind": "bed",
+      "name": "Ichiban-monzen-dori",
+      "at": {
+        "lat": 34.156701,
+        "lon": 134.502037
+      },
+      "frac": 0.998205425,
+      "offLineMeters": 253.6
+    },
+    {
+      "id": "lodging-way311054110",
+      "kind": "bed",
+      "name": "Minshuku Tsushimaya",
+      "at": {
+        "lat": 34.157498,
+        "lon": 134.502161
+      },
+      "frac": 0.998205425,
+      "offLineMeters": 164.3
+    },
+    {
+      "id": "lodging-way311054467",
+      "kind": "bed",
+      "name": "Minshuku Awa",
+      "at": {
+        "lat": 34.157177,
+        "lon": 134.502391
+      },
+      "frac": 0.998205425,
+      "offLineMeters": 197.9
     },
     {
       "id": "wp-osm-transport-node7759735034",
@@ -2174,7 +2229,7 @@
         "lat": 34.158907,
         "lon": 134.503222
       },
-      "frac": 0.9982331828106605,
+      "frac": 0.998233183,
       "offLineMeters": 71.3
     }
   ],

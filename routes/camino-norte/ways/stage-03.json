@@ -1295,13 +1295,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.0004095667873516541,
+      "frac": 0.000409567,
       "kind": "waypoint",
       "label": "Deba",
       "icon": "house.lodge",
       "at": {
-        "lat": 43.29432904943519,
-        "lon": -2.3546736124346026
+        "lat": 43.294329049,
+        "lon": -2.354673612
       },
       "pin": {
         "lat": 43.296,
@@ -1310,7 +1310,7 @@
     },
     {
       "id": "wp-osm-sacred_site-node5173468766",
-      "frac": 0.23580589992257037,
+      "frac": 0.2358059,
       "kind": "waypoint",
       "label": "Apaingo ama",
       "icon": "building.columns",
@@ -1327,13 +1327,13 @@
     },
     {
       "id": "wp-osm-cultural_site-node4073612606",
-      "frac": 0.29257381190686615,
+      "frac": 0.292573812,
       "kind": "waypoint",
       "label": "Arrikrutzeko hilarria",
       "icon": "book.closed",
       "at": {
-        "lat": 43.290003152035375,
-        "lon": -2.399315845218893
+        "lat": 43.290003152,
+        "lon": -2.399315845
       },
       "pin": {
         "lat": 43.2900305,
@@ -1359,6 +1359,17 @@
   ],
   "marks": [
     {
+      "id": "service-node4460225304",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.295707,
+        "lon": -2.353891
+      },
+      "frac": 0,
+      "offLineMeters": 165.1
+    },
+    {
       "id": "wp-osm-food-node662763785",
       "kind": "food",
       "name": "Urgain",
@@ -1366,7 +1377,7 @@
         "lat": 43.295161,
         "lon": -2.35474
       },
-      "frac": 0.0017530897084416805,
+      "frac": 0.00175309,
       "offLineMeters": 87.2
     },
     {
@@ -1377,7 +1388,7 @@
         "lat": 43.294396,
         "lon": -2.35534
       },
-      "frac": 0.002751635357064549,
+      "frac": 0.002751635,
       "offLineMeters": 7.1
     },
     {
@@ -1388,18 +1399,40 @@
         "lat": 43.293643,
         "lon": -2.355548
       },
-      "frac": 0.007384694775574404,
+      "frac": 0.007384695,
       "offLineMeters": 23.2
     },
     {
-      "id": "wp-osm-water_source-node5173468909",
+      "id": "service-node2178918450",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.293592,
+        "lon": -2.355167
+      },
+      "frac": 0.007447965,
+      "offLineMeters": 54.5
+    },
+    {
+      "id": "lodging-node2062801948",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos Geltokia",
+      "at": {
+        "lat": 43.293546,
+        "lon": -2.355447
+      },
+      "frac": 0.007797689,
+      "offLineMeters": 32.8
+    },
+    {
+      "id": "service-node5173468909",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.293075,
         "lon": -2.355898
       },
-      "frac": 0.010199773088399408,
+      "frac": 0.010199773,
       "offLineMeters": 4.6
     },
     {
@@ -1410,7 +1443,7 @@
         "lat": 43.293533,
         "lon": -2.357479
       },
-      "frac": 0.020408314278874396,
+      "frac": 0.020408314,
       "offLineMeters": 0.4
     },
     {
@@ -1421,29 +1454,62 @@
         "lat": 43.294369,
         "lon": -2.357123
       },
-      "frac": 0.02459817688446334,
+      "frac": 0.024598177,
       "offLineMeters": 6
     },
     {
-      "id": "wp-osm-water_source-node5173468787",
+      "id": "lodging-way49449817",
+      "kind": "bed",
+      "name": "Pikua nekazaletxea",
+      "at": {
+        "lat": 43.300641,
+        "lon": -2.374921
+      },
+      "frac": 0.134410398,
+      "offLineMeters": 31.2
+    },
+    {
+      "id": "service-node12281073902",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.298477,
+        "lon": -2.382714
+      },
+      "frac": 0.167416178,
+      "offLineMeters": 9
+    },
+    {
+      "id": "service-node5173468787",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.298399,
         "lon": -2.382715
       },
-      "frac": 0.16778733063282444,
+      "frac": 0.167787331,
       "offLineMeters": 8.4
     },
     {
-      "id": "wp-osm-water_source-node12281357601",
+      "id": "lodging-way49450852",
+      "kind": "bed",
+      "name": "Izarbide aterpetxea",
+      "at": {
+        "lat": 43.29351,
+        "lon": -2.386231
+      },
+      "frac": 0.205784108,
+      "offLineMeters": 12.6
+    },
+    {
+      "id": "service-node12281357601",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.289925,
         "lon": -2.405357
       },
-      "frac": 0.31864719161510635,
+      "frac": 0.318647192,
       "offLineMeters": 6
     },
     {
@@ -1454,51 +1520,51 @@
         "lat": 43.288987,
         "lon": -2.406627
       },
-      "frac": 0.3249858644268055,
+      "frac": 0.324985864,
       "offLineMeters": 9.9
     },
     {
-      "id": "wp-osm-water_source-node12151747823",
+      "id": "service-node12151747823",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.288031,
         "lon": -2.407296
       },
-      "frac": 0.32997314441584535,
+      "frac": 0.329973144,
       "offLineMeters": 16.5
     },
     {
-      "id": "wp-osm-water_source-node3658312343",
+      "id": "service-node3658312343",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.268168,
         "lon": -2.42252
       },
-      "frac": 0.5277794137153756,
+      "frac": 0.527779414,
       "offLineMeters": 7.5
     },
     {
-      "id": "wp-osm-water_source-node701839260",
+      "id": "service-node701839260",
       "kind": "water",
       "name": "Iturria",
       "at": {
         "lat": 43.262066,
         "lon": -2.422628
       },
-      "frac": 0.5712512301222732,
+      "frac": 0.57125123,
       "offLineMeters": 16.6
     },
     {
-      "id": "wp-osm-water_source-node4358835091",
+      "id": "service-node4358835091",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.271164,
         "lon": -2.494872
       },
-      "frac": 0.9898074696360768,
+      "frac": 0.98980747,
       "offLineMeters": 4.8
     },
     {

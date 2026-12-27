@@ -1275,13 +1275,13 @@
     },
     {
       "id": "wp-osm-town-node298625630",
-      "frac": 0.9568176962450926,
+      "frac": 0.956817696,
       "kind": "waypoint",
       "label": "Minami",
       "icon": "house.lodge",
       "at": {
-        "lat": 33.73432718061576,
-        "lon": 134.53547559322269
+        "lat": 33.734327181,
+        "lon": 134.535475593
       },
       "pin": {
         "lat": 33.7345812,
@@ -1320,6 +1320,28 @@
   ],
   "marks": [
     {
+      "id": "lodging-hinomaru-shoten-aratano",
+      "kind": "bed",
+      "name": "Minpaku Hinomaru Shōten",
+      "at": {
+        "lat": 33.847118,
+        "lon": 134.585112
+      },
+      "frac": 0.000219713,
+      "offLineMeters": 2
+    },
+    {
+      "id": "lodging-minpaku-tomako",
+      "kind": "bed",
+      "name": "Taiken Minpaku Tomako",
+      "at": {
+        "lat": 33.840149,
+        "lon": 134.588344
+      },
+      "frac": 0.03906429,
+      "offLineMeters": 0
+    },
+    {
       "id": "wp-osm-transport-node9430425139",
       "kind": "transport",
       "name": "Yuki",
@@ -1327,7 +1349,7 @@
         "lat": 33.775804,
         "lon": 134.591636
       },
-      "frac": 0.5059025872046218,
+      "frac": 0.505902587,
       "offLineMeters": 87.1
     },
     {
@@ -1338,8 +1360,19 @@
         "lat": 33.774157,
         "lon": 134.588253
       },
-      "frac": 0.5229462400422432,
+      "frac": 0.52294624,
       "offLineMeters": 3.8
+    },
+    {
+      "id": "lodging-way313518522",
+      "kind": "bed",
+      "name": "Hashimotoya Ryokan",
+      "at": {
+        "lat": 33.772227,
+        "lon": 134.590513
+      },
+      "frac": 0.528006933,
+      "offLineMeters": 274.5
     },
     {
       "id": "wp-osm-supply-node11350212070",
@@ -1349,8 +1382,19 @@
         "lat": 33.77251,
         "lon": 134.585392
       },
-      "frac": 0.5403602596929364,
+      "frac": 0.54036026,
       "offLineMeters": 23.9
+    },
+    {
+      "id": "lodging-way313519240",
+      "kind": "bed",
+      "name": "明山荘",
+      "at": {
+        "lat": 33.772752,
+        "lon": 134.585775
+      },
+      "frac": 0.540618572,
+      "offLineMeters": 20.2
     },
     {
       "id": "wp-osm-transport-node265017159",
@@ -1360,8 +1404,30 @@
         "lat": 33.772771,
         "lon": 134.583838
       },
-      "frac": 0.5507953660437913,
+      "frac": 0.550795366,
       "offLineMeters": 7.5
+    },
+    {
+      "id": "lodging-node7618163485",
+      "kind": "bed",
+      "name": "321 Taihama Camping Ground",
+      "at": {
+        "lat": 33.772167,
+        "lon": 134.583954
+      },
+      "frac": 0.551328537,
+      "offLineMeters": 74.5
+    },
+    {
+      "id": "lodging-way313520829",
+      "kind": "bed",
+      "name": "樹園",
+      "at": {
+        "lat": 33.768959,
+        "lon": 134.577242
+      },
+      "frac": 0.582434962,
+      "offLineMeters": 192.9
     },
     {
       "id": "wp-osm-transport-node265017851",
@@ -1371,8 +1437,41 @@
         "lat": 33.766516,
         "lon": 134.569447
       },
-      "frac": 0.6387336175071707,
+      "frac": 0.638733618,
       "offLineMeters": 166.4
+    },
+    {
+      "id": "lodging-way313516316",
+      "kind": "bed",
+      "name": "Farm Inn Kuni Masuda",
+      "at": {
+        "lat": 33.74741,
+        "lon": 134.557386
+      },
+      "frac": 0.798550874,
+      "offLineMeters": 159.2
+    },
+    {
+      "id": "lodging-node11531409472",
+      "kind": "bed",
+      "name": "Ebisuhama Camp Village",
+      "at": {
+        "lat": 33.742322,
+        "lon": 134.55571
+      },
+      "frac": 0.839920297,
+      "offLineMeters": 39.1
+    },
+    {
+      "id": "lodging-way313509785",
+      "kind": "bed",
+      "name": "Hotel Shiroi Tōdai",
+      "at": {
+        "lat": 33.737208,
+        "lon": 134.544867
+      },
+      "frac": 0.912034312,
+      "offLineMeters": 31
     },
     {
       "id": "wp-osm-supply-node11874408278",
@@ -1382,7 +1481,7 @@
         "lat": 33.734464,
         "lon": 134.540791
       },
-      "frac": 0.9378367763180603,
+      "frac": 0.937836776,
       "offLineMeters": 131.6
     },
     {
@@ -1393,18 +1492,18 @@
         "lat": 33.735692,
         "lon": 134.532335
       },
-      "frac": 0.9645632947268977,
+      "frac": 0.964563295,
       "offLineMeters": 215.1
     },
     {
-      "id": "wp-osm-accommodation-node5044547321",
+      "id": "lodging-node5044547321",
       "kind": "bed",
       "name": "Hiwasa guest house",
       "at": {
         "lat": 33.732968,
         "lon": 134.533997
       },
-      "frac": 0.9703311978981684,
+      "frac": 0.970331198,
       "offLineMeters": 11.5
     },
     {
@@ -1415,19 +1514,63 @@
         "lat": 33.731887,
         "lon": 134.533898
       },
-      "frac": 0.9756703023371525,
+      "frac": 0.975670302,
       "offLineMeters": 42.2
     },
     {
-      "id": "wp-osm-accommodation-node11350962171",
+      "id": "lodging-node11544133470",
+      "kind": "bed",
+      "name": "Ichi The Hostel",
+      "at": {
+        "lat": 33.73231,
+        "lon": 134.532222
+      },
+      "frac": 0.981466827,
+      "offLineMeters": 30.7
+    },
+    {
+      "id": "lodging-node11350962171",
       "kind": "bed",
       "name": "Guest House Sakura-an",
       "at": {
         "lat": 33.732095,
         "lon": 134.532162
       },
-      "frac": 0.9815962234597462,
+      "frac": 0.981596223,
       "offLineMeters": 6.3
+    },
+    {
+      "id": "lodging-way286692854",
+      "kind": "bed",
+      "name": "Funatsuki Ryokan",
+      "at": {
+        "lat": 33.731929,
+        "lon": 134.531721
+      },
+      "frac": 0.98336038,
+      "offLineMeters": 16.5
+    },
+    {
+      "id": "lodging-way286614179",
+      "kind": "bed",
+      "name": "喜久栄",
+      "at": {
+        "lat": 33.729881,
+        "lon": 134.53144
+      },
+      "frac": 0.983373848,
+      "offLineMeters": 245.7
+    },
+    {
+      "id": "lodging-way286692945",
+      "kind": "bed",
+      "name": "Kiyomi Ryokan",
+      "at": {
+        "lat": 33.732209,
+        "lon": 134.531705
+      },
+      "frac": 0.983583188,
+      "offLineMeters": 14.2
     }
   ],
   "stage": {

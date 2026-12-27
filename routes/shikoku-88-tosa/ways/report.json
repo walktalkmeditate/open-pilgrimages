@@ -20,9 +20,12 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 1,
-      "marks": 19,
+      "marks": 40,
       "marksTrimmed": 0,
-      "dropped": []
+      "dropped": [
+        "lodging-node11544133470 (\"Ichi The Hostel\") is 302 m from the line, beyond the 300 m limit",
+        "lodging-way313354323 (\"民宿船戸荘\") is 307 m from the line, beyond the 300 m limit"
+      ]
     },
     {
       "index": 1,
@@ -36,7 +39,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 34,
+      "marks": 57,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -52,7 +55,7 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 3,
-      "marks": 52,
+      "marks": 61,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -68,7 +71,7 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 2,
-      "marks": 50,
+      "marks": 53,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -84,7 +87,7 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 2,
-      "marks": 43,
+      "marks": 46,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-transport-node8543216547 (\"Aki General Hospital\") is 312 m from the line, beyond the 300 m limit"
@@ -102,7 +105,7 @@
       "moments": 7,
       "momentsBeyondEnds": 5,
       "momentsWithText": 6,
-      "marks": 20,
+      "marks": 22,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -134,11 +137,9 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 3,
-      "marks": 2,
+      "marks": 3,
       "marksTrimmed": 0,
-      "dropped": [
-        "wp-osm-accommodation-node12897978736 (\"民泊汐風\") is 348 m from the line, beyond the 300 m limit"
-      ]
+      "dropped": []
     },
     {
       "index": 8,
@@ -152,7 +153,7 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 1,
-      "marks": 5,
+      "marks": 7,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -168,7 +169,7 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 2,
-      "marks": 18,
+      "marks": 22,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -184,7 +185,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 16,
+      "marks": 20,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -200,7 +201,7 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 2,
-      "marks": 10,
+      "marks": 17,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-supply-node11377157869 (\"Unnamed\") is 331 m from the line, beyond the 300 m limit"
@@ -218,10 +219,9 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 2,
-      "marks": 12,
+      "marks": 15,
       "marksTrimmed": 0,
       "dropped": [
-        "wp-osm-accommodation-node10819499568 (\"みかんの家\") is 1978 m from the line, beyond the 300 m limit",
         "wp-osm-food-node1498586696 (\"Sea Side Curry House\") is 1900 m from the line, beyond the 300 m limit",
         "wp-osm-medical-node1423730740 (\"修命会土佐清水病院\") is 1937 m from the line, beyond the 300 m limit",
         "wp-osm-medical-node1423744372 (\"足摺病院\") is 1843 m from the line, beyond the 300 m limit",
@@ -243,11 +243,7 @@
       "momentsWithText": 1,
       "marks": 1,
       "marksTrimmed": 0,
-      "dropped": [
-        "wp-osm-accommodation-node11380474069 (\"Minshuku Tamura\") is 870 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node4983997423 (\"足摺パシフィックホテル花椿\") is 1486 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node5537156521 (\"Ashizuri Thermae\") is 1120 m from the line, beyond the 300 m limit"
-      ]
+      "dropped": []
     },
     {
       "index": 14,
@@ -261,7 +257,7 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 2,
-      "marks": 7,
+      "marks": 8,
       "marksTrimmed": 0,
       "dropped": []
     }

@@ -585,13 +585,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.00004920181636841492,
+      "frac": 0.000049202,
       "kind": "waypoint",
       "label": "Castrojeriz",
       "icon": "house.lodge",
       "at": {
-        "lat": 42.28857602636797,
-        "lon": -4.140380277546299
+        "lat": 42.288576026,
+        "lon": -4.140380278
       },
       "pin": {
         "lat": 42.289,
@@ -639,17 +639,6 @@
       "offLineMeters": 186.3
     },
     {
-      "id": "wp-osm-water_source-node3373074868",
-      "kind": "water",
-      "name": "Fuente de la Puerta del Monte",
-      "at": {
-        "lat": 42.287466,
-        "lon": -4.140635
-      },
-      "frac": 0,
-      "offLineMeters": 124.7
-    },
-    {
       "id": "wp-osm-medical-node1362803250",
       "kind": "medical",
       "name": "Licenciada Rosario García Gállego",
@@ -657,30 +646,52 @@
         "lat": 42.287324,
         "lon": -4.141774
       },
-      "frac": 0.0008025094894138964,
+      "frac": 0.000802509,
       "offLineMeters": 179.4
     },
     {
-      "id": "wp-osm-water_source-node3381780316",
+      "id": "lodging-way42866848",
+      "kind": "bed",
+      "name": "Albergue de peregrinos San Esteban",
+      "at": {
+        "lat": 42.288894,
+        "lon": -4.140459
+      },
+      "frac": 0.00105917,
+      "offLineMeters": 25.9
+    },
+    {
+      "id": "service-node3381780316",
       "kind": "water",
       "name": "Fuente de la Plaza",
       "at": {
         "lat": 42.288835,
         "lon": -4.140637
       },
-      "frac": 0.0014101204425336173,
+      "frac": 0.00141012,
       "offLineMeters": 12.3
     },
     {
-      "id": "wp-osm-accommodation-node1362803286",
+      "id": "lodging-node1362803286",
       "kind": "bed",
       "name": "La Posada de Castrojeriz",
       "at": {
         "lat": 42.288226,
         "lon": -4.141279
       },
-      "frac": 0.001673945486739907,
+      "frac": 0.001673945,
       "offLineMeters": 73.3
+    },
+    {
+      "id": "lodging-node3872232257",
+      "kind": "bed",
+      "name": "Albergue Rosalía",
+      "at": {
+        "lat": 42.288485,
+        "lon": -4.141689
+      },
+      "frac": 0.003463617,
+      "offLineMeters": 68
     },
     {
       "id": "wp-osm-food-node1362802505",
@@ -690,19 +701,30 @@
         "lat": 42.288315,
         "lon": -4.1419
       },
-      "frac": 0.003626804255293702,
+      "frac": 0.003626804,
       "offLineMeters": 93.3
     },
     {
-      "id": "wp-osm-water_source-node11139740402",
+      "id": "service-node11139740402",
       "kind": "water",
-      "name": "Eau potable",
+      "name": "Unnamed",
       "at": {
         "lat": 42.287722,
         "lon": -4.142802
       },
-      "frac": 0.004655584705983274,
+      "frac": 0.004655585,
       "offLineMeters": 189.2
+    },
+    {
+      "id": "lodging-node3377205238",
+      "kind": "bed",
+      "name": "Casa Rural Real de Poniente",
+      "at": {
+        "lat": 42.289471,
+        "lon": -4.142181
+      },
+      "frac": 0.007281435,
+      "offLineMeters": 2.8
     },
     {
       "id": "wp-osm-supply-node1502806704",
@@ -712,95 +734,117 @@
         "lat": 42.28954,
         "lon": -4.142306
       },
-      "frac": 0.007791077841078137,
+      "frac": 0.007791078,
       "offLineMeters": 5.5
     },
     {
-      "id": "wp-osm-accommodation-node2435775927",
+      "id": "lodging-node2435775927",
       "kind": "bed",
       "name": "Refugio de peregrinos de San Juan",
       "at": {
         "lat": 42.289085,
         "lon": -4.142638
       },
-      "frac": 0.007924679136319335,
+      "frac": 0.007924679,
       "offLineMeters": 52
     },
     {
-      "id": "wp-osm-water_source-node2713190817",
+      "id": "service-node2713190817",
       "kind": "water",
       "name": "Fuente de San Juan",
       "at": {
         "lat": 42.290019,
         "lon": -4.145218
       },
-      "frac": 0.018937078567731965,
+      "frac": 0.018937079,
       "offLineMeters": 7.6
     },
     {
-      "id": "wp-osm-water_source-node2322939132",
+      "id": "service-node2322939132",
       "kind": "water",
       "name": "Fuente El Piojo",
       "at": {
         "lat": 42.281378,
         "lon": -4.226383
       },
-      "frac": 0.3025846065788714,
+      "frac": 0.302584607,
       "offLineMeters": 4.5
     },
     {
-      "id": "wp-osm-accommodation-node775713238",
+      "id": "lodging-node775713238",
       "kind": "bed",
       "name": "San Nicolas de Puentefitero Hospital de Peregrinos",
       "at": {
         "lat": 42.278927,
         "lon": -4.243303
       },
-      "frac": 0.3628528299177346,
+      "frac": 0.36285283,
       "offLineMeters": 3.3
     },
     {
-      "id": "wp-osm-water_source-node4965590961",
+      "id": "service-node4965590961",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.285477,
         "lon": -4.254951
       },
-      "frac": 0.42509831961489186,
+      "frac": 0.42509832,
       "offLineMeters": 31.5
     },
     {
-      "id": "wp-osm-accommodation-node536615085",
+      "id": "lodging-node1513027074",
+      "kind": "bed",
+      "name": "Albergue Puente Fitero",
+      "at": {
+        "lat": 42.286536,
+        "lon": -4.255544
+      },
+      "frac": 0.429762177,
+      "offLineMeters": 23.8
+    },
+    {
+      "id": "lodging-node536615085",
       "kind": "bed",
       "name": "Hostal Puente Fitero",
       "at": {
         "lat": 42.286567,
         "lon": -4.255729
       },
-      "frac": 0.43031613922828277,
+      "frac": 0.430316139,
       "offLineMeters": 16.1
     },
     {
-      "id": "wp-osm-water_source-node1505776462",
+      "id": "service-node1505776462",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.287747,
         "lon": -4.257511
       },
-      "frac": 0.4384609081855567,
+      "frac": 0.438460908,
       "offLineMeters": 62.6
     },
     {
-      "id": "wp-osm-accommodation-node2453317949",
+      "id": "lodging-node2701473987",
+      "kind": "bed",
+      "name": "Albergue Hogar del Peregrino",
+      "at": {
+        "lat": 42.288153,
+        "lon": -4.258034
+      },
+      "frac": 0.439559391,
+      "offLineMeters": 97.9
+    },
+    {
+      "id": "lodging-node2453317949",
       "kind": "bed",
       "name": "Albergue La Mochila",
       "at": {
         "lat": 42.287343,
         "lon": -4.258166
       },
-      "frac": 0.4398331471785681,
+      "frac": 0.439833147,
       "offLineMeters": 7.4
     },
     {
@@ -811,96 +855,107 @@
         "lat": 42.288292,
         "lon": -4.258192
       },
-      "frac": 0.44011746874252033,
+      "frac": 0.440117469,
       "offLineMeters": 112.7
     },
     {
-      "id": "wp-osm-water_source-node1505776452",
+      "id": "service-node1505776452",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.287264,
         "lon": -4.260141
       },
-      "frac": 0.4463971789838394,
+      "frac": 0.446397179,
       "offLineMeters": 11.3
     },
     {
-      "id": "wp-osm-accommodation-node1505776239",
+      "id": "service-node13865932011",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.286904,
+        "lon": -4.262091
+      },
+      "frac": 0.453010493,
+      "offLineMeters": 9.1
+    },
+    {
+      "id": "lodging-node1505776239",
       "kind": "bed",
       "name": "Albergue Putzu",
       "at": {
         "lat": 42.261063,
         "lon": -4.344578
       },
-      "frac": 0.7568924946298758,
+      "frac": 0.756892495,
       "offLineMeters": 39.5
     },
     {
-      "id": "wp-osm-accommodation-node1505776235",
+      "id": "lodging-node1505776235",
       "kind": "bed",
       "name": "Albergue En El Camino",
       "at": {
         "lat": 42.258455,
         "lon": -4.34656
       },
-      "frac": 0.7699199105737031,
+      "frac": 0.769919911,
       "offLineMeters": 85.8
     },
     {
-      "id": "wp-osm-water_source-node5896655193",
+      "id": "lodging-node9425959417",
+      "kind": "bed",
+      "name": "Hotel Rural \"En El Camino\"",
+      "at": {
+        "lat": 42.258276,
+        "lon": -4.34683
+      },
+      "frac": 0.769919911,
+      "offLineMeters": 97.3
+    },
+    {
+      "id": "service-node5896655193",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.258963,
         "lon": -4.346691
       },
-      "frac": 0.7699199105737031,
+      "frac": 0.769919911,
       "offLineMeters": 35.5
     },
     {
-      "id": "wp-osm-water_source-node9425962939",
+      "id": "service-node9425962939",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.257642,
         "lon": -4.347809
       },
-      "frac": 0.7699199105737031,
+      "frac": 0.769919911,
       "offLineMeters": 177.3
     },
     {
-      "id": "wp-osm-accommodation-node2435775925",
+      "id": "lodging-node2435775925",
       "kind": "bed",
       "name": "Juntos Albergue de peregrinos",
       "at": {
         "lat": 42.260397,
         "lon": -4.348383
       },
-      "frac": 0.777157718487118,
+      "frac": 0.777157718,
       "offLineMeters": 6.6
     },
     {
-      "id": "wp-osm-water_source-node11128159423",
+      "id": "service-node11128159423",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.266312,
         "lon": -4.3953
       },
-      "frac": 0.957566489525557,
+      "frac": 0.95756649,
       "offLineMeters": 226.5
-    },
-    {
-      "id": "wp-osm-water_source-node6553893907",
-      "kind": "water",
-      "name": "Unnamed",
-      "at": {
-        "lat": 42.263655,
-        "lon": -4.399469
-      },
-      "frac": 0.9701356515104117,
-      "offLineMeters": 34.5
     },
     {
       "id": "wp-osm-transport-node274618728",
@@ -910,51 +965,62 @@
         "lat": 42.264872,
         "lon": -4.402389
       },
-      "frac": 0.9803830599757684,
+      "frac": 0.98038306,
       "offLineMeters": 155.5
     },
     {
-      "id": "wp-osm-accommodation-node3817891906",
+      "id": "lodging-node3817891906",
       "kind": "bed",
       "name": "Hotel Doña Mayor",
       "at": {
         "lat": 42.268981,
         "lon": -4.40333
       },
-      "frac": 0.989573932744619,
+      "frac": 0.989573933,
       "offLineMeters": 299.3
     },
     {
-      "id": "wp-osm-water_source-node6064572945",
+      "id": "service-node6064572945",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.267395,
         "lon": -4.403142
       },
-      "frac": 0.9895748926768825,
+      "frac": 0.989574893,
       "offLineMeters": 122.3
     },
     {
-      "id": "wp-osm-accommodation-node3817891907",
+      "id": "lodging-node3817891907",
       "kind": "bed",
       "name": "Hotel Rural San Telmo",
       "at": {
         "lat": 42.26749,
         "lon": -4.404226
       },
-      "frac": 0.9931417279901305,
+      "frac": 0.993141728,
       "offLineMeters": 140.6
     },
     {
-      "id": "wp-osm-accommodation-node3817891905",
+      "id": "lodging-node5922821142",
+      "kind": "bed",
+      "name": "Luz de Frómista",
+      "at": {
+        "lat": 42.268563,
+        "lon": -4.404588
+      },
+      "frac": 0.993925725,
+      "offLineMeters": 262.1
+    },
+    {
+      "id": "lodging-node3817891905",
       "kind": "bed",
       "name": "Hostal San Pedro",
       "at": {
         "lat": 42.268284,
         "lon": -4.40472
       },
-      "frac": 0.994474724785829,
+      "frac": 0.994474725,
       "offLineMeters": 232.1
     }
   ],
