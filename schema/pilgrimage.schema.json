@@ -266,10 +266,14 @@
           "description": "What a night costs by kind of lodging, as a range across places that publish their price",
           "items": {
             "type": "object",
-            "required": ["kind", "per", "min", "max", "checkedOn", "sources"],
+            "required": ["kind", "per", "currency", "min", "max", "checkedOn", "sources"],
             "properties": {
-              "kind": { "type": "string", "enum": ["public-albergue", "private-albergue", "double-room"] },
-              "per": { "type": "string", "enum": ["person", "room"] },
+              "kind": {
+                "type": "string",
+                "enum": ["public-albergue", "private-albergue", "double-room", "temple-lodging", "inn", "guesthouse", "pilgrim-hostel", "cabin"]
+              },
+              "per": { "type": "string", "enum": ["person", "room", "cabin"] },
+              "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
               "min": { "type": "number", "minimum": 0 },
               "max": { "type": "number", "minimum": 0 },
               "notes": { "$ref": "#/$defs/LocalizedString" },
