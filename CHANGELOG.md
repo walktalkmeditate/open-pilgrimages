@@ -6,6 +6,31 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [1.16.2] — 2026-12-27
+
+Every hostel checked again, and the app no longer draws a bed at a closed door.
+
+### Added
+
+- **`closed: true`** on 29 places that are shut with no reopening in sight, beside the `notice` that says why. The app's stage packages leave them out.
+- **Nine places to stay**: five in and around Saint-Jean-Pied-de-Port, from the pilgrim association's own list, and four on Shikoku, on stretches that looked empty.
+- **156 more notices, 97 more seasons and 98 phone numbers** for places that had none.
+
+### Fixed
+
+- **Factual corrections: 75 entries are gone.** Most have closed, and the rest were listed twice, are tourist apartments, or are not lodging. After Foncebadón there is no bed until El Acebo, 11 km on, now that the refuge at Manjarín has closed.
+- **Factual corrections: 144 phone numbers and 49 names.**
+- **Factual corrections: 65 links.** Some hosts' addresses now belong to gambling and dating pages.
+- **Factual corrections: what kind of place it is.** OpenStreetMap often calls a Spanish hostal a hostel and an albergue a hotel. When a name says plainly which it is, the name wins; 148 places change.
+- **Factual corrections: stage texts** on Awa, Tosa, Iyo, Sanuki, the Gudbrandsdalsleden and the Primitivo no longer say there is no bed where there is one. Two reflections that rested on that are rewritten.
+- **The app's stage packages** drew hostels known to be closed, because their beds came from `waypoints.geojson`. `build-lodging` now keeps the beds in that file in step with the checked list: 842 beds in the packages become 786.
+
+### Changed
+
+- `waypoints.geojson` holds 11,776 waypoints on the parent routes, down from 11,831. Only beds changed.
+- The Federación Española and the Junta de Castilla y León are credited on the routes that use their data.
+- The catalog's release pin is `v1.16.2`.
+
 ## [1.16.1] — 2026-12-27
 
 Phone numbers that connect, and Kumano inns checked against the villages' own lists.
@@ -1252,6 +1277,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.16.2]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.16.1...v1.16.2
 [1.16.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.16.0...v1.16.1
 [1.16.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.15.2...v1.16.0
 [1.15.2]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.15.1...v1.15.2
