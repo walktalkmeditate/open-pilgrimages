@@ -417,3 +417,9 @@ test("a walk that ends across a ferry reaches its last town", () => {
 test("a stage town with no path near it stops the build", () => {
   assert.throws(() => walkBetween([[0, 42], [0.006, 42], [0.012, 42]], [[0, 42], [0.006, 42.05], [0.012, 42]]), /5\.6 km from any mapped path/);
 });
+
+test("a town whose name OSM has only in its own script can be given one a visitor can read", () => {
+  const settlements = [{ name: "長浜", kind: "town", coordinates: [0.01, 42] as Position }];
+  const { places } = listLodging([element({})], settlements, LINE, STAGES, { localities: { 長浜: "Nagahama" } }, "test-route");
+  assert.equal(places[0].properties.locality, "Nagahama");
+});

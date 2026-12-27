@@ -97,6 +97,8 @@ export interface CuratedLodging {
     facts: Record<string, unknown>;
     sources: string[];
   }>;
+  /** Town names OSM has only in their own script, spelled so a visitor can read them. */
+  localities?: Record<string, string>;
   /** Long stretches someone looked along and found no open bed, each named by the osmId or added id of the last bed before it. */
   stretches?: Array<{ after: string; checkedOn: string; note: string; sources: string[] }>;
   /** Exact addresses, so a listing gets its link back as soon as OSM carries a new one. */
@@ -494,7 +496,8 @@ export function listLodging(
     ...added.map(({ id }) => id),
     ...places.filter(({ properties }) => curated.places?.[properties.osmId ?? ""]?.set).map(({ id }) => id),
   ]);
-  const listed = mergeDuplicates(placeLodging([...added, ...places], line, stages, settlements), checkedIds);
+  const readable = settlements.map((town) => ({ ...town, name: curated.localities?.[town.name] ?? town.name }));
+  const listed = mergeDuplicates(placeLodging([...added, ...places], line, stages, readable), checkedIds);
   listed.sort((a, b) => a.properties.kmFromStart! - b.properties.kmFromStart! || byCodepoint(a.id, b.id));
   for (const { after, checkedOn } of curated.stretches ?? []) {
     const last = listed.find(({ id, properties }) => properties.osmId === after || id === `lodging-${after}`);
