@@ -12,6 +12,7 @@ import {
   validatePinnedRelations,
   validateDraftedText,
   validateFile,
+  validateLodging,
   type ValidationError,
 } from "./validate.js";
 import { SNAP_METERS, haversineMeters } from "./ways/geo.js";
@@ -2295,4 +2296,59 @@ test("a still-drafted stage is not also reported as unticked", () => {
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
+});
+
+function lodgingErrors(properties: Record<string, unknown>, curated?: Record<string, unknown>): string[] {
+  const { root, routeDir } = makeFixtureRoute();
+  try {
+    writeJson(join(routeDir, "stages.json"), { stages: [{ index: 0 }, { index: 1 }] });
+    writeJson(join(routeDir, "lodging.geojson"), {
+      type: "FeatureCollection",
+      features: [{
+        type: "Feature",
+        id: "lodging-node1",
+        geometry: { type: "Point", coordinates: [0, 42] },
+        properties: {
+          routeId: "fixture-route", name: "Albergue Uno", type: "accommodation", subtype: "hostel",
+          osmId: "node/1", stageIndex: 1, kmFromStart: 3.2, offRouteMeters: 40, ...properties,
+        },
+      }],
+    });
+    if (curated) writeJson(join(routeDir, "lodging.curated.json"), curated);
+    const errors: ValidationError[] = [];
+    validateLodging(createValidator(), routeDir, errors);
+    return errors.map(({ message }) => message);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+}
+
+test("a complete lodging file passes", () => {
+  assert.deepEqual(lodgingErrors({ capacity: 20, rooms: 2, locality: "Zubiri", checkedOn: "2026-12-26" }), []);
+});
+
+test("lodging on a stage the route does not have is an error", () => {
+  assert.match(lodgingErrors({ stageIndex: 2 }).join(), /stageIndex 2/);
+});
+
+test("lodging that names another route is an error", () => {
+  assert.match(lodgingErrors({ routeId: "camino-norte" }).join(), /routeId="camino-norte"/);
+});
+
+test("a published email address is an error", () => {
+  assert.match(lodgingErrors({ contact: { email: "host@example.org" } }).join(), /email/);
+});
+
+test("a hand-checked fact with no date or source is an error", () => {
+  assert.match(lodgingErrors({}, { places: { "node/1": { set: { capacity: 4 } } } }).join(), /checkedOn.*sources|sources.*checkedOn/);
+});
+
+test("a hand-checked fact with its date and source passes", () => {
+  const curated = { "node/1": { set: { capacity: 4, checkedOn: "2026-12-26" }, sources: ["https://example.org/"] } };
+  assert.deepEqual(lodgingErrors({}, { places: curated }), []);
+});
+
+test("an added place with no date or source is an error", () => {
+  const added = [{ id: "albergue-nuevo", name: "Albergue Nuevo", facts: { capacity: 4 } }];
+  assert.match(lodgingErrors({}, { added }).join(), /albergue-nuevo.*checkedOn and sources/);
 });

@@ -225,8 +225,67 @@
     },
     "accommodationTypes": ["albergue", "hotel", "pension", "casa_rural", "camping"],
     "accommodationNotes": {
-      "en": "Municipal albergues: 8-15 EUR, first-come basis, one-night limit. Private albergues: 12-25 EUR, often accept reservations. Hotels/pensions: 30-80 EUR. Albergue density is high — rarely more than 10 km between options on the main route."
+      "en": "Public albergues: 5-15 EUR or a donation, first-come basis, one-night limit. Private albergues: 13-23 EUR for a bunk, often accept reservations. Double rooms in pensions and small hotels: 45-65 EUR; larger hotels cost more. Beds are rarely more than 10 km apart; the longest stretch without a listed one is the 16 km after Carrión de los Condes."
     },
+    "accommodationPrices": [
+      {
+        "kind": "public-albergue",
+        "per": "person",
+        "min": 5,
+        "max": 15,
+        "notes": {
+          "en": "Every Xunta albergue in Galicia is 10 EUR. Some public and most parish albergues ask for a donation instead."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos",
+          "https://www.asantiago.org/albergues",
+          "https://www.caminosantiagoburgos.com/albergues/"
+        ]
+      },
+      {
+        "kind": "private-albergue",
+        "per": "person",
+        "min": 13,
+        "max": 23,
+        "notes": {
+          "en": "For a bunk in a shared room."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.elpalodeavellano.com",
+          "https://alberguecirauqui.com",
+          "https://alberguesansol.com/",
+          "https://lacasadebeli.com/albergue/",
+          "http://www.boadilladelcamino.com/albergue/index.htm",
+          "https://alberguelacasadelcamino.es",
+          "http://www.alberguesanlazaro.com/es/pagina/precios-temporada-actual",
+          "https://www.casacruceirodeferreiros.com/es/el-albergue",
+          "http://www.albergueouteiro.com/"
+        ]
+      },
+      {
+        "kind": "double-room",
+        "per": "room",
+        "min": 45,
+        "max": 65,
+        "notes": {
+          "en": "In pensions, guesthouses and small hotels, outside city peak dates. Larger hotels cost more."
+        },
+        "checkedOn": "2026-12-26",
+        "sources": [
+          "https://www.irugoienea.com/tarifas/",
+          "http://www.hotelburguete.com/reservas.html",
+          "https://www.casapedroarena.com",
+          "http://www.pensionsebastian.com/tarifas-y-reservas/",
+          "http://www.hostalacanto.com/",
+          "http://www.hostalnirvana.com",
+          "http://www.hostalultreia.com/reservas.php",
+          "https://www.pensionomeson.com/index.php?sec=tarifas",
+          "http://www.acasadoperegrino.com/"
+        ]
+      }
+    ],
     "currency": "EUR",
     "languages": ["es", "eu", "gl", "fr"],
     "cellularCoverage": "good",

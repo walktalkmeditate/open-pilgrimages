@@ -16,6 +16,8 @@ routes/{route-id}/          # One directory per pilgrimage
   route.gpx                 # GPX 1.1 track, generated from route.geojson (npm run build-assets)
   stages.json               # Stage breakdowns with interior journey
   waypoints.geojson         # GeoJSON FeatureCollection (Point features)
+  lodging.geojson           # Every place to stay within 1 km of the walked line (npm run build-lodging)
+  lodging.curated.json      # Hand-checked lodging facts, added places and dead websites, laid over OSM by build-lodging
   route.main.geojson        # Walked line: main route with variants removed (npm run build-main-line)
   ways/                     # Stage packages for the Pilgrim app (npm run build-ways)
   variants/{variant-id}/    # Sub-routes with same file structure
@@ -108,6 +110,7 @@ npm run pipeline      # Fetch + process + validate + build index
 npm run fetch         # Fetch route geometry from OSM
 npm run build-index   # Regenerate index.json
 npm run build-ways            # Build routes/{route-id}/ways/ from the walked line + stages + waypoints
+npm run build-lodging <id>    # Write routes/{route-id}/lodging.geojson from OSM and lodging.curated.json (network); waypoints.geojson is untouched
 npm run build-main-line <id>  # Derive route.main.geojson from OSM member ways (network)
 npm run fetch-roads   # Fetch road-corridor data from Overpass into .cache/ (gitignored) — network
 npm run build-roads   # Render docs/assets/roads/{route-id}.svg from the .cache/ fetched above; no network access
