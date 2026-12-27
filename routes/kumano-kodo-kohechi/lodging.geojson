@@ -907,37 +907,6 @@
     },
     {
       "type": "Feature",
-      "id": "lodging-minshuku-kawarabi-so",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          135.615982,
-          34.117901
-        ]
-      },
-      "properties": {
-        "routeId": "kumano-kodo-kohechi",
-        "name": "Minshuku Kawarabi-sō",
-        "nameLocalized": {
-          "ja": "民宿かわらび荘"
-        },
-        "type": "accommodation",
-        "subtype": "guesthouse",
-        "source": "curated",
-        "contact": {
-          "phone": "+81747380157",
-          "url": "https://www.kumano-travel.com/en/accommodations/minshuku-kawarabi-so"
-        },
-        "notice": "Its place on the route is approximate, so ask the host for directions.",
-        "checkedOn": "2026-12-26",
-        "stageIndex": 0,
-        "kmFromStart": 14.2,
-        "offRouteMeters": 660,
-        "locality": "Kitaimanishi"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "lodging-way1217445336",
       "geometry": {
         "type": "Point",
@@ -1015,8 +984,38 @@
         "stageIndex": 0,
         "kmFromStart": 14.7,
         "offRouteMeters": 510,
+        "locality": "Kitaimanishi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodging-minshuku-kawarabi-so",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.622903,
+          34.109958
+        ]
+      },
+      "properties": {
+        "routeId": "kumano-kodo-kohechi",
+        "name": "Minshuku Kawarabi-sō",
+        "nameLocalized": {
+          "ja": "民宿かわらび荘"
+        },
+        "type": "accommodation",
+        "subtype": "guesthouse",
+        "source": "curated",
+        "contact": {
+          "phone": "+81747380157",
+          "url": "https://www.kumano-travel.com/en/accommodations/minshuku-kawarabi-so"
+        },
+        "checkedOn": "2026-12-27",
+        "stageIndex": 0,
+        "kmFromStart": 15.3,
+        "offRouteMeters": 360,
         "locality": "Kitaimanishi",
-        "nextBedCheckedOn": "2026-12-26"
+        "nextBedCheckedOn": "2026-12-27"
       }
     },
     {
@@ -1039,6 +1038,12 @@
         "nameLocalized": {
           "ja": "農家民宿　政所"
         },
+        "contact": {
+          "phone": "+81746670476",
+          "url": "https://www.kumano-travel.com/en/accommodations/minshuku-mandokoro"
+        },
+        "notice": "The tourism bureau takes no winter bookings for it, because snow can make this trail dangerous.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 1,
         "kmFromStart": 29.8,
         "offRouteMeters": 20,
@@ -1051,8 +1056,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.720245,
-          34.044949
+          135.710944,
+          34.042944
         ]
       },
       "properties": {
@@ -1083,11 +1088,10 @@
         },
         "capacity": 6,
         "hours": "Mar-Nov",
-        "notice": "Its place on the route is approximate, so ask the host for directions.",
-        "checkedOn": "2026-12-26",
+        "checkedOn": "2026-12-27",
         "stageIndex": 2,
-        "kmFromStart": 30.8,
-        "offRouteMeters": 1930,
+        "kmFromStart": 30.7,
+        "offRouteMeters": 1160,
         "locality": "Uchino",
         "nextBedCheckedOn": "2026-12-26"
       }
@@ -1241,8 +1245,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          135.761414,
-          33.940746
+          135.768722,
+          33.940444
         ]
       },
       "properties": {
@@ -1259,12 +1263,12 @@
           "url": "https://www.kumano-travel.com/en/accommodations/ryokan-tabanakan"
         },
         "capacity": 25,
-        "notice": "Its place on the route is approximate, so ask the host for directions.",
-        "checkedOn": "2026-12-26",
+        "notice": "Closed on Sundays.",
+        "checkedOn": "2026-12-27",
         "stageIndex": 3,
         "kmFromStart": 48.6,
-        "offRouteMeters": 520,
-        "locality": "Warabio"
+        "offRouteMeters": 1040,
+        "locality": "Kaito"
       }
     },
     {
@@ -1747,7 +1751,10 @@
         },
         "amenities": [
           "wifi"
-        ]
+        ],
+        "contact": {
+          "phone": "+819037047791"
+        }
       }
     },
     {
