@@ -141,7 +141,31 @@
             "capacity": {
               "type": "integer",
               "minimum": 0,
+              "description": "For accommodation waypoints: how many people can sleep there"
+            },
+            "rooms": {
+              "type": "integer",
+              "minimum": 0,
               "description": "For accommodation waypoints"
+            },
+            "host": {
+              "type": "string",
+              "enum": ["municipal", "parish", "public", "religious", "private"],
+              "description": "Who runs an accommodation waypoint, where that is known"
+            },
+            "locality": {
+              "type": "string",
+              "description": "The settlement a place stands in"
+            },
+            "offRouteMeters": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Straight-line distance from the walked line"
+            },
+            "checkedOn": {
+              "type": "string",
+              "format": "date",
+              "description": "When the details were last confirmed"
             },
             "priceRange": {
               "type": "object",

@@ -238,6 +238,41 @@ function validateDataConsistency(
   }
 }
 
+/**
+ * lodging.geojson reuses the waypoint schema, which leaves position optional
+ * because a curated waypoint may not have one yet. A place to stay is only
+ * useful as "the next bed", so here its stage and distance are required.
+ */
+export function validateLodging(ajv: Ajv, routeDir: string, errors: ValidationError[]): void {
+  const path = join(routeDir, "lodging.geojson");
+  if (!existsSync(path)) return;
+  validateFile(ajv, "waypoints.schema.json", path, errors);
+
+  const read = (file: string): any =>
+    existsSync(join(routeDir, file)) ? readJsonOrReport(ROOT, join(routeDir, file), errors, "its lodging checks") : undefined;
+  const routeId = read("metadata.json")?.id;
+  const stages = new Set((read("stages.json")?.stages ?? []).map((stage: any) => stage.index));
+  const report = (file: string, message: string) =>
+    errors.push({ file: relative(ROOT, join(routeDir, file)), message, severity: "error" });
+
+  for (const { id, properties } of read("lodging.geojson")?.features ?? []) {
+    if (properties.routeId !== routeId) {
+      report("lodging.geojson", `"${id}": routeId="${properties.routeId}" doesn't match "${routeId}"`);
+    }
+    if (!stages.has(properties.stageIndex)) {
+      report("lodging.geojson", `"${id}": stageIndex ${properties.stageIndex} is not a stage of this route`);
+    }
+    if (typeof properties.kmFromStart !== "number") report("lodging.geojson", `"${id}": missing kmFromStart`);
+    if (properties.contact?.email) report("lodging.geojson", `"${id}": publishes an email address`);
+  }
+
+  for (const [osmId, entry] of Object.entries<any>(read("lodging.curated.json")?.places ?? {})) {
+    if (entry.set && !(entry.set.checkedOn && entry.sources?.length > 0)) {
+      report("lodging.curated.json", `"${osmId}": a hand-checked fact needs checkedOn and sources`);
+    }
+  }
+}
+
 function stageFileNameFor(index: number): string {
   return `stage-${String(index).padStart(2, "0")}.json`;
 }
@@ -1053,6 +1088,7 @@ function main() {
     validateFile(ajv, "route.schema.json", join(dir, "route.geojson"), errors);
     validateFile(ajv, "waypoints.schema.json", join(dir, "waypoints.geojson"), errors);
     validateFile(ajv, "route.schema.json", join(dir, "route.main.geojson"), errors);
+    validateLodging(ajv, dir, errors);
     validateWays(ajv, dir, errors);
     validateWalkedLine(dir, errors);
 
