@@ -765,13 +765,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.0006825593848196769,
+      "frac": 0.000682559,
       "kind": "waypoint",
       "label": "Mondoñedo",
       "icon": "house.lodge",
       "at": {
-        "lat": 43.427953626636416,
-        "lon": -7.363141671376415
+        "lat": 43.427953627,
+        "lon": -7.363141671
       },
       "pin": {
         "lat": 43.428,
@@ -780,13 +780,13 @@
     },
     {
       "id": "wp-osm-town-node700719223",
-      "frac": 0.9996554715468574,
+      "frac": 0.999655472,
       "kind": "waypoint",
       "label": "Abadín",
       "icon": "house.lodge",
       "at": {
-        "lat": 43.363590015400014,
-        "lon": -7.4751786950404275
+        "lat": 43.363590015,
+        "lon": -7.475178695
       },
       "pin": {
         "lat": 43.3637307,
@@ -808,7 +808,7 @@
         "lat": 43.427829,
         "lon": -7.36324
       },
-      "frac": 0.0012494691465355253,
+      "frac": 0.001249469,
       "offLineMeters": 12.9
     },
     {
@@ -819,62 +819,62 @@
         "lat": 43.427507,
         "lon": -7.362177
       },
-      "frac": 0.0035837311622374385,
+      "frac": 0.003583731,
       "offLineMeters": 58.5
     },
     {
-      "id": "wp-osm-water_source-node13228436668",
+      "id": "service-node13228436668",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.42814,
         "lon": -7.36563
       },
-      "frac": 0.010364485241398705,
+      "frac": 0.010364485,
       "offLineMeters": 188.5
     },
     {
-      "id": "wp-osm-accommodation-node6194827387",
+      "id": "lodging-node6194827387",
       "kind": "bed",
       "name": "Albergue Público de Peregrinos de Mondoñedo",
       "at": {
         "lat": 43.427796,
         "lon": -7.366216
       },
-      "frac": 0.017927074796976552,
+      "frac": 0.017927075,
       "offLineMeters": 182.2
     },
     {
-      "id": "wp-osm-accommodation-node3812269767",
+      "id": "lodging-node3812269767",
       "kind": "bed",
       "name": "Albergue O Bisonte",
       "at": {
         "lat": 43.412796,
         "lon": -7.366337
       },
-      "frac": 0.15740519116145701,
+      "frac": 0.157405191,
       "offLineMeters": 9.1
     },
     {
-      "id": "wp-osm-water_source-node3812269769",
+      "id": "service-node3812269769",
       "kind": "water",
       "name": "A Fonte Cega",
       "at": {
         "lat": 43.411341,
         "lon": -7.366537
       },
-      "frac": 0.1695415108980795,
+      "frac": 0.169541511,
       "offLineMeters": 2.1
     },
     {
-      "id": "wp-osm-water_source-node5586715532",
+      "id": "service-node5586715532",
       "kind": "water",
       "name": "Fonte da Fraga",
       "at": {
         "lat": 43.392294,
         "lon": -7.399378
       },
-      "frac": 0.4420092891593552,
+      "frac": 0.442009289,
       "offLineMeters": 32.9
     },
     {
@@ -885,7 +885,7 @@
         "lat": 43.379873,
         "lon": -7.427082
       },
-      "frac": 0.6751012019624804,
+      "frac": 0.675101202,
       "offLineMeters": 132.1
     },
     {
@@ -896,7 +896,7 @@
         "lat": 43.370502,
         "lon": -7.450412
       },
-      "frac": 0.8605600219611154,
+      "frac": 0.860560022,
       "offLineMeters": 175.5
     },
     {
@@ -907,18 +907,18 @@
         "lat": 43.370559,
         "lon": -7.451557
       },
-      "frac": 0.8606841059906973,
+      "frac": 0.860684106,
       "offLineMeters": 107.8
     },
     {
-      "id": "wp-osm-water_source-node3812270084",
+      "id": "service-node3812270084",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.371392,
         "lon": -7.456242
       },
-      "frac": 0.8811911896963115,
+      "frac": 0.88119119,
       "offLineMeters": 14.2
     },
     {
@@ -929,8 +929,19 @@
         "lat": 43.368446,
         "lon": -7.467809
       },
-      "frac": 0.9468898732379135,
+      "frac": 0.946889873,
       "offLineMeters": 2.7
+    },
+    {
+      "id": "lodging-way377824182",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos de Gontán",
+      "at": {
+        "lat": 43.367793,
+        "lon": -7.468448
+      },
+      "frac": 0.952231152,
+      "offLineMeters": 15.9
     },
     {
       "id": "wp-osm-food-node492077645",
@@ -940,29 +951,29 @@
         "lat": 43.366981,
         "lon": -7.467896
       },
-      "frac": 0.9558858642905346,
+      "frac": 0.955885864,
       "offLineMeters": 64.7
     },
     {
-      "id": "wp-osm-accommodation-node3812269766",
+      "id": "lodging-node3812269766",
       "kind": "bed",
       "name": "A Feira",
       "at": {
         "lat": 43.366943,
         "lon": -7.468642
       },
-      "frac": 0.95776934626914,
+      "frac": 0.957769346,
       "offLineMeters": 12.8
     },
     {
-      "id": "wp-osm-water_source-node492077644",
+      "id": "service-node492077644",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.366412,
         "lon": -7.469049
       },
-      "frac": 0.9617712107469376,
+      "frac": 0.961771211,
       "offLineMeters": 10.3
     },
     {
@@ -973,7 +984,7 @@
         "lat": 43.36577,
         "lon": -7.469209
       },
-      "frac": 0.9644265335776337,
+      "frac": 0.964426534,
       "offLineMeters": 63.8
     },
     {
@@ -984,8 +995,41 @@
         "lat": 43.366293,
         "lon": -7.470356
       },
-      "frac": 0.9667226407970861,
+      "frac": 0.966722641,
       "offLineMeters": 37.4
+    },
+    {
+      "id": "lodging-way1364316163",
+      "kind": "bed",
+      "name": "Albergue Xabarín",
+      "at": {
+        "lat": 43.36419,
+        "lon": -7.473874
+      },
+      "frac": 0.992222527,
+      "offLineMeters": 22.7
+    },
+    {
+      "id": "lodging-way473725845",
+      "kind": "bed",
+      "name": "Pensión Casa Goás",
+      "at": {
+        "lat": 43.363654,
+        "lon": -7.474539
+      },
+      "frac": 0.996585457,
+      "offLineMeters": 12.6
+    },
+    {
+      "id": "lodging-node13544645330",
+      "kind": "bed",
+      "name": "Albergue Goas",
+      "at": {
+        "lat": 43.363663,
+        "lon": -7.474547
+      },
+      "frac": 0.996600743,
+      "offLineMeters": 11.5
     },
     {
       "id": "wp-osm-food-node3812269773",
@@ -995,7 +1039,7 @@
         "lat": 43.363655,
         "lon": -7.474645
       },
-      "frac": 0.9970668725887534,
+      "frac": 0.997066873,
       "offLineMeters": 9.4
     },
     {
@@ -1006,7 +1050,7 @@
         "lat": 43.363078,
         "lon": -7.474543
       },
-      "frac": 0.9980489896275269,
+      "frac": 0.99804899,
       "offLineMeters": 72
     }
   ],

@@ -18,6 +18,7 @@ routes/{route-id}/          # One directory per pilgrimage
   waypoints.geojson         # GeoJSON FeatureCollection (Point features)
   lodging.geojson           # Every place to stay within 1 km of the walked line (npm run build-lodging, which also updates the beds in waypoints.geojson)
   lodging.curated.json      # Hand-checked lodging facts, added places and dead websites, laid over OSM by build-lodging
+  services.geojson          # Water, food, shops, medicine and cash along the walked line (npm run build-services, which also drops unsafe taps from waypoints.geojson)
   route.main.geojson        # Walked line: main route with variants removed (npm run build-main-line)
   ways/                     # Stage packages for the Pilgrim app (npm run build-ways)
   variants/{variant-id}/    # Sub-routes with same file structure
@@ -110,7 +111,8 @@ npm run pipeline      # Fetch + process + validate + build index
 npm run fetch         # Fetch route geometry from OSM
 npm run build-index   # Regenerate index.json
 npm run build-ways            # Build routes/{route-id}/ways/ from the walked line + stages + waypoints
-npm run build-lodging <id>    # Write routes/{route-id}/lodging.geojson from OSM and lodging.curated.json (network); waypoints.geojson is untouched
+npm run build-lodging <id>    # Write routes/{route-id}/lodging.geojson from OSM and lodging.curated.json, and bring the beds in waypoints.geojson into step (network)
+npm run build-services <id>   # Write routes/{route-id}/services.geojson from OSM, and drop water OSM calls unsafe from waypoints.geojson (network)
 npm run check-lodging-links <id>  # Visit every host's website; record the dead ones in lodging.curated.json (network)
 npm run build-main-line <id>  # Derive route.main.geojson from OSM member ways (network)
 npm run fetch-roads   # Fetch road-corridor data from Overpass into .cache/ (gitignored) — network
@@ -132,6 +134,11 @@ against a fresh build.
 - jsDelivr CDN: `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` for the catalog, then `@{release}/routes/{routeId}/` for packages — see Stage Packages below
 
 ## Stage Packages
+
+A stage's marks come from three files: beds from `lodging.geojson`, water from
+`services.geojson`, and everything else from `waypoints.geojson`. A route
+without one of the first two falls back to its waypoints. The app reads water
+aloud, so a tap has to be on the list of safe ones to be drawn at all.
 
 `ways/` holds one Way file per stage, in the wire format the Pilgrim iOS app's
 `PilgrimageWayImporter` reads — **not** what Swift's synthesized `Codable`

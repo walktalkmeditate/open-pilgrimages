@@ -800,13 +800,13 @@
     },
     {
       "id": "wp-osm-town-node101422863",
-      "frac": 0.9885583040214792,
+      "frac": 0.988558304,
       "kind": "waypoint",
       "label": "Luarca / Ḷḷuarca",
       "icon": "house.lodge",
       "at": {
-        "lat": 43.54351851236546,
-        "lon": -6.534774415509262
+        "lat": 43.543518512,
+        "lon": -6.534774416
       },
       "pin": {
         "lat": 43.5439003,
@@ -821,7 +821,7 @@
     },
     {
       "id": "wp-osm-viewpoint-node3029777622",
-      "frac": 0.9922364323263196,
+      "frac": 0.992236432,
       "kind": "waypoint",
       "label": "Mirador de la Funial",
       "icon": "eye",
@@ -861,7 +861,7 @@
         "lat": 43.546432,
         "lon": -6.440389
       },
-      "frac": 0.28756047771630555,
+      "frac": 0.287560478,
       "offLineMeters": 8.7
     },
     {
@@ -872,19 +872,41 @@
         "lat": 43.546017,
         "lon": -6.444136
       },
-      "frac": 0.3024932269236344,
+      "frac": 0.302493227,
       "offLineMeters": 223.8
     },
     {
-      "id": "wp-osm-accommodation-node9826450004",
+      "id": "lodging-node9826450004",
       "kind": "bed",
       "name": "Albergue Turistico La Yalga",
       "at": {
         "lat": 43.546994,
         "lon": -6.443925
       },
-      "frac": 0.30477576354429853,
+      "frac": 0.304775764,
       "offLineMeters": 135.7
+    },
+    {
+      "id": "service-node3793527064",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.545494,
+        "lon": -6.452978
+      },
+      "frac": 0.383077599,
+      "offLineMeters": 18.5
+    },
+    {
+      "id": "service-node8832854585",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.543712,
+        "lon": -6.46277
+      },
+      "frac": 0.476862596,
+      "offLineMeters": 27.7
     },
     {
       "id": "wp-osm-food-node3793526950",
@@ -894,8 +916,30 @@
         "lat": 43.546227,
         "lon": -6.466212
       },
-      "frac": 0.5053021236314759,
+      "frac": 0.505302124,
       "offLineMeters": 25.2
+    },
+    {
+      "id": "lodging-way993447734",
+      "kind": "bed",
+      "name": "Hotel Canero",
+      "at": {
+        "lat": 43.546283,
+        "lon": -6.466262
+      },
+      "frac": 0.505665947,
+      "offLineMeters": 20.4
+    },
+    {
+      "id": "lodging-node9826425748",
+      "kind": "bed",
+      "name": "Albergue Playa de Cueva",
+      "at": {
+        "lat": 43.546312,
+        "lon": -6.466376
+      },
+      "frac": 0.506286626,
+      "offLineMeters": 20.1
     },
     {
       "id": "wp-osm-food-node13972180801",
@@ -905,8 +949,30 @@
         "lat": 43.545573,
         "lon": -6.473817
       },
-      "frac": 0.544822090496154,
+      "frac": 0.54482209,
       "offLineMeters": 271.2
+    },
+    {
+      "id": "lodging-way308127241",
+      "kind": "bed",
+      "name": "Casa La Fonte",
+      "at": {
+        "lat": 43.539503,
+        "lon": -6.504128
+      },
+      "frac": 0.76486703,
+      "offLineMeters": 75.8
+    },
+    {
+      "id": "lodging-way310821835",
+      "kind": "bed",
+      "name": "Casa Rita",
+      "at": {
+        "lat": 43.539312,
+        "lon": -6.505319
+      },
+      "frac": 0.770164898,
+      "offLineMeters": 48
     },
     {
       "id": "wp-osm-food-node6165348009",
@@ -916,7 +982,7 @@
         "lat": 43.536269,
         "lon": -6.505112
       },
-      "frac": 0.7755416806788756,
+      "frac": 0.775541681,
       "offLineMeters": 276.3
     },
     {
@@ -927,7 +993,7 @@
         "lat": 43.537247,
         "lon": -6.506979
       },
-      "frac": 0.7793552118904815,
+      "frac": 0.779355212,
       "offLineMeters": 150.6
     },
     {
@@ -938,7 +1004,7 @@
         "lat": 43.539615,
         "lon": -6.50833
       },
-      "frac": 0.7906052879764994,
+      "frac": 0.790605288,
       "offLineMeters": 11.4
     },
     {
@@ -949,7 +1015,7 @@
         "lat": 43.541673,
         "lon": -6.521933
       },
-      "frac": 0.8893182649057806,
+      "frac": 0.889318265,
       "offLineMeters": 8.7
     },
     {
@@ -960,8 +1026,19 @@
         "lat": 43.540923,
         "lon": -6.527693
       },
-      "frac": 0.9186851880117529,
+      "frac": 0.918685188,
       "offLineMeters": 218.8
+    },
+    {
+      "id": "lodging-way299046417",
+      "kind": "bed",
+      "name": "Villa La Argentina",
+      "at": {
+        "lat": 43.542307,
+        "lon": -6.528031
+      },
+      "frac": 0.922027525,
+      "offLineMeters": 73.9
     },
     {
       "id": "wp-osm-food-node3793526859",
@@ -971,7 +1048,7 @@
         "lat": 43.543703,
         "lon": -6.527751
       },
-      "frac": 0.9249145712163951,
+      "frac": 0.924914571,
       "offLineMeters": 80
     },
     {
@@ -982,7 +1059,7 @@
         "lat": 43.545462,
         "lon": -6.527279
       },
-      "frac": 0.9422464674077771,
+      "frac": 0.942246467,
       "offLineMeters": 182.6
     },
     {
@@ -993,7 +1070,7 @@
         "lat": 43.545329,
         "lon": -6.529797
       },
-      "frac": 0.9436119530692045,
+      "frac": 0.943611953,
       "offLineMeters": 14.7
     },
     {
@@ -1004,7 +1081,7 @@
         "lat": 43.548224,
         "lon": -6.532143
       },
-      "frac": 0.9516309295719177,
+      "frac": 0.95163093,
       "offLineMeters": 264.3
     },
     {
@@ -1015,7 +1092,7 @@
         "lat": 43.545485,
         "lon": -6.531844
       },
-      "frac": 0.9632575810275608,
+      "frac": 0.963257581,
       "offLineMeters": 50
     },
     {
@@ -1026,8 +1103,30 @@
         "lat": 43.545081,
         "lon": -6.532671
       },
-      "frac": 0.97043290643645,
+      "frac": 0.970432906,
       "offLineMeters": 48.2
+    },
+    {
+      "id": "lodging-node9806200623",
+      "kind": "bed",
+      "name": "Báltico",
+      "at": {
+        "lat": 43.544925,
+        "lon": -6.533138
+      },
+      "frac": 0.971826608,
+      "offLineMeters": 50.4
+    },
+    {
+      "id": "lodging-node13568975528",
+      "kind": "bed",
+      "name": "Hotel Puerto De Luarca",
+      "at": {
+        "lat": 43.544867,
+        "lon": -6.533889
+      },
+      "frac": 0.978277294,
+      "offLineMeters": 57.3
     },
     {
       "id": "wp-osm-transport-node7804569195",
@@ -1037,7 +1136,7 @@
         "lat": 43.545209,
         "lon": -6.533905
       },
-      "frac": 0.9782951211105017,
+      "frac": 0.978295121,
       "offLineMeters": 95.4
     },
     {
@@ -1048,8 +1147,19 @@
         "lat": 43.544863,
         "lon": -6.534401
       },
-      "frac": 0.9809066917386676,
+      "frac": 0.980906692,
       "offLineMeters": 58
+    },
+    {
+      "id": "service-node9806011395",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.544572,
+        "lon": -6.534649
+      },
+      "frac": 0.981646888,
+      "offLineMeters": 27.8
     },
     {
       "id": "wp-osm-food-node9061077228",
@@ -1059,7 +1169,7 @@
         "lat": 43.545028,
         "lon": -6.535046
       },
-      "frac": 0.981646888311859,
+      "frac": 0.981646888,
       "offLineMeters": 87.3
     },
     {
@@ -1070,41 +1180,107 @@
         "lat": 43.543548,
         "lon": -6.534003
       },
-      "frac": 0.9864784996201788,
+      "frac": 0.9864785,
       "offLineMeters": 53
     },
     {
-      "id": "wp-osm-accommodation-node3566893812",
+      "id": "lodging-node3566893812",
       "kind": "bed",
       "name": "Hostal Oria",
       "at": {
         "lat": 43.543703,
         "lon": -6.534627
       },
-      "frac": 0.9870486667024052,
+      "frac": 0.987048667,
       "offLineMeters": 0.6
     },
     {
-      "id": "wp-osm-accommodation-node3566946417",
+      "id": "service-node9952831405",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.543921,
+        "lon": -6.535293
+      },
+      "frac": 0.987331829,
+      "offLineMeters": 58.1
+    },
+    {
+      "id": "lodging-node3566893813",
+      "kind": "bed",
+      "name": "Oviedo",
+      "at": {
+        "lat": 43.543635,
+        "lon": -6.5347
+      },
+      "frac": 0.987649789,
+      "offLineMeters": 0.9
+    },
+    {
+      "id": "lodging-node3566946417",
       "kind": "bed",
       "name": "La Colmena",
       "at": {
         "lat": 43.543532,
         "lon": -6.535348
       },
-      "frac": 0.9898833623018307,
+      "frac": 0.989883362,
       "offLineMeters": 41.3
     },
     {
-      "id": "wp-osm-accommodation-node3029827456",
+      "id": "lodging-way358570422",
+      "kind": "bed",
+      "name": "Rico",
+      "at": {
+        "lat": 43.543555,
+        "lon": -6.535731
+      },
+      "frac": 0.990442697,
+      "offLineMeters": 69.7
+    },
+    {
+      "id": "lodging-node3029827456",
       "kind": "bed",
       "name": "Albergue de Peregrinos Villa de Luarca",
       "at": {
         "lat": 43.542906,
         "lon": -6.534253
       },
-      "frac": 0.9922364323263196,
+      "frac": 0.992236432,
       "offLineMeters": 57
+    },
+    {
+      "id": "lodging-node3029894977",
+      "kind": "bed",
+      "name": "Villa de Luarca",
+      "at": {
+        "lat": 43.542794,
+        "lon": -6.534426
+      },
+      "frac": 0.992236432,
+      "offLineMeters": 49
+    },
+    {
+      "id": "lodging-node3793526936",
+      "kind": "bed",
+      "name": "El Gurugú",
+      "at": {
+        "lat": 43.542901,
+        "lon": -6.53733
+      },
+      "frac": 1,
+      "offLineMeters": 122.5
+    },
+    {
+      "id": "service-node9198318611",
+      "kind": "water",
+      "name": "Fuente del Bruxo (Brujo)",
+      "at": {
+        "lat": 43.541601,
+        "lon": -6.536277
+      },
+      "frac": 1,
+      "offLineMeters": 79.3
     }
   ],
   "stage": {

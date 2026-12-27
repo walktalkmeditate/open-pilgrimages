@@ -1015,13 +1015,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.00015970331291114768,
+      "frac": 0.000159703,
       "kind": "waypoint",
       "label": "民宿いさりび",
       "icon": "house.lodge",
       "at": {
-        "lat": 32.84618363624706,
-        "lon": 132.95469863624186
+        "lat": 32.846183636,
+        "lon": 132.954698636
       },
       "pin": {
         "lat": 32.846256,
@@ -1030,13 +1030,13 @@
     },
     {
       "id": "wp-osm-viewpoint-node1275225550",
-      "frac": 0.9919772969929732,
+      "frac": 0.991977297,
       "kind": "waypoint",
       "label": "天狗の鼻",
       "icon": "eye",
       "at": {
-        "lat": 32.72648162702601,
-        "lon": 133.01953394133173
+        "lat": 32.726481627,
+        "lon": 133.019533941
       },
       "pin": {
         "lat": 32.7267094,
@@ -1050,13 +1050,13 @@
     },
     {
       "id": "wp-osm-viewpoint-node4984012722",
-      "frac": 0.9956464160291089,
+      "frac": 0.995646416,
       "kind": "waypoint",
       "label": "足摺岬展望台",
       "icon": "eye",
       "at": {
-        "lat": 32.72580393567736,
-        "lon": 133.01949729656744
+        "lat": 32.725803936,
+        "lon": 133.019497297
       },
       "pin": {
         "lat": 32.7256763,
@@ -1086,58 +1086,58 @@
   ],
   "marks": [
     {
-      "id": "wp-osm-accommodation-node12908978212",
+      "id": "lodging-node12908978212",
       "kind": "bed",
-      "name": "民宿いさりび",
+      "name": "Minshuku Isaribi",
       "at": {
         "lat": 32.846256,
         "lon": 132.954601
       },
-      "frac": 0.00015970331291114768,
+      "frac": 0.000159703,
       "offLineMeters": 12.2
     },
     {
-      "id": "wp-osm-accommodation-node12911869507",
+      "id": "lodging-node12911869507",
       "kind": "bed",
-      "name": "民宿くもも",
+      "name": "Minshuku Kumomo",
       "at": {
         "lat": 32.843993,
         "lon": 132.952349
       },
-      "frac": 0.020318821952583277,
+      "frac": 0.020318822,
       "offLineMeters": 13.2
     },
     {
-      "id": "wp-osm-accommodation-node10819508622",
+      "id": "lodging-node10819508622",
       "kind": "bed",
       "name": "Ōkinohama",
       "at": {
         "lat": 32.830668,
         "lon": 132.956296
       },
-      "frac": 0.11251519215846396,
+      "frac": 0.112515192,
       "offLineMeters": 88.2
     },
     {
-      "id": "wp-osm-accommodation-node1404095643",
+      "id": "lodging-node1404095643",
       "kind": "bed",
-      "name": "Kaiyu-Inn 海癒",
+      "name": "Kaiyu-Inn",
       "at": {
         "lat": 32.826735,
         "lon": 132.954799
       },
-      "frac": 0.14745528032679528,
+      "frac": 0.14745528,
       "offLineMeters": 30
     },
     {
-      "id": "wp-osm-accommodation-node10819478832",
+      "id": "lodging-node10819478832",
       "kind": "bed",
-      "name": "大岐マリン",
+      "name": "Ōki Marine",
       "at": {
         "lat": 32.826058,
         "lon": 132.95185
       },
-      "frac": 0.16138425711513696,
+      "frac": 0.161384257,
       "offLineMeters": 17.1
     },
     {
@@ -1148,7 +1148,7 @@
         "lat": 32.824537,
         "lon": 132.950009
       },
-      "frac": 0.1806985532181467,
+      "frac": 0.180698553,
       "offLineMeters": 4.4
     },
     {
@@ -1159,8 +1159,41 @@
         "lat": 32.820119,
         "lon": 132.949134
       },
-      "frac": 0.20562515099481513,
+      "frac": 0.205625151,
       "offLineMeters": 79.7
+    },
+    {
+      "id": "lodging-minshuku-tabiji",
+      "kind": "bed",
+      "name": "Minshuku Tabiji",
+      "at": {
+        "lat": 32.80213,
+        "lon": 132.9581
+      },
+      "frac": 0.33655179,
+      "offLineMeters": 110.5
+    },
+    {
+      "id": "lodging-henro-house-yurutto",
+      "kind": "bed",
+      "name": "Tabibito-yado Yurutto",
+      "at": {
+        "lat": 32.799008,
+        "lon": 132.96395
+      },
+      "frac": 0.370670528,
+      "offLineMeters": 86.7
+    },
+    {
+      "id": "lodging-satoyado-kubotsu",
+      "kind": "bed",
+      "name": "satoyado Kubotsu",
+      "at": {
+        "lat": 32.785599,
+        "lon": 132.997101
+      },
+      "frac": 0.60507898,
+      "offLineMeters": 13.9
     },
     {
       "id": "wp-osm-supply-node12908978211",
@@ -1170,7 +1203,7 @@
         "lat": 32.787398,
         "lon": 132.999698
       },
-      "frac": 0.6139958945577941,
+      "frac": 0.613995895,
       "offLineMeters": 167.3
     },
     {
@@ -1181,7 +1214,7 @@
         "lat": 32.771258,
         "lon": 133.006877
       },
-      "frac": 0.7087949743490285,
+      "frac": 0.708794974,
       "offLineMeters": 8.5
     },
     {
@@ -1192,7 +1225,7 @@
         "lat": 32.725811,
         "lon": 133.01967
       },
-      "frac": 0.9955111305311948,
+      "frac": 0.995511131,
       "offLineMeters": 16
     },
     {
@@ -1203,7 +1236,7 @@
         "lat": 32.725243,
         "lon": 133.018876
       },
-      "frac": 0.9997417312329187,
+      "frac": 0.999741731,
       "offLineMeters": 15.3
     },
     {

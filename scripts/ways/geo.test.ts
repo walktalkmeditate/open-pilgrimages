@@ -19,6 +19,7 @@ import {
   RDP_TOLERANCE_METERS,
   MAX_ROUTE_POINTS,
   SNAP_METERS,
+  steady,
 } from "./geo.js";
 import type { Position } from "./types.js";
 
@@ -303,4 +304,10 @@ test("a boundary reports its distance from the line, not from the rest of the li
     "the index is still searched forward only",
   );
   assert.deepEqual(boundaries.map((b) => Math.round(b.offMeters)), [0, 0, 0, 0]);
+});
+
+test("a measured number is written the same on every computer", () => {
+  // The same mark, as macOS and Linux each worked it out.
+  assert.equal(steady(0.04151770663238529), steady(0.04151770663239242));
+  assert.equal(steady(0.44718585571850544), 0.447185856);
 });

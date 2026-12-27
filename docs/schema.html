@@ -47,13 +47,14 @@
     <p class="subtitle">JSON Schema 2020-12 definitions for all data files.</p>
 
     <h2>File Structure</h2>
-    <p>Each pilgrimage route is a directory with five files:</p>
+    <p>Each pilgrimage route is a directory of files:</p>
     <pre><code>routes/{route-id}/
   metadata.json        # Overview, tradition, culture, logistics
   route.geojson        # GeoJSON FeatureCollection (LineString)
   stages.json          # Stage-by-stage breakdown
   waypoints.geojson    # GeoJSON FeatureCollection (Points)
   lodging.geojson      # Places to stay within 1 km of the route
+  services.geojson     # Water, food, shops, pharmacies, health centers and cash
   stats.json           # Historical statistics with sources</code></pre>
 
     <p>Plus <code>index.json</code> at the repo root as the discovery file.</p>
@@ -100,7 +101,7 @@
     </table>
 
     <h3>Waypoint Types</h3>
-    <p>15 types covering diverse pilgrimage traditions:</p>
+    <p>16 types covering diverse pilgrimage traditions:</p>
     <table>
       <thead><tr><th>Type</th><th>Description</th></tr></thead>
       <tbody>
@@ -118,7 +119,8 @@
         <tr><td><code>camping</code></td><td>Designated camping area</td></tr>
         <tr><td><code>pass</code></td><td>Mountain pass or summit</td></tr>
         <tr><td><code>information</code></td><td>Tourist office, info board</td></tr>
-        <tr><td><code>supply</code></td><td>Shop, supermarket, ATM</td></tr>
+        <tr><td><code>supply</code></td><td>Shop, supermarket, vending machine</td></tr>
+        <tr><td><code>money</code></td><td>Cash machine or bank</td></tr>
       </tbody>
     </table>
 

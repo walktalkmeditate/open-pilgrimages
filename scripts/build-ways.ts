@@ -4,7 +4,7 @@ import Ajv2020 from "ajv/dist/2020.js";
 import type { AnySchema } from "ajv";
 import addFormats from "ajv-formats";
 import { resolveInvokedPath } from "./cli.js";
-import type { WayFile, WayReportFile, WayRouteFile } from "./ways/types.js";
+import type { Position, WayFile, WayReportFile, WayRouteFile } from "./ways/types.js";
 import { SCHEMA_VERSION } from "./ways/types.js";
 import {
   walkedLine,
@@ -21,8 +21,8 @@ import {
   SNAP_METERS,
   type Boundary,
 } from "./ways/geo.js";
-import { buildMoments, MOMENT_TYPES, type WaypointFeature } from "./ways/moments.js";
-import { buildMarks } from "./ways/marks.js";
+import { buildMoments, MOMENT_DROP_METERS, MOMENT_TYPES, type WaypointFeature } from "./ways/moments.js";
+import { buildMarks, markedPlaces } from "./ways/marks.js";
 import { buildStageBlock, midpointHours, type DatasetStage } from "./ways/stage.js";
 import { wholeSecondISO } from "./ways/text.js";
 import {
@@ -44,6 +44,9 @@ export interface RouteWaysInput {
   metadata: RouteMetadata & { lastUpdated: string };
   stages: DatasetStage[];
   waypoints: WaypointFeature[];
+  /** lodging.geojson and services.geojson, on a route that has them. */
+  lodging?: WaypointFeature[];
+  services?: WaypointFeature[];
   routeGeoJson: unknown;
   walkedLineSource: "route.main.geojson" | "route.geojson";
   hasCover: boolean;
@@ -55,6 +58,13 @@ export interface RouteWaysResult {
   report: WayReportFile;
   /** True when every stage cleared the length gate, so a package was built. */
   emitted: boolean;
+}
+
+/** A town at the end of a day is filed under the next one, and the walker who sleeps there needs its beds and water tonight. */
+function isWhereTheDayEnds({ geometry, properties }: WaypointFeature, stageIndex: number, slice: Position[]): boolean {
+  return properties.stageIndex === stageIndex + 1
+    && ["accommodation", "water_source"].includes(properties.type)
+    && haversineMeters(slice[slice.length - 1], geometry.coordinates) <= MOMENT_DROP_METERS;
 }
 
 export function buildRouteWays(input: RouteWaysInput): RouteWaysResult {
@@ -125,6 +135,7 @@ export function buildRouteWays(input: RouteWaysInput): RouteWaysResult {
         ];
   });
 
+  const marked = markedPlaces(input.waypoints, input.lodging, input.services);
   const line = walkedLine(input.routeGeoJson);
   const cumulative = cumulativeMeters(line);
   const boundaries = boundariesForStages(line, cumulative, input.stages);
@@ -201,7 +212,7 @@ export function buildRouteWays(input: RouteWaysInput): RouteWaysResult {
     const marks = buildMarks({
       line: slice,
       cumulative: sliceCumulative,
-      waypoints: stageWaypoints,
+      waypoints: marked.filter((w) => w.properties.stageIndex === stage.index || isWhereTheDayEnds(w, stage.index, slice)),
       section,
     });
     const block = buildStageBlock(input.routeId, input.stages.length, stage);
@@ -326,11 +337,16 @@ function buildRouteDirectory(routeDir: string, ajv: Ajv, failures: string[]): vo
   const stagesFile = loadJson(stagesPath) as { stages?: unknown };
   const waypointsFile = loadJson(waypointsPath) as { features?: unknown };
 
+  const features = (file: string) =>
+    existsSync(join(routeDir, file)) ? (loadJson(join(routeDir, file)) as { features: WaypointFeature[] }).features : undefined;
+
   const result = buildRouteWays({
     routeId: metadata.id,
     metadata,
     stages: stagesFile.stages as DatasetStage[],
     waypoints: waypointsFile.features as WaypointFeature[],
+    lodging: features("lodging.geojson"),
+    services: features("services.geojson"),
     routeGeoJson: loadJson(geoPath),
     walkedLineSource: source,
     hasCover: existsSync(join(routeDir, "cover.jpg")),

@@ -2,8 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import type { Position } from "../ways/types.js";
 import {
-  addedLodging, applyCurated, buildLodgingQuery, cacheKey, fetchLodging, fetchSettlements, hostOf, listLodging,
-  mergeDuplicates, openMonths, placeLodging, sectionBoxes, sectionsFor, syncWaypoints, toLodging, walkBetween, type Lodging, type OsmElement,
+  addedLodging, applyCurated, buildLodgingQuery, cacheKey, fetchLodging, fetchSettlements, hostOf, inheritCurated, listLodging,
+  mergeDuplicates, openMonths, placeAlong, sectionBoxes, sectionsFor, syncWaypoints, toLodging, walkBetween, type Lodging, type OsmElement,
 } from "./lodging.js";
 
 const LINE: Position[] = [[0, 42], [0.05, 42], [0.1, 42]];
@@ -139,7 +139,7 @@ test("the host is read from an albergue's name before its operator type", () => 
 });
 
 test("a place takes its stage and its distance in the stages' own kilometres", () => {
-  const [first, second] = placeLodging(
+  const [first, second] = placeAlong(
     [lodging({}, { lon: 0.025 }), lodging({}, { id: 2, lon: 0.075 })], LINE, STAGES, []);
   assert.equal(first.properties.stageIndex, 0);
   assert.equal(first.properties.kmFromStart, 2);
@@ -148,7 +148,7 @@ test("a place takes its stage and its distance in the stages' own kilometres", (
 });
 
 test("a place says how far off the road it stands, and past 1 km is dropped", () => {
-  const placed = placeLodging(
+  const placed = placeAlong(
     [lodging({}, { lat: 42.005 }), lodging({}, { id: 2, lat: 42.02 })], LINE, STAGES, []);
   assert.equal(placed.length, 1);
   assert.equal(placed[0].properties.offRouteMeters, 560);
@@ -159,7 +159,7 @@ test("a place is named for the settlement it stands in, not a nearer hamlet's re
     { name: "Ciudad", kind: "city", coordinates: [0.03, 42] as Position },
     { name: "Aldea", kind: "hamlet", coordinates: [0.03, 42.012] as Position },
   ];
-  const [placed] = placeLodging([lodging({}, { lon: 0.03, lat: 42.002 })], LINE, STAGES, settlements);
+  const [placed] = placeAlong([lodging({}, { lon: 0.03, lat: 42.002 })], LINE, STAGES, settlements);
   assert.equal(placed.properties.locality, "Ciudad");
 });
 
@@ -465,7 +465,7 @@ test("a place outside every town's reach takes the name of the quarter it stands
     { name: "Chikatsuyu", kind: "quarter", coordinates: [0.03, 42.003] as Position },
     { name: "Tanabe", kind: "city", coordinates: [0.09, 42] as Position },
   ];
-  const localityAt = (lon: number) => placeLodging([lodging({}, { lon })], LINE, STAGES, settlements)[0].properties.locality;
+  const localityAt = (lon: number) => placeAlong([lodging({}, { lon })], LINE, STAGES, settlements)[0].properties.locality;
   assert.equal(localityAt(0.03), "Chikatsuyu");
   assert.equal(localityAt(0.05), "Tanabe");
 });
@@ -550,4 +550,17 @@ test("a town whose name OSM has only in its own script can be given one a visito
   const settlements = [{ name: "長浜", kind: "town", coordinates: [0.01, 42] as Position }];
   const { places } = listLodging([element({})], settlements, LINE, STAGES, { localities: { 長浜: "Nagahama" } }, "test-route");
   assert.equal(places[0].properties.locality, "Nagahama");
+});
+
+test("a side route knows what was checked on its parent, and its own facts win", () => {
+  const added = (id: string, lon: number) => ({ id, name: id, subtype: "hostel", coordinates: [lon, 42] as Position, facts: {}, sources: [] });
+  const parent = {
+    places: { "node/1": { hide: true }, "node/2": { set: { capacity: 4 } } }, added: [added("in-the-shared-town", 0.01), added("a-hundred-km-on", 1.2)],
+    localities: { "町": "Machi" }, deadWebsites: ["https://dead.example/"], stretches: [{ after: "node/1", checkedOn: "2026-12-26", note: "", sources: [] }],
+  };
+  const own = { places: { "node/2": { set: { capacity: 6 } } }, added: [added("in-the-valley", 0.05)] };
+  const curated = inheritCurated(own, parent, LINE);
+  assert.deepEqual(curated.places, { "node/1": { hide: true }, "node/2": { set: { capacity: 6 } } });
+  assert.deepEqual(curated.added?.map(({ id }) => id), ["in-the-valley", "in-the-shared-town"]);
+  assert.deepEqual([curated.localities, curated.deadWebsites, curated.stretches], [{ "町": "Machi" }, ["https://dead.example/"], undefined]);
 });

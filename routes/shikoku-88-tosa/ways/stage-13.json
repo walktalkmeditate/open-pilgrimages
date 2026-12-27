@@ -1750,7 +1750,7 @@
     },
     {
       "id": "temple-38",
-      "frac": 0.001843287280820114,
+      "frac": 0.001843287,
       "kind": "waypoint",
       "label": "Kongofuku-ji",
       "icon": "seal",
@@ -1770,13 +1770,13 @@
     },
     {
       "id": "stage-end",
-      "frac": 0.9996308896483024,
+      "frac": 0.99963089,
       "kind": "waypoint",
       "label": "Ocean, River, Mountain Retreat",
       "icon": "house.lodge",
       "at": {
-        "lat": 32.892049672740676,
-        "lon": 132.89229269097416
+        "lat": 32.892049673,
+        "lon": 132.892292691
       },
       "pin": {
         "lat": 32.8921798,
@@ -1786,14 +1786,14 @@
   ],
   "marks": [
     {
-      "id": "wp-osm-accommodation-node11535055771",
+      "id": "lodging-node11535055771",
       "kind": "bed",
       "name": "Ocean, River, Mountain Retreat",
       "at": {
         "lat": 32.89218,
         "lon": 132.892095
       },
-      "frac": 0.9996308896483024,
+      "frac": 0.99963089,
       "offLineMeters": 23.4
     }
   ],

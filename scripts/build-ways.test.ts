@@ -7,6 +7,7 @@ import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import { buildRouteWays, stageFileName } from "./build-ways.js";
 import type { DatasetStage } from "./ways/stage.js";
+import type { WaypointFeature } from "./ways/moments.js";
 
 const ROOT = join(import.meta.dirname, "..");
 const FIXTURE = join(ROOT, "scripts", "fixtures", "way-fixture-route");
@@ -22,13 +23,14 @@ function validator() {
   return ajv;
 }
 
-function build(overrides: { stages?: DatasetStage[] } = {}) {
+function build(overrides: { stages?: DatasetStage[]; lodging?: WaypointFeature[] } = {}) {
   const stagesFile = fixture("stages.json");
   return buildRouteWays({
     routeId: "fixture-way",
     metadata: fixture("metadata.json"),
     stages: overrides.stages ?? stagesFile.stages,
     waypoints: fixture("waypoints.geojson").features,
+    lodging: overrides.lodging,
     routeGeoJson: fixture("route.main.geojson"),
     walkedLineSource: "route.main.geojson",
     hasCover: false,
@@ -237,7 +239,8 @@ test("the report counts moments, marks, and what was dropped", () => {
   const report = build({ stages: passingStages() }).report;
   assert.deepEqual(report.stages.map((s) => s.moments), [4, 5, 2]);
   assert.deepEqual(report.stages.map((s) => s.momentsBeyondEnds), [2, 3, 0]);
-  assert.deepEqual(report.stages.map((s) => s.marks), [1, 1, 4]);
+  // The bed 220 m into the last stage stands in the town where the day before ends, so both days carry it.
+  assert.deepEqual(report.stages.map((s) => s.marks), [1, 2, 4]);
   assert.deepEqual(report.stages[1].dropped.length, 1);
   assert.deepEqual(report.stages[0].dropped.length, 1);
   assert.deepEqual(report.stages.map((s) => s.marksTrimmed), [0, 0, 0]);
@@ -626,4 +629,17 @@ test("a stalled stage is skipped alone; its neighbor still cuts and reports", ()
     result.report.stages.map((s) => s.index),
     [1],
   );
+});
+
+test("a day shows the beds of the town it ends in, though the next day starts among them", () => {
+  const stages = passingStages();
+  const [lon, lat] = stages[0].end.coordinates;
+  const bed = (id: string, north: number): WaypointFeature => ({
+    id, type: "Feature", geometry: { type: "Point", coordinates: [lon, lat + north / 111_195] },
+    properties: { type: "accommodation", subtype: "hostel", name: id, stageIndex: 1, offRouteMeters: north },
+  });
+  const { ways } = build({ stages, lodging: [bed("in-the-square", 100), bed("across-the-fields", 290 + 100)] });
+  const beds = (stage: number) => ways[stage].marks.filter(({ kind }) => kind === "bed").map(({ id }) => id);
+  assert.deepEqual(beds(0), ["in-the-square"]);
+  assert.deepEqual(beds(1), ["in-the-square"]);
 });

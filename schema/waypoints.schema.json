@@ -90,7 +90,8 @@
                 "camping",
                 "pass",
                 "information",
-                "supply"
+                "supply",
+                "money"
               ]
             },
             "subtype": {
@@ -170,6 +171,10 @@
               "type": "string",
               "format": "date",
               "description": "When the details were last confirmed"
+            },
+            "hasCash": {
+              "type": "boolean",
+              "description": "For a Japanese shop whose machine takes foreign cards"
             },
             "nextBedCheckedOn": {
               "type": "string",

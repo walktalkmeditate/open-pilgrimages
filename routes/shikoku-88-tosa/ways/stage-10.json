@@ -1243,13 +1243,13 @@
     },
     {
       "id": "stage-end",
-      "frac": 0.9999858354924348,
+      "frac": 0.999985835,
       "kind": "waypoint",
       "label": "Henro House Maaru",
       "icon": "house.lodge",
       "at": {
-        "lat": 33.03606011321046,
-        "lon": 133.07666460733049
+        "lat": 33.036060113,
+        "lon": 133.076664607
       },
       "pin": {
         "lat": 33.0357481,
@@ -1259,6 +1259,17 @@
   ],
   "marks": [
     {
+      "id": "lodging-iwamotoji-shukubo",
+      "kind": "bed",
+      "name": "Iwamotoji Shukubo (temple 37)",
+      "at": {
+        "lat": 33.208,
+        "lon": 133.135
+      },
+      "frac": 0,
+      "offLineMeters": 20.7
+    },
+    {
       "id": "wp-osm-food-node6907495685",
       "kind": "food",
       "name": "満州軒",
@@ -1266,7 +1277,7 @@
         "lat": 33.2101,
         "lon": 133.140193
       },
-      "frac": 0.01835931921741246,
+      "frac": 0.018359319,
       "offLineMeters": 137.9
     },
     {
@@ -1277,7 +1288,7 @@
         "lat": 33.209426,
         "lon": 133.141244
       },
-      "frac": 0.02269679685024222,
+      "frac": 0.022696797,
       "offLineMeters": 152.7
     },
     {
@@ -1288,8 +1299,19 @@
         "lat": 33.207771,
         "lon": 133.141301
       },
-      "frac": 0.02742762023847142,
+      "frac": 0.02742762,
       "offLineMeters": 24.7
+    },
+    {
+      "id": "lodging-way1462967528",
+      "kind": "bed",
+      "name": "Tosa Saga Onsen",
+      "at": {
+        "lat": 33.137408,
+        "lon": 133.125068
+      },
+      "frac": 0.358797504,
+      "offLineMeters": 18.9
     },
     {
       "id": "wp-osm-transport-node8383599018",
@@ -1299,7 +1321,7 @@
         "lat": 33.133115,
         "lon": 133.116204
       },
-      "frac": 0.40137371383456816,
+      "frac": 0.401373714,
       "offLineMeters": 255.5
     },
     {
@@ -1310,7 +1332,7 @@
         "lat": 33.12199,
         "lon": 133.119963
       },
-      "frac": 0.4439210674647164,
+      "frac": 0.443921067,
       "offLineMeters": 59.6
     },
     {
@@ -1321,7 +1343,7 @@
         "lat": 33.105175,
         "lon": 133.098589
       },
-      "frac": 0.5805188176685544,
+      "frac": 0.580518818,
       "offLineMeters": 22.4
     },
     {
@@ -1332,7 +1354,7 @@
         "lat": 33.088644,
         "lon": 133.100541
       },
-      "frac": 0.6677078152003671,
+      "frac": 0.667707815,
       "offLineMeters": 54.2
     },
     {
@@ -1343,7 +1365,7 @@
         "lat": 33.080901,
         "lon": 133.101498
       },
-      "frac": 0.7010259405985868,
+      "frac": 0.701025941,
       "offLineMeters": 52
     },
     {
@@ -1354,7 +1376,7 @@
         "lat": 33.068945,
         "lon": 133.107627
       },
-      "frac": 0.7641133096127397,
+      "frac": 0.76411331,
       "offLineMeters": 43.1
     },
     {
@@ -1365,7 +1387,7 @@
         "lat": 33.067217,
         "lon": 133.107922
       },
-      "frac": 0.7714707031309462,
+      "frac": 0.771470703,
       "offLineMeters": 39.6
     },
     {
@@ -1376,18 +1398,18 @@
         "lat": 33.064119,
         "lon": 133.106369
       },
-      "frac": 0.785196256948688,
+      "frac": 0.785196257,
       "offLineMeters": 17.1
     },
     {
-      "id": "wp-osm-water_source-node10810968860",
+      "id": "service-node10810968860",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 33.062739,
         "lon": 133.107183
       },
-      "frac": 0.7905683536451723,
+      "frac": 0.790568354,
       "offLineMeters": 32.7
     },
     {
@@ -1398,7 +1420,7 @@
         "lat": 33.056647,
         "lon": 133.097519
       },
-      "frac": 0.8325612392045867,
+      "frac": 0.832561239,
       "offLineMeters": 93.4
     },
     {
@@ -1409,8 +1431,19 @@
         "lat": 33.054659,
         "lon": 133.097708
       },
-      "frac": 0.8411916224705479,
+      "frac": 0.841191622,
       "offLineMeters": 13.4
+    },
+    {
+      "id": "lodging-minshuku-new-shirahama",
+      "kind": "bed",
+      "name": "Minshuku New Shirahama",
+      "at": {
+        "lat": 33.0542,
+        "lon": 133.097399
+      },
+      "frac": 0.843156965,
+      "offLineMeters": 17.3
     },
     {
       "id": "wp-osm-food-node11377020569",
@@ -1420,7 +1453,7 @@
         "lat": 33.032851,
         "lon": 133.093292
       },
-      "frac": 0.9363962664117531,
+      "frac": 0.936396266,
       "offLineMeters": 15.2
     },
     {
@@ -1431,8 +1464,30 @@
         "lat": 33.032354,
         "lon": 133.093475
       },
-      "frac": 0.9378897312312144,
+      "frac": 0.937889731,
       "offLineMeters": 23.4
+    },
+    {
+      "id": "lodging-henro-house-ohana",
+      "kind": "bed",
+      "name": "Ohana",
+      "at": {
+        "lat": 33.033649,
+        "lon": 133.076086
+      },
+      "frac": 0.996549518,
+      "offLineMeters": 256
+    },
+    {
+      "id": "lodging-node11377475869",
+      "kind": "bed",
+      "name": "Henro House Maaru",
+      "at": {
+        "lat": 33.035748,
+        "lon": 133.076432
+      },
+      "frac": 0.999985835,
+      "offLineMeters": 40.9
     }
   ],
   "stage": {

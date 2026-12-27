@@ -1295,13 +1295,13 @@
     },
     {
       "id": "wp-osm-town-node697482793",
-      "frac": 0.7955601852012447,
+      "frac": 0.795560185,
       "kind": "waypoint",
       "label": "Susaki",
       "icon": "house.lodge",
       "at": {
-        "lat": 33.400745233546544,
-        "lon": 133.28342101592156
+        "lat": 33.400745234,
+        "lon": 133.283421016
       },
       "pin": {
         "lat": 33.400826,
@@ -1341,6 +1341,28 @@
   ],
   "marks": [
     {
+      "id": "lodging-minshuku-nazuna",
+      "kind": "bed",
+      "name": "Minshuku Nazuna",
+      "at": {
+        "lat": 33.448063,
+        "lon": 133.41715
+      },
+      "frac": 0.121556756,
+      "offLineMeters": 43.1
+    },
+    {
+      "id": "lodging-hotel-az-kochi-susaki",
+      "kind": "bed",
+      "name": "Hotel AZ Kōchi Susaki",
+      "at": {
+        "lat": 33.418541,
+        "lon": 133.316238
+      },
+      "frac": 0.628231531,
+      "offLineMeters": 75.9
+    },
+    {
       "id": "wp-osm-supply-node5568013724",
       "kind": "supply",
       "name": "7-Eleven",
@@ -1348,7 +1370,7 @@
         "lat": 33.40863,
         "lon": 133.295475
       },
-      "frac": 0.7303150168041204,
+      "frac": 0.730315017,
       "offLineMeters": 269
     },
     {
@@ -1359,7 +1381,7 @@
         "lat": 33.405052,
         "lon": 133.285521
       },
-      "frac": 0.7798058260941044,
+      "frac": 0.779805826,
       "offLineMeters": 150.8
     },
     {
@@ -1370,7 +1392,7 @@
         "lat": 33.366987,
         "lon": 133.258839
       },
-      "frac": 0.9909066992137787,
+      "frac": 0.990906699,
       "offLineMeters": 82
     },
     {
@@ -1381,13 +1403,13 @@
         "lat": 33.365472,
         "lon": 133.25841
       },
-      "frac": 0.995490209685468,
+      "frac": 0.99549021,
       "offLineMeters": 58.9
     },
     {
-      "id": "wp-osm-accommodation-node12898846612",
+      "id": "lodging-node12898846612",
       "kind": "bed",
-      "name": "民宿あわの里",
+      "name": "Minshuku Awa no Sato",
       "at": {
         "lat": 33.363528,
         "lon": 133.257573

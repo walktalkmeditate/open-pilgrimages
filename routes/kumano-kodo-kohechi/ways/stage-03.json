@@ -850,13 +850,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.00018482709369044685,
+      "frac": 0.000184827,
       "kind": "waypoint",
       "label": "Totsukawa Onsen",
       "icon": "house.lodge",
       "at": {
-        "lat": 33.936880387917796,
-        "lon": 135.75823371561702
+        "lat": 33.936880388,
+        "lon": 135.758233716
       },
       "pin": {
         "lat": 33.9368855,
@@ -868,13 +868,13 @@
     },
     {
       "id": "wp-osm-sacred_site-node6405914985",
-      "frac": 0.23041486808652112,
+      "frac": 0.230414868,
       "kind": "waypoint",
       "label": "Kannon Temple",
       "icon": "building.columns",
       "at": {
-        "lat": 33.91439028124991,
-        "lon": 135.74718521650192
+        "lat": 33.914390281,
+        "lon": 135.747185217
       },
       "pin": {
         "lat": 33.9143974,
@@ -885,13 +885,13 @@
     },
     {
       "id": "stage-end",
-      "frac": 0.9932806779419147,
+      "frac": 0.993280678,
       "kind": "waypoint",
       "label": "Kumano Hongu Taisha",
       "icon": "house.lodge",
       "at": {
-        "lat": 33.84031007628252,
-        "lon": 135.77326546991912
+        "lat": 33.840310076,
+        "lon": 135.77326547
       },
       "pin": {
         "lat": 33.8403988,
@@ -911,7 +911,7 @@
         "lat": 33.932127,
         "lon": 135.761842
       },
-      "frac": 0.029363937284406633,
+      "frac": 0.029363937,
       "offLineMeters": 273.8
     },
     {
@@ -922,7 +922,7 @@
         "lat": 33.930807,
         "lon": 135.75846
       },
-      "frac": 0.05053258247084546,
+      "frac": 0.050532582,
       "offLineMeters": 4.7
     },
     {
@@ -933,7 +933,7 @@
         "lat": 33.930254,
         "lon": 135.758067
       },
-      "frac": 0.05390074175397749,
+      "frac": 0.053900742,
       "offLineMeters": 47.1
     },
     {
@@ -944,8 +944,19 @@
         "lat": 33.877824,
         "lon": 135.759861
       },
-      "frac": 0.6090989524941387,
+      "frac": 0.609098952,
       "offLineMeters": 30.3
+    },
+    {
+      "id": "lodging-yakiohouse-kirihata",
+      "kind": "bed",
+      "name": "YAKIOHOUSE",
+      "at": {
+        "lat": 33.876194,
+        "lon": 135.758219
+      },
+      "frac": 0.623394717,
+      "offLineMeters": 73.7
     },
     {
       "id": "wp-osm-transport-node5702788724",
@@ -955,8 +966,19 @@
         "lat": 33.875608,
         "lon": 135.759013
       },
-      "frac": 0.6270804971028495,
+      "frac": 0.627080497,
       "offLineMeters": 8.4
+    },
+    {
+      "id": "lodging-kumano-hagi-matsumiya",
+      "kind": "bed",
+      "name": "Kumano Hagi Matsumiya",
+      "at": {
+        "lat": 33.867481,
+        "lon": 135.758642
+      },
+      "frac": 0.698759215,
+      "offLineMeters": 53.1
     },
     {
       "id": "wp-osm-supply-node13100148616",
@@ -966,7 +988,7 @@
         "lat": 33.865313,
         "lon": 135.761826
       },
-      "frac": 0.718669921562657,
+      "frac": 0.718669922,
       "offLineMeters": 185.4
     },
     {
@@ -977,7 +999,7 @@
         "lat": 33.864538,
         "lon": 135.761839
       },
-      "frac": 0.7583005867946581,
+      "frac": 0.758300587,
       "offLineMeters": 169.4
     },
     {
@@ -988,8 +1010,30 @@
         "lat": 33.855139,
         "lon": 135.763997
       },
-      "frac": 0.8539003635459451,
+      "frac": 0.853900364,
       "offLineMeters": 5.2
+    },
+    {
+      "id": "lodging-node14007548801",
+      "kind": "bed",
+      "name": "Guesthouse Trailhead",
+      "at": {
+        "lat": 33.837376,
+        "lon": 135.773036
+      },
+      "frac": 0.997312107,
+      "offLineMeters": 284.1
+    },
+    {
+      "id": "lodging-node11807104108",
+      "kind": "bed",
+      "name": "Kumano Backpackers",
+      "at": {
+        "lat": 33.839641,
+        "lon": 135.775251
+      },
+      "frac": 1,
+      "offLineMeters": 125.5
     }
   ],
   "stage": {

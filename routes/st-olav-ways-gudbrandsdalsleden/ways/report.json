@@ -20,7 +20,7 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 2,
-      "marks": 239,
+      "marks": 245,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-food-node4540115464 (\"Kverneriet\") is 303 m from the line, beyond the 300 m limit"
@@ -38,7 +38,7 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 2,
-      "marks": 15,
+      "marks": 16,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -54,7 +54,7 @@
       "moments": 5,
       "momentsBeyondEnds": 3,
       "momentsWithText": 3,
-      "marks": 32,
+      "marks": 37,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -70,7 +70,7 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 3,
-      "marks": 43,
+      "marks": 46,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -86,9 +86,12 @@
       "moments": 5,
       "momentsBeyondEnds": 3,
       "momentsWithText": 4,
-      "marks": 41,
+      "marks": 46,
       "marksTrimmed": 0,
-      "dropped": []
+      "dropped": [
+        "lodging-betania-kolbu (\"Betania Kolbu\") is 301 m from the line, beyond the 300 m limit",
+        "lodging-bryggerhuset-pa-lander (\"Bryggerhuset på Lander\") is 300 m from the line, beyond the 300 m limit"
+      ]
     },
     {
       "index": 5,
@@ -102,7 +105,7 @@
       "moments": 6,
       "momentsBeyondEnds": 4,
       "momentsWithText": 4,
-      "marks": 62,
+      "marks": 68,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-transport-node1356946541 (\"Rambekk Fridtjof Nansens veg\") is 302 m from the line, beyond the 300 m limit"
@@ -120,9 +123,13 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 48,
+      "marks": 52,
       "marksTrimmed": 0,
-      "dropped": []
+      "dropped": [
+        "lodging-relation8593719 (\"Sveastranda Camping\") is 303 m from the line, beyond the 300 m limit",
+        "service-node13045452255 (\"Unnamed\") is 681 m from the line, beyond the 300 m limit",
+        "service-node7341033265 (\"Unnamed\") is 414 m from the line, beyond the 300 m limit"
+      ]
     },
     {
       "index": 7,
@@ -136,7 +143,7 @@
       "moments": 5,
       "momentsBeyondEnds": 3,
       "momentsWithText": 4,
-      "marks": 49,
+      "marks": 51,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -152,7 +159,7 @@
       "moments": 5,
       "momentsBeyondEnds": 3,
       "momentsWithText": 3,
-      "marks": 91,
+      "marks": 98,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-transport-node6372799711 (\"Bergom\") is 321 m from the line, beyond the 300 m limit"
@@ -170,9 +177,10 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 25,
+      "marks": 32,
       "marksTrimmed": 0,
       "dropped": [
+        "service-node5813169843 (\"Unnamed\") is 301 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node1289175177 (\"Olstad\") is 485 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node1289178157 (\"Sørstrand\") is 1477 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node1289178771 (\"Losna\") is 1564 m from the line, beyond the 300 m limit",
@@ -200,7 +208,7 @@
       "moments": 5,
       "momentsBeyondEnds": 3,
       "momentsWithText": 4,
-      "marks": 37,
+      "marks": 42,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-food-node649417485 (\"Tyrihanstunet\") is 4501 m from the line, beyond the 300 m limit",
@@ -222,7 +230,7 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 1,
-      "marks": 33,
+      "marks": 35,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-town-node7157414794 (\"Lia\") is 1331 m from the line, beyond the 300 m limit",
@@ -249,7 +257,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 30,
+      "marks": 34,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-transport-node10677659863 (\"Drogje\") is 812 m from the line, beyond the 300 m limit"
@@ -267,7 +275,7 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 2,
-      "marks": 15,
+      "marks": 17,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-food-node203142751 (\"Unnamed\") is 478 m from the line, beyond the 300 m limit",
@@ -293,7 +301,7 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 1,
-      "marks": 13,
+      "marks": 14,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -309,7 +317,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 1,
+      "marks": 4,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -325,7 +333,7 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 1,
-      "marks": 5,
+      "marks": 11,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -341,9 +349,11 @@
       "moments": 6,
       "momentsBeyondEnds": 4,
       "momentsWithText": 4,
-      "marks": 15,
+      "marks": 17,
       "marksTrimmed": 0,
-      "dropped": []
+      "dropped": [
+        "lodging-way202582264 (\"Granmo Camping\") is 304 m from the line, beyond the 300 m limit"
+      ]
     },
     {
       "index": 18,
@@ -357,7 +367,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 11,
+      "marks": 13,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -373,7 +383,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 14,
+      "marks": 16,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -389,7 +399,7 @@
       "moments": 5,
       "momentsBeyondEnds": 3,
       "momentsWithText": 4,
-      "marks": 33,
+      "marks": 37,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -421,7 +431,7 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 2,
-      "marks": 29,
+      "marks": 35,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-transport-node7099991111 (\"Øie skole\") is 2038 m from the line, beyond the 300 m limit"
@@ -439,7 +449,7 @@
       "moments": 7,
       "momentsBeyondEnds": 5,
       "momentsWithText": 6,
-      "marks": 60,
+      "marks": 65,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-food-node385719944 (\"Phú Yên\") is 300 m from the line, beyond the 300 m limit",

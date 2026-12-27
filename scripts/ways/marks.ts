@@ -1,5 +1,5 @@
 import type { Position, WayMark, WayMarkKind } from "./types.js";
-import { projectOnLine } from "./geo.js";
+import { projectOnLine, steady } from "./geo.js";
 import { cap } from "./text.js";
 import {
   dropReason,
@@ -35,10 +35,32 @@ const round6 = (value: number): number => Math.round(value * 1e6) / 1e6;
 
 /**
  * PilgrimageWayImporter.maxMarks — a stage file with more is refused whole on
- * the phone. The Camino Francés' busiest stage already carries 393 service
- * waypoints, so this is one new fountain away from mattering.
+ * the phone. The Camino del Norte's day into Bilbao passes more than that.
  */
 export const MAX_MARKS = 400;
+
+/** What a walker cannot do without goes last when a stage is over the limit. A city's hotels can go. */
+const isEssential = ({ type, subtype }: WaypointFeature["properties"]): boolean =>
+  type === "water_source" || type === "medical" || (type === "accommodation" && !["hotel", "motel"].includes(subtype ?? ""));
+
+/**
+ * The beds the app draws are the hand-checked ones, and the app announces water
+ * out loud, so that has to be the list of taps OSM still calls safe. Both lists
+ * reach further from the path than the map does.
+ */
+export function markedPlaces(
+  waypoints: WaypointFeature[],
+  lodging?: WaypointFeature[],
+  services?: WaypointFeature[],
+): WaypointFeature[] {
+  const of = (type: string, places: WaypointFeature[]) =>
+    places.filter(({ properties: p }) => p.type === type && (p.offRouteMeters ?? 0) <= MOMENT_DROP_METERS);
+  return [
+    ...waypoints.filter(({ properties: { type } }) => type !== "accommodation" && type !== "water_source"),
+    ...of("accommodation", lodging ?? waypoints),
+    ...of("water_source", services ?? waypoints),
+  ];
+}
 
 export interface MarkInput {
   line: Position[];
@@ -52,6 +74,7 @@ export function buildMarks(
   input: MarkInput,
 ): { marks: WayMark[]; dropped: string[]; trimmed: number } {
   const marks: WayMark[] = [];
+  const essential = new Set<string>();
   const dropped: string[] = [];
 
   for (const feature of input.waypoints) {
@@ -82,6 +105,7 @@ export function buildMarks(
     // a `wp-` prefix would either double it or hide a temple id behind one
     // for no reason.
     const id = rawId;
+    if (isEssential(feature.properties)) essential.add(id);
     marks.push({
       id,
       kind,
@@ -91,18 +115,19 @@ export function buildMarks(
       // fountain actually is, drawn off the trail; `frac` and `offLineMeters`
       // are what tell the walker how far and where along the way to find it.
       at: { lat: round6(point[1]), lon: round6(point[0]) },
-      frac: projection.frac,
+      frac: steady(projection.frac),
       offLineMeters: Math.round(projection.offLineMeters * 10) / 10,
     });
   }
 
-  // Over the app's limit, keep the ones nearest the trail: a walker passes
+  // Over the app's limit, keep the essentials and then the ones nearest the trail: a walker passes
   // those, and the map only draws 40 at a time anyway. Failing the whole route
   // because one city day has 401 fountains would help nobody.
   let trimmed = 0;
   if (marks.length > MAX_MARKS) {
     trimmed = marks.length - MAX_MARKS;
-    marks.sort((a, b) => a.offLineMeters - b.offLineMeters || (a.id < b.id ? -1 : 1));
+    const rank = ({ id }: WayMark) => (essential.has(id) ? 0 : 1);
+    marks.sort((a, b) => rank(a) - rank(b) || a.offLineMeters - b.offLineMeters || (a.id < b.id ? -1 : 1));
     marks.length = MAX_MARKS;
   }
 

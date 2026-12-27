@@ -210,7 +210,7 @@ const FIGURE_FIELDS: Array<[string, "distanceKm" | "estimatedDaysTypical" | "sta
 // index.json name). Its parent-route link and distance are exact and unique
 // per variant, so that pair stands in for identity instead.
 const VARIANT_ROW_PATTERN =
-  /<tr>\s*<td>[^<]*<\/td>\s*<td><a href="\/([^"]+)">[^<]*<\/a><\/td>\s*<td>([\d,]+)\s*km<\/td>/g;
+  /<tr>\s*<td>[^<]*<\/td>\s*<td><a href="\/([^"]+)">[^<]*<\/a><\/td>\s*<td>([\d,]+(?:\.\d+)?)\s*km<\/td>/g;
 
 // README.md's route tables render each route as `[Name](routes/{id}/) | {km}
 // km | ...`. A network route like Kumano Kodo instead renders a range

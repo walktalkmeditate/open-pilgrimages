@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0.0",
+  "routeId": "valcarlos",
+  "stageCount": 1,
+  "stages": [
+    {
+      "index": 0,
+      "name": {
+        "en": "Saint-Jean-Pied-de-Port to Roncesvalles via Valcarlos",
+        "es": "Saint-Jean-Pied-de-Port a Roncesvalles por Valcarlos"
+      },
+      "start": {
+        "name": {
+          "en": "Saint-Jean-Pied-de-Port",
+          "fr": "Saint-Jean-Pied-de-Port",
+          "eu": "Donibane Garazi"
+        },
+        "coordinates": [
+          -1.236,
+          43.163,
+          172
+        ]
+      },
+      "end": {
+        "name": {
+          "en": "Roncesvalles",
+          "es": "Roncesvalles",
+          "eu": "Orreaga"
+        },
+        "coordinates": [
+          -1.319,
+          43.01,
+          945
+        ]
+      },
+      "distanceKm": 23.5,
+      "elevationGainMeters": 1060,
+      "elevationLossMeters": 260,
+      "highPointMeters": 1060,
+      "lowPointMeters": 170,
+      "estimatedHours": {
+        "min": 6,
+        "max": 9
+      },
+      "difficulty": "hard",
+      "terrainTypes": [
+        "paved",
+        "forest",
+        "mountain"
+      ],
+      "terrainNotes": {
+        "en": "Lanes and road up the valley of the Nive d'Arnéguy to Valcarlos at 11 km, climbing gently. Past Gañecoleta the path leaves the road and climbs 500 m through forest in about 4 km to the Ibañeta pass, then drops to Roncesvalles."
+      },
+      "services": {
+        "atm": true,
+        "pharmacy": true,
+        "grocery": true,
+        "restaurant": true
+      },
+      "warnings": [
+        {
+          "en": "From November 1 to March 31 this is the only way from Saint-Jean to Roncesvalles. The high route is closed whatever the weather, and Navarra charges for a rescue from a closed path."
+        },
+        {
+          "en": "Part of the way is on the N-135, a mountain road with traffic. Walk on the left, facing the cars, and wear something bright."
+        },
+        {
+          "en": "In snow, do not take the forest paths at Gañecoleta or above it. Follow the road from Valcarlos, and ask at the pilgrim office in Saint-Jean before you set out."
+        },
+        {
+          "en": "Valcarlos has the last shop and bar. Fill your bottle there for the 12 km to Roncesvalles, because the taps after it can be off in winter."
+        }
+      ],
+      "interior": {
+        "theme": {
+          "en": "The low road"
+        },
+        "narrative": {
+          "en": "In winter there is no choosing between the mountain and the valley. The mountain is closed, and you go by Valcarlos. It can feel like second best, until you learn how old it is. A guide written for pilgrims nearly nine hundred years ago says that many went this way because they did not want to climb the mountain, and that Charlemagne camped here with his army after Roncesvalles. The river keeps you company, first on one side of a border and then on the other. The climb waits until late, among bare trees, when you had begun to think the day was easy. Then the pass, a chapel, and a short walk down to a warm room."
+        },
+        "commonExperiences": [
+          {
+            "en": "Crossing a border by a small bridge and hardly noticing"
+          },
+          {
+            "en": "The sound of the river, and then of cars, and then of nothing"
+          },
+          {
+            "en": "Buying lunch in Valcarlos and being glad of it later"
+          },
+          {
+            "en": "A long climb at the end of the day, when the light is already going"
+          }
+        ],
+        "reflection": {
+          "en": "The way you meant to take was closed. What did this one give you instead?"
+        }
+      }
+    }
+  ]
+}

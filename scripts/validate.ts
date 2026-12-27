@@ -279,6 +279,24 @@ export function validateLodging(ajv: Ajv, routeDir: string, errors: ValidationEr
   }
 }
 
+/** services.geojson is read as "how far to the next water", so a place in it with no distance is as good as missing. */
+export function validateServices(ajv: Ajv, routeDir: string, errors: ValidationError[]): void {
+  const path = join(routeDir, "services.geojson");
+  if (!existsSync(path)) return;
+  validateFile(ajv, "waypoints.schema.json", path, errors);
+
+  const read = (file: string): any => readJsonOrReport(ROOT, join(routeDir, file), errors, "its services checks");
+  const routeId = read("metadata.json")?.id;
+  const stages = new Set((read("stages.json")?.stages ?? []).map((stage: any) => stage.index));
+  for (const { id, properties } of read("services.geojson")?.features ?? []) {
+    const isPlaced = stages.has(properties.stageIndex) && typeof properties.kmFromStart === "number" && typeof properties.offRouteMeters === "number";
+    const problem = properties.routeId !== routeId ? `routeId="${properties.routeId}" doesn't match "${routeId}"`
+      : !isPlaced ? "has no place along the route"
+      : properties.contact?.email ? "publishes an email address" : undefined;
+    if (problem) errors.push({ file: relative(ROOT, path), message: `"${id}": ${problem}`, severity: "error" });
+  }
+}
+
 function stageFileNameFor(index: number): string {
   return `stage-${String(index).padStart(2, "0")}.json`;
 }
@@ -1095,6 +1113,7 @@ function main() {
     validateFile(ajv, "waypoints.schema.json", join(dir, "waypoints.geojson"), errors);
     validateFile(ajv, "route.schema.json", join(dir, "route.main.geojson"), errors);
     validateLodging(ajv, dir, errors);
+    validateServices(ajv, dir, errors);
     validateWays(ajv, dir, errors);
     validateWalkedLine(dir, errors);
 

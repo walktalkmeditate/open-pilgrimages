@@ -13,7 +13,7 @@ test("totals match the figures published on the site and README", () => {
 
   assert.equal(totals.routes, 15);
   assert.equal(totals.routePoints, 191891);
-  assert.equal(totals.waypoints, 11776);
+  assert.equal(totals.waypoints, 11733);
   assert.equal(totals.stages, 167);
 });
 
@@ -21,7 +21,7 @@ test("per-route figures match npm run stats", () => {
   const byId = new Map(computeStats(ROOT).routes.map((r) => [r.id, r]));
 
   assert.equal(byId.get("camino-frances")!.routePoints, 33192);
-  assert.equal(byId.get("camino-frances")!.waypoints, 2936);
+  assert.equal(byId.get("camino-frances")!.waypoints, 2912);
   assert.equal(byId.get("camino-frances")!.stages, 33);
   assert.equal(byId.get("shikoku-88-awa")!.distanceKm, 154.5);
   assert.equal(byId.get("shikoku-88-awa")!.routePoints, 7660);

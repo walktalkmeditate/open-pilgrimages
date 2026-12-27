@@ -11,14 +11,14 @@ import { extractNameLocalized, queryOverpass, resolveName } from "./osm.js";
 
 const ROOT = join(import.meta.dirname, "../..");
 const SECTION_METERS = 32_000;
-const MAX_OFF_ROUTE_METERS = 1000;
+export const MAX_OFF_ROUTE_METERS = 1000;
 /** Neighbouring points of one path are closer than this; a longer step is where two paths were stitched together. */
 const STITCH_METERS = 800;
 /** Some stage towns are pinned a kilometre or so from the path through them. Further than this, the path is missing. */
 const UNMAPPED_METERS = 2_000;
 /** The Minho at Caminha is 4 km across to A Guarda. A wider gap at the end of a walk is missing map, not water. */
 const LONGEST_FERRY_METERS = 5_000;
-const SAME_PLACE_METERS = 150;
+export const SAME_PLACE_METERS = 150;
 
 /**
  * tourism=apartment and =chalet are absent on purpose: many of them want a
@@ -82,6 +82,12 @@ export interface Lodging {
   id: string;
   geometry: { type: "Point"; coordinates: Position };
   properties: LodgingProperties;
+}
+
+/** A point the walk passes, before anyone has worked out where along it. */
+export interface RoadsidePlace {
+  geometry: { type: "Point"; coordinates: Position };
+  properties: { source: "osm" | "curated"; [key: string]: unknown };
 }
 
 export interface Settlement {
@@ -160,7 +166,7 @@ const overpassBox = ([west, south, east, north]: Box) =>
   `(${[south, west, north, east].map((value) => value.toFixed(5)).join(",")})`;
 
 /** One request for the whole line: a busy Overpass refuses many small ones sooner than a single larger one. */
-function overpassQuery(boxes: Box[], clause: (box: string) => string, out: string): string {
+export function overpassQuery(boxes: Box[], clause: (box: string) => string, out: string): string {
   return `[out:json][timeout:180];\n(\n${boxes.map((box) => `  ${clause(overpassBox(box))};`).join("\n")}\n);\nout ${out};`;
 }
 
@@ -201,10 +207,10 @@ export async function fetchSettlements(
   });
 }
 
-const nameOf = (tags: Record<string, string>): string | undefined =>
+export const nameOf = (tags: Record<string, string>): string | undefined =>
   tags["name:en"] || tags["name:ja-Latn"] || tags["name:ja_rm"] || resolveName(tags);
 
-function positionOf(element: OsmElement): Position | undefined {
+export function positionOf(element: OsmElement): Position | undefined {
   const at = element.center ?? element;
   return at.lat === undefined || at.lon === undefined ? undefined : [at.lon, at.lat];
 }
@@ -231,7 +237,7 @@ function internationalNumber(phone: string, countries: string[]): string | undef
   return known.pattern.test(local) ? phone : undefined;
 }
 
-function phoneOf(tags: Record<string, string>, countries: string[]): string | undefined {
+export function phoneOf(tags: Record<string, string>, countries: string[]): string | undefined {
   const listed = [tags["contact:phone"], tags.phone, tags["contact:mobile"], tags.mobile].filter(Boolean).join(";");
   return listed
     .split(/[;,/]/)
@@ -348,7 +354,7 @@ function nearestWithin(at: Position, settlements: Settlement[], reach: Record<st
   return best?.name;
 }
 
-const localityOf = (at: Position, settlements: Settlement[]): string | undefined =>
+export const localityOf = (at: Position, settlements: Settlement[]): string | undefined =>
   nearestWithin(at, settlements, SETTLEMENT_REACH_METERS) ?? nearestWithin(at, settlements, QUARTER_REACH_METERS);
 
 /**
@@ -356,21 +362,21 @@ const localityOf = (at: Position, settlements: Settlement[]): string | undefined
  * length, so a place is measured as a share of its stage. Kilometres printed
  * beside a stage then add up to the figure that stage already shows.
  */
-export function placeLodging(
-  lodgings: Lodging[],
+export function placeAlong<T extends RoadsidePlace>(
+  places: T[],
   line: Position[],
   stages: ReadonlyArray<AnchoredStage & { index: number }>,
   settlements: Settlement[],
-): Lodging[] {
+): T[] {
   const cumulative = cumulativeMeters(line);
   const total = cumulative[cumulative.length - 1];
   const edges = boundariesForStages(line, cumulative, stages).map(({ index }) => cumulative[index]);
 
-  return lodgings.flatMap((lodging) => {
-    const at = lodging.geometry.coordinates;
+  return places.flatMap((place) => {
+    const at = place.geometry.coordinates;
     const { frac, offLineMeters } = projectOnLine(line, cumulative, at);
     // Someone put a hand-added place on this route on purpose, like the inns of an onsen village a bus ride off it.
-    if (offLineMeters > MAX_OFF_ROUTE_METERS && lodging.properties.source !== "curated") return [];
+    if (offLineMeters > MAX_OFF_ROUTE_METERS && place.properties.source !== "curated") return [];
 
     const along = frac * total;
     const next = edges.findIndex((edge, i) => i > 0 && along < edge);
@@ -380,9 +386,9 @@ export function placeLodging(
     const locality = localityOf(at, settlements);
 
     return [{
-      ...lodging,
+      ...place,
       properties: {
-        ...lodging.properties,
+        ...place.properties,
         stageIndex: stages[i].index,
         kmFromStart: Math.round((before + share * stages[i].distanceKm) * 10) / 10,
         offRouteMeters: Math.round(offLineMeters / 10) * 10,
@@ -508,6 +514,10 @@ export function applyCurated(
   };
 }
 
+export function readableTowns(settlements: Settlement[], { localities = {} }: CuratedLodging): Settlement[] {
+  return settlements.map((town) => ({ ...town, name: localities[town.name] ?? town.name }));
+}
+
 /** Hidden places leave and checked facts arrive before any merge, so a merge can undo neither. */
 export function listLodging(
   elements: OsmElement[],
@@ -525,8 +535,7 @@ export function listLodging(
     ...added.map(({ id }) => id),
     ...places.filter(({ properties }) => curated.places?.[properties.osmId ?? ""]?.set).map(({ id }) => id),
   ]);
-  const readable = settlements.map((town) => ({ ...town, name: curated.localities?.[town.name] ?? town.name }));
-  const listed = mergeDuplicates(placeLodging([...added, ...places], line, stages, readable), checkedIds);
+  const listed = mergeDuplicates(placeAlong([...added, ...places], line, stages, readableTowns(settlements, curated)), checkedIds);
   listed.sort((a, b) => a.properties.kmFromStart! - b.properties.kmFromStart! || byCodepoint(a.id, b.id));
   for (const { after, checkedOn } of curated.stretches ?? []) {
     const last = listed.find(({ id, properties }) => properties.osmId === after || id === `lodging-${after}`);
@@ -596,10 +605,8 @@ export function syncWaypoints<T extends Waypoint>(
   });
 }
 
-async function main() {
-  const path = process.argv[2];
-  if (!path) throw new Error("Usage: npm run build-lodging <route-id>, or <route-id>/variants/<variant-id>");
-
+/** The route directory a script was asked about, and the line its days are measured on. */
+export function readWalk(path: string) {
   const routeDir = join(ROOT, "routes", path);
   const read = (file: string) => JSON.parse(readFileSync(join(routeDir, file), "utf-8"));
   const line = existsSync(join(routeDir, "route.main.geojson"))
@@ -608,9 +615,38 @@ async function main() {
       walkedLine(read("route.geojson")),
       anchorsFrom(routeDir, path).anchors.map(({ coordinates }) => coordinates),
     ).line;
-  const { stages } = read("stages.json");
-  const { id: routeId, overview } = read("metadata.json");
-  const curated: CuratedLodging = existsSync(join(routeDir, "lodging.curated.json")) ? read("lodging.curated.json") : {};
+  return { routeDir, read, line, stages: read("stages.json").stages as Array<AnchoredStage & { index: number }> };
+}
+
+/**
+ * A side route leaves from a town its parent already checked. Without the parent's facts it would list that town's
+ * closed doors again. A stretch with no bed belongs to one line, so those stay behind.
+ */
+export function inheritCurated(own: CuratedLodging, parent: CuratedLodging, line: Position[]): CuratedLodging {
+  const cumulative = cumulativeMeters(line);
+  const isNear = ({ coordinates }: { coordinates: Position }) => projectOnLine(line, cumulative, coordinates).offLineMeters <= MAX_OFF_ROUTE_METERS;
+  return {
+    ...own,
+    places: { ...parent.places, ...own.places },
+    added: [...(own.added ?? []), ...(parent.added ?? []).filter(isNear)],
+    localities: { ...parent.localities, ...own.localities },
+    deadWebsites: [...(own.deadWebsites ?? []), ...(parent.deadWebsites ?? [])],
+  };
+}
+
+export function readCurated(dir: string): CuratedLodging {
+  const file = join(dir, "lodging.curated.json");
+  return existsSync(file) ? JSON.parse(readFileSync(file, "utf-8")) : {};
+}
+
+async function main() {
+  const path = process.argv[2];
+  if (!path) throw new Error("Usage: npm run build-lodging <route-id>, or <route-id>/variants/<variant-id>");
+
+  const { routeDir, read, line, stages } = readWalk(path);
+  const { id: routeId, parentRouteId, overview } = read("metadata.json");
+  const own = readCurated(routeDir);
+  const curated = parentRouteId ? inheritCurated(own, readCurated(join(ROOT, "routes", parentRouteId)), line) : own;
 
   const settlements = await fetchSettlements(line, path.replaceAll("/", "-"), queryOverpass, overview.countries);
   const elements = await fetchLodging(line, path.replaceAll("/", "-"));
@@ -630,12 +666,13 @@ async function main() {
     }
     writeFileSync(join(routeDir, "waypoints.geojson"), JSON.stringify({ ...waypoints, features }, null, 2) + "\n");
   }
-  const declaredKm = stages.reduce((sum: number, stage: AnchoredStage) => sum + stage.distanceKm, 0);
+  const declaredKm = stages.reduce((sum, stage) => sum + stage.distanceKm, 0);
   console.log(
     `${path}: ${places.length} places to stay, from ${elements.length} OSM elements, along ` +
     `${(lineLengthMeters(line) / 1000).toFixed(0)} km (stages say ${declaredKm.toFixed(0)})`,
   );
-  for (const osmId of unmatched) console.warn(`  ⚠ ${osmId} is hand-checked but OSM no longer lists it as open`);
+  const ownIds = new Set([...Object.keys(own.places ?? {}), ...(own.stretches ?? []).map(({ after }) => after)]);
+  for (const osmId of unmatched.filter((id) => ownIds.has(id))) console.warn(`  ⚠ ${osmId} is hand-checked but OSM no longer lists it as open`);
 }
 
 if (import.meta.filename === resolveInvokedPath(process.argv[1])) {

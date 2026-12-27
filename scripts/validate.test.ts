@@ -13,6 +13,7 @@ import {
   validateDraftedText,
   validateFile,
   validateLodging,
+  validateServices,
   type ValidationError,
 } from "./validate.js";
 import { SNAP_METERS, haversineMeters } from "./ways/geo.js";
@@ -2355,4 +2356,39 @@ test("an added place with no date or source is an error", () => {
 
 test("a checked stretch with no date or source is an error", () => {
   assert.match(lodgingErrors({}, { stretches: [{ after: "node/1", checkedOn: "2026-12-26" }] }).join(), /node\/1.*checkedOn and sources/);
+});
+
+function servicesErrors(properties: Record<string, unknown>): string {
+  const { root, routeDir } = makeFixtureRoute();
+  try {
+    writeJson(join(routeDir, "stages.json"), { stages: [{ index: 0 }] });
+    writeJson(join(routeDir, "services.geojson"), {
+      type: "FeatureCollection",
+      features: [{
+        type: "Feature", id: "service-node1", geometry: { type: "Point", coordinates: [0, 42] },
+        properties: {
+          routeId: "fixture-route", name: "Unnamed", type: "water_source", subtype: "fountain",
+          osmId: "node/1", stageIndex: 0, kmFromStart: 3.2, offRouteMeters: 40, ...properties,
+        },
+      }],
+    });
+    const errors: ValidationError[] = [];
+    validateServices(createValidator(), routeDir, errors);
+    return errors.map(({ message }) => message).join();
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+}
+
+test("a complete services file passes", () => {
+  assert.equal(servicesErrors({}), "");
+});
+
+test("a service with no place along the route is an error", () => {
+  assert.match(servicesErrors({ stageIndex: 1 }), /no place along the route/);
+  assert.match(servicesErrors({ kmFromStart: undefined }), /no place along the route/);
+});
+
+test("a service that names another route is an error", () => {
+  assert.match(servicesErrors({ routeId: "camino-norte" }), /routeId="camino-norte"/);
 });

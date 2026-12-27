@@ -1213,13 +1213,13 @@
     },
     {
       "id": "temple-11",
-      "frac": 0.399052663591539,
+      "frac": 0.399052664,
       "kind": "waypoint",
       "label": "Fujii-dera",
       "icon": "seal",
       "at": {
-        "lat": 34.0519699722394,
-        "lon": 134.34904928786247
+        "lat": 34.051969972,
+        "lon": 134.349049288
       },
       "pin": {
         "lat": 34.052,
@@ -1233,7 +1233,7 @@
     },
     {
       "id": "temple-12",
-      "frac": 0.8743493105775865,
+      "frac": 0.874349311,
       "kind": "waypoint",
       "label": "Shozan-ji",
       "icon": "seal",
@@ -1253,13 +1253,13 @@
     },
     {
       "id": "stage-end",
-      "frac": 0.999254442662976,
+      "frac": 0.999254443,
       "kind": "waypoint",
       "label": "Sudachi-an",
       "icon": "house.lodge",
       "at": {
-        "lat": 33.98738040705517,
-        "lon": 134.32651127691673
+        "lat": 33.987380407,
+        "lon": 134.326511277
       },
       "pin": {
         "lat": 33.9870093,
@@ -1269,6 +1269,17 @@
   ],
   "marks": [
     {
+      "id": "lodging-way312008889",
+      "kind": "bed",
+      "name": "Ryokan Yawata",
+      "at": {
+        "lat": 34.092656,
+        "lon": 134.308184
+      },
+      "frac": 0.080102948,
+      "offLineMeters": 111
+    },
+    {
       "id": "wp-osm-supply-node9405053107",
       "kind": "supply",
       "name": "Unnamed",
@@ -1276,18 +1287,18 @@
         "lat": 34.083771,
         "lon": 134.315865
       },
-      "frac": 0.13851527268107874,
+      "frac": 0.138515273,
       "offLineMeters": 2.7
     },
     {
-      "id": "wp-osm-accommodation-node11535058669",
+      "id": "lodging-node11535058669",
       "kind": "bed",
       "name": "Awarakuya",
       "at": {
         "lat": 34.065509,
         "lon": 134.319271
       },
-      "frac": 0.23437334301134113,
+      "frac": 0.234373343,
       "offLineMeters": 195.5
     },
     {
@@ -1298,7 +1309,7 @@
         "lat": 34.065236,
         "lon": 134.322573
       },
-      "frac": 0.25081260275444084,
+      "frac": 0.250812603,
       "offLineMeters": 180
     },
     {
@@ -1309,7 +1320,7 @@
         "lat": 34.064906,
         "lon": 134.324881
       },
-      "frac": 0.25755476629072444,
+      "frac": 0.257554766,
       "offLineMeters": 138.8
     },
     {
@@ -1320,7 +1331,7 @@
         "lat": 34.064942,
         "lon": 134.326071
       },
-      "frac": 0.26471293649440175,
+      "frac": 0.264712936,
       "offLineMeters": 144.5
     },
     {
@@ -1331,7 +1342,7 @@
         "lat": 34.065929,
         "lon": 134.328532
       },
-      "frac": 0.2738169291830928,
+      "frac": 0.273816929,
       "offLineMeters": 39.7
     },
     {
@@ -1342,7 +1353,7 @@
         "lat": 34.066415,
         "lon": 134.328784
       },
-      "frac": 0.27461006185610587,
+      "frac": 0.274610062,
       "offLineMeters": 11.4
     },
     {
@@ -1353,7 +1364,7 @@
         "lat": 34.063216,
         "lon": 134.33945
       },
-      "frac": 0.32083863030175547,
+      "frac": 0.32083863,
       "offLineMeters": 25.2
     },
     {
@@ -1364,29 +1375,29 @@
         "lat": 34.060864,
         "lon": 134.347146
       },
-      "frac": 0.3534861014843471,
+      "frac": 0.353486101,
       "offLineMeters": 4.4
     },
     {
-      "id": "wp-osm-accommodation-node11331009969",
+      "id": "lodging-node11331009969",
       "kind": "bed",
       "name": "Oyado Eleven",
       "at": {
         "lat": 34.053328,
         "lon": 134.350381
       },
-      "frac": 0.3968386381202419,
+      "frac": 0.396838638,
       "offLineMeters": 141.5
     },
     {
-      "id": "wp-osm-accommodation-node11544133369",
+      "id": "lodging-node11544133369",
       "kind": "bed",
       "name": "Sudachi-an",
       "at": {
         "lat": 33.987009,
         "lon": 134.326619
       },
-      "frac": 0.999254442662976,
+      "frac": 0.999254443,
       "offLineMeters": 42.4
     }
   ],

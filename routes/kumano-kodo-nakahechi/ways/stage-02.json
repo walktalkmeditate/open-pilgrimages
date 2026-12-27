@@ -1275,13 +1275,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.0007412314980647373,
+      "frac": 0.000741231,
       "kind": "waypoint",
       "label": "Chikatsuyu-oji",
       "icon": "house.lodge",
       "at": {
-        "lat": 33.81429024675531,
-        "lon": 135.6058806790425
+        "lat": 33.814290247,
+        "lon": 135.605880679
       },
       "pin": {
         "lat": 33.814,
@@ -1293,13 +1293,13 @@
     },
     {
       "id": "wp-tsugizakura-oji",
-      "frac": 0.21806682836040442,
+      "frac": 0.218066828,
       "kind": "waypoint",
       "label": "Tsugizakura-oji",
       "icon": "seal",
       "at": {
-        "lat": 33.82817256863489,
-        "lon": 135.63418435724554
+        "lat": 33.828172569,
+        "lon": 135.634184357
       },
       "pin": {
         "lat": 33.829,
@@ -1313,13 +1313,13 @@
     },
     {
       "id": "wp-kobiro-oji",
-      "frac": 0.40045470336189015,
+      "frac": 0.400454703,
       "kind": "waypoint",
       "label": "Kobiro-oji",
       "icon": "building.columns",
       "at": {
-        "lat": 33.83540250182386,
-        "lon": 135.65710857353372
+        "lat": 33.835402502,
+        "lon": 135.657108574
       },
       "pin": {
         "lat": 33.835,
@@ -1333,13 +1333,13 @@
     },
     {
       "id": "wp-inohana-oji",
-      "frac": 0.9574154034247573,
+      "frac": 0.957415403,
       "kind": "waypoint",
       "label": "Inohana-oji",
       "icon": "building.columns",
       "at": {
-        "lat": 33.85691944179925,
-        "lon": 135.72104913819675
+        "lat": 33.856919442,
+        "lon": 135.721049138
       },
       "pin": {
         "lat": 33.857,
@@ -1381,7 +1381,7 @@
         "lat": 33.812627,
         "lon": 135.606456
       },
-      "frac": 0.00014629821729030188,
+      "frac": 0.000146298,
       "offLineMeters": 192.2
     },
     {
@@ -1392,8 +1392,30 @@
         "lat": 33.814591,
         "lon": 135.606258
       },
-      "frac": 0.00349742967597748,
+      "frac": 0.00349743,
       "offLineMeters": 20.4
+    },
+    {
+      "id": "lodging-node12381162101",
+      "kind": "bed",
+      "name": "Minshuku Wago",
+      "at": {
+        "lat": 33.814329,
+        "lon": 135.606487
+      },
+      "frac": 0.004164912,
+      "offLineMeters": 14
+    },
+    {
+      "id": "service-node14324731530",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 33.813038,
+        "lon": 135.607094
+      },
+      "frac": 0.004586296,
+      "offLineMeters": 168
     },
     {
       "id": "wp-osm-transport-node5106701649",
@@ -1403,8 +1425,19 @@
         "lat": 33.81307,
         "lon": 135.607134
       },
-      "frac": 0.00487835085124289,
+      "frac": 0.004878351,
       "offLineMeters": 165.8
+    },
+    {
+      "id": "lodging-way706603276",
+      "kind": "bed",
+      "name": "Minshuku Chikatsuyu",
+      "at": {
+        "lat": 33.816809,
+        "lon": 135.605802
+      },
+      "frac": 0.006001018,
+      "offLineMeters": 267.4
     },
     {
       "id": "wp-osm-transport-node4451475691",
@@ -1414,18 +1447,40 @@
         "lat": 33.814641,
         "lon": 135.607009
       },
-      "frac": 0.0077390137278983175,
+      "frac": 0.007739014,
       "offLineMeters": 3.2
     },
     {
-      "id": "wp-osm-accommodation-node11810297552",
+      "id": "lodging-nonagase-guest-house",
+      "kind": "bed",
+      "name": "Nonagase Guest House",
+      "at": {
+        "lat": 33.814641,
+        "lon": 135.607009
+      },
+      "frac": 0.007740664,
+      "offLineMeters": 3.2
+    },
+    {
+      "id": "lodging-kumano-kodo-yado-g-chikatsuyu",
+      "kind": "bed",
+      "name": "Kumano Kodo Yado G Chikatsuyu",
+      "at": {
+        "lat": 33.814374,
+        "lon": 135.608664
+      },
+      "frac": 0.014958124,
+      "offLineMeters": 87.6
+    },
+    {
+      "id": "lodging-node11810297552",
       "kind": "bed",
       "name": "Minshuku Momiji no sato",
       "at": {
         "lat": 33.815277,
         "lon": 135.60925
       },
-      "frac": 0.02259393427838329,
+      "frac": 0.022593934,
       "offLineMeters": 7.3
     },
     {
@@ -1436,29 +1491,62 @@
         "lat": 33.812963,
         "lon": 135.611763
       },
-      "frac": 0.02957334361037712,
+      "frac": 0.029573344,
       "offLineMeters": 293.9
     },
     {
-      "id": "wp-osm-accommodation-node3207304715",
+      "id": "lodging-guesthouse-cozy",
+      "kind": "bed",
+      "name": "Guesthouse COZY",
+      "at": {
+        "lat": 33.818236,
+        "lon": 135.610653
+      },
+      "frac": 0.036714804,
+      "offLineMeters": 260.2
+    },
+    {
+      "id": "lodging-guesthouse-housen",
+      "kind": "bed",
+      "name": "Guesthouse Housen",
+      "at": {
+        "lat": 33.817958,
+        "lon": 135.616486
+      },
+      "frac": 0.072874029,
+      "offLineMeters": 21.7
+    },
+    {
+      "id": "lodging-third-place-kumano-kodo",
+      "kind": "bed",
+      "name": "Minshuku 3rd Place Kumano Kodo",
+      "at": {
+        "lat": 33.821277,
+        "lon": 135.620485
+      },
+      "frac": 0.108149534,
+      "offLineMeters": 44
+    },
+    {
+      "id": "lodging-node3207304715",
       "kind": "bed",
       "name": "Irorian Minshuku",
       "at": {
         "lat": 33.821451,
         "lon": 135.622319
       },
-      "frac": 0.11809612186129025,
+      "frac": 0.118096122,
       "offLineMeters": 14.7
     },
     {
-      "id": "wp-osm-accommodation-node11290719891",
+      "id": "lodging-node11290719891",
       "kind": "bed",
       "name": "Guest House Hiyodori",
       "at": {
         "lat": 33.822704,
         "lon": 135.625774
       },
-      "frac": 0.1406238972017746,
+      "frac": 0.140623897,
       "offLineMeters": 6.6
     },
     {
@@ -1469,8 +1557,19 @@
         "lat": 33.822649,
         "lon": 135.630948
       },
-      "frac": 0.17619072403523955,
+      "frac": 0.176190724,
       "offLineMeters": 273.3
+    },
+    {
+      "id": "lodging-kumano-kodo-inn-hagi",
+      "kind": "bed",
+      "name": "Kumano Kodo Inn Hagi",
+      "at": {
+        "lat": 33.824611,
+        "lon": 135.629278
+      },
+      "frac": 0.178111603,
+      "offLineMeters": 7.8
     },
     {
       "id": "wp-osm-food-node10904114319",
@@ -1480,8 +1579,30 @@
         "lat": 33.827898,
         "lon": 135.633392
       },
-      "frac": 0.21303340041865015,
+      "frac": 0.2130334,
       "offLineMeters": 4.3
+    },
+    {
+      "id": "lodging-old-trail-guesthouse",
+      "kind": "bed",
+      "name": "Old Trail Guesthouse & Restaurant",
+      "at": {
+        "lat": 33.827944,
+        "lon": 135.633444
+      },
+      "frac": 0.213464055,
+      "offLineMeters": 6
+    },
+    {
+      "id": "service-node3207311012",
+      "kind": "water",
+      "name": "Nonaka-no-Shimizu",
+      "at": {
+        "lat": 33.827994,
+        "lon": 135.634297
+      },
+      "frac": 0.218483864,
+      "offLineMeters": 21.4
     },
     {
       "id": "wp-osm-food-node11299858719",
@@ -1491,8 +1612,19 @@
         "lat": 33.828261,
         "lon": 135.634545
       },
-      "frac": 0.22024037098394703,
+      "frac": 0.220240371,
       "offLineMeters": 3.6
+    },
+    {
+      "id": "lodging-way1217359921",
+      "kind": "bed",
+      "name": "Minshuku Tsugizakura",
+      "at": {
+        "lat": 33.827869,
+        "lon": 135.634863
+      },
+      "frac": 0.221427648,
+      "offLineMeters": 44.6
     },
     {
       "id": "wp-osm-supply-node11571347342",
@@ -1502,18 +1634,18 @@
         "lat": 33.828766,
         "lon": 135.6359
       },
-      "frac": 0.22896314675003868,
+      "frac": 0.228963147,
       "offLineMeters": 5.9
     },
     {
-      "id": "wp-osm-accommodation-node6683250886",
+      "id": "lodging-node6683250886",
       "kind": "bed",
       "name": "Guesthouse MUI",
       "at": {
         "lat": 33.829957,
         "lon": 135.64033
       },
-      "frac": 0.25620307168947426,
+      "frac": 0.256203072,
       "offLineMeters": 22.9
     },
     {
@@ -1524,7 +1656,7 @@
         "lat": 33.833278,
         "lon": 135.652575
       },
-      "frac": 0.35123686982196395,
+      "frac": 0.35123687,
       "offLineMeters": 158.6
     },
     {
@@ -1535,7 +1667,7 @@
         "lat": 33.835831,
         "lon": 135.658758
       },
-      "frac": 0.4101256431905496,
+      "frac": 0.410125643,
       "offLineMeters": 22.6
     },
     {
@@ -1546,7 +1678,7 @@
         "lat": 33.848514,
         "lon": 135.697125
       },
-      "frac": 0.7610767563169072,
+      "frac": 0.761076756,
       "offLineMeters": 47.9
     },
     {
@@ -1557,7 +1689,7 @@
         "lat": 33.856593,
         "lon": 135.717497
       },
-      "frac": 0.9338581206125494,
+      "frac": 0.933858121,
       "offLineMeters": 2.4
     }
   ],

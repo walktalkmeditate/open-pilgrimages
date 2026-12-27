@@ -12,6 +12,7 @@
     "build-main-line": "tsx scripts/enrich/build-main-line.ts",
     "enrich-waypoints": "tsx scripts/enrich/waypoints.ts",
     "build-lodging": "tsx scripts/enrich/lodging.ts",
+    "build-services": "tsx scripts/enrich/services.ts",
     "check-lodging-links": "tsx scripts/enrich/lodging-links.ts",
     "fetch": "tsx scripts/fetch-osm.ts",
     "pipeline": "npm run fetch && npm run build-ways && npm run build-index && npm run validate",

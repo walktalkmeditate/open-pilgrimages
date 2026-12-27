@@ -1235,13 +1235,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.00013228256958601098,
+      "frac": 0.000132283,
       "kind": "waypoint",
       "label": "Fokstugu fjellstue",
       "icon": "house.lodge",
       "at": {
-        "lat": 62.11412061921221,
-        "lon": 9.286671446623917
+        "lat": 62.114120619,
+        "lon": 9.286671447
       },
       "pin": {
         "lat": 62.1142695,
@@ -1250,13 +1250,13 @@
     },
     {
       "id": "stage-end",
-      "frac": 0.9998628971143667,
+      "frac": 0.999862897,
       "kind": "waypoint",
       "label": "Hjerkinn fjellstue",
       "icon": "house.lodge",
       "at": {
-        "lat": 62.22187217364833,
-        "lon": 9.577041836300367
+        "lat": 62.221872174,
+        "lon": 9.577041836
       },
       "pin": {
         "lat": 62.2220862,
@@ -1266,6 +1266,28 @@
   ],
   "marks": [
     {
+      "id": "lodging-node3663314978",
+      "kind": "bed",
+      "name": "Dovrefjell Lodge",
+      "at": {
+        "lat": 62.153582,
+        "lon": 9.37032
+      },
+      "frac": 0.325684508,
+      "offLineMeters": 250
+    },
+    {
+      "id": "lodging-way310909592",
+      "kind": "bed",
+      "name": "Hageseter Turisthytte",
+      "at": {
+        "lat": 62.195904,
+        "lon": 9.546892
+      },
+      "frac": 0.811532613,
+      "offLineMeters": 157.2
+    },
+    {
       "id": "wp-osm-food-node257430083",
       "kind": "food",
       "name": "Hageseter",
@@ -1273,8 +1295,19 @@
         "lat": 62.195719,
         "lon": 9.547241
       },
-      "frac": 0.8115326125971654,
+      "frac": 0.811532613,
       "offLineMeters": 133.2
+    },
+    {
+      "id": "lodging-node1873483825",
+      "kind": "bed",
+      "name": "Hjerkinn fjellstue",
+      "at": {
+        "lat": 62.222086,
+        "lon": 9.577101
+      },
+      "frac": 0.999862897,
+      "offLineMeters": 24
     }
   ],
   "stage": {

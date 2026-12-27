@@ -345,13 +345,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.0001612375866402104,
+      "frac": 0.000161238,
       "kind": "waypoint",
       "label": "Bercianos del Real Camino",
       "icon": "house.lodge",
       "at": {
-        "lat": 42.387840978951395,
-        "lon": -5.1451544753405125
+        "lat": 42.387840979,
+        "lon": -5.145154475
       },
       "pin": {
         "lat": 42.388,
@@ -377,15 +377,70 @@
   ],
   "marks": [
     {
-      "id": "wp-osm-accommodation-node833173979",
+      "id": "lodging-way836227722",
+      "kind": "bed",
+      "name": "Albergue El Sueve",
+      "at": {
+        "lat": 42.386767,
+        "lon": -5.146069
+      },
+      "frac": 0,
+      "offLineMeters": 140.9
+    },
+    {
+      "id": "lodging-way222065388",
+      "kind": "bed",
+      "name": "Albergue Parroquial de Bercianos de Real Camino",
+      "at": {
+        "lat": 42.386372,
+        "lon": -5.146642
+      },
+      "frac": 0.000317599,
+      "offLineMeters": 203.9
+    },
+    {
+      "id": "lodging-node2440420279",
+      "kind": "bed",
+      "name": "Albergue Santa Clara",
+      "at": {
+        "lat": 42.388408,
+        "lon": -5.145234
+      },
+      "frac": 0.001780198,
+      "offLineMeters": 47.5
+    },
+    {
+      "id": "service-node7810798552",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.389686,
+        "lon": -5.145076
+      },
+      "frac": 0.006752066,
+      "offLineMeters": 163.5
+    },
+    {
+      "id": "lodging-node833173979",
       "kind": "bed",
       "name": "Castillo El Burgo",
       "at": {
         "lat": 42.417493,
         "lon": -5.215521
       },
-      "frac": 0.25663731888453745,
+      "frac": 0.256637319,
       "offLineMeters": 232.9
+    },
+    {
+      "id": "service-node14315992596",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.420495,
+        "lon": -5.216013
+      },
+      "frac": 0.265175093,
+      "offLineMeters": 4.2
     },
     {
       "id": "wp-osm-food-node13192534892",
@@ -395,18 +450,18 @@
         "lat": 42.421641,
         "lon": -5.218336
       },
-      "frac": 0.27398757398663626,
+      "frac": 0.273987574,
       "offLineMeters": 5.2
     },
     {
-      "id": "wp-osm-accommodation-node2455815232",
+      "id": "lodging-node2455815232",
       "kind": "bed",
       "name": "Albergue El Nogal",
       "at": {
         "lat": 42.422708,
         "lon": -5.217745
       },
-      "frac": 0.2749438596529948,
+      "frac": 0.27494386,
       "offLineMeters": 131
     },
     {
@@ -417,7 +472,18 @@
         "lat": 42.422971,
         "lon": -5.218276
       },
-      "frac": 0.2769626011987923,
+      "frac": 0.276962601,
+      "offLineMeters": 131.4
+    },
+    {
+      "id": "lodging-node2458924529",
+      "kind": "bed",
+      "name": "Hostal El Peregrino",
+      "at": {
+        "lat": 42.422994,
+        "lon": -5.218323
+      },
+      "frac": 0.277142645,
       "offLineMeters": 131.4
     },
     {
@@ -428,8 +494,41 @@
         "lat": 42.42207,
         "lon": -5.219195
       },
-      "frac": 0.2772616396096165,
+      "frac": 0.27726164,
       "offLineMeters": 6.2
+    },
+    {
+      "id": "lodging-node2081679989",
+      "kind": "bed",
+      "name": "Piedras Blancas",
+      "at": {
+        "lat": 42.423142,
+        "lon": -5.218601
+      },
+      "frac": 0.278222818,
+      "offLineMeters": 132.5
+    },
+    {
+      "id": "lodging-way642762441",
+      "kind": "bed",
+      "name": "Albergue Municipal Domenico Laffi",
+      "at": {
+        "lat": 42.423441,
+        "lon": -5.218631
+      },
+      "frac": 0.279008173,
+      "offLineMeters": 158.9
+    },
+    {
+      "id": "service-node2719595697",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.423688,
+        "lon": -5.219303
+      },
+      "frac": 0.279831185,
+      "offLineMeters": 158.5
     },
     {
       "id": "wp-osm-supply-node2719595675",
@@ -439,30 +538,41 @@
         "lat": 42.42334,
         "lon": -5.219596
       },
-      "frac": 0.2802231764398149,
+      "frac": 0.280223176,
       "offLineMeters": 114.1
     },
     {
-      "id": "wp-osm-water_source-node10781916656",
+      "id": "service-node10781916656",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.422529,
         "lon": -5.220318
       },
-      "frac": 0.2812612527555179,
+      "frac": 0.281261253,
       "offLineMeters": 9.6
     },
     {
-      "id": "wp-osm-accommodation-node2458924530",
+      "id": "lodging-node2458924530",
       "kind": "bed",
       "name": "Albergue La Laguna",
       "at": {
         "lat": 42.424064,
         "lon": -5.220597
       },
-      "frac": 0.28421378493910565,
+      "frac": 0.284213785,
       "offLineMeters": 163.8
+    },
+    {
+      "id": "lodging-way197976801",
+      "kind": "bed",
+      "name": "La Cantina de Teddy",
+      "at": {
+        "lat": 42.471564,
+        "lon": -5.350567
+      },
+      "frac": 0.760688713,
+      "offLineMeters": 18.3
     },
     {
       "id": "wp-osm-supply-node5790389489",
@@ -472,96 +582,184 @@
         "lat": 42.472321,
         "lon": -5.352514
       },
-      "frac": 0.7676763583809455,
+      "frac": 0.767676358,
       "offLineMeters": 7.4
     },
     {
-      "id": "wp-osm-accommodation-node840002601",
+      "id": "lodging-node840002601",
       "kind": "bed",
       "name": "Vive Tu Camino",
       "at": {
         "lat": 42.472463,
         "lon": -5.353194
       },
-      "frac": 0.7691507327628533,
+      "frac": 0.769150733,
       "offLineMeters": 43.4
     },
     {
-      "id": "wp-osm-accommodation-node3761057961",
+      "id": "lodging-node3761057961",
       "kind": "bed",
       "name": "Las Hadas Albergue",
       "at": {
         "lat": 42.473044,
         "lon": -5.354188
       },
-      "frac": 0.7728311844010841,
+      "frac": 0.772831184,
       "offLineMeters": 84.1
     },
     {
-      "id": "wp-osm-water_source-node2719595702",
+      "id": "lodging-node3792083027",
+      "kind": "bed",
+      "name": "Albergue Gil",
+      "at": {
+        "lat": 42.473864,
+        "lon": -5.353634
+      },
+      "frac": 0.774875691,
+      "offLineMeters": 14.8
+    },
+    {
+      "id": "service-node2719595702",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.474005,
         "lon": -5.353544
       },
-      "frac": 0.7755162535738462,
+      "frac": 0.775516254,
       "offLineMeters": 10
     },
     {
-      "id": "wp-osm-accommodation-node839999819",
+      "id": "lodging-node1502775237",
+      "kind": "bed",
+      "name": "Albergue Municipal de Reliegos",
+      "at": {
+        "lat": 42.474744,
+        "lon": -5.353744
+      },
+      "frac": 0.779297937,
+      "offLineMeters": 6.9
+    },
+    {
+      "id": "lodging-node839999819",
       "kind": "bed",
       "name": "Albergue de Peregrinos La Parada",
       "at": {
         "lat": 42.475011,
         "lon": -5.353784
       },
-      "frac": 0.7808658369986029,
+      "frac": 0.780865837,
       "offLineMeters": 7.8
     },
     {
-      "id": "wp-osm-water_source-node13192158401",
+      "id": "service-node13192158401",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.474271,
         "lon": -5.35586
       },
-      "frac": 0.7877481855778562,
+      "frac": 0.787748186,
       "offLineMeters": 119.7
     },
     {
-      "id": "wp-osm-water_source-node2719595708",
+      "id": "service-node2719595708",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.476237,
         "lon": -5.359585
       },
-      "frac": 0.8013248053441908,
+      "frac": 0.801324805,
       "offLineMeters": 18.4
     },
     {
-      "id": "wp-osm-water_source-node2719595713",
+      "id": "service-node2719595713",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 42.488751,
         "lon": -5.39392
       },
-      "frac": 0.9224759111835875,
+      "frac": 0.922475911,
       "offLineMeters": 5.3
     },
     {
-      "id": "wp-osm-accommodation-node12466604887",
+      "id": "lodging-node12466604887",
       "kind": "bed",
       "name": "Albergue de Peregrinos Municipal",
       "at": {
         "lat": 42.499321,
         "lon": -5.412439
       },
-      "frac": 0.9959795783254289,
+      "frac": 0.995979578,
       "offLineMeters": 251.3
+    },
+    {
+      "id": "lodging-node1502775236",
+      "kind": "bed",
+      "name": "Albergue El Jardín del Camino",
+      "at": {
+        "lat": 42.49795,
+        "lon": -5.414484
+      },
+      "frac": 0.998935565,
+      "offLineMeters": 38.1
+    },
+    {
+      "id": "lodging-node1502775245",
+      "kind": "bed",
+      "name": "La Pensión de Blanca",
+      "at": {
+        "lat": 42.498063,
+        "lon": -5.414415
+      },
+      "frac": 0.998968778,
+      "offLineMeters": 51.8
+    },
+    {
+      "id": "lodging-node3714485825",
+      "kind": "bed",
+      "name": "Albergue Gaia",
+      "at": {
+        "lat": 42.497311,
+        "lon": -5.415652
+      },
+      "frac": 1,
+      "offLineMeters": 73.4
+    },
+    {
+      "id": "lodging-node6480667285",
+      "kind": "bed",
+      "name": "Alberguería del Camino",
+      "at": {
+        "lat": 42.499234,
+        "lon": -5.416701
+      },
+      "frac": 1,
+      "offLineMeters": 214.9
+    },
+    {
+      "id": "service-node2719595718",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.497804,
+        "lon": -5.415092
+      },
+      "frac": 1,
+      "offLineMeters": 8.8
+    },
+    {
+      "id": "service-node5827414720",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 42.498903,
+        "lon": -5.417735
+      },
+      "frac": 1,
+      "offLineMeters": 257.6
     }
   ],
   "stage": {

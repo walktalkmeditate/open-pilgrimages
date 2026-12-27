@@ -985,13 +985,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.0003757762405622901,
+      "frac": 0.000375776,
       "kind": "waypoint",
       "label": "Haryugetu Guesthouse",
       "icon": "house.lodge",
       "at": {
-        "lat": 33.58236479055138,
-        "lon": 134.32574943640353
+        "lat": 33.582364791,
+        "lon": 134.325749436
       },
       "pin": {
         "lat": 33.582208,
@@ -1016,15 +1016,26 @@
   ],
   "marks": [
     {
-      "id": "wp-osm-accommodation-node11535055772",
+      "id": "lodging-node11535055772",
       "kind": "bed",
       "name": "Haryugetu Guesthouse",
       "at": {
         "lat": 33.582208,
         "lon": 134.325783
       },
-      "frac": 0.0003757762405622901,
+      "frac": 0.000375776,
       "offLineMeters": 17.7
+    },
+    {
+      "id": "lodging-way313639097",
+      "kind": "bed",
+      "name": "Shiosaisō",
+      "at": {
+        "lat": 33.581898,
+        "lon": 134.323764
+      },
+      "frac": 0.006310885,
+      "offLineMeters": 24.9
     },
     {
       "id": "wp-osm-supply-node302808906",
@@ -1034,7 +1045,7 @@
         "lat": 33.571483,
         "lon": 134.308421
       },
-      "frac": 0.08240255791253365,
+      "frac": 0.082402558,
       "offLineMeters": 30.8
     },
     {
@@ -1045,19 +1056,74 @@
         "lat": 33.56913,
         "lon": 134.307523
       },
-      "frac": 0.09059107464428906,
+      "frac": 0.090591075,
       "offLineMeters": 53.7
     },
     {
-      "id": "wp-osm-accommodation-node10810973431",
+      "id": "lodging-way313635810",
+      "kind": "bed",
+      "name": "HOTEL RIVIERA Shishikui",
+      "at": {
+        "lat": 33.568555,
+        "lon": 134.307098
+      },
+      "frac": 0.094573321,
+      "offLineMeters": 68.2
+    },
+    {
+      "id": "lodging-way313636599",
+      "kind": "bed",
+      "name": "Bentenya Ryokan",
+      "at": {
+        "lat": 33.567023,
+        "lon": 134.305063
+      },
+      "frac": 0.102478992,
+      "offLineMeters": 17.4
+    },
+    {
+      "id": "lodging-way313634527",
+      "kind": "bed",
+      "name": "Atago Ryokan",
+      "at": {
+        "lat": 33.565907,
+        "lon": 134.303146
+      },
+      "frac": 0.107181534,
+      "offLineMeters": 178.9
+    },
+    {
+      "id": "lodging-node10810973431",
       "kind": "bed",
       "name": "Kitchen Mitsuka",
       "at": {
         "lat": 33.564375,
         "lon": 134.304125
       },
-      "frac": 0.1125009436682377,
+      "frac": 0.112500944,
       "offLineMeters": 67.5
+    },
+    {
+      "id": "lodging-way313636868",
+      "kind": "bed",
+      "name": "Minshuku Nushima",
+      "at": {
+        "lat": 33.561416,
+        "lon": 134.304149
+      },
+      "frac": 0.122388751,
+      "offLineMeters": 58.1
+    },
+    {
+      "id": "lodging-way313637591",
+      "kind": "bed",
+      "name": "Minshuku Ebisu",
+      "at": {
+        "lat": 33.558741,
+        "lon": 134.308471
+      },
+      "frac": 0.13942299,
+      "offLineMeters": 73.6
     },
     {
       "id": "wp-osm-medical-node11630614574",
@@ -1067,7 +1133,7 @@
         "lat": 33.548172,
         "lon": 134.297032
       },
-      "frac": 0.20329169645503273,
+      "frac": 0.203291696,
       "offLineMeters": 19.7
     },
     {
@@ -1078,8 +1144,19 @@
         "lat": 33.546029,
         "lon": 134.295164
       },
-      "frac": 0.21426352699808052,
+      "frac": 0.214263527,
       "offLineMeters": 3.5
+    },
+    {
+      "id": "lodging-way1250299942",
+      "kind": "bed",
+      "name": "Tōyō Shirahama Resort Hotel",
+      "at": {
+        "lat": 33.543609,
+        "lon": 134.295957
+      },
+      "frac": 0.216560822,
+      "offLineMeters": 266.4
     },
     {
       "id": "wp-osm-transport-node5553901121",
@@ -1089,8 +1166,19 @@
         "lat": 33.544028,
         "lon": 134.295396
       },
-      "frac": 0.21727408367836337,
+      "frac": 0.217274084,
       "offLineMeters": 200.1
+    },
+    {
+      "id": "lodging-node11531758569",
+      "kind": "bed",
+      "name": "Shirahama Camping Ground",
+      "at": {
+        "lat": 33.543261,
+        "lon": 134.295794
+      },
+      "frac": 0.217616223,
+      "offLineMeters": 292.4
     },
     {
       "id": "wp-osm-transport-node9768615649",
@@ -1100,7 +1188,7 @@
         "lat": 33.543195,
         "lon": 134.294765
       },
-      "frac": 0.2204298645656288,
+      "frac": 0.220429865,
       "offLineMeters": 251.2
     },
     {
@@ -1111,7 +1199,7 @@
         "lat": 33.542981,
         "lon": 134.290364
       },
-      "frac": 0.23328022867184048,
+      "frac": 0.233280229,
       "offLineMeters": 7.9
     },
     {
@@ -1122,7 +1210,7 @@
         "lat": 33.530275,
         "lon": 134.282918
       },
-      "frac": 0.29841194890020967,
+      "frac": 0.298411949,
       "offLineMeters": 34.7
     },
     {
@@ -1133,8 +1221,41 @@
         "lat": 33.529718,
         "lon": 134.282217
       },
-      "frac": 0.30098001497674365,
+      "frac": 0.300980015,
       "offLineMeters": 13.5
+    },
+    {
+      "id": "lodging-way1252324377",
+      "kind": "bed",
+      "name": "Minshuku Taniguchi",
+      "at": {
+        "lat": 33.529503,
+        "lon": 134.282188
+      },
+      "frac": 0.301750157,
+      "offLineMeters": 18.2
+    },
+    {
+      "id": "lodging-way1252324381",
+      "kind": "bed",
+      "name": "Minshuku Ikumi",
+      "at": {
+        "lat": 33.529016,
+        "lon": 134.282683
+      },
+      "frac": 0.303630747,
+      "offLineMeters": 23.1
+    },
+    {
+      "id": "lodging-way1391529799",
+      "kind": "bed",
+      "name": "Minamika",
+      "at": {
+        "lat": 33.528432,
+        "lon": 134.283078
+      },
+      "frac": 0.305839349,
+      "offLineMeters": 54.3
     },
     {
       "id": "wp-osm-food-node12880455384",
@@ -1144,8 +1265,41 @@
         "lat": 33.528167,
         "lon": 134.283397
       },
-      "frac": 0.3060696991150704,
+      "frac": 0.306069699,
       "offLineMeters": 85
+    },
+    {
+      "id": "lodging-way1252324396",
+      "kind": "bed",
+      "name": "Hotel Nalu",
+      "at": {
+        "lat": 33.527946,
+        "lon": 134.283258
+      },
+      "frac": 0.3063329,
+      "offLineMeters": 81.6
+    },
+    {
+      "id": "lodging-way1252324397",
+      "kind": "bed",
+      "name": "Michishio",
+      "at": {
+        "lat": 33.527949,
+        "lon": 134.282897
+      },
+      "frac": 0.306792606,
+      "offLineMeters": 51.2
+    },
+    {
+      "id": "lodging-way1252324407",
+      "kind": "bed",
+      "name": "South Shore",
+      "at": {
+        "lat": 33.527753,
+        "lon": 134.282561
+      },
+      "frac": 0.307422362,
+      "offLineMeters": 36.1
     },
     {
       "id": "wp-osm-transport-node302844423",
@@ -1155,8 +1309,19 @@
         "lat": 33.527871,
         "lon": 134.282286
       },
-      "frac": 0.30775733162209845,
+      "frac": 0.307757332,
       "offLineMeters": 9.2
+    },
+    {
+      "id": "lodging-way1252324406",
+      "kind": "bed",
+      "name": "stay & cafe mana",
+      "at": {
+        "lat": 33.527716,
+        "lon": 134.282411
+      },
+      "frac": 0.307849225,
+      "offLineMeters": 29.8
     },
     {
       "id": "wp-osm-supply-node11639834103",
@@ -1166,7 +1331,7 @@
         "lat": 33.527668,
         "lon": 134.281088
       },
-      "frac": 0.3103928687920778,
+      "frac": 0.310392869,
       "offLineMeters": 53.4
     },
     {
@@ -1177,8 +1342,30 @@
         "lat": 33.52782,
         "lon": 134.280413
       },
-      "frac": 0.31090630807153224,
+      "frac": 0.310906308,
       "offLineMeters": 116.3
+    },
+    {
+      "id": "lodging-way1252371485",
+      "kind": "bed",
+      "name": "Minshuku Surf Point",
+      "at": {
+        "lat": 33.527056,
+        "lon": 134.281499
+      },
+      "frac": 0.311961759,
+      "offLineMeters": 10.6
+    },
+    {
+      "id": "lodging-way1252371488",
+      "kind": "bed",
+      "name": "Minshuku Muroto",
+      "at": {
+        "lat": 33.526483,
+        "lon": 134.281249
+      },
+      "frac": 0.31395844,
+      "offLineMeters": 18.4
     },
     {
       "id": "wp-osm-supply-node11640374684",
@@ -1188,8 +1375,19 @@
         "lat": 33.524336,
         "lon": 134.282512
       },
-      "frac": 0.32205778760525755,
+      "frac": 0.322057788,
       "offLineMeters": 75.9
+    },
+    {
+      "id": "lodging-way1255608867",
+      "kind": "bed",
+      "name": "Minshuku Tosa",
+      "at": {
+        "lat": 33.52421,
+        "lon": 134.281529
+      },
+      "frac": 0.32223732,
+      "offLineMeters": 16.1
     },
     {
       "id": "wp-osm-transport-node599404517",
@@ -1199,8 +1397,30 @@
         "lat": 33.523713,
         "lon": 134.281692
       },
-      "frac": 0.32407562285982094,
+      "frac": 0.324075623,
       "offLineMeters": 6.2
+    },
+    {
+      "id": "lodging-way1255625140",
+      "kind": "bed",
+      "name": "Minshuku Nakao",
+      "at": {
+        "lat": 33.523583,
+        "lon": 134.282031
+      },
+      "frac": 0.324640137,
+      "offLineMeters": 23.7
+    },
+    {
+      "id": "lodging-way1255625128",
+      "kind": "bed",
+      "name": "Minshuku Nangokuen",
+      "at": {
+        "lat": 33.523474,
+        "lon": 134.281651
+      },
+      "frac": 0.324924754,
+      "offLineMeters": 12.5
     },
     {
       "id": "wp-osm-transport-node599413884",
@@ -1210,7 +1430,7 @@
         "lat": 33.506921,
         "lon": 134.272626
       },
-      "frac": 0.3974226488108613,
+      "frac": 0.397422649,
       "offLineMeters": 148.2
     },
     {
@@ -1221,8 +1441,19 @@
         "lat": 33.504887,
         "lon": 134.270799
       },
-      "frac": 0.4073645368080517,
+      "frac": 0.407364537,
       "offLineMeters": 140.8
+    },
+    {
+      "id": "lodging-minshuku-marutaya",
+      "kind": "bed",
+      "name": "Minshuku Marutaya",
+      "at": {
+        "lat": 33.504351,
+        "lon": 134.268642
+      },
+      "frac": 0.412144265,
+      "offLineMeters": 10.4
     },
     {
       "id": "wp-osm-transport-node599413882",
@@ -1232,7 +1463,7 @@
         "lat": 33.503108,
         "lon": 134.269267
       },
-      "frac": 0.41553335564095517,
+      "frac": 0.415533356,
       "offLineMeters": 97.5
     },
     {
@@ -1243,7 +1474,7 @@
         "lat": 33.431483,
         "lon": 134.229231
       },
-      "frac": 0.7199484795497448,
+      "frac": 0.71994848,
       "offLineMeters": 6.4
     },
     {
@@ -1254,7 +1485,7 @@
         "lat": 33.423487,
         "lon": 134.222291
       },
-      "frac": 0.7568411278626773,
+      "frac": 0.756841128,
       "offLineMeters": 9
     },
     {
@@ -1265,7 +1496,7 @@
         "lat": 33.421447,
         "lon": 134.222462
       },
-      "frac": 0.7641994798140056,
+      "frac": 0.76419948,
       "offLineMeters": 96.7
     },
     {
@@ -1276,7 +1507,7 @@
         "lat": 33.412879,
         "lon": 134.217825
       },
-      "frac": 0.7978940827261153,
+      "frac": 0.797894083,
       "offLineMeters": 25.4
     },
     {
@@ -1287,7 +1518,7 @@
         "lat": 33.410722,
         "lon": 134.216724
       },
-      "frac": 0.8065275891351996,
+      "frac": 0.806527589,
       "offLineMeters": 31.4
     },
     {
@@ -1298,7 +1529,7 @@
         "lat": 33.39962,
         "lon": 134.208507
       },
-      "frac": 0.8554350025770251,
+      "frac": 0.855435003,
       "offLineMeters": 24.7
     },
     {
@@ -1309,7 +1540,7 @@
         "lat": 33.396879,
         "lon": 134.206411
       },
-      "frac": 0.8679598777758495,
+      "frac": 0.867959878,
       "offLineMeters": 19.3
     },
     {
@@ -1320,8 +1551,19 @@
         "lat": 33.395247,
         "lon": 134.206382
       },
-      "frac": 0.8738677961384995,
+      "frac": 0.873867796,
       "offLineMeters": 10.7
+    },
+    {
+      "id": "lodging-minpaku-tachibana",
+      "kind": "bed",
+      "name": "Minpaku Tachibana",
+      "at": {
+        "lat": 33.39432,
+        "lon": 134.20805
+      },
+      "frac": 0.877741797,
+      "offLineMeters": 161.4
     },
     {
       "id": "wp-osm-transport-node599477005",
@@ -1331,7 +1573,7 @@
         "lat": 33.391592,
         "lon": 134.211451
       },
-      "frac": 0.897967298484693,
+      "frac": 0.897967298,
       "offLineMeters": 32.3
     },
     {
@@ -1342,7 +1584,7 @@
         "lat": 33.388021,
         "lon": 134.21359
       },
-      "frac": 0.9115644417982024,
+      "frac": 0.911564442,
       "offLineMeters": 52.7
     },
     {
@@ -1353,7 +1595,7 @@
         "lat": 33.385598,
         "lon": 134.213018
       },
-      "frac": 0.9205068073184289,
+      "frac": 0.920506807,
       "offLineMeters": 44.8
     },
     {
@@ -1364,7 +1606,7 @@
         "lat": 33.380902,
         "lon": 134.21187
       },
-      "frac": 0.9379672911934177,
+      "frac": 0.937967291,
       "offLineMeters": 20.9
     },
     {
@@ -1375,8 +1617,19 @@
         "lat": 33.37186,
         "lon": 134.207708
       },
-      "frac": 0.9736371919811114,
+      "frac": 0.973637192,
       "offLineMeters": 28.9
+    },
+    {
+      "id": "lodging-lodge-ozaki",
+      "kind": "bed",
+      "name": "Lodge Ozaki",
+      "at": {
+        "lat": 33.370672,
+        "lon": 134.206116
+      },
+      "frac": 0.980026369,
+      "offLineMeters": 0
     },
     {
       "id": "wp-osm-transport-node599488532",
@@ -1386,8 +1639,19 @@
         "lat": 33.370239,
         "lon": 134.20588
       },
-      "frac": 0.9816252887069764,
+      "frac": 0.981625289,
       "offLineMeters": 19.8
+    },
+    {
+      "id": "lodging-node10810952434",
+      "kind": "bed",
+      "name": "Tokumasu Minshuku",
+      "at": {
+        "lat": 33.365567,
+        "lon": 134.204534
+      },
+      "frac": 1,
+      "offLineMeters": 19.1
     }
   ],
   "stage": {

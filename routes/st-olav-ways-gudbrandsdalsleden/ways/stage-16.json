@@ -1305,7 +1305,7 @@
     },
     {
       "id": "sacred-site-eysteinkyrkja-232307838",
-      "frac": 0.0252979147725001,
+      "frac": 0.025297915,
       "kind": "waypoint",
       "label": "Eysteinkyrkja",
       "icon": "building.columns",
@@ -1322,13 +1322,13 @@
     },
     {
       "id": "stage-end",
-      "frac": 0.9998372030446466,
+      "frac": 0.999837203,
       "kind": "waypoint",
       "label": "Ryphusan",
       "icon": "house.lodge",
       "at": {
-        "lat": 62.42090277114585,
-        "lon": 9.702113703017774
+        "lat": 62.420902771,
+        "lon": 9.702113703
       },
       "pin": {
         "lat": 62.4209351,
@@ -1338,6 +1338,39 @@
   ],
   "marks": [
     {
+      "id": "service-node14128900576",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 62.222597,
+        "lon": 9.568155
+      },
+      "frac": 0.024882531,
+      "offLineMeters": 6.4
+    },
+    {
+      "id": "service-node14010963182",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 62.22272,
+        "lon": 9.568225
+      },
+      "frac": 0.024989708,
+      "offLineMeters": 20.1
+    },
+    {
+      "id": "service-node14010906947",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 62.222498,
+        "lon": 9.568789
+      },
+      "frac": 0.02552679,
+      "offLineMeters": 17.6
+    },
+    {
       "id": "wp-osm-supply-node2406688933",
       "kind": "supply",
       "name": "Unnamed",
@@ -1345,8 +1378,19 @@
         "lat": 62.222575,
         "lon": 9.568924
       },
-      "frac": 0.02585248280941857,
+      "frac": 0.025852483,
       "offLineMeters": 17.9
+    },
+    {
+      "id": "lodging-node833725123",
+      "kind": "bed",
+      "name": "Kongsvold Fjeldstue",
+      "at": {
+        "lat": 62.303305,
+        "lon": 9.605646
+      },
+      "frac": 0.370781705,
+      "offLineMeters": 10.8
     },
     {
       "id": "wp-osm-transport-node10717326537",
@@ -1356,7 +1400,7 @@
         "lat": 62.303535,
         "lon": 9.604974
       },
-      "frac": 0.3710674503697955,
+      "frac": 0.37106745,
       "offLineMeters": 31.2
     },
     {
@@ -1367,7 +1411,7 @@
         "lat": 62.307012,
         "lon": 9.605797
       },
-      "frac": 0.3815189259227316,
+      "frac": 0.381518926,
       "offLineMeters": 178.1
     },
     {
@@ -1378,19 +1422,41 @@
         "lat": 62.331272,
         "lon": 9.621195
       },
-      "frac": 0.4764906602651031,
+      "frac": 0.47649066,
       "offLineMeters": 49.8
     },
     {
-      "id": "wp-osm-water_source-node6131154211",
+      "id": "service-node6131154212",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 62.359685,
+        "lon": 9.673827
+      },
+      "frac": 0.658397283,
+      "offLineMeters": 68.2
+    },
+    {
+      "id": "service-node6131154211",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 62.359498,
         "lon": 9.674701
       },
-      "frac": 0.6602685273432286,
+      "frac": 0.660268527,
       "offLineMeters": 44.8
+    },
+    {
+      "id": "lodging-ryphusan",
+      "kind": "bed",
+      "name": "Ryphusan",
+      "at": {
+        "lat": 62.420966,
+        "lon": 9.702516
+      },
+      "frac": 0.999958804,
+      "offLineMeters": 21.5
     }
   ],
   "stage": {

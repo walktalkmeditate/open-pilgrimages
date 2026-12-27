@@ -850,13 +850,13 @@
   "moments": [
     {
       "id": "stage-start",
-      "frac": 0.001928535872943866,
+      "frac": 0.001928536,
       "kind": "waypoint",
       "label": "Ribadeo",
       "icon": "house.lodge",
       "at": {
-        "lat": 43.53574462852196,
-        "lon": -7.04431967454422
+        "lat": 43.535744629,
+        "lon": -7.044319675
       },
       "pin": {
         "lat": 43.534,
@@ -865,13 +865,13 @@
     },
     {
       "id": "wp-osm-viewpoint-node9452899246",
-      "frac": 0.09220439648350343,
+      "frac": 0.092204396,
       "kind": "waypoint",
       "label": "Miradoiro de Santa Cruz",
       "icon": "eye",
       "at": {
-        "lat": 43.52683358461062,
-        "lon": -7.059134379884973
+        "lat": 43.526833585,
+        "lon": -7.05913438
       },
       "pin": {
         "lat": 43.5280378,
@@ -898,6 +898,17 @@
   ],
   "marks": [
     {
+      "id": "lodging-node1838992726",
+      "kind": "bed",
+      "name": "Hotel Bouza",
+      "at": {
+        "lat": 43.53584,
+        "lon": -7.043798
+      },
+      "frac": 0.000453553,
+      "offLineMeters": 31.5
+    },
+    {
       "id": "wp-osm-medical-node1838992766",
       "kind": "medical",
       "name": "Unnamed",
@@ -905,7 +916,7 @@
         "lat": 43.534693,
         "lon": -7.041455
       },
-      "frac": 0.0014225086859434226,
+      "frac": 0.001422509,
       "offLineMeters": 258.7
     },
     {
@@ -916,29 +927,29 @@
         "lat": 43.534309,
         "lon": -7.04196
       },
-      "frac": 0.004253200409786784,
+      "frac": 0.0042532,
       "offLineMeters": 243.8
     },
     {
-      "id": "wp-osm-accommodation-node1831589385",
+      "id": "lodging-node1831589385",
       "kind": "bed",
       "name": "Hotel Santa Cruz",
       "at": {
         "lat": 43.534855,
         "lon": -7.043576
       },
-      "frac": 0.004768740980172844,
+      "frac": 0.004768741,
       "offLineMeters": 100.5
     },
     {
-      "id": "wp-osm-water_source-node8832854595",
+      "id": "service-node8832854595",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.53471,
         "lon": -7.046719
       },
-      "frac": 0.014585266589906474,
+      "frac": 0.014585267,
       "offLineMeters": 3.8
     },
     {
@@ -949,29 +960,29 @@
         "lat": 43.536485,
         "lon": -7.046911
       },
-      "frac": 0.014859527330664661,
+      "frac": 0.014859527,
       "offLineMeters": 194
     },
     {
-      "id": "wp-osm-accommodation-node2693500770",
+      "id": "lodging-node2693500770",
       "kind": "bed",
       "name": "Hotel Hospedaxe Carragal",
       "at": {
         "lat": 43.536751,
         "lon": -7.048054
       },
-      "frac": 0.016707426226963328,
+      "frac": 0.016707426,
       "offLineMeters": 237.3
     },
     {
-      "id": "wp-osm-accommodation-node10819075309",
+      "id": "lodging-node10819075309",
       "kind": "bed",
       "name": "Albergue Viruxe",
       "at": {
         "lat": 43.533467,
         "lon": -7.05085
       },
-      "frac": 0.03425032872826124,
+      "frac": 0.034250329,
       "offLineMeters": 75.1
     },
     {
@@ -982,29 +993,40 @@
         "lat": 43.536182,
         "lon": -7.053386
       },
-      "frac": 0.03477403551393901,
+      "frac": 0.034774036,
       "offLineMeters": 289.3
     },
     {
-      "id": "wp-osm-water_source-node9276429842",
+      "id": "lodging-node14103612244",
+      "kind": "bed",
+      "name": "A Cortiña de Cantalarrana",
+      "at": {
+        "lat": 43.536238,
+        "lon": -7.053451
+      },
+      "frac": 0.034826476,
+      "offLineMeters": 297.4
+    },
+    {
+      "id": "service-node9276429842",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.53467,
         "lon": -7.056229
       },
-      "frac": 0.047509113209476914,
+      "frac": 0.047509113,
       "offLineMeters": 271.7
     },
     {
-      "id": "wp-osm-water_source-node9276356773",
+      "id": "service-node9276356773",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.529491,
         "lon": -7.054415
       },
-      "frac": 0.06768761275010177,
+      "frac": 0.067687613,
       "offLineMeters": 52.3
     },
     {
@@ -1015,19 +1037,30 @@
         "lat": 43.516723,
         "lon": -7.074029
       },
-      "frac": 0.1778384778010427,
+      "frac": 0.177838478,
       "offLineMeters": 2.9
     },
     {
-      "id": "wp-osm-water_source-node12850621918",
+      "id": "service-node12850621918",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.510089,
         "lon": -7.096146
       },
-      "frac": 0.28069304142114726,
+      "frac": 0.280693041,
       "offLineMeters": 15
+    },
+    {
+      "id": "lodging-node4450288903",
+      "kind": "bed",
+      "name": "Albergue A Pena",
+      "at": {
+        "lat": 43.506916,
+        "lon": -7.098353
+      },
+      "frac": 0.310677756,
+      "offLineMeters": 39.4
     },
     {
       "id": "wp-osm-food-node4450287338",
@@ -1037,7 +1070,7 @@
         "lat": 43.506917,
         "lon": -7.098703
       },
-      "frac": 0.3110386033366308,
+      "frac": 0.311038603,
       "offLineMeters": 14.1
     },
     {
@@ -1048,51 +1081,51 @@
         "lat": 43.499538,
         "lon": -7.117405
       },
-      "frac": 0.41225504705522265,
+      "frac": 0.412255047,
       "offLineMeters": 162.7
     },
     {
-      "id": "wp-osm-water_source-node13691686611",
+      "id": "lodging-way473551271",
+      "kind": "bed",
+      "name": "Casa Domingo",
+      "at": {
+        "lat": 43.4995,
+        "lon": -7.117444
+      },
+      "frac": 0.412425634,
+      "offLineMeters": 166.6
+    },
+    {
+      "id": "service-node13691686611",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.496917,
         "lon": -7.142754
       },
-      "frac": 0.5278966854345918,
+      "frac": 0.527896685,
       "offLineMeters": 6.5
     },
     {
-      "id": "wp-osm-water_source-node3809559551",
-      "kind": "water",
-      "name": "Unnamed",
-      "at": {
-        "lat": 43.498598,
-        "lon": -7.150999
-      },
-      "frac": 0.5696686612800699,
-      "offLineMeters": 13.1
-    },
-    {
-      "id": "wp-osm-water_source-node492070720",
+      "id": "service-node492070720",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.492396,
         "lon": -7.198856
       },
-      "frac": 0.7870944679971322,
+      "frac": 0.787094468,
       "offLineMeters": 5
     },
     {
-      "id": "wp-osm-water_source-node13228426484",
+      "id": "service-node13228426484",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.489484,
         "lon": -7.202961
       },
-      "frac": 0.8176511541394814,
+      "frac": 0.817651154,
       "offLineMeters": 85.6
     },
     {
@@ -1103,19 +1136,30 @@
         "lat": 43.490125,
         "lon": -7.203728
       },
-      "frac": 0.8196564667712756,
+      "frac": 0.819656467,
       "offLineMeters": 0.3
     },
     {
-      "id": "wp-osm-water_source-node3809559440",
+      "id": "service-node3809559440",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.493167,
         "lon": -7.21444
       },
-      "frac": 0.8804956519710049,
+      "frac": 0.880495652,
       "offLineMeters": 3.9
+    },
+    {
+      "id": "lodging-tentempe-peregrino",
+      "kind": "bed",
+      "name": "Tentempé Peregrino",
+      "at": {
+        "lat": 43.493417,
+        "lon": -7.214889
+      },
+      "frac": 0.882788676,
+      "offLineMeters": 5.7
     }
   ],
   "stage": {

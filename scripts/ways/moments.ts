@@ -1,5 +1,5 @@
 import type { Position, WayCoordinate, WayMoment } from "./types.js";
-import { haversineMeters, projectOnLine } from "./geo.js";
+import { haversineMeters, projectOnLine, steady } from "./geo.js";
 import { cap, nonEnglishNames } from "./text.js";
 
 export interface WaypointProperties {
@@ -14,6 +14,7 @@ export interface WaypointProperties {
   kmFromStart?: number;
   /** A bed that has shut with no reopening in sight. */
   closed?: boolean;
+  offRouteMeters?: number;
   templeNumber?: number;
   tradition?: string;
   denomination?: string;
@@ -281,11 +282,11 @@ function placeMoment(
   const projection = projectOnLine(line, cumulative, place.at);
   const moment: WayMoment = {
     id,
-    frac: projection.frac,
+    frac: steady(projection.frac),
     kind: "waypoint",
     label: cap(place.name, LABEL_MAX) ?? place.name,
     icon: "house.lodge",
-    at: coordinate(projection.at),
+    at: coordinate([steady(projection.at[0]), steady(projection.at[1])]),
     pin: coordinate(place.at),
   };
   const names = nonEnglishNames(place.localized);
@@ -336,11 +337,11 @@ export function buildMoments(input: MomentInput): MomentResult {
     const id = rawId;
     const moment: WayMoment = {
       id,
-      frac: projection.frac,
+      frac: steady(projection.frac),
       kind: "waypoint",
       label: cap(properties.name, LABEL_MAX) ?? id,
       icon: iconFor(properties),
-      at: coordinate(projection.at),
+      at: coordinate([steady(projection.at[0]), steady(projection.at[1])]),
       pin: coordinate(point),
     };
 

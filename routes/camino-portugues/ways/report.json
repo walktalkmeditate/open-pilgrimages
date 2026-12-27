@@ -20,27 +20,11 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 351,
-      "marksTrimmed": 0,
+      "marks": 400,
+      "marksTrimmed": 77,
       "dropped": [
-        "wp-osm-accommodation-node10033497624 (\"Almada 643 Apartments\") is 474 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node10824563709 (\"Mercure\") is 400 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node11426118410 (\"Douro Dreams Guest House\") is 338 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node11432117775 (\"Portfolio Guest House\") is 348 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node11432117804 (\"Lusitana Hotel\") is 320 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node11432217604 (\"Casa Antiga\") is 381 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node11447575862 (\"Hotel das Virtudes\") is 369 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node12453531916 (\"Pensão Avis\") is 498 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node13464567250 (\"Casa Camélia\") is 447 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node13522493501 (\"ABC Hotels\") is 410 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node4558802220 (\"Casa do Sol\") is 416 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node4744083579 (\"Feels Like Home\") is 466 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node6432285643 (\"Hotel Universal\") is 315 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node6640306185 (\"Hospedaria 31 de Janeiro\") is 394 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node8042845078 (\"Flowers Downtown\") is 336 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node8586055020 (\"Oporto Music Hostel\") is 451 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node9764806953 (\"Hotel Peninsular\") is 310 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node9895793130 (\"Bridge It - Suites & Views\") is 493 m from the line, beyond the 300 m limit",
+        "lodging-node10877152274 (\"Nice Way Hostel\") is 304 m from the line, beyond the 300 m limit",
+        "lodging-node11422633545 (\"Host Wise Office\") is 305 m from the line, beyond the 300 m limit",
         "wp-osm-food-node10067667334 (\"Os Pipos\") is 402 m from the line, beyond the 300 m limit",
         "wp-osm-food-node10174002735 (\"Almada 331\") is 353 m from the line, beyond the 300 m limit",
         "wp-osm-food-node11053456773 (\"Almada Bistrô\") is 464 m from the line, beyond the 300 m limit",
@@ -184,11 +168,7 @@
         "wp-osm-transport-node9381683584 (\"Laroze Rocha\") is 310 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node9386293025 (\"Sta. Luzia (Norte)\") is 406 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node9386325669 (\"Sta. Luzia\") is 425 m from the line, beyond the 300 m limit",
-        "wp-osm-transport-node9394768143 (\"Guindais\") is 419 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node13467911875 (\"Unnamed\") is 491 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node13617589315 (\"Fontanário da Rua da Senhora da Lapa\") is 467 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node3520693859 (\"Unnamed\") is 463 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node9812551119 (\"Unnamed\") is 433 m from the line, beyond the 300 m limit"
+        "wp-osm-transport-node9394768143 (\"Guindais\") is 419 m from the line, beyond the 300 m limit"
       ]
     },
     {
@@ -203,7 +183,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 70,
+      "marks": 79,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-food-node10891941280 (\"Casa do Egipto\") is 304 m from the line, beyond the 300 m limit",
@@ -247,12 +227,20 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 76,
+      "marks": 85,
       "marksTrimmed": 0,
       "dropped": [
-        "wp-osm-accommodation-node1908537437 (\"Casa do Pinheiro\") is 213 m from the section's walked line, 158.5 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5402 m is to a different stretch of the same line",
-        "wp-osm-accommodation-node1930169283 (\"InLima Hotel & Spa\") is 95 m from the section's walked line, 157.5 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5116 m is to a different stretch of the same line",
-        "wp-osm-accommodation-node2477489349 (\"Residencial Pinheiro Manso\") is 881 m from the line, beyond the 300 m limit",
+        "lodging-node12187825001 (\"Casa da Travessa\") is 127 m from the section's walked line, 158.8 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5600 m is to a different stretch of the same line",
+        "lodging-node1370429111 (\"Albergue de Peregrinos de Ponte de Lima\") is 14 m from the section's walked line, 159.6 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5614 m is to a different stretch of the same line",
+        "lodging-node1908537437 (\"Casa do Pinheiro\") is 213 m from the section's walked line, 158.5 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5402 m is to a different stretch of the same line",
+        "lodging-node1930169281 (\"Império do Norte\") is 42 m from the section's walked line, 157.3 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5310 m is to a different stretch of the same line",
+        "lodging-node1930169283 (\"InLima Hotel & Spa\") is 95 m from the section's walked line, 157.5 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5116 m is to a different stretch of the same line",
+        "lodging-node5922849959 (\"Vila de Ponte\") is 120 m from the section's walked line, 158.8 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5608 m is to a different stretch of the same line",
+        "lodging-way608118940 (\"Pousada de Juventude\") is 220 m from the section's walked line, 156.5 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 4691 m is to a different stretch of the same line",
+        "service-node10788622703 (\"Unnamed\") is 12 m from the section's walked line, 155.9 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 4713 m is to a different stretch of the same line",
+        "service-node10873184654 (\"Unnamed\") is 5 m from the section's walked line, 159.7 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5637 m is to a different stretch of the same line",
+        "service-node10873194325 (\"Unnamed\") is 6 m from the section's walked line, 152.2 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 3327 m is to a different stretch of the same line",
+        "service-node14053524201 (\"Unnamed\") is 88 m from the section's walked line, 159.8 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5729 m is to a different stretch of the same line",
         "wp-osm-food-node1156195042 (\"Celeiro da Vila\") is 128 m from the section's walked line, 158.4 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5503 m is to a different stretch of the same line",
         "wp-osm-food-node1158079452 (\"River View\") is 36 m from the section's walked line, 157.3 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5339 m is to a different stretch of the same line",
         "wp-osm-food-node1158079454 (\"Encanada\") is 24 m from the section's walked line, 158.4 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 5474 m is to a different stretch of the same line",
@@ -297,9 +285,7 @@
         "wp-osm-transport-node5162914022 (\"Unnamed\") is 438 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node9028764326 (\"Estádio Poente\") is 463 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node9028968608 (\"J. de Freguesia de Arcozelo\") is 430 m from the line, beyond the 300 m limit",
-        "wp-osm-transport-node9248163823 (\"Centro de Saúde IPCA II\") is 441 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node10788622703 (\"Unnamed\") is 12 m from the section's walked line, 155.9 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 4713 m is to a different stretch of the same line",
-        "wp-osm-water_source-node10873194325 (\"Unnamed\") is 6 m from the section's walked line, 152.2 km along it, and stage 2 covers 95.0–143.8 km — its stageIndex names a stage that does not reach it, so the 3327 m is to a different stretch of the same line"
+        "wp-osm-transport-node9248163823 (\"Centro de Saúde IPCA II\") is 441 m from the line, beyond the 300 m limit"
       ]
     },
     {
@@ -314,10 +300,9 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 22,
+      "marks": 26,
       "marksTrimmed": 0,
       "dropped": [
-        "wp-osm-accommodation-node11603022581 (\"Casa do Jão\") is 348 m from the line, beyond the 300 m limit",
         "wp-osm-food-node2895204206 (\"Unnamed\") is 413 m from the line, beyond the 300 m limit",
         "wp-osm-food-node3392582676 (\"Pires\") is 359 m from the line, beyond the 300 m limit",
         "wp-osm-food-node4555525240 (\"Pinto\") is 377 m from the line, beyond the 300 m limit",
@@ -341,7 +326,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 55,
+      "marks": 73,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-food-node12620830553 (\"Unnamed\") is 327 m from the line, beyond the 300 m limit",
@@ -367,11 +352,9 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 71,
+      "marks": 81,
       "marksTrimmed": 0,
       "dropped": [
-        "wp-osm-accommodation-node1077534931 (\"Maracaibo\") is 306 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node3429576921 (\"Hotel Colón\") is 407 m from the line, beyond the 300 m limit",
         "wp-osm-food-node1080571805 (\"Sol\") is 459 m from the line, beyond the 300 m limit",
         "wp-osm-food-node10911748500 (\"Cafetería del Círculo\") is 386 m from the line, beyond the 300 m limit",
         "wp-osm-food-node1229145792 (\"La Bici\") is 300 m from the line, beyond the 300 m limit",
@@ -398,12 +381,7 @@
         "wp-osm-transport-node2682306580 (\"Unnamed\") is 340 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node338879384 (\"Tui\") is 441 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node3829425957 (\"Unnamed\") is 394 m from the line, beyond the 300 m limit",
-        "wp-osm-transport-node5885035417 (\"Unnamed\") is 492 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node1077704665 (\"Fonte do Campo da Feira\") is 386 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node12623072154 (\"Unnamed\") is 423 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node2965755217 (\"Unnamed\") is 437 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node3793370603 (\"Unnamed\") is 357 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node4770002488 (\"Unnamed\") is 414 m from the line, beyond the 300 m limit"
+        "wp-osm-transport-node5885035417 (\"Unnamed\") is 492 m from the line, beyond the 300 m limit"
       ]
     },
     {
@@ -418,12 +396,37 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 20,
+      "marks": 24,
       "marksTrimmed": 0,
       "dropped": [
-        "wp-osm-accommodation-node4266760619 (\"Bar Corisco\") is 4 m from the section's walked line, 262.6 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 397 m is to a different stretch of the same line",
-        "wp-osm-accommodation-node5041640923 (\"Albergue Santiago de Vilavella\") is 3 m from the section's walked line, 271.3 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3210 m is to a different stretch of the same line",
-        "wp-osm-accommodation-node6001934385 (\"Albergue A Conserveira\") is 11 m from the section's walked line, 271.3 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3273 m is to a different stretch of the same line",
+        "lodging-node10873285805 (\"Rua do Medio\") is 5 m from the section's walked line, 271.7 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3521 m is to a different stretch of the same line",
+        "lodging-node11928042820 (\"A Marisma\") is 207 m from the section's walked line, 272.3 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3926 m is to a different stretch of the same line",
+        "lodging-node12969150446 (\"Albergue de Peregrinos Casa da Torre\") is 7 m from the section's walked line, 271.8 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3503 m is to a different stretch of the same line",
+        "lodging-node13096679701 (\"Anabel Home\") is 33 m from the section's walked line, 272.1 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3813 m is to a different stretch of the same line",
+        "lodging-node4266760619 (\"Bar Corisco\") is 4 m from the section's walked line, 262.6 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 397 m is to a different stretch of the same line",
+        "lodging-node5041640923 (\"Albergue Santiago de Vilavella\") is 3 m from the section's walked line, 271.3 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3210 m is to a different stretch of the same line",
+        "lodging-node6001934385 (\"Albergue A Conserveira\") is 11 m from the section's walked line, 271.3 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3273 m is to a different stretch of the same line",
+        "lodging-way1219298721 (\"Albergue Santiago Apostol de Redondela\") is 71 m from the section's walked line, 271.9 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3643 m is to a different stretch of the same line",
+        "lodging-way1222206817 (\"Casa Abreu\") is 8 m from the section's walked line, 271.8 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3576 m is to a different stretch of the same line",
+        "lodging-way1222206818 (\"Albergue A Casa da Herba\") is 11 m from the section's walked line, 271.8 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3570 m is to a different stretch of the same line",
+        "lodging-way1222206853 (\"A Boa Estrela Pension\") is 6 m from the section's walked line, 271.8 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3545 m is to a different stretch of the same line",
+        "lodging-way565851337 (\"Albergue Avoa Regina\") is 9 m from the section's walked line, 272.5 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 4089 m is to a different stretch of the same line",
+        "lodging-way567087949 (\"Albergue A Rotonda\") is 140 m from the section's walked line, 271.2 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3052 m is to a different stretch of the same line",
+        "lodging-way568341648 (\"Albergue A Dársena do Francés\") is 16 m from the section's walked line, 273.8 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 5068 m is to a different stretch of the same line",
+        "lodging-way569696761 (\"Brasil\") is 106 m from the section's walked line, 268.2 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 1891 m is to a different stretch of the same line",
+        "service-node10918103724 (\"Unnamed\") is 126 m from the section's walked line, 271.7 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3523 m is to a different stretch of the same line",
+        "service-node10918103725 (\"Unnamed\") is 208 m from the section's walked line, 273.0 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 4346 m is to a different stretch of the same line",
+        "service-node10918103726 (\"Unnamed\") is 74 m from the section's walked line, 271.7 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3522 m is to a different stretch of the same line",
+        "service-node10951694897 (\"Unnamed\") is 266 m from the section's walked line, 272.9 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 4265 m is to a different stretch of the same line",
+        "service-node10982346466 (\"Unnamed\") is 242 m from the section's walked line, 272.9 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 4264 m is to a different stretch of the same line",
+        "service-node11017925964 (\"Unnamed\") is 244 m from the section's walked line, 274.2 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 5547 m is to a different stretch of the same line",
+        "service-node11956627843 (\"Unnamed\") is 64 m from the section's walked line, 271.5 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3362 m is to a different stretch of the same line",
+        "service-node14448486378 (\"Unnamed\") is 215 m from the section's walked line, 274.2 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 5454 m is to a different stretch of the same line",
+        "service-node5142920792 (\"Fonte do Picho\") is 7 m from the section's walked line, 274.2 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 5411 m is to a different stretch of the same line",
+        "service-node5438063167 (\"Fonte da Alameda\") is 87 m from the section's walked line, 272.1 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3820 m is to a different stretch of the same line",
+        "service-node5445801044 (\"Fonte do mouro\") is 46 m from the section's walked line, 272.7 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 4179 m is to a different stretch of the same line",
+        "service-node5457243209 (\"Unnamed\") is 99 m from the section's walked line, 271.7 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3593 m is to a different stretch of the same line",
+        "service-node5931086387 (\"Unnamed\") is 34 m from the section's walked line, 271.4 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3356 m is to a different stretch of the same line",
         "wp-osm-food-node11327895836 (\"Vila Bella\") is 8 m from the section's walked line, 271.0 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3113 m is to a different stretch of the same line",
         "wp-osm-food-node11328070245 (\"Café Royal Picasso\") is 99 m from the section's walked line, 271.3 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3193 m is to a different stretch of the same line",
         "wp-osm-food-node11888748027 (\"Bubba Café Brunch\") is 47 m from the section's walked line, 271.3 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3224 m is to a different stretch of the same line",
@@ -434,8 +437,7 @@
         "wp-osm-transport-node11268700840 (\"Redondela (Fenosa)\") is 171 m from the section's walked line, 271.3 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3189 m is to a different stretch of the same line",
         "wp-osm-transport-node11268700842 (\"Redondela (Fenosa)\") is 186 m from the section's walked line, 271.2 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 3130 m is to a different stretch of the same line",
         "wp-osm-transport-node12803956639 (\"Unnamed\") is 181 m from the section's walked line, 267.0 km along it, and stage 6 covers 244.2–261.2 km — its stageIndex names a stage that does not reach it, so the 1698 m is to a different stretch of the same line",
-        "wp-osm-transport-node1623140657 (\"Pregal, 21\") is 1415 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node10892039052 (\"Unnamed\") is 395 m from the line, beyond the 300 m limit"
+        "wp-osm-transport-node1623140657 (\"Pregal, 21\") is 1415 m from the line, beyond the 300 m limit"
       ]
     },
     {
@@ -450,11 +452,9 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 115,
+      "marks": 131,
       "marksTrimmed": 0,
       "dropped": [
-        "wp-osm-accommodation-node12041857968 (\"Hospedaje Bahía de San Simon\") is 328 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node2388671398 (\"Isape\") is 384 m from the line, beyond the 300 m limit",
         "wp-osm-food-node11193732239 (\"Cafe Bar Rossli-Bili\") is 400 m from the line, beyond the 300 m limit",
         "wp-osm-food-node11327895837 (\"Mapache\") is 480 m from the line, beyond the 300 m limit",
         "wp-osm-food-node11999052594 (\"El Cafetín\") is 363 m from the line, beyond the 300 m limit",
@@ -488,10 +488,7 @@
         "wp-osm-transport-node2472143320 (\"Unnamed\") is 446 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node8004362969 (\"Unnamed\") is 392 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node8070021758 (\"Xunta\") is 410 m from the line, beyond the 300 m limit",
-        "wp-osm-transport-node8594370156 (\"Pasarela\") is 332 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node3725441138 (\"Fonte da Coviña\") is 326 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node6436548173 (\"Unnamed\") is 471 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node9908189352 (\"Unnamed\") is 308 m from the line, beyond the 300 m limit"
+        "wp-osm-transport-node8594370156 (\"Pasarela\") is 332 m from the line, beyond the 300 m limit"
       ]
     },
     {
@@ -506,10 +503,9 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 68,
+      "marks": 88,
       "marksTrimmed": 0,
       "dropped": [
-        "wp-osm-accommodation-node12540016251 (\"Pensión Santa Clara\") is 421 m from the line, beyond the 300 m limit",
         "wp-osm-food-node12540016259 (\"Cafetería Maryben\") is 479 m from the line, beyond the 300 m limit",
         "wp-osm-food-node12625631111 (\"Unnamed\") is 463 m from the line, beyond the 300 m limit",
         "wp-osm-food-node12866538601 (\"Nuevo Carolo\") is 352 m from the line, beyond the 300 m limit",
@@ -519,8 +515,7 @@
         "wp-osm-food-node6477536902 (\"Balea\") is 335 m from the line, beyond the 300 m limit",
         "wp-osm-medical-node4101924871 (\"María Seoane Pérez\") is 415 m from the line, beyond the 300 m limit",
         "wp-osm-medical-node4101927198 (\"Ofelia Saavedra Vázquez\") is 396 m from the line, beyond the 300 m limit",
-        "wp-osm-transport-node9306666557 (\"A Devesa\") is 414 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node8063402326 (\"Unnamed\") is 479 m from the line, beyond the 300 m limit"
+        "wp-osm-transport-node9306666557 (\"A Devesa\") is 414 m from the line, beyond the 300 m limit"
       ]
     },
     {
@@ -535,14 +530,14 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 72,
+      "marks": 89,
       "marksTrimmed": 0,
       "dropped": [
+        "service-node2934107672 (\"Unnamed\") is 304 m from the line, beyond the 300 m limit",
         "wp-osm-food-node4498541290 (\"Café Bar Taíno\") is 303 m from the line, beyond the 300 m limit",
         "wp-osm-medical-node4101928303 (\"Vanesa Regueira Prego\") is 497 m from the line, beyond the 300 m limit",
         "wp-osm-supply-node12625806269 (\"Unnamed\") is 331 m from the line, beyond the 300 m limit",
-        "wp-osm-transport-node4028040908 (\"Caldas de Reis\") is 311 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node2934107672 (\"Unnamed\") is 304 m from the line, beyond the 300 m limit"
+        "wp-osm-transport-node4028040908 (\"Caldas de Reis\") is 311 m from the line, beyond the 300 m limit"
       ]
     },
     {
@@ -557,22 +552,10 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 227,
+      "marks": 306,
       "marksTrimmed": 0,
       "dropped": [
-        "wp-osm-accommodation-node12090095469 (\"Hostal Costa Azul\") is 337 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node1265067452 (\"Hesperia Gelmírez\") is 350 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node13574004562 (\"Casa Diocesana Via Lucis\") is 337 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node1446887421 (\"Hostal Giadas PR***\") is 465 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node2465494569 (\"Albergue O Fogar de Teodomiro\") is 386 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node2598587758 (\"Hotel Gaio 7\") is 395 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node4216442891 (\"Altaïr Hotel\") is 476 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node4225978952 (\"Hotel Virxe de Cerca\") is 349 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node4386841298 (\"Albergue Compostela\") is 391 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node5599933976 (\"Vía Aetcal\") is 363 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node766499552 (\"A Tafona do Peregrino\") is 421 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node833393284 (\"Casa do Cruceiro\") is 356 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node912946631 (\"Miradoiro de Belvís\") is 427 m from the line, beyond the 300 m limit",
+        "service-node3687819147 (\"Unnamed\") is 301 m from the line, beyond the 300 m limit",
         "wp-osm-food-node10234463504 (\"Arousa\") is 454 m from the line, beyond the 300 m limit",
         "wp-osm-food-node10234466595 (\"DA-CA\") is 476 m from the line, beyond the 300 m limit",
         "wp-osm-food-node11007229007 (\"Isla\") is 405 m from the line, beyond the 300 m limit",
@@ -659,19 +642,7 @@
         "wp-osm-transport-node4255482984 (\"Torrente - Travesa da Benéfica de Conxo\") is 335 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node6395301418 (\"Avenida de Ferrol 53\") is 386 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node9569076588 (\"Unnamed\") is 323 m from the line, beyond the 300 m limit",
-        "wp-osm-transport-node9620648451 (\"Unnamed\") is 330 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node10978895380 (\"Fonte do Carme de Abaixo\") is 515 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node10979112998 (\"Fonte das Hortas de Belvís de Abaixo\") is 481 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node12607598669 (\"Unnamed\") is 400 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node12915349013 (\"Unnamed\") is 331 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node13236752275 (\"Unnamed\") is 482 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node3687807463 (\"Unnamed\") is 311 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node3687819147 (\"Unnamed\") is 301 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node3719475317 (\"Unnamed\") is 504 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node4368457291 (\"Unnamed\") is 486 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node4545756225 (\"Unnamed\") is 465 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node5904028941 (\"Unnamed\") is 383 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node9568911673 (\"Unnamed\") is 387 m from the line, beyond the 300 m limit"
+        "wp-osm-transport-node9620648451 (\"Unnamed\") is 330 m from the line, beyond the 300 m limit"
       ]
     }
   ],

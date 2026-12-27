@@ -1,0 +1,7614 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "service-node298725358",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5293045,
+          33.7375281
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/298725358",
+        "nameLocalized": {
+          "ja": "ローソン 日和佐寺前"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 580,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5394655856",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5323351,
+          33.7356923
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "美波町国民健康保険日和佐診療所",
+        "type": "medical",
+        "subtype": "health_center",
+        "source": "osm",
+        "osmId": "node/5394655856",
+        "nameLocalized": {
+          "ja": "美波町国民健康保険日和佐診療所"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.1,
+        "offRouteMeters": 500,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423658335",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5345436,
+          33.7324834
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Hiwasa Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423658335",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Hiwasa",
+          "ja": "日和佐郵便局",
+          "ja-Hira": "ひわさ ゆうびんきょく",
+          "pt": "Correio de Hiwasa"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 0,
+        "kmFromStart": 0.3,
+        "offRouteMeters": 500,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way544534069",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5293033,
+          33.7302373
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/544534069",
+        "nameLocalized": {
+          "ja": "ファミリーマート 日和佐店"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 0.3,
+        "offRouteMeters": 40,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13157556101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.5312621,
+          33.7284796
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "フレッシュフーズ オオキタ 日和佐店",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/13157556101",
+        "nameLocalized": {
+          "ja": "フレッシュフーズ オオキタ 日和佐店"
+        },
+        "hours": "Mo-Su 09:30-19:30",
+        "stageIndex": 0,
+        "kmFromStart": 0.6,
+        "offRouteMeters": 100,
+        "locality": "Minami"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11869158047",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4856489,
+          33.7173022
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/11869158047",
+        "stageIndex": 0,
+        "kmFromStart": 5.6,
+        "offRouteMeters": 20,
+        "locality": "Yamagawachi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9430424438",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4259556,
+          33.6885735
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/9430424438",
+        "stageIndex": 0,
+        "kmFromStart": 13,
+        "offRouteMeters": 0,
+        "locality": "Mugi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11860265343",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4196866,
+          33.6737125
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "フレッシュベーカリーふくまつ",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "node/11860265343",
+        "nameLocalized": {
+          "ja": "フレッシュベーカリーふくまつ"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 15.1,
+        "offRouteMeters": 10,
+        "locality": "Mugi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11860265344",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4201265,
+          33.6736333
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "7-Eleven",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/11860265344",
+        "nameLocalized": {
+          "ja": "セブン-イレブン海部牟岐町"
+        },
+        "hasCash": true,
+        "stageIndex": 0,
+        "kmFromStart": 15.1,
+        "offRouteMeters": 30,
+        "locality": "Mugi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11860265714",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4196008,
+          33.6720038
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "フレッシュフーズオオキタ",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/11860265714",
+        "nameLocalized": {
+          "ja": "フレッシュフーズオオキタ"
+        },
+        "hours": "09:30-20:00",
+        "stageIndex": 0,
+        "kmFromStart": 15.3,
+        "offRouteMeters": 40,
+        "locality": "Mugi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13415046080",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4191867,
+          33.669918
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Mugi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/13415046080",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Mugui",
+          "ja": "牟岐郵便局",
+          "ja-Hira": "むぎゆうびんきょく",
+          "pt": "Correio de Mugi"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 0,
+        "kmFromStart": 15.5,
+        "offRouteMeters": 80,
+        "locality": "Mugi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node298747225",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4157232,
+          33.665444
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/298747225",
+        "stageIndex": 0,
+        "kmFromStart": 16.3,
+        "offRouteMeters": 20,
+        "locality": "Mugi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way313502934",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4063192,
+          33.6602414
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "活魚料理家形船",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/313502934",
+        "nameLocalized": {
+          "ja": "活魚料理家形船"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 17.9,
+        "offRouteMeters": 20,
+        "locality": "Uchizuma"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way313646904",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3853669,
+          33.6436263
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "海山荘",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/313646904",
+        "nameLocalized": {
+          "ja": "海山荘"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 20.8,
+        "offRouteMeters": 60,
+        "locality": "Asakawa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13415046079",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3614821,
+          33.6262542
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Asakawa Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/13415046079",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Asakawa",
+          "ja": "浅川郵便局",
+          "ja-Hira": "あさかわ ゆうびんきょく",
+          "pt": "Correio de Asakawa"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 0,
+        "kmFromStart": 24,
+        "offRouteMeters": 60,
+        "locality": "Asakawa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4714501880",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3542679,
+          33.5992537
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Sunshine Moana Market",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/4714501880",
+        "nameLocalized": {
+          "ja": "サンシャイン モアナ店"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 27.6,
+        "offRouteMeters": 150,
+        "locality": "Okuura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10810965728",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3516819,
+          33.6011396
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Pan de PaPa",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "node/10810965728",
+        "hours": "Mo-Fr 07:00-17:00",
+        "stageIndex": 0,
+        "kmFromStart": 27.9,
+        "offRouteMeters": 10,
+        "locality": "Tara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11385303803",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3517672,
+          33.6064697
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/11385303803",
+        "nameLocalized": {
+          "ja": "ローソン"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 27.9,
+        "offRouteMeters": 530,
+        "locality": "Shihohara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11834597354",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3511532,
+          33.6069055
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/11834597354",
+        "stageIndex": 0,
+        "kmFromStart": 27.9,
+        "offRouteMeters": 580,
+        "locality": "Shihohara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13415046077",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3518709,
+          33.6078425
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kainan Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/13415046077",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Kainan",
+          "ja": "海南郵便局",
+          "ja-Hira": "かいなん ゆうびんきょく",
+          "pt": "Correio de Kainan"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 0,
+        "kmFromStart": 27.9,
+        "offRouteMeters": 680,
+        "locality": "Shihohara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way313771403",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3510926,
+          33.6016847
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/313771403",
+        "nameLocalized": {
+          "ja": "ローソン",
+          "ko": "로손"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 27.9,
+        "offRouteMeters": 50,
+        "locality": "Tara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11834601216",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3515438,
+          33.5996777
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/11834601216",
+        "stageIndex": 0,
+        "kmFromStart": 28.1,
+        "offRouteMeters": 30,
+        "locality": "Okuura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11834601219",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3516185,
+          33.5997277
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ル・ペルル",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "node/11834601219",
+        "nameLocalized": {
+          "ja": "ル・ペルル"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 28.1,
+        "offRouteMeters": 20,
+        "locality": "Okuura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11834601221",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3532671,
+          33.5952108
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "node/11834601221",
+        "stageIndex": 0,
+        "kmFromStart": 28.6,
+        "offRouteMeters": 40,
+        "locality": "Okuura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11834603216",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3534616,
+          33.5951784
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "スーパーニシミヤ",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/11834603216",
+        "nameLocalized": {
+          "ja": "スーパーニシミヤ"
+        },
+        "hours": "09:00-20:00",
+        "stageIndex": 0,
+        "kmFromStart": 28.6,
+        "offRouteMeters": 60,
+        "locality": "Okuura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423659739",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3560724,
+          33.5941531
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "海部郵便局",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423659739",
+        "nameLocalized": {
+          "ja": "海部郵便局"
+        },
+        "stageIndex": 0,
+        "kmFromStart": 28.7,
+        "offRouteMeters": 280,
+        "locality": "Okuura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way313633955",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3083979,
+          33.5765695
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "はるる亭",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/313633955",
+        "nameLocalized": {
+          "ja": "はるる亭"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 34,
+        "offRouteMeters": 30,
+        "locality": "Kaiyo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1273833934",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3087401,
+          33.5726463
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "日愛うどん",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/1273833934",
+        "nameLocalized": {
+          "ja": "日愛うどん"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 34.5,
+        "offRouteMeters": 10,
+        "locality": "Kubo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node302808906",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.3084211,
+          33.5714833
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Seven-Eleven",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/302808906",
+        "nameLocalized": {
+          "ja": "セブン-イレブン"
+        },
+        "hasCash": true,
+        "stageIndex": 1,
+        "kmFromStart": 34.6,
+        "offRouteMeters": 30,
+        "locality": "Kubo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10810990107",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.304386,
+          33.567959
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Shishikui Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/10810990107",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Shishikui",
+          "ja": "宍喰郵便局",
+          "ja-Hira": "ししくい ゆうびんきょく",
+          "pt": "Correio de Shishikui"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 1,
+        "kmFromStart": 35.2,
+        "offRouteMeters": 100,
+        "locality": "Shishikuiura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11630614575",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2971422,
+          33.5480963
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "らいおん堂薬局",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/11630614575",
+        "nameLocalized": {
+          "ja": "らいおん堂薬局"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 38.4,
+        "offRouteMeters": 10,
+        "locality": "Kannoura"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13455458489",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2949429,
+          33.5453889
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kannoura Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/13455458489",
+        "nameLocalized": {
+          "es": "Oficina de Correo de Kannoura",
+          "ja": "甲浦郵便局",
+          "ja-Hira": "かんのうら ゆうびんきょく",
+          "pt": "Correio de Kannoura"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 1,
+        "kmFromStart": 38.8,
+        "offRouteMeters": 50,
+        "locality": "Shirahama"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1251840888",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.293854,
+          33.5452323
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "スーパーフェニックス",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/1251840888",
+        "nameLocalized": {
+          "ja": "スーパーフェニックス"
+        },
+        "hours": "Mo-Su 09:00-20:00",
+        "stageIndex": 1,
+        "kmFromStart": 38.9,
+        "offRouteMeters": 10,
+        "locality": "Shirahama"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12880455384",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2833973,
+          33.5281672
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Nalu cafe",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/12880455384",
+        "stageIndex": 1,
+        "kmFromStart": 41.5,
+        "offRouteMeters": 80,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1252324397",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2828967,
+          33.5279494
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "みちしお",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/1252324397",
+        "nameLocalized": {
+          "ja": "みちしお"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 41.6,
+        "offRouteMeters": 50,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1252324406",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2824109,
+          33.527716
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "stay & cafe mana",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "way/1252324406",
+        "stageIndex": 1,
+        "kmFromStart": 41.6,
+        "offRouteMeters": 30,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1252324408",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2827347,
+          33.5277515
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "South Shore",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/1252324408",
+        "stageIndex": 1,
+        "kmFromStart": 41.6,
+        "offRouteMeters": 50,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1252812564",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2817856,
+          33.5247841
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "森本果樹園",
+        "type": "supply",
+        "subtype": "greengrocer",
+        "source": "osm",
+        "osmId": "way/1252812564",
+        "nameLocalized": {
+          "ja": "森本果樹園"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 42,
+        "offRouteMeters": 20,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1255625139",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2818666,
+          33.5235826
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ショップナカオ",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1255625139",
+        "nameLocalized": {
+          "ja": "ショップナカオ"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 42.1,
+        "offRouteMeters": 10,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1256544364",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.282107,
+          33.5214207
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "雅屋",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/1256544364",
+        "nameLocalized": {
+          "ja": "雅屋"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 42.4,
+        "offRouteMeters": 10,
+        "locality": "Ikumi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node6028594621",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2687824,
+          33.5056275
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "野根スーパー",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/6028594621",
+        "nameLocalized": {
+          "ja": "野根スーパー"
+        },
+        "stageIndex": 1,
+        "kmFromStart": 44.7,
+        "offRouteMeters": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423744582",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.267821,
+          33.50477
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "None Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423744582",
+        "nameLocalized": {
+          "es": "Oficina de Correos de None",
+          "ja": "野根郵便局",
+          "ja-Hira": "のね ゆうびんきょく",
+          "pt": "Correio de None"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 1,
+        "kmFromStart": 44.8,
+        "offRouteMeters": 100,
+        "locality": "None"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10810976309",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2080099,
+          33.3962807
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/10810976309",
+        "stageIndex": 1,
+        "kmFromStart": 58.9,
+        "offRouteMeters": 170,
+        "locality": "Sakihamacho"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423730604",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2076992,
+          33.3958049
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Sakihama Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423730604",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Sakihama",
+          "ja": "佐喜浜郵便局",
+          "ja-Hira": "さきはま ゆうびんきょく",
+          "pt": "Correio de Sakihama"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 1,
+        "kmFromStart": 59,
+        "offRouteMeters": 140,
+        "locality": "Sakihamacho"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10810985707",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.2085492,
+          33.3939698
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Yamada Store",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/10810985707",
+        "stageIndex": 1,
+        "kmFromStart": 59.5,
+        "offRouteMeters": 180,
+        "locality": "Sakihamacho"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423734148",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1960064,
+          33.3258666
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Muroto Shiina Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423734148",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Muroto Shiina",
+          "ja": "室戸椎名郵便局",
+          "ja-Hira": "むろと しいな ゆうびんきょく",
+          "pt": "Correio de Muroto Shiina"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 2,
+        "kmFromStart": 67.6,
+        "offRouteMeters": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node8374251817",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.185225,
+          33.28226
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "サンフィッシュまんぼう",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/8374251817",
+        "nameLocalized": {
+          "ja": "サンフィッシュまんぼう"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 72.8,
+        "offRouteMeters": 10,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11149948570",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1768889,
+          33.2455825
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/11149948570",
+        "stageIndex": 2,
+        "kmFromStart": 76.9,
+        "offRouteMeters": 210
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423734069",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.166414,
+          33.264252
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Murotomisaki Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423734069",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Murotomisaki",
+          "ja": "室戸岬郵便局",
+          "ja-Hira": "むろとみさき ゆうびんきょく",
+          "pt": "Correio de Murotomisaki"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 2,
+        "kmFromStart": 81,
+        "offRouteMeters": 20,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node6418656662",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.160834,
+          33.2692469
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "じばうま八",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/6418656662",
+        "nameLocalized": {
+          "ja": "じばうま八"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 81.7,
+        "offRouteMeters": 190,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1312441300",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1578694,
+          33.2915281
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "室戸市立室戸診療所",
+        "type": "medical",
+        "subtype": "health_center",
+        "source": "osm",
+        "osmId": "way/1312441300",
+        "nameLocalized": {
+          "ja": "室戸市立室戸診療所"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 83.6,
+        "offRouteMeters": 920,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1117137148",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1505747,
+          33.2849625
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ヤマザキＹショップ",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1117137148",
+        "nameLocalized": {
+          "ja": "ヤマザキＹショップ"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 83.8,
+        "offRouteMeters": 20,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5537348422",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1492822,
+          33.2877034
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "釜めし初音",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/5537348422",
+        "nameLocalized": {
+          "ja": "釜めし初音"
+        },
+        "hours": "Mo-Su 11:30-13:00, 17:00-20:30",
+        "stageIndex": 2,
+        "kmFromStart": 84.1,
+        "offRouteMeters": 100,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12147873675",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1526875,
+          33.2909405
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Sun Shine",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/12147873675",
+        "nameLocalized": {
+          "ja": "サンシャイン室戸"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 84.2,
+        "offRouteMeters": 550,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13455458487",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.151245,
+          33.290808
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Muroto Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/13455458487",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Muroto",
+          "ja": "室戸郵便局",
+          "ja-Hira": "むろと ゆうびんきょく",
+          "pt": "Correio de Muroto"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 2,
+        "kmFromStart": 84.2,
+        "offRouteMeters": 440,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5891920874",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1529,
+          33.2929726
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/5891920874",
+        "stageIndex": 2,
+        "kmFromStart": 84.2,
+        "offRouteMeters": 720,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1312441313",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1512688,
+          33.2898144
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1312441313",
+        "nameLocalized": {
+          "ja": "ローソン"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 84.2,
+        "offRouteMeters": 360,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way616617226",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1536908,
+          33.2919345
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/616617226",
+        "nameLocalized": {
+          "ja": "ローソン"
+        },
+        "stageIndex": 2,
+        "kmFromStart": 84.2,
+        "offRouteMeters": 690,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5891920872",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1529078,
+          33.295074
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/5891920872",
+        "stageIndex": 2,
+        "kmFromStart": 85,
+        "offRouteMeters": 810,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5891920873",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1532464,
+          33.2945665
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/5891920873",
+        "stageIndex": 2,
+        "kmFromStart": 85,
+        "offRouteMeters": 820,
+        "locality": "Muroto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10810976848",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.1058653,
+          33.3236444
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Sadamaru Burger",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/10810976848",
+        "hours": "Mo-Fr 10:30-17:00",
+        "stageIndex": 3,
+        "kmFromStart": 91.6,
+        "offRouteMeters": 0,
+        "locality": "Kiragawacho"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423731603",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.097025,
+          33.331354
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kiragawa Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423731603",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Kiragawa",
+          "ja": "吉良川郵便局",
+          "ja-Hira": "きらがわ ゆうびんきょく",
+          "pt": "Correio de Kiragawa"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 3,
+        "kmFromStart": 93,
+        "offRouteMeters": 80,
+        "locality": "Kiragawacho"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423743337",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.05856,
+          33.368454
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Hane Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423743337",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Hane",
+          "ja": "羽根郵便局",
+          "ja-Hira": "はね ゆうびんきょく",
+          "pt": "Correio de hane"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 3,
+        "kmFromStart": 98.6,
+        "offRouteMeters": 60,
+        "locality": "Hanecho"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12009616890",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0346752,
+          33.380315
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "みなと食堂",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/12009616890",
+        "nameLocalized": {
+          "ja": "みなと食堂"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 101.3,
+        "offRouteMeters": 230
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423733620",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0207429,
+          33.4237129
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Nahari Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423733620",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Nahari",
+          "ja": "奈半利郵便局",
+          "ja-Hira": "なはり ゆうびんきょく",
+          "pt": "Correio de Nahari"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 3,
+        "kmFromStart": 107,
+        "offRouteMeters": 160,
+        "locality": "Nahari"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11684813387",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0182216,
+          33.4248293
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "イタリア食堂トンノ",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/11684813387",
+        "nameLocalized": {
+          "ja": "イタリア食堂トンノ"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 107.2,
+        "offRouteMeters": 140,
+        "locality": "Nahari"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4734250177",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0197312,
+          33.4254539
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Panse",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "node/4734250177",
+        "stageIndex": 3,
+        "kmFromStart": 107.2,
+        "offRouteMeters": 20,
+        "locality": "Nahari"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1117420734",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0183374,
+          33.4234113
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Marunaka",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/1117420734",
+        "nameLocalized": {
+          "ja": "マルナカ"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 107.2,
+        "offRouteMeters": 280,
+        "locality": "Nahari"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5563254621",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0186342,
+          33.4257651
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/5563254621",
+        "nameLocalized": {
+          "ja": "ローソン",
+          "ko": "로손"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 107.3,
+        "offRouteMeters": 30,
+        "locality": "Nahari"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423740784",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0097308,
+          33.4282287
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tano Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423740784",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Tano",
+          "ja": "田野郵便局",
+          "ja-Hira": "たの ゆうびんきょく",
+          "pt": "Correio de Tano"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 3,
+        "kmFromStart": 108.1,
+        "offRouteMeters": 240,
+        "locality": "Nahari"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11684790403",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0084168,
+          33.4289164
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tsuruha",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/11684790403",
+        "nameLocalized": {
+          "ja": "ツルハドラッグ"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 108.6,
+        "offRouteMeters": 320,
+        "locality": "Nahari"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11684790404",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0078589,
+          33.4289253
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "サンシャイン",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/11684790404",
+        "nameLocalized": {
+          "ja": "サンシャイン"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 108.6,
+        "offRouteMeters": 300,
+        "locality": "Nahari"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11684817608",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0083444,
+          33.4299931
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/11684817608",
+        "nameLocalized": {
+          "ja": "ローソン"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 108.6,
+        "offRouteMeters": 430,
+        "locality": "Nahari"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1181096309",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.0076629,
+          33.4277881
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "way/1181096309",
+        "stageIndex": 3,
+        "kmFromStart": 108.6,
+        "offRouteMeters": 180,
+        "locality": "Nahari"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1160200887",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9959483,
+          33.4285186
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "うまと屋焼肉店",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/1160200887",
+        "nameLocalized": {
+          "ja": "うまと屋焼肉店"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 109.6,
+        "offRouteMeters": 20,
+        "locality": "Tano"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10880919535",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9945915,
+          33.4332282
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/10880919535",
+        "stageIndex": 3,
+        "kmFromStart": 110,
+        "offRouteMeters": 500,
+        "locality": "Tano"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1159143566",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9921066,
+          33.4295119
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "レストラン岬",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/1159143566",
+        "nameLocalized": {
+          "ja": "レストラン岬"
+        },
+        "stageIndex": 3,
+        "kmFromStart": 110,
+        "offRouteMeters": 30,
+        "locality": "家石"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11665438364",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9805715,
+          33.4363467
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/11665438364",
+        "stageIndex": 3,
+        "kmFromStart": 111.5,
+        "offRouteMeters": 110,
+        "locality": "Yasuda"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11665438796",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9810529,
+          33.4390091
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Yasuda Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/11665438796",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Yasuda",
+          "ja": "安田郵便局",
+          "ja-Hira": "やすだ ゆうびんきょく",
+          "pt": "Correio de Yasuda"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 3,
+        "kmFromStart": 111.5,
+        "offRouteMeters": 180,
+        "locality": "Yasuda"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5563356221",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9309327,
+          33.4908672
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/5563356221",
+        "nameLocalized": {
+          "ko": "로손",
+          "ja": "ローソン"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 127.6,
+        "offRouteMeters": 40,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node304642129",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9270062,
+          33.4925167
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/304642129",
+        "stageIndex": 4,
+        "kmFromStart": 128,
+        "offRouteMeters": 20,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node304642132",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9256903,
+          33.493488
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/304642132",
+        "stageIndex": 4,
+        "kmFromStart": 128.2,
+        "offRouteMeters": 30,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423733957",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9241939,
+          33.4943585
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Aki Ioki Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423733957",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Aki Ioki",
+          "ja": "安芸伊尾木郵便局",
+          "ja-Hira": "あき いおき ゆうびんきょく",
+          "pt": "Correio de Aki Ioki"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 4,
+        "kmFromStart": 128.4,
+        "offRouteMeters": 20,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12888076528",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9111691,
+          33.5012734
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "はっしゃん",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/12888076528",
+        "nameLocalized": {
+          "ja": "はっしゃん"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 129.8,
+        "offRouteMeters": 120,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node304642177",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9114073,
+          33.5015195
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "サンシャイン港町",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/304642177",
+        "nameLocalized": {
+          "ja": "サンシャイン港町"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 129.8,
+        "offRouteMeters": 150,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12888076523",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9089939,
+          33.5019511
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "百人一酒",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/12888076523",
+        "nameLocalized": {
+          "ja": "百人一酒"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 130,
+        "offRouteMeters": 150,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1192674609",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9057466,
+          33.5020795
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Drug Seims",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "way/1192674609",
+        "nameLocalized": {
+          "ja": "ドラッグセイムス"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 130.3,
+        "offRouteMeters": 100,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1192674610",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9062181,
+          33.5024885
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1192674610",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 130.3,
+        "offRouteMeters": 160,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12888076524",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9049788,
+          33.5022764
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "鑫源",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/12888076524",
+        "nameLocalized": {
+          "ja": "鑫源"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 130.4,
+        "offRouteMeters": 100,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423734050",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.904107,
+          33.5072543
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Aki Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423734050",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Aki",
+          "ja": "安芸郵便局",
+          "ja-Hira": "あき ゆうびんきょく",
+          "pt": "Correio de Aki"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 4,
+        "kmFromStart": 130.5,
+        "offRouteMeters": 630,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1192674596",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9038356,
+          33.5038075
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1192674596",
+        "nameLocalized": {
+          "ja": "ローソン"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 130.5,
+        "offRouteMeters": 240,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way412959905",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9047584,
+          33.504787
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Marunaka",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/412959905",
+        "nameLocalized": {
+          "ja": "マルナカ"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 130.5,
+        "offRouteMeters": 370,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423734010",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9027029,
+          33.500594
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Aki Hommachi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423734010",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Aki Hommachi",
+          "ja": "安芸本町郵便局",
+          "ja-Hira": "あき ほんまち ゆうびんきょく",
+          "pt": "Correio de Aki Hommachi"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 4,
+        "kmFromStart": 130.7,
+        "offRouteMeters": 20,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11071369075",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.8996792,
+          33.5030232
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/11071369075",
+        "nameLocalized": {
+          "ja": "ローソン"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 131,
+        "offRouteMeters": 210,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1192674604",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.9002128,
+          33.5030755
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kozosushi",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "way/1192674604",
+        "nameLocalized": {
+          "ja": "小僧寿し"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 131,
+        "offRouteMeters": 230,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1192674606",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.8994439,
+          33.5040824
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "サンシャイン",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/1192674606",
+        "nameLocalized": {
+          "ja": "サンシャイン"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 131.1,
+        "offRouteMeters": 320,
+        "locality": "Aki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423734017",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.8608693,
+          33.5060864
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Aki Ananai Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423734017",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Aki Ananai",
+          "ja": "安芸穴内郵便局",
+          "ja-Hira": "あき あなない ゆうびんきょく",
+          "pt": "Correio de Aki Ananai"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 4,
+        "kmFromStart": 134.8,
+        "offRouteMeters": 80,
+        "locality": "Ananai-otsu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423734040",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.828212,
+          33.515934
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Aki Akano Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423734040",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Aki Akano",
+          "ja": "安芸赤野郵便局",
+          "ja-Hira": "あき あかの ゆうびんきょく",
+          "pt": "Correio de Aki Akano"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 4,
+        "kmFromStart": 138.3,
+        "offRouteMeters": 30,
+        "locality": "Akano-otsu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node304885776",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.8158845,
+          33.5184051
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/304885776",
+        "stageIndex": 4,
+        "kmFromStart": 139.5,
+        "offRouteMeters": 170,
+        "locality": "Akano-otsu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node304885778",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.810748,
+          33.5204005
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "サンシャイン芸西",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/304885778",
+        "nameLocalized": {
+          "ja": "サンシャイン芸西"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 140.1,
+        "offRouteMeters": 370
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423743506",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.8101095,
+          33.5198333
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Geisei Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423743506",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Gueisei",
+          "ja": "芸西郵便局",
+          "ja-Hira": "げいせい ゆうびんきょく",
+          "pt": "Correio de Geisei"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 4,
+        "kmFromStart": 140.2,
+        "offRouteMeters": 300
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node304885785",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.8023066,
+          33.5191132
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/304885785",
+        "stageIndex": 4,
+        "kmFromStart": 140.9,
+        "offRouteMeters": 180
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node304885791",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7713812,
+          33.517266
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/304885791",
+        "stageIndex": 4,
+        "kmFromStart": 143.8,
+        "offRouteMeters": 50,
+        "locality": "Yasucho-Teiyama"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423732960",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.754985,
+          33.535657
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Yasu Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423732960",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Yasu",
+          "ja": "夜須郵便局",
+          "ja-Hira": "やす ゆうびんきょく",
+          "pt": "Correio de Yasu"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 4,
+        "kmFromStart": 146.5,
+        "offRouteMeters": 170,
+        "locality": "Yasucho-Chigire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node304886575",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7540404,
+          33.5350882
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "7-Eleven",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/304886575",
+        "nameLocalized": {
+          "ja": "くいしんぼ如月"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 146.5,
+        "offRouteMeters": 60,
+        "locality": "Yasucho-Chigire"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node304886586",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7472311,
+          33.5375071
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/304886586",
+        "stageIndex": 4,
+        "kmFromStart": 147.2,
+        "offRouteMeters": 60,
+        "locality": "Yasucho-Tsuboi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2859304612",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7391611,
+          33.5387098
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "一寿司会館",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/2859304612",
+        "nameLocalized": {
+          "ja": "一寿司会館"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 148.2,
+        "offRouteMeters": 190,
+        "locality": "Kagamicho-Kishimoto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1250387873",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7216193,
+          33.5429117
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Akaoka Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "way/1250387873",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Akaoka",
+          "ja": "赤岡郵便局",
+          "ja-Hira": "あかおか ゆうびんきょく",
+          "pt": "Correio de Akaoka"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 4,
+        "kmFromStart": 150,
+        "offRouteMeters": 90,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1250387440",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7217083,
+          33.5444293
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "サンシャイン香南",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/1250387440",
+        "nameLocalized": {
+          "ja": "サンシャイン香南"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 150.1,
+        "offRouteMeters": 50,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1745069418",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7196609,
+          33.5480825
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "A-MAX",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/1745069418",
+        "stageIndex": 4,
+        "kmFromStart": 150.6,
+        "offRouteMeters": 50,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9399117944",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.707443,
+          33.5575257
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/9399117944",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 4,
+        "kmFromStart": 152.1,
+        "offRouteMeters": 20,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9722585571",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7134143,
+          33.5618776
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/9722585571",
+        "stageIndex": 4,
+        "kmFromStart": 152.1,
+        "offRouteMeters": 760,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1058111874",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7134178,
+          33.5618844
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1058111874",
+        "stageIndex": 4,
+        "kmFromStart": 152.1,
+        "offRouteMeters": 760,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node305145458",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7018468,
+          33.5577145
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "LAWSON",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/305145458",
+        "nameLocalized": {
+          "ja": "ローソン",
+          "ko": "로손"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 152.5,
+        "offRouteMeters": 320,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2025933508",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7012583,
+          33.5576102
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ベスト電器",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/2025933508",
+        "nameLocalized": {
+          "ja": "ベスト電器"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 152.6,
+        "offRouteMeters": 370,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9399117945",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7017889,
+          33.5608718
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/9399117945",
+        "nameLocalized": {
+          "ja": "ローソン"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 152.8,
+        "offRouteMeters": 70,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11076640443",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7004602,
+          33.5610512
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Hokka Hokka Tei",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "node/11076640443",
+        "nameLocalized": {
+          "ja": "ほっかほっか亭"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 152.9,
+        "offRouteMeters": 90,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1193297047",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7006083,
+          33.5609714
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "mac",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "way/1193297047",
+        "stageIndex": 5,
+        "kmFromStart": 152.9,
+        "offRouteMeters": 90,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11076560849",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6958421,
+          33.5618014
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Fuji",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/11076560849",
+        "nameLocalized": {
+          "ja": "フジ"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 153,
+        "offRouteMeters": 410,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11076560851",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6973718,
+          33.5615459
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "KFC",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "node/11076560851",
+        "nameLocalized": {
+          "ja": "ケンタッキーフライドチキン"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 153,
+        "offRouteMeters": 270,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2859334829",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6921742,
+          33.5581623
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "くいしんぼ如月野市店",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/2859334829",
+        "nameLocalized": {
+          "ja": "くいしんぼ如月野市店"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 153,
+        "offRouteMeters": 860,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9399117943",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.69604,
+          33.5630398
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/9399117943",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 153,
+        "offRouteMeters": 410,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1193288390",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6959667,
+          33.5582793
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1193288390",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 153,
+        "offRouteMeters": 570,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1193296995",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6978017,
+          33.5613179
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Gusto",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/1193296995",
+        "nameLocalized": {
+          "ja": "ガスト"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 153,
+        "offRouteMeters": 240,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1193297043",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6972508,
+          33.5612883
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1193297043",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 153,
+        "offRouteMeters": 290,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1745116116",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7014591,
+          33.5628665
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "マルナカ野市店",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/1745116116",
+        "nameLocalized": {
+          "ja": "マルナカ野市店"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 153.1,
+        "offRouteMeters": 80,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423744552",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.696056,
+          33.56526
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Noichi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423744552",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Noichi",
+          "ja": "野市郵便局",
+          "ja-Hira": "のいち ゆうびんきょく",
+          "pt": "Correio de Noichi"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 5,
+        "kmFromStart": 153.4,
+        "offRouteMeters": 370,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9399131915",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7015571,
+          33.5689232
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/9399131915",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 153.9,
+        "offRouteMeters": 30,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5671287557",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.7081366,
+          33.5710512
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/5671287557",
+        "stageIndex": 5,
+        "kmFromStart": 154.2,
+        "offRouteMeters": 570,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1756306193",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6971126,
+          33.5737756
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Three F",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/1756306193",
+        "nameLocalized": {
+          "ja": "スリーエフ"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 154.3,
+        "offRouteMeters": 470,
+        "locality": "Konan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423731326",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.657825,
+          33.583004
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Nankoku Kaminoda Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423731326",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Nankoku Kaminoda",
+          "ja": "南国上野田郵便局",
+          "ja-Hira": "なんこく かみのだ ゆうびんきょく",
+          "pt": "Correio de Nankoku Kaminoda"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 5,
+        "kmFromStart": 161.5,
+        "offRouteMeters": 490,
+        "locality": "Nankoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11540200724",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6450981,
+          33.5785111
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ナンコクスーパー",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/11540200724",
+        "nameLocalized": {
+          "ja": "ナンコクスーパー"
+        },
+        "hours": "08:30-21:45",
+        "stageIndex": 5,
+        "kmFromStart": 162.2,
+        "offRouteMeters": 990,
+        "locality": "Nankoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1741553784",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6472223,
+          33.5797217
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/1741553784",
+        "stageIndex": 5,
+        "kmFromStart": 162.2,
+        "offRouteMeters": 800,
+        "locality": "Nankoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11531758770",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6494219,
+          33.5877811
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart Nankoku Shimosuematsu",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/11531758770",
+        "nameLocalized": {
+          "ja": "ファミリーマート 南国下末松店"
+        },
+        "hours": "24/7",
+        "stageIndex": 5,
+        "kmFromStart": 162.4,
+        "offRouteMeters": 30,
+        "locality": "Nankoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5537378621",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6395979,
+          33.5925625
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "西島園芸団地",
+        "type": "supply",
+        "subtype": "greengrocer",
+        "source": "osm",
+        "osmId": "node/5537378621",
+        "nameLocalized": {
+          "ja": "西島園芸団地"
+        },
+        "hours": "Mo-Su 09:00-17:00",
+        "stageIndex": 5,
+        "kmFromStart": 164.7,
+        "offRouteMeters": 450,
+        "locality": "Nankoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423731338",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.630814,
+          33.599243
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Nankoku Oko Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423731338",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Nankoku Oko",
+          "ja": "南国岡豊郵便局",
+          "ja-Hira": "なんこく おこう ゆうびんきょく",
+          "pt": "Correio de Nankoku Oko"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 5,
+        "kmFromStart": 165.3,
+        "offRouteMeters": 490,
+        "locality": "Nankoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1583639753",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6162748,
+          33.5973344
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1583639753",
+        "stageIndex": 5,
+        "kmFromStart": 166.9,
+        "offRouteMeters": 500,
+        "locality": "Nankoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node3914845913",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6151676,
+          33.6007392
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/3914845913",
+        "stageIndex": 5,
+        "kmFromStart": 167.1,
+        "offRouteMeters": 880,
+        "locality": "Nankoku"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7363349786",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5768387,
+          33.592361
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/7363349786",
+        "stageIndex": 5,
+        "kmFromStart": 171.2,
+        "offRouteMeters": 60,
+        "locality": "Ikku-Shinane"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9433675515",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5776554,
+          33.5918662
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/9433675515",
+        "stageIndex": 5,
+        "kmFromStart": 171.2,
+        "offRouteMeters": 10,
+        "locality": "Ikku-Shinane"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5963332885",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5776216,
+          33.5892703
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/5963332885",
+        "stageIndex": 5,
+        "kmFromStart": 171.7,
+        "offRouteMeters": 50,
+        "locality": "Ikku-Higashimachi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5963332685",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5757996,
+          33.588002
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Marunaka",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/5963332685",
+        "nameLocalized": {
+          "ja": "マルナカ"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 171.8,
+        "offRouteMeters": 120,
+        "locality": "Ikku-Nakamachi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423747104",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.570703,
+          33.585109
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kochi Ikku Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423747104",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Kochi Ikku",
+          "ja": "高知一宮郵便局",
+          "ja-Hira": "こうち いっく ゆうびんきょく",
+          "pt": "Correio de Kochi Ikku"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 5,
+        "kmFromStart": 172.3,
+        "offRouteMeters": 440,
+        "locality": "Ikku-Nishimachi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12894464414",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5775337,
+          33.580092
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "SEIMS",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/12894464414",
+        "stageIndex": 5,
+        "kmFromStart": 172.7,
+        "offRouteMeters": 280,
+        "locality": "Ikku-Higashimachi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1193051000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5767199,
+          33.5803512
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1193051000",
+        "stageIndex": 5,
+        "kmFromStart": 172.7,
+        "offRouteMeters": 200,
+        "locality": "Ikku-Higashimachi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1193050997",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5715339,
+          33.5818615
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1193050997",
+        "stageIndex": 5,
+        "kmFromStart": 172.8,
+        "offRouteMeters": 260,
+        "locality": "Ikku-Nakamachi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way658664680",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5624458,
+          33.5800336
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/658664680",
+        "nameLocalized": {
+          "ko": "로손",
+          "ja": "ローソン"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 173,
+        "offRouteMeters": 900,
+        "locality": "Kochi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way642079027",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5620824,
+          33.5767825
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Ａ★ＭＡＸ一宮店",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/642079027",
+        "nameLocalized": {
+          "ja": "Ａ★ＭＡＸ一宮店"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 173.1,
+        "offRouteMeters": 960,
+        "locality": "Kochi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way564263036",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5638675,
+          33.5729102
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/564263036",
+        "nameLocalized": {
+          "ja": "ローソン",
+          "ko": "로손"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 173.4,
+        "offRouteMeters": 880,
+        "locality": "Kochi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1145008687",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5654466,
+          33.5688686
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1145008687",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 174.2,
+        "offRouteMeters": 840,
+        "locality": "Kochi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13449515661",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5669395,
+          33.5672141
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kochi Oroshidanchi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/13449515661",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Kochi Oroshidanchi",
+          "ja": "高知卸団地郵便局",
+          "ja-Hira": "こうち おろしだんち ゆうびんきょく",
+          "pt": "Correio de Kochi Oroshidanchi"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 5,
+        "kmFromStart": 174.4,
+        "offRouteMeters": 720,
+        "locality": "Kochi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way666232670",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5667682,
+          33.5655637
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/666232670",
+        "nameLocalized": {
+          "ja": "ローソン"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 174.5,
+        "offRouteMeters": 750,
+        "locality": "Kochi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1153114609",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5754308,
+          33.5646181
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1153114609",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 174.8,
+        "offRouteMeters": 10,
+        "locality": "Takasu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way549063621",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5729636,
+          33.5589366
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/549063621",
+        "stageIndex": 5,
+        "kmFromStart": 175.2,
+        "offRouteMeters": 520,
+        "locality": "Kochi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2788561676",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5745637,
+          33.558538
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "クスリのやまもと",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/2788561676",
+        "nameLocalized": {
+          "ja": "クスリのやまもと"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 175.3,
+        "offRouteMeters": 420,
+        "locality": "Kazurashima"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node2788619074",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5746571,
+          33.5566547
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "くいしんぼ如井",
+        "type": "supply",
+        "subtype": "deli",
+        "source": "osm",
+        "osmId": "node/2788619074",
+        "nameLocalized": {
+          "ja": "くいしんぼ如井"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 175.5,
+        "offRouteMeters": 500,
+        "locality": "Kazurashima"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5512753384",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5768261,
+          33.5591798
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ランヤニコット",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/5512753384",
+        "nameLocalized": {
+          "ja": "ランヤニコット"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 175.5,
+        "offRouteMeters": 200,
+        "locality": "Takasu-Shinmachi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way274262031",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5733566,
+          33.5571954
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Yell Pharmacy",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "way/274262031",
+        "nameLocalized": {
+          "ja": "エール薬局"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 175.5,
+        "offRouteMeters": 580,
+        "locality": "Kochi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way667393780",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.571554,
+          33.5558977
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "7-Eleven",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/667393780",
+        "nameLocalized": {
+          "ja": "セブン-イレブン"
+        },
+        "hasCash": true,
+        "stageIndex": 5,
+        "kmFromStart": 175.5,
+        "offRouteMeters": 790,
+        "locality": "Kochi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423747824",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.588643,
+          33.561672
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kochi Shingi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423747824",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Kochi Shingui",
+          "ja": "高知新木郵便局",
+          "ja-Hira": "こうち しんぎ ゆうびんきょく",
+          "pt": "Correio de Kochi Shingi"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 5,
+        "kmFromStart": 175.6,
+        "offRouteMeters": 800,
+        "locality": "Takasu-Shingi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1430659458",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5900294,
+          33.5586936
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/1430659458",
+        "stageIndex": 5,
+        "kmFromStart": 175.6,
+        "offRouteMeters": 880,
+        "locality": "Takasu-Higashimachi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node4004452276",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5785958,
+          33.5489188
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/4004452276",
+        "stageIndex": 5,
+        "kmFromStart": 177.4,
+        "offRouteMeters": 170,
+        "locality": "Takasu-Ōtani"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423743101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5776027,
+          33.5472177
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/1423743101",
+        "stageIndex": 5,
+        "kmFromStart": 177.5,
+        "offRouteMeters": 40,
+        "locality": "Gyūkō"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way701332525",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5704356,
+          33.5430005
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/701332525",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 5,
+        "kmFromStart": 177.8,
+        "offRouteMeters": 670,
+        "locality": "Gyūkō"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13449515657",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5759095,
+          33.5423728
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kochi Godaisan Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/13449515657",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Kochi Godaisan",
+          "ja": "高知五台山郵便局",
+          "ja-Hira": "こうち ごだいさん ゆうびんきょく",
+          "pt": "Correio de Kochi Godaisan"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 6,
+        "kmFromStart": 178.3,
+        "offRouteMeters": 410,
+        "locality": "Gyūkō"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12762131818",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6122943,
+          33.5374075
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/12762131818",
+        "stageIndex": 6,
+        "kmFromStart": 181.3,
+        "offRouteMeters": 890,
+        "locality": "Midorigaoka"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1380115860",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6107115,
+          33.5337532
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/1380115860",
+        "stageIndex": 6,
+        "kmFromStart": 182.1,
+        "offRouteMeters": 740,
+        "locality": "Midorigaoka"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node304690637",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6201969,
+          33.5281294
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Nankoku Tochi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/304690637",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Nankoku Toochi",
+          "ja": "南国十市郵便局",
+          "ja-Hira": "なんこく とおち ゆうびんきょく",
+          "pt": "Correio de Nankoku Toochi"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 6,
+        "kmFromStart": 183.8,
+        "offRouteMeters": 790,
+        "locality": "Tōchi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node807636609",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6210495,
+          33.5283047
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/807636609",
+        "stageIndex": 6,
+        "kmFromStart": 183.8,
+        "offRouteMeters": 870,
+        "locality": "Tōchi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423706863",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.573913,
+          33.514923
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Misato Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423706863",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Misato",
+          "ja": "三里郵便局",
+          "ja-Hira": "みさと ゆうびんきょく",
+          "pt": "Correio de Misato"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 6,
+        "kmFromStart": 188.2,
+        "offRouteMeters": 60,
+        "locality": "Niida"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12895661762",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5741453,
+          33.5133293
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Mac",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "node/12895661762",
+        "stageIndex": 6,
+        "kmFromStart": 188.3,
+        "offRouteMeters": 70,
+        "locality": "Niida"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12895661761",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5738827,
+          33.5127224
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/12895661761",
+        "stageIndex": 6,
+        "kmFromStart": 188.4,
+        "offRouteMeters": 100,
+        "locality": "Niida"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node807637186",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5755659,
+          33.5101939
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/807637186",
+        "stageIndex": 6,
+        "kmFromStart": 188.5,
+        "offRouteMeters": 390,
+        "locality": "Tanezaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node807637550",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5748886,
+          33.5097878
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "LAWSON",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/807637550",
+        "stageIndex": 6,
+        "kmFromStart": 188.6,
+        "offRouteMeters": 370,
+        "locality": "Tanezaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node807637641",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5708651,
+          33.5073379
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/807637641",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 189,
+        "offRouteMeters": 230,
+        "locality": "Tanezaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423747864",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.56217,
+          33.493817
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kochi Katsurahama Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423747864",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Kochi Katsurahama",
+          "ja": "高知桂浜郵便局",
+          "ja-Hira": "こうち かつらはま ゆうびんきょく",
+          "pt": "Correio de Kochi Katsurahama"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 6,
+        "kmFromStart": 190.5,
+        "offRouteMeters": 900,
+        "locality": "Urado"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423747233",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.545424,
+          33.501788
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kochi Minami Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423747233",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Kochi Minami",
+          "ja": "高知南郵便局",
+          "ja-Hira": "こうち みなみ ゆうびんきょく",
+          "pt": "Correio de Kochi Minami"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 6,
+        "kmFromStart": 191.8,
+        "offRouteMeters": 70,
+        "locality": "Seto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1112664443",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5445186,
+          33.497684
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "7-Eleven",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1112664443",
+        "nameLocalized": {
+          "ja": "セブン-イレブン"
+        },
+        "hasCash": true,
+        "stageIndex": 6,
+        "kmFromStart": 192,
+        "offRouteMeters": 290,
+        "locality": "Nagahama"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11195056257",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.542427,
+          33.5076613
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "7-Eleven",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/11195056257",
+        "nameLocalized": {
+          "ja": "セブン-イレブン"
+        },
+        "hasCash": true,
+        "stageIndex": 6,
+        "kmFromStart": 192.1,
+        "offRouteMeters": 770,
+        "locality": "Seto-Minamimachi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11195046091",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5406566,
+          33.5037414
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/11195046091",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 192.2,
+        "offRouteMeters": 400,
+        "locality": "Seto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1549583601",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5406396,
+          33.503751
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1549583601",
+        "stageIndex": 6,
+        "kmFromStart": 192.2,
+        "offRouteMeters": 400,
+        "locality": "Seto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1549583602",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5404983,
+          33.5044988
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ドラックセイムス高知長浜店",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "way/1549583602",
+        "nameLocalized": {
+          "ja": "ドラックセイムス高知長浜店"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 192.2,
+        "offRouteMeters": 480,
+        "locality": "Seto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10183455269",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.539752,
+          33.4906716
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/10183455269",
+        "stageIndex": 6,
+        "kmFromStart": 192.7,
+        "offRouteMeters": 950,
+        "locality": "Haruno-Higashimorogi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10183455270",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5397949,
+          33.4907085
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/10183455270",
+        "stageIndex": 6,
+        "kmFromStart": 192.7,
+        "offRouteMeters": 950,
+        "locality": "Haruno-Higashimorogi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10183455271",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5398271,
+          33.4907297
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/10183455271",
+        "stageIndex": 6,
+        "kmFromStart": 192.7,
+        "offRouteMeters": 940,
+        "locality": "Haruno-Higashimorogi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way660350598",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.5194787,
+          33.5015888
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/660350598",
+        "stageIndex": 6,
+        "kmFromStart": 194.1,
+        "offRouteMeters": 690,
+        "locality": "Haruno-Heiwa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423744198",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.518384,
+          33.48852
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Morogi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423744198",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Morogui",
+          "ja": "諸木郵便局",
+          "ja-Hira": "もろぎ ゆうびんきょく",
+          "pt": "Correio de Morogi"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 6,
+        "kmFromStart": 195.2,
+        "offRouteMeters": 570,
+        "locality": "Haruno-Higashimorogi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423743784",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.492605,
+          33.4977431
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Nishibun Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423743784",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Nishibun",
+          "ja": "西分郵便局",
+          "ja-Hira": "にしぶん ゆうびんきょく"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 6,
+        "kmFromStart": 198.2,
+        "offRouteMeters": 670,
+        "locality": "Haruno-Akiyama"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1431445533",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.492075,
+          33.4977822
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/1431445533",
+        "stageIndex": 6,
+        "kmFromStart": 198.3,
+        "offRouteMeters": 660,
+        "locality": "Haruno-Akiyama"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1431445800",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4547564,
+          33.5004789
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/1431445800",
+        "stageIndex": 6,
+        "kmFromStart": 202.3,
+        "offRouteMeters": 360,
+        "locality": "Tosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423732299",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.445127,
+          33.493364
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tosa Nakajima Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423732299",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Tosa Nakajima",
+          "ja": "土佐中島郵便局",
+          "ja-Hira": "とさ なかじま ゆうびんきょく",
+          "pt": "Correio de Tosa Nakajima"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 6,
+        "kmFromStart": 203.3,
+        "offRouteMeters": 100,
+        "locality": "Tosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1431445207",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4407161,
+          33.494722
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/1431445207",
+        "stageIndex": 6,
+        "kmFromStart": 203.7,
+        "offRouteMeters": 160,
+        "locality": "Tosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9412324804",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4298023,
+          33.4964928
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "業務用食品スーパー ポプラ店",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/9412324804",
+        "nameLocalized": {
+          "ja": "業務用食品スーパー"
+        },
+        "stageIndex": 6,
+        "kmFromStart": 204.9,
+        "offRouteMeters": 90,
+        "locality": "Tosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423732459",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4269611,
+          33.4997282
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tosa Takaoka Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423732459",
+        "nameLocalized": {
+          "ja": "土佐高岡郵便局",
+          "ja-Hira": "とさたかおかゆうびんきょく"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 6,
+        "kmFromStart": 205.1,
+        "offRouteMeters": 280,
+        "locality": "Tosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13164352301",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.42502,
+          33.5008594
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "サンシャイン オリビオ店",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/13164352301",
+        "nameLocalized": {
+          "ja": "サンシャイン オリビオ店"
+        },
+        "hours": "Mo-Su 09:00-21:00",
+        "stageIndex": 7,
+        "kmFromStart": 205.3,
+        "offRouteMeters": 430,
+        "locality": "Tosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423732455",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4125449,
+          33.4934555
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tosa Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423732455",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Tosa",
+          "ja": "土佐郵便局",
+          "ja-Hira": "とさ ゆうびんきょく",
+          "pt": "Correio de Tosa"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 7,
+        "kmFromStart": 205.8,
+        "offRouteMeters": 750,
+        "locality": "Tosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1132434969",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4111871,
+          33.4946895
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/1132434969",
+        "stageIndex": 7,
+        "kmFromStart": 205.9,
+        "offRouteMeters": 820,
+        "locality": "Tosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way392134618",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4439302,
+          33.4544632
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "LAWSON",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/392134618",
+        "nameLocalized": {
+          "ja": "ローソン",
+          "ja-Hira": "ろーそん",
+          "ja-Latn": "Rōson",
+          "ko": "로손"
+        },
+        "hours": "24/7",
+        "stageIndex": 7,
+        "kmFromStart": 218.1,
+        "offRouteMeters": 380,
+        "locality": "Usacho-Usa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5481907730",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4418,
+          33.45147
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "宇佐ショピングセンター",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/5481907730",
+        "nameLocalized": {
+          "ja": "宇佐ショピングセンター"
+        },
+        "stageIndex": 7,
+        "kmFromStart": 218.5,
+        "offRouteMeters": 150,
+        "locality": "Usacho-Usa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way392134647",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4436261,
+          33.4509795
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/392134647",
+        "nameLocalized": {
+          "ja": "ローソン",
+          "ja-Hira": "ろーそん",
+          "ja-Latn": "Rōson",
+          "ko": "로손"
+        },
+        "hours": "24/7",
+        "stageIndex": 7,
+        "kmFromStart": 218.7,
+        "offRouteMeters": 230,
+        "locality": "Usacho-Usa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423733652",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4374068,
+          33.4443609
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Usa Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423733652",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Usa",
+          "ja": "宇佐郵便局",
+          "ja-Hira": "うさ ゆうびんきょく",
+          "pt": "Correio de Usa"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 7,
+        "kmFromStart": 219.4,
+        "offRouteMeters": 50,
+        "locality": "Usacho-Fukushima"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way733164027",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.4376327,
+          33.4437824
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/733164027",
+        "nameLocalized": {
+          "ja": "フアミリーマート"
+        },
+        "stageIndex": 7,
+        "kmFromStart": 219.4,
+        "offRouteMeters": 20,
+        "locality": "Usacho-Fukushima"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423740298",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.362392,
+          33.426742
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Uranouchi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423740298",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Uranouchi",
+          "ja": "浦ノ内郵便局",
+          "ja-Hira": "うらのうち ゆうびんきょく",
+          "pt": "Correio de Uranouchi"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 237.6,
+        "offRouteMeters": 200,
+        "locality": "Uranouchi-Higashibun"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way710069274",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2976815,
+          33.4084945
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "マルナカ須崎店",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/710069274",
+        "nameLocalized": {
+          "ja": "マルナカ須崎店"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 245.5,
+        "offRouteMeters": 130,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way712930767",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2961578,
+          33.4092182
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Sukiya",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "way/712930767",
+        "nameLocalized": {
+          "ja": "すき家"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 245.6,
+        "offRouteMeters": 280,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5568013724",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2954752,
+          33.4086295
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "7-Eleven",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/5568013724",
+        "stageIndex": 8,
+        "kmFromStart": 245.8,
+        "offRouteMeters": 270,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way709709738",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2916363,
+          33.4122433
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ドラッグストアmac須崎店",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "way/709709738",
+        "nameLocalized": {
+          "ja": "ドラッグストアmac須崎店"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 246,
+        "offRouteMeters": 740,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way710069301",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2948204,
+          33.4078065
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ディスカウントドラッグコスモス須崎店",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "way/710069301",
+        "nameLocalized": {
+          "ja": "ディスカウントドラッグコスモス須崎店"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 246,
+        "offRouteMeters": 180,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way710142356",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2929651,
+          33.4094028
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ツルハドラッグ須崎東店",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "way/710142356",
+        "nameLocalized": {
+          "ja": "ツルハドラッグ須崎東店"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 246,
+        "offRouteMeters": 400,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way723513473",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2925372,
+          33.4083323
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/723513473",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 246.1,
+        "offRouteMeters": 300,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way723513474",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2909968,
+          33.4126563
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/723513474",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 246.1,
+        "offRouteMeters": 800,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423744854",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2892805,
+          33.4115838
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Susaki Midorimachi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423744854",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Susaki Midorimachi",
+          "ja": "須崎緑町郵便局",
+          "ja-Hira": "すさき みどりまち ゆうびんきょく",
+          "pt": "Correio de Susaki Midorimachi"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 8,
+        "kmFromStart": 246.3,
+        "offRouteMeters": 720,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way710681741",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2904423,
+          33.4112538
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ベイクショップ モンブラン",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "way/710681741",
+        "nameLocalized": {
+          "ja": "ベイクショップ モンブラン"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 246.3,
+        "offRouteMeters": 660,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way712930748",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2900058,
+          33.4104875
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/712930748",
+        "nameLocalized": {
+          "ja": "ローソン",
+          "ko": "로손"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 246.3,
+        "offRouteMeters": 580,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way710681743",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2871238,
+          33.4078626
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "よどやドラッグ須崎店",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "way/710681743",
+        "nameLocalized": {
+          "ja": "よどやドラッグ須崎店"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 246.4,
+        "offRouteMeters": 430,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13419252122",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2855213,
+          33.4050518
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Dawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/13419252122",
+        "stageIndex": 8,
+        "kmFromStart": 247.1,
+        "offRouteMeters": 150,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423744834",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.285614,
+          33.405687
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Susaki Onogo Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423744834",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Susaki Onogo",
+          "ja": "須崎多ノ郷郵便局",
+          "ja-Hira": "すさき おおのごう ゆうびんきょく",
+          "pt": "Correio de Susaki Onogo"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 8,
+        "kmFromStart": 247.1,
+        "offRouteMeters": 220,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way712930774",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2863613,
+          33.4066774
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "土佐くろしお村 村営とさっ子広場",
+        "type": "supply",
+        "subtype": "greengrocer",
+        "source": "osm",
+        "osmId": "way/712930774",
+        "nameLocalized": {
+          "ja": "土佐くろしお村 村営とさっ子広場"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 247.1,
+        "offRouteMeters": 340,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10810988382",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2905699,
+          33.3906446
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/10810988382",
+        "stageIndex": 8,
+        "kmFromStart": 248.1,
+        "offRouteMeters": 940,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way715096693",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.283981,
+          33.3953016
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "佐野屋 須崎店",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/715096693",
+        "nameLocalized": {
+          "ja": "佐野屋 須崎店"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 248.1,
+        "offRouteMeters": 140,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13451924941",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2883326,
+          33.3905112
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Susaki Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/13451924941",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Susaki",
+          "ja": "須崎郵便局",
+          "ja-Hira": "すさき ゆうびんきょく",
+          "pt": "Correio de Susaki"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 8,
+        "kmFromStart": 248.2,
+        "offRouteMeters": 800,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way723513477",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2809454,
+          33.3948498
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/723513477",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 248.3,
+        "offRouteMeters": 20,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way814814237",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2827665,
+          33.3929728
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "豚太郎 須崎糺町店",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/814814237",
+        "nameLocalized": {
+          "ja": "豚太郎 須崎糺町店"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 248.3,
+        "offRouteMeters": 250,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way957888261",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2737732,
+          33.3877752
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/957888261",
+        "nameLocalized": {
+          "ja": "ローソン",
+          "ko": "로손"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 249.4,
+        "offRouteMeters": 30,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way731868664",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2724648,
+          33.3844932
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "魚菜食堂",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/731868664",
+        "nameLocalized": {
+          "ja": "魚菜食堂"
+        },
+        "stageIndex": 8,
+        "kmFromStart": 249.8,
+        "offRouteMeters": 50,
+        "locality": "Susaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1169243080",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2242635,
+          33.3348765
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tsuruha",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "way/1169243080",
+        "nameLocalized": {
+          "ja": "ツルハドラッグ"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 260,
+        "offRouteMeters": 140,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1067919598",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2234077,
+          33.3313332
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1067919598",
+        "nameLocalized": {
+          "ja": "ローソン"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 260.2,
+        "offRouteMeters": 360,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10873078537",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2297249,
+          33.3294622
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "植田商店",
+        "type": "supply",
+        "subtype": "greengrocer",
+        "source": "osm",
+        "osmId": "node/10873078537",
+        "nameLocalized": {
+          "ja": "植田商店"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 260.7,
+        "offRouteMeters": 130,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10873078628",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2305309,
+          33.3290083
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "浜岡惣菜店",
+        "type": "supply",
+        "subtype": "deli",
+        "source": "osm",
+        "osmId": "node/10873078628",
+        "nameLocalized": {
+          "ja": "浜岡惣菜店"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 260.7,
+        "offRouteMeters": 210,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10873078629",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.230477,
+          33.3289706
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "松澤青果店",
+        "type": "supply",
+        "subtype": "greengrocer",
+        "source": "osm",
+        "osmId": "node/10873078629",
+        "nameLocalized": {
+          "ja": "松澤青果店"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 260.7,
+        "offRouteMeters": 210,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10873078631",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2307248,
+          33.3290368
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "市場のめし屋 浜ちゃん",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/10873078631",
+        "nameLocalized": {
+          "ja": "市場のめし屋 浜ちゃん"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 260.7,
+        "offRouteMeters": 230,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10873078633",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2306982,
+          33.3291503
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "串焼きポン吉",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/10873078633",
+        "nameLocalized": {
+          "ja": "串焼きポン吉"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 260.7,
+        "offRouteMeters": 220,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node13447513616",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2278439,
+          33.3285523
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kure Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/13447513616",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Kurre",
+          "ja": "久礼郵便局",
+          "ja-Hira": "くれ ゆうびんきょく",
+          "pt": "Correio de Kure"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 9,
+        "kmFromStart": 260.8,
+        "offRouteMeters": 20,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1067919597",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2259561,
+          33.3289108
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/1067919597",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 260.8,
+        "offRouteMeters": 200,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1168530334",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.227469,
+          33.327999
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Marunaka",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/1168530334",
+        "nameLocalized": {
+          "ja": "マルナカ"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 260.8,
+        "offRouteMeters": 30,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1168530346",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2282,
+          33.3285463
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "くれ薬局",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "way/1168530346",
+        "nameLocalized": {
+          "ja": "くれ薬局"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 260.8,
+        "offRouteMeters": 10,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10810976850",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2350984,
+          33.3221648
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "道の駅",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/10810976850",
+        "nameLocalized": {
+          "ja": "道の駅;マルシェなかとさ"
+        },
+        "hours": "Mo-Su 09:00-17:00",
+        "stageIndex": 9,
+        "kmFromStart": 261,
+        "offRouteMeters": 860,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10867241294",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2354845,
+          33.3222361
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "岩本こむぎ店",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "node/10867241294",
+        "nameLocalized": {
+          "ja": "岩本こむぎ店"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 261,
+        "offRouteMeters": 890,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9437226482",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.2252748,
+          33.3246398
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/9437226482",
+        "stageIndex": 9,
+        "kmFromStart": 261.3,
+        "offRouteMeters": 10,
+        "locality": "Nakatosa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12900817776",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1718954,
+          33.2926125
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "自家製うどん　なかむらや",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/12900817776",
+        "nameLocalized": {
+          "ja": "自家製うどん　なかむらや"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 269.7,
+        "offRouteMeters": 150,
+        "locality": "Kageno"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423729906",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.161831,
+          33.2445
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Niida Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423729906",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Niida",
+          "ja": "仁井田郵便局",
+          "ja-Hira": "にいだ ゆうびんきょく",
+          "pt": "Correio de Niida"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 9,
+        "kmFromStart": 275.8,
+        "offRouteMeters": 20,
+        "locality": "Niida"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12900817770",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1524713,
+          33.2354541
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "食堂ヒラグシ",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/12900817770",
+        "nameLocalized": {
+          "ja": "食堂ヒラグシ"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 277.2,
+        "offRouteMeters": 10,
+        "locality": "Hiragushi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way548292576",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1509405,
+          33.2320115
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/548292576",
+        "nameLocalized": {
+          "ja": "ローソン",
+          "ko": "로손"
+        },
+        "hours": "24/7",
+        "stageIndex": 9,
+        "kmFromStart": 277.6,
+        "offRouteMeters": 30,
+        "locality": "Hiragushi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node708839638",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1492685,
+          33.2311025
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "レストラン風人",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/708839638",
+        "nameLocalized": {
+          "ja": "レストラン風人"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 277.7,
+        "offRouteMeters": 70,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1069167457",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1504814,
+          33.2310997
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Logger",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "way/1069167457",
+        "nameLocalized": {
+          "ja": "ロガー"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 277.7,
+        "offRouteMeters": 30,
+        "locality": "Hiragushi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way979575095",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1473102,
+          33.2295618
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "fast_food",
+        "source": "osm",
+        "osmId": "way/979575095",
+        "stageIndex": 9,
+        "kmFromStart": 278,
+        "offRouteMeters": 40,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way979575096",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1473106,
+          33.2296219
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/979575096",
+        "stageIndex": 9,
+        "kmFromStart": 278,
+        "offRouteMeters": 40,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12901241590",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1445044,
+          33.2250173
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/12901241590",
+        "stageIndex": 9,
+        "kmFromStart": 278.6,
+        "offRouteMeters": 30,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12190168942",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1387857,
+          33.2124012
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "deli",
+        "source": "osm",
+        "osmId": "node/12190168942",
+        "stageIndex": 9,
+        "kmFromStart": 280.2,
+        "offRouteMeters": 210,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12190166526",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1371441,
+          33.2122935
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/12190166526",
+        "stageIndex": 9,
+        "kmFromStart": 280.3,
+        "offRouteMeters": 90,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way1317150630",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1365414,
+          33.2128083
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "きんそうどう",
+        "type": "medical",
+        "subtype": "pharmacy",
+        "source": "osm",
+        "osmId": "way/1317150630",
+        "nameLocalized": {
+          "ja": "きんそうどう"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 280.3,
+        "offRouteMeters": 10,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way549188050",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1328567,
+          33.211557
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "サンシャイン しまんとハマヤ店",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/549188050",
+        "nameLocalized": {
+          "ja": "サンシャイン しまんとハマヤ店"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 280.6,
+        "offRouteMeters": 190,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way621468318",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.134811,
+          33.2104708
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "駒鳥",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/621468318",
+        "nameLocalized": {
+          "ja": "駒鳥"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 280.6,
+        "offRouteMeters": 30,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12901241592",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1345055,
+          33.2094101
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "タナベベーカリー",
+        "type": "supply",
+        "subtype": "bakery",
+        "source": "osm",
+        "osmId": "node/12901241592",
+        "nameLocalized": {
+          "ja": "タナベベーカリー"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 280.7,
+        "offRouteMeters": 10,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way733119049",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1269023,
+          33.2064623
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/733119049",
+        "nameLocalized": {
+          "ja": "ローソン"
+        },
+        "stageIndex": 9,
+        "kmFromStart": 280.9,
+        "offRouteMeters": 750,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423743035",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1358105,
+          33.2096213
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kubokawa Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423743035",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Kubokawa",
+          "ja": "窪川郵便局",
+          "ja-Hira": "くぼかわゆうびんきょく",
+          "pt": "Correio de Kubokawa"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 10,
+        "kmFromStart": 281.1,
+        "offRouteMeters": 70,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12190170117",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1399229,
+          33.2096129
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "サニーマートFCみやたエイト",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/12190170117",
+        "nameLocalized": {
+          "ja": "サニーマートFCみやたエイト"
+        },
+        "stageIndex": 10,
+        "kmFromStart": 281.4,
+        "offRouteMeters": 80,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node6907495685",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1401929,
+          33.2100996
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "満州軒",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/6907495685",
+        "nameLocalized": {
+          "ja": "満州軒"
+        },
+        "stageIndex": 10,
+        "kmFromStart": 281.4,
+        "offRouteMeters": 140,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11376111769",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1413005,
+          33.2077712
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "FamilyMart",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/11376111769",
+        "nameLocalized": {
+          "ja": "ファミリーマート"
+        },
+        "hours": "24/7",
+        "stageIndex": 10,
+        "kmFromStart": 281.7,
+        "offRouteMeters": 30,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way443222467",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1424569,
+          33.202174
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "way/443222467",
+        "stageIndex": 10,
+        "kmFromStart": 282.4,
+        "offRouteMeters": 20,
+        "locality": "Shimanto"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423743563",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1229058,
+          33.1335954
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kaina Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423743563",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Kaina",
+          "ja": "荷稲郵便局",
+          "ja-Hira": "かいな ゆうびんきょく",
+          "pt": "Correio de Kaina"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 10,
+        "kmFromStart": 291.7,
+        "offRouteMeters": 130,
+        "locality": "Kaina"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node5796338662",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1005411,
+          33.0886444
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ローソン",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/5796338662",
+        "nameLocalized": {
+          "ko": "로손",
+          "ja": "ローソン"
+        },
+        "stageIndex": 10,
+        "kmFromStart": 299.7,
+        "offRouteMeters": 60,
+        "locality": "Saga"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423730709",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.10501,
+          33.079497
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Saga Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423730709",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Saga",
+          "ja": "佐賀郵便局",
+          "ja-Hira": "さが ゆうびんきょく",
+          "pt": "Correio de Saga"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 10,
+        "kmFromStart": 301.1,
+        "offRouteMeters": 30,
+        "locality": "Saga"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10810968860",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.1071832,
+          33.0627394
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "water_source",
+        "subtype": "fountain",
+        "source": "osm",
+        "osmId": "node/10810968860",
+        "stageIndex": 10,
+        "kmFromStart": 303.2,
+        "offRouteMeters": 30,
+        "locality": "Shirahama"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12905484056",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0977077,
+          33.0546585
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "ニュー白浜",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/12905484056",
+        "nameLocalized": {
+          "ja": "ニュー白浜"
+        },
+        "stageIndex": 10,
+        "kmFromStart": 304.6,
+        "offRouteMeters": 10,
+        "locality": "Shirahama"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11377020569",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0932924,
+          33.0328505
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kakegawa Takoyaki",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/11377020569",
+        "nameLocalized": {
+          "ja": "掛川たこ焼き"
+        },
+        "hours": "Mo-Su 10:00-18:00",
+        "stageIndex": 10,
+        "kmFromStart": 307.3,
+        "offRouteMeters": 10,
+        "locality": "Nada"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423706944",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0563332,
+          33.0407501
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Kamikawaguchi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423706944",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Kamikawaguchi",
+          "ja": "上川口郵便局",
+          "ja-Hira": "かみかわぐち ゆうびんきょく",
+          "pt": "Correio de Kamikawaguchi"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 11,
+        "kmFromStart": 311.2,
+        "offRouteMeters": 20,
+        "locality": "Kamikawaguchi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423740314",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0328604,
+          33.0361221
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Ukibuchi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423740314",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Ukibuchi",
+          "ja": "浮鞭郵便局",
+          "ja-Hira": "うきぶち ゆうびんきょく",
+          "pt": "Correio de Ukibuchi"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 11,
+        "kmFromStart": 313.6,
+        "offRouteMeters": 10,
+        "locality": "Ukibuchi"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node7924393485",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0176163,
+          33.0333301
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/7924393485",
+        "nameLocalized": {
+          "ja": "ローソン"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 314.7,
+        "offRouteMeters": 490,
+        "locality": "Irino"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423733117",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.010925,
+          33.025812
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Ogata Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423733117",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Ógata",
+          "ja": "大方郵便局",
+          "ja-Hira": "おおがた ゆうびんきょく",
+          "pt": "Correio de Ogata"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 11,
+        "kmFromStart": 316.5,
+        "offRouteMeters": 500,
+        "locality": "Kuroshio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way297308705",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0109935,
+          33.0220622
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "喫茶サーフサイド",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/297308705",
+        "nameLocalized": {
+          "ja": "喫茶サーフサイド"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 316.6,
+        "offRouteMeters": 140,
+        "locality": "Kuroshio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way297308699",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0081491,
+          33.0239978
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Gyomu Supermarket",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/297308699",
+        "nameLocalized": {
+          "ja": "業務スーパー あるね屋大方店"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 316.7,
+        "offRouteMeters": 470,
+        "locality": "Kuroshio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way297308700",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0078659,
+          33.024088
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "カフェレスト　リアン",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/297308700",
+        "nameLocalized": {
+          "ja": "カフェレスト　リアン"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 316.7,
+        "offRouteMeters": 500,
+        "locality": "Kuroshio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way297178732",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0086697,
+          33.0196888
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "スーパーナカヤマ",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "way/297178732",
+        "nameLocalized": {
+          "ja": "スーパーナカヤマ"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 316.9,
+        "offRouteMeters": 120,
+        "locality": "Kuroshio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way297204242",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0064336,
+          33.0161645
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "来夢",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "way/297204242",
+        "nameLocalized": {
+          "ja": "来夢"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 317.4,
+        "offRouteMeters": 110,
+        "locality": "Kuroshio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423740772",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.005068,
+          32.996446
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tanoura Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423740772",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Tanoura",
+          "ja": "田野浦郵便局",
+          "ja-Hira": "たのうら ゆうびんきょく",
+          "pt": "Correio de Tanoura"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 11,
+        "kmFromStart": 320.3,
+        "offRouteMeters": 280,
+        "locality": "Kuroshio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1800676598",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.9752648,
+          32.9639728
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "スリーエフ中村竹島店",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/1800676598",
+        "nameLocalized": {
+          "ja": "スリーエフ中村竹島店"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 325.7,
+        "offRouteMeters": 60,
+        "locality": "Takeshima"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423707189",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.967174,
+          32.9614985
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Nakamura Yatsuka Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423707189",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Nakamura Yatsuka",
+          "ja": "中村八束郵便局",
+          "ja-Hira": "なかむら やつか ゆうびんきょく",
+          "pt": "Correio de Nakamura Yatsuka"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 11,
+        "kmFromStart": 326.7,
+        "offRouteMeters": 180,
+        "locality": "Sanzaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-way262658176",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.9690614,
+          32.9384772
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "大文字レスト喫茶",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "way/262658176",
+        "nameLocalized": {
+          "ja": "大文字レスト喫茶"
+        },
+        "stageIndex": 11,
+        "kmFromStart": 329.6,
+        "offRouteMeters": 20,
+        "locality": "Masaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10819497798",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.9350623,
+          32.9034346
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Luce Café and Dining",
+        "type": "food",
+        "subtype": "cafe",
+        "source": "osm",
+        "osmId": "node/10819497798",
+        "stageIndex": 11,
+        "kmFromStart": 335.1,
+        "offRouteMeters": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node10819498896",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.9522568,
+          32.8675767
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Lawson",
+        "type": "supply",
+        "subtype": "convenience_store",
+        "source": "osm",
+        "osmId": "node/10819498896",
+        "stageIndex": 11,
+        "kmFromStart": 340.1,
+        "offRouteMeters": 340,
+        "locality": "Kaikake"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423707009",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.951658,
+          32.867411
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Shimonokae Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423707009",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Shimonokae",
+          "ja": "下ノ加江郵便局",
+          "ja-Hira": "しものかえ ゆうびんきょく",
+          "pt": "Correio de Shimonokae"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 11,
+        "kmFromStart": 340.1,
+        "offRouteMeters": 290,
+        "locality": "Kaikake"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423730309",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.963934,
+          32.799629
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Iburi Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423730309",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Iburi",
+          "ja": "以布利郵便局",
+          "ja-Hira": "いぶり ゆうびんきょく",
+          "pt": "Correio de Iburi"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 12,
+        "kmFromStart": 350.4,
+        "offRouteMeters": 40,
+        "locality": "Tosashimizu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423732412",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.996794,
+          32.786137
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Tosashimizu Kubotsu Post office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423732412",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Tosashimizu Kubotsu",
+          "ja": "土佐清水窪津郵便局",
+          "ja-Hira": "とさしみず くぼつ ゆうびんきょく",
+          "pt": "Correio de Tosashimizu Kubotsu"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 12,
+        "kmFromStart": 355.3,
+        "offRouteMeters": 20,
+        "locality": "Tosashimizu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node9444928875",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.0068773,
+          32.7712577
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "vending_machine",
+        "source": "osm",
+        "osmId": "node/9444928875",
+        "stageIndex": 12,
+        "kmFromStart": 357.5,
+        "offRouteMeters": 0,
+        "locality": "Kubotsu"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423744368",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.01099,
+          32.725451
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Ashizurimisaki Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423744368",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Ashizurimisaki",
+          "ja": "足摺岬郵便局",
+          "ja-Hira": "あしずりみさき ゆうびんきょく",
+          "pt": "Correio de Ashizurimisaki"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 13,
+        "kmFromStart": 363.7,
+        "offRouteMeters": 710,
+        "locality": "Ashizurimisaki"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423706628",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.844755,
+          32.9088429
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Mihara Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423706628",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Mihara",
+          "ja": "三原郵便局",
+          "ja-Hira": "みはら ゆうびんきょく",
+          "pt": "Correio de Mihara"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 14,
+        "kmFromStart": 407,
+        "offRouteMeters": 210,
+        "locality": "Mihara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node11532181369",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.8448675,
+          32.9130178
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Yamabiko Cafe",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/11532181369",
+        "nameLocalized": {
+          "ja": "憩いの広場 やまびこカフェ"
+        },
+        "hours": "Mo-Sa 11:30-13:30",
+        "stageIndex": 14,
+        "kmFromStart": 407.4,
+        "offRouteMeters": 30,
+        "locality": "Mihara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node1423737311",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.795893,
+          32.951112
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Hirata Post Office",
+        "type": "money",
+        "subtype": "atm",
+        "source": "osm",
+        "osmId": "node/1423737311",
+        "nameLocalized": {
+          "es": "Oficina de Correos de Hirata",
+          "ja": "平田郵便局",
+          "ja-Hira": "ひらた ゆうびんきょく",
+          "pt": "Correio de Hirata"
+        },
+        "hours": "Mo-Fr 09:00-17:00",
+        "stageIndex": 14,
+        "kmFromStart": 415.5,
+        "offRouteMeters": 20,
+        "locality": "Hiratacho-Henai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node8506196246",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.7947121,
+          32.9579803
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "レストラン スワロー",
+        "type": "food",
+        "subtype": "restaurant",
+        "source": "osm",
+        "osmId": "node/8506196246",
+        "nameLocalized": {
+          "ja": "レストラン スワロー"
+        },
+        "stageIndex": 14,
+        "kmFromStart": 416.2,
+        "offRouteMeters": 220,
+        "locality": "Hiratacho-Henai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "service-node12913973600",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.7772,
+          32.9543083
+        ]
+      },
+      "properties": {
+        "routeId": "shikoku-88-tosa",
+        "name": "Unnamed",
+        "type": "supply",
+        "subtype": "supermarket",
+        "source": "osm",
+        "osmId": "node/12913973600",
+        "stageIndex": 14,
+        "kmFromStart": 417.6,
+        "offRouteMeters": 370,
+        "locality": "Hiratacho-Nakayama"
+      }
+    }
+  ]
+}

@@ -20,9 +20,10 @@
       "moments": 10,
       "momentsBeyondEnds": 8,
       "momentsWithText": 9,
-      "marks": 191,
+      "marks": 280,
       "marksTrimmed": 0,
       "dropped": [
+        "service-node3273766152 (\"Unnamed\") is 303 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node1539341763 (\"Gibeleta\") is 317 m from the line, beyond the 300 m limit"
       ]
     },
@@ -38,13 +39,15 @@
       "moments": 5,
       "momentsBeyondEnds": 3,
       "momentsWithText": 3,
-      "marks": 174,
+      "marks": 228,
       "marksTrimmed": 0,
       "dropped": [
+        "lodging-way168061912 (\"Hotel Luze Boutique\") is 304 m from the line, beyond the 300 m limit",
+        "service-node11187310748 (\"Unnamed\") is 303 m from the line, beyond the 300 m limit",
+        "service-node13427366866 (\"Unnamed\") is 301 m from the line, beyond the 300 m limit",
         "wp-osm-supply-node11054599750 (\"Unnamed\") is 311 m from the line, beyond the 300 m limit",
         "wp-osm-transport-node11465924901 (\"Anibarko Portua\") is 350 m from the line, beyond the 300 m limit",
-        "wp-osm-transport-node8345879055 (\"Igeldo Herria\") is 359 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node5912091927 (\"Unnamed\") is 356 m from the line, beyond the 300 m limit"
+        "wp-osm-transport-node8345879055 (\"Igeldo Herria\") is 359 m from the line, beyond the 300 m limit"
       ]
     },
     {
@@ -59,9 +62,13 @@
       "moments": 6,
       "momentsBeyondEnds": 4,
       "momentsWithText": 4,
-      "marks": 101,
+      "marks": 136,
       "marksTrimmed": 0,
-      "dropped": []
+      "dropped": [
+        "lodging-node451673946 (\"Zumardi pentsioa\") is 300 m from the line, beyond the 300 m limit",
+        "lodging-way44180337 (\"Hotel Talasoterapia Zelai\") is 304 m from the line, beyond the 300 m limit",
+        "lodging-way55968060 (\"Zelaieta Berri\") is 304 m from the line, beyond the 300 m limit"
+      ]
     },
     {
       "index": 3,
@@ -75,7 +82,7 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 2,
-      "marks": 14,
+      "marks": 24,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -91,9 +98,11 @@
       "moments": 6,
       "momentsBeyondEnds": 4,
       "momentsWithText": 4,
-      "marks": 60,
+      "marks": 76,
       "marksTrimmed": 0,
-      "dropped": []
+      "dropped": [
+        "service-node4268189536 (\"Unnamed\") is 302 m from the line, beyond the 300 m limit"
+      ]
     },
     {
       "index": 5,
@@ -107,7 +116,7 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 2,
-      "marks": 56,
+      "marks": 73,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -123,7 +132,7 @@
       "moments": 7,
       "momentsBeyondEnds": 5,
       "momentsWithText": 5,
-      "marks": 129,
+      "marks": 184,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -140,11 +149,16 @@
       "momentsBeyondEnds": 6,
       "momentsWithText": 6,
       "marks": 400,
-      "marksTrimmed": 70,
+      "marksTrimmed": 168,
       "dropped": [
-        "wp-osm-supply-node3754142177 (\"Unnamed\") is 303 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node13259903309 (\"Unnamed\") is 301 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node3749379668 (\"Unnamed\") is 310 m from the line, beyond the 300 m limit"
+        "service-node13246462745 (\"Unnamed\") is 300 m from the line, beyond the 300 m limit",
+        "service-node13259903309 (\"Unnamed\") is 301 m from the line, beyond the 300 m limit",
+        "service-node3661733295 (\"Unnamed\") is 301 m from the line, beyond the 300 m limit",
+        "service-node4756125584 (\"Unnamed\") is 306 m from the line, beyond the 300 m limit",
+        "service-node4888102933 (\"Unnamed\") is 302 m from the line, beyond the 300 m limit",
+        "service-node5079499047 (\"Unnamed\") is 304 m from the line, beyond the 300 m limit",
+        "service-node7117214259 (\"Unnamed\") is 302 m from the line, beyond the 300 m limit",
+        "wp-osm-supply-node3754142177 (\"Unnamed\") is 303 m from the line, beyond the 300 m limit"
       ]
     },
     {
@@ -159,11 +173,11 @@
       "moments": 9,
       "momentsBeyondEnds": 7,
       "momentsWithText": 8,
-      "marks": 112,
+      "marks": 143,
       "marksTrimmed": 0,
       "dropped": [
-        "wp-osm-food-node11491948377 (\"Izekoren Etxea\") is 381 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node4402733575 (\"Unnamed\") is 300 m from the line, beyond the 300 m limit"
+        "service-node4402733575 (\"Unnamed\") is 300 m from the line, beyond the 300 m limit",
+        "wp-osm-food-node11491948377 (\"Izekoren Etxea\") is 381 m from the line, beyond the 300 m limit"
       ]
     },
     {
@@ -178,7 +192,7 @@
       "moments": 6,
       "momentsBeyondEnds": 4,
       "momentsWithText": 5,
-      "marks": 77,
+      "marks": 93,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -194,11 +208,11 @@
       "moments": 8,
       "momentsBeyondEnds": 6,
       "momentsWithText": 7,
-      "marks": 119,
+      "marks": 148,
       "marksTrimmed": 0,
       "dropped": [
-        "wp-osm-medical-node13197476096 (\"Centro Médico de Reconocimiento Salvé\") is 305 m from the line, beyond the 300 m limit",
-        "wp-osm-water_source-node2502555509 (\"Unnamed\") is 300 m from the line, beyond the 300 m limit"
+        "service-node2502555509 (\"Unnamed\") is 300 m from the line, beyond the 300 m limit",
+        "wp-osm-medical-node13197476096 (\"Centro Médico de Reconocimiento Salvé\") is 305 m from the line, beyond the 300 m limit"
       ]
     },
     {
@@ -213,9 +227,10 @@
       "moments": 5,
       "momentsBeyondEnds": 3,
       "momentsWithText": 3,
-      "marks": 55,
+      "marks": 67,
       "marksTrimmed": 0,
       "dropped": [
+        "service-node9177549316 (\"Unnamed\") is 377 m from the line, beyond the 300 m limit",
         "wp-osm-food-node1387193859 (\"Bodegas Mazón\") is 339 m from the line, beyond the 300 m limit",
         "wp-osm-food-node6855069999 (\"A banda\") is 319 m from the line, beyond the 300 m limit",
         "wp-osm-sacred_site-node6855070006 (\"Capilla de Nuestra Señora de La Merced\") is 310 m from the line, beyond the 300 m limit",
@@ -237,9 +252,11 @@
       "moments": 17,
       "momentsBeyondEnds": 15,
       "momentsWithText": 15,
-      "marks": 201,
+      "marks": 239,
       "marksTrimmed": 0,
-      "dropped": []
+      "dropped": [
+        "lodging-node6617131201 (\"Santander Central Hostel\") is 301 m from the line, beyond the 300 m limit"
+      ]
     },
     {
       "index": 13,
@@ -253,11 +270,9 @@
       "moments": 17,
       "momentsBeyondEnds": 15,
       "momentsWithText": 15,
-      "marks": 47,
+      "marks": 82,
       "marksTrimmed": 0,
-      "dropped": [
-        "wp-osm-accommodation-node3674103053 (\"Hospedaje Milagros\") is 22 m from the section's walked line, 322.0 km along it, and stage 13 covers 322.6–345.2 km — its stageIndex names a stage that does not reach it, so the 562 m is to a different stretch of the same line"
-      ]
+      "dropped": []
     },
     {
       "index": 14,
@@ -271,7 +286,7 @@
       "moments": 13,
       "momentsBeyondEnds": 11,
       "momentsWithText": 11,
-      "marks": 59,
+      "marks": 76,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-sacred_site-node2316161380 (\"Iglesia de San Andrés\") is 361 m from the line, beyond the 300 m limit"
@@ -289,7 +304,7 @@
       "moments": 6,
       "momentsBeyondEnds": 4,
       "momentsWithText": 5,
-      "marks": 48,
+      "marks": 78,
       "marksTrimmed": 0,
       "dropped": [
         "wp-osm-supply-node14114591965 (\"Unnamed\") is 309 m from the line, beyond the 300 m limit"
@@ -307,9 +322,11 @@
       "moments": 10,
       "momentsBeyondEnds": 8,
       "momentsWithText": 8,
-      "marks": 65,
+      "marks": 96,
       "marksTrimmed": 0,
-      "dropped": []
+      "dropped": [
+        "lodging-node9975492512 (\"The Old Seaman\") is 303 m from the line, beyond the 300 m limit"
+      ]
     },
     {
       "index": 17,
@@ -323,7 +340,7 @@
       "moments": 7,
       "momentsBeyondEnds": 5,
       "momentsWithText": 5,
-      "marks": 57,
+      "marks": 71,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -339,7 +356,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 1,
-      "marks": 12,
+      "marks": 28,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -355,9 +372,13 @@
       "moments": 7,
       "momentsBeyondEnds": 5,
       "momentsWithText": 6,
-      "marks": 160,
+      "marks": 200,
       "marksTrimmed": 0,
-      "dropped": []
+      "dropped": [
+        "service-node11497844738 (\"Unnamed\") is 303 m from the line, beyond the 300 m limit",
+        "service-node11497844739 (\"Unnamed\") is 302 m from the line, beyond the 300 m limit",
+        "service-node3101668331 (\"Bebedero comun\") is 300 m from the line, beyond the 300 m limit"
+      ]
     },
     {
       "index": 20,
@@ -371,7 +392,7 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 1,
-      "marks": 158,
+      "marks": 192,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -387,7 +408,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 1,
-      "marks": 99,
+      "marks": 114,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -403,7 +424,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 1,
-      "marks": 15,
+      "marks": 27,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -419,7 +440,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 0,
-      "marks": 4,
+      "marks": 6,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -435,9 +456,11 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 2,
-      "marks": 23,
+      "marks": 39,
       "marksTrimmed": 0,
-      "dropped": []
+      "dropped": [
+        "service-node6841974885 (\"Unnamed\") is 1331 m from the line, beyond the 300 m limit"
+      ]
     },
     {
       "index": 25,
@@ -451,7 +474,7 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 2,
-      "marks": 48,
+      "marks": 60,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -467,7 +490,7 @@
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 3,
-      "marks": 41,
+      "marks": 57,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -483,9 +506,13 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 1,
-      "marks": 20,
+      "marks": 24,
       "marksTrimmed": 0,
-      "dropped": []
+      "dropped": [
+        "service-node12229368501 (\"Unnamed\") is 438 m from the line, beyond the 300 m limit",
+        "service-node1838992993 (\"Unnamed\") is 325 m from the line, beyond the 300 m limit",
+        "service-node7801934526 (\"Unnamed\") is 351 m from the line, beyond the 300 m limit"
+      ]
     },
     {
       "index": 28,
@@ -499,7 +526,7 @@
       "moments": 7,
       "momentsBeyondEnds": 5,
       "momentsWithText": 5,
-      "marks": 19,
+      "marks": 27,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -515,7 +542,7 @@
       "moments": 2,
       "momentsBeyondEnds": 0,
       "momentsWithText": 1,
-      "marks": 19,
+      "marks": 23,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -531,7 +558,7 @@
       "moments": 5,
       "momentsBeyondEnds": 3,
       "momentsWithText": 3,
-      "marks": 12,
+      "marks": 19,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -547,9 +574,12 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 1,
-      "marks": 14,
+      "marks": 19,
       "marksTrimmed": 0,
-      "dropped": []
+      "dropped": [
+        "service-node765292528 (\"Unnamed\") is 507 m from the line, beyond the 300 m limit",
+        "service-node7791984685 (\"Unnamed\") is 488 m from the line, beyond the 300 m limit"
+      ]
     },
     {
       "index": 32,
@@ -563,7 +593,7 @@
       "moments": 5,
       "momentsBeyondEnds": 3,
       "momentsWithText": 3,
-      "marks": 24,
+      "marks": 34,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -579,15 +609,18 @@
       "moments": 6,
       "momentsBeyondEnds": 4,
       "momentsWithText": 4,
-      "marks": 22,
+      "marks": 31,
       "marksTrimmed": 0,
       "dropped": [
-        "wp-osm-accommodation-node1437864450 (\"Albergue don Quijote\") is 305 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node3590651040 (\"Pensión del Peregrino\") is 515 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node764265901 (\"Casa Teodora\") is 379 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node7754920616 (\"La Casona de Nené\") is 329 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node817796887 (\"Albergue de Peregrinos de Arzúa\") is 522 m from the line, beyond the 300 m limit",
-        "wp-osm-accommodation-node9851571518 (\"Pensión Casa Elena\") is 583 m from the line, beyond the 300 m limit",
+        "lodging-node3519700992 (\"Albergue Turístico Arzúa\") is 371 m from the line, beyond the 300 m limit",
+        "lodging-node4944521823 (\"Casa Paula\") is 502 m from the line, beyond the 300 m limit",
+        "lodging-node5364555194 (\"Pensión Casa Blanca\") is 495 m from the line, beyond the 300 m limit",
+        "lodging-node5365671213 (\"Albergue Pensión Cima do Lugar\") is 379 m from the line, beyond the 300 m limit",
+        "lodging-node5365749149 (\"Albergue Cruce de Caminos\") is 386 m from the line, beyond the 300 m limit",
+        "lodging-node764265901 (\"Casa Teodora\") is 379 m from the line, beyond the 300 m limit",
+        "lodging-node7754920616 (\"La Casona de Nené\") is 329 m from the line, beyond the 300 m limit",
+        "lodging-node817796887 (\"Albergue de Peregrinos de Arzúa\") is 522 m from the line, beyond the 300 m limit",
+        "service-node7754533769 (\"Unnamed\") is 365 m from the line, beyond the 300 m limit",
         "wp-osm-food-node2750752781 (\"Os Casqueiros\") is 561 m from the line, beyond the 300 m limit",
         "wp-osm-food-node4944502228 (\"Il Fornaccio\") is 426 m from the line, beyond the 300 m limit",
         "wp-osm-food-node4944505531 (\"Café Teatro\") is 502 m from the line, beyond the 300 m limit",

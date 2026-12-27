@@ -1,0 +1,239 @@
+{
+  "places": {
+    "node/2417877410": {
+      "hide": true,
+      "note": "The municipal albergue again (way/383757927): same number of beds, rooms and web page"
+    },
+    "node/3370157817": {
+      "hide": true,
+      "note": "Hostal Maitena is in neither Navarra's tourism register (https://datosabiertos.navarra.es/es/dataset/alojamientos-inscritos-en-el-registro-de-turismo-de-navarra) nor the town hall's list (https://luzaide-valcarlos.net/es/turismo/servicios-turisticos-2/), and has no working site"
+    },
+    "way/383757927": {
+      "name": "Albergue Municipal de Valcarlos",
+      "set": {
+        "subtype": "hostel",
+        "host": "municipal",
+        "capacity": 24,
+        "rooms": 2,
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "contact": {
+          "phone": "+34685510435",
+          "url": "https://luzaide-valcarlos.net/es/turismo/albergue-municipal-valcarlos/"
+        },
+        "notice": "The door opens with a code, so call or write first. Bring a sleeping bag.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://luzaide-valcarlos.net/es/turismo/albergue-municipal-valcarlos/",
+        "https://www.compostelle.fr/hebergements-285/hebergements-a-lourdes/article/nouvel-article-no-6604"
+      ]
+    },
+    "way/383757908": {
+      "name": "Hostal Ardi Beltza",
+      "set": {
+        "subtype": "guesthouse",
+        "capacity": 35,
+        "contact": {
+          "phone": "+34623545201",
+          "url": "https://ardibeltza.eatbu.com/"
+        },
+        "notice": "We could not confirm that it opens in winter. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://ardibeltza.eatbu.com/?lang=es",
+        "https://datosabiertos.navarra.es/es/dataset/alojamientos-inscritos-en-el-registro-de-turismo-de-navarra"
+      ]
+    },
+    "node/10846158217": {
+      "name": "Apartamentos Mendiola",
+      "set": {
+        "subtype": "guesthouse",
+        "contact": {
+          "phone": "+34601541157",
+          "url": "https://turismomendiola.com/"
+        },
+        "notice": "We could not confirm that it opens in winter. Call before counting on it.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://turismomendiola.com/",
+        "https://luzaide-valcarlos.net/es/turismo/servicios-turisticos-2/"
+      ]
+    },
+    "node/3370085839": {
+      "name": "Clementenia",
+      "set": {
+        "subtype": "guesthouse",
+        "capacity": 10,
+        "rooms": 5,
+        "hours": "Mar-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "contact": {
+          "phone": "+33559495355",
+          "url": "https://clementenia.fr/"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://clementenia.fr/",
+        "https://www.tourisme64.com/hebergements/chambre-d-hotes/arneguy/HLOAQU064V5B1LGC-chambres-dhotes-clementenia/"
+      ]
+    }
+  },
+  "added": [
+    {
+      "id": "casa-etxezuria-valcarlos",
+      "name": "Casa Etxezuria",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -1.3014,
+        43.0932
+      ],
+      "note": "Position from the house number, within about 150 m",
+      "facts": {
+        "contact": {
+          "phone": "+34609436190",
+          "url": "https://www.etxezuria.com/casa-rural-etxezuria.html"
+        },
+        "locality": "Luzaide / Valcarlos",
+        "notice": "On the Saint-Jean pilgrim office's list for this winter. It has very few beds, so call first.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.etxezuria.com/casa-rural-etxezuria.html",
+        "https://www.compostelle.fr/hebergements-285/hebergements-dans-les-pyrenees-atlantiques/article/saint-jean-pied-de-port-centre-village-et-route-napoleon",
+        "https://luzaide-valcarlos.net/es/turismo/servicios-turisticos-2/"
+      ]
+    },
+    {
+      "id": "casa-rural-erlanio-valcarlos",
+      "name": "Casa Rural Erlanio",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -1.3015,
+        43.0931
+      ],
+      "note": "Position from the house number, within about 150 m",
+      "facts": {
+        "capacity": 5,
+        "contact": {
+          "phone": "+34669651266"
+        },
+        "locality": "Luzaide / Valcarlos",
+        "notice": "The Saint-Jean pilgrim office lists it as open this winter, and a guide says it closes from November to February. Call first.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.compostelle.fr/hebergements-285/hebergements-dans-les-pyrenees-atlantiques/article/saint-jean-pied-de-port-centre-village-et-route-napoleon",
+        "https://luzaide-valcarlos.net/es/turismo/servicios-turisticos-2/",
+        "https://datosabiertos.navarra.es/es/dataset/alojamientos-inscritos-en-el-registro-de-turismo-de-navarra"
+      ]
+    },
+    {
+      "id": "pension-etxeale-valcarlos",
+      "name": "Pensión Etxeale",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -1.30286,
+        43.09142
+      ],
+      "facts": {
+        "capacity": 12,
+        "rooms": 6,
+        "contact": {
+          "phone": "+34690842264",
+          "url": "https://etxeale.es/"
+        },
+        "locality": "Luzaide / Valcarlos",
+        "notice": "We could not confirm that it opens in winter. Call before counting on it. Rooms are for adults only.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://etxeale.es/",
+        "https://datosabiertos.navarra.es/es/dataset/alojamientos-inscritos-en-el-registro-de-turismo-de-navarra"
+      ]
+    },
+    {
+      "id": "maison-joangi-uhart-cize",
+      "name": "Maison Joangi",
+      "subtype": "guesthouse",
+      "coordinates": [
+        -1.24963,
+        43.1562
+      ],
+      "facts": {
+        "hours": "Jan-Dec",
+        "seasonalAvailability": {
+          "openMonths": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "contact": {
+          "phone": "+33559490585"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.tourisme64.com/hebergements/chambre-d-hotes/uhart-cize/HLOAQU064V58FGU5-sas-joangi/"
+      ]
+    }
+  ],
+  "stretches": [
+    {
+      "after": "pension-etxeale-valcarlos",
+      "checkedOn": "2026-12-27",
+      "note": "Nothing between Valcarlos and Roncesvalles but a whole house for eight at Gañecoleta, let by the weekend",
+      "sources": [
+        "https://www.etxezuria.com/casa-rural-manuelena.html",
+        "https://datosabiertos.navarra.es/es/dataset/alojamientos-inscritos-en-el-registro-de-turismo-de-navarra"
+      ]
+    }
+  ],
+  "localities": {
+    "Elizaldea": "Luzaide / Valcarlos",
+    "Bixkar": "Luzaide / Valcarlos",
+    "Pekotxeta": "Arnéguy",
+    "Gainekoleta": "Gañecoleta"
+  }
+}

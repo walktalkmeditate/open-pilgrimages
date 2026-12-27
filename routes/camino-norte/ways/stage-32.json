@@ -1600,13 +1600,13 @@
     },
     {
       "id": "wp-osm-sacred_site-node3188710463",
-      "frac": 0.007803331910914701,
+      "frac": 0.007803332,
       "kind": "waypoint",
       "label": "Calvario do Adro de Santiago de Baamonde",
       "icon": "building.columns",
       "at": {
-        "lat": 43.173663201146816,
-        "lon": -7.759641007805142
+        "lat": 43.173663201,
+        "lon": -7.759641008
       },
       "pin": {
         "lat": 43.1739438,
@@ -1617,13 +1617,13 @@
     },
     {
       "id": "wp-osm-sacred_site-node3273510580",
-      "frac": 0.08318866987180468,
+      "frac": 0.08318867,
       "kind": "waypoint",
       "label": "Cruceiro de San Alberte",
       "icon": "building.columns",
       "at": {
-        "lat": 43.17113191840067,
-        "lon": -7.794722935346353
+        "lat": 43.171131918,
+        "lon": -7.794722935
       },
       "pin": {
         "lat": 43.1712046,
@@ -1634,13 +1634,13 @@
     },
     {
       "id": "wp-osm-sacred_site-node719361931",
-      "frac": 0.998579127131309,
+      "frac": 0.998579127,
       "kind": "waypoint",
       "label": "Cruceiro da Vía Sacra",
       "icon": "building.columns",
       "at": {
-        "lat": 43.04022313074214,
-        "lon": -8.022654389160268
+        "lat": 43.040223131,
+        "lon": -8.022654389
       },
       "pin": {
         "lat": 43.0394839,
@@ -1667,6 +1667,17 @@
   ],
   "marks": [
     {
+      "id": "lodging-way378056952",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos de Baamonde",
+      "at": {
+        "lat": 43.174919,
+        "lon": -7.757353
+      },
+      "frac": 0.000693256,
+      "offLineMeters": 26.8
+    },
+    {
       "id": "wp-osm-supply-node1706508715",
       "kind": "supply",
       "name": "Autoservicio Onda",
@@ -1674,18 +1685,18 @@
         "lat": 43.174339,
         "lon": -7.756047
       },
-      "frac": 0.0015619509649702353,
+      "frac": 0.001561951,
       "offLineMeters": 92.2
     },
     {
-      "id": "wp-osm-accommodation-node10147245403",
+      "id": "lodging-node10147245403",
       "kind": "bed",
       "name": "A Casiña do Camiño | Baamonde",
       "at": {
         "lat": 43.174379,
         "lon": -7.757383
       },
-      "frac": 0.0021542226882640117,
+      "frac": 0.002154223,
       "offLineMeters": 13.6
     },
     {
@@ -1696,8 +1707,19 @@
         "lat": 43.17405,
         "lon": -7.756916
       },
-      "frac": 0.0027897802105752182,
+      "frac": 0.00278978,
       "offLineMeters": 32.5
+    },
+    {
+      "id": "lodging-node9864356002",
+      "kind": "bed",
+      "name": "Hostal KM. 101",
+      "at": {
+        "lat": 43.173919,
+        "lon": -7.757654
+      },
+      "frac": 0.003729621,
+      "offLineMeters": 8.1
     },
     {
       "id": "wp-osm-food-node1706486485",
@@ -1707,7 +1729,7 @@
         "lat": 43.173832,
         "lon": -7.759104
       },
-      "frac": 0.006641156830561316,
+      "frac": 0.006641157,
       "offLineMeters": 8.7
     },
     {
@@ -1718,8 +1740,19 @@
         "lat": 43.175362,
         "lon": -7.760344
       },
-      "frac": 0.008143534588870443,
+      "frac": 0.008143535,
       "offLineMeters": 196.8
+    },
+    {
+      "id": "lodging-way1287220154",
+      "kind": "bed",
+      "name": "La Ruta Esmeralda",
+      "at": {
+        "lat": 43.173181,
+        "lon": -7.765511
+      },
+      "frac": 0.019669533,
+      "offLineMeters": 53.5
     },
     {
       "id": "wp-osm-supply-node287011834",
@@ -1729,18 +1762,40 @@
         "lat": 43.172725,
         "lon": -7.766241
       },
-      "frac": 0.021388724564123968,
+      "frac": 0.021388725,
       "offLineMeters": 17.3
     },
     {
-      "id": "wp-osm-water_source-node7534116990",
+      "id": "service-node495659987",
+      "kind": "water",
+      "name": "Fonte da Fala",
+      "at": {
+        "lat": 43.171322,
+        "lon": -7.794515
+      },
+      "frac": 0.082536338,
+      "offLineMeters": 6.7
+    },
+    {
+      "id": "lodging-witericus-hospedaxe",
+      "kind": "bed",
+      "name": "Witericus Hospedaxe",
+      "at": {
+        "lat": 43.132607,
+        "lon": -7.825019
+      },
+      "frac": 0.231846499,
+      "offLineMeters": 198.5
+    },
+    {
+      "id": "service-node7534116990",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.124929,
         "lon": -7.815446
       },
-      "frac": 0.2783515789381906,
+      "frac": 0.278351579,
       "offLineMeters": 6.2
     },
     {
@@ -1751,41 +1806,52 @@
         "lat": 43.115903,
         "lon": -7.815639
       },
-      "frac": 0.3044150874042359,
+      "frac": 0.304415087,
       "offLineMeters": 6.9
     },
     {
-      "id": "wp-osm-accommodation-node3814718314",
+      "id": "lodging-node3814718314",
       "kind": "bed",
       "name": "Albergue A Lagoa",
       "at": {
-        "lat": 43.116887,
-        "lon": -7.823331
+        "lat": 43.116867,
+        "lon": -7.823317
       },
-      "frac": 0.32132155455874595,
-      "offLineMeters": 25
+      "frac": 0.321276516,
+      "offLineMeters": 26.8
     },
     {
-      "id": "wp-osm-accommodation-node495679296",
-      "kind": "bed",
-      "name": "Albergue de Peregrinos de Miraz",
-      "at": {
-        "lat": 43.113638,
-        "lon": -7.839949
-      },
-      "frac": 0.36804572392142676,
-      "offLineMeters": 84
-    },
-    {
-      "id": "wp-osm-water_source-node1811961908",
+      "id": "service-node1811961908",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.113716,
         "lon": -7.842479
       },
-      "frac": 0.371338745447443,
+      "frac": 0.371338745,
       "offLineMeters": 13.3
+    },
+    {
+      "id": "lodging-node495679296",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos de Miraz",
+      "at": {
+        "lat": 43.113772,
+        "lon": -7.842701
+      },
+      "frac": 0.371808195,
+      "offLineMeters": 16.2
+    },
+    {
+      "id": "lodging-way423226094",
+      "kind": "bed",
+      "name": "O Abrigo",
+      "at": {
+        "lat": 43.112715,
+        "lon": -7.84731
+      },
+      "frac": 0.381365787,
+      "offLineMeters": 48.5
     },
     {
       "id": "wp-osm-transport-node3814718390",
@@ -1795,7 +1861,7 @@
         "lat": 43.073578,
         "lon": -7.897397
       },
-      "frac": 0.5713498814518961,
+      "frac": 0.571349881,
       "offLineMeters": 10.6
     },
     {
@@ -1806,29 +1872,29 @@
         "lat": 43.069535,
         "lon": -7.90029
       },
-      "frac": 0.5865723282774328,
+      "frac": 0.586572328,
       "offLineMeters": 0.7
     },
     {
-      "id": "wp-osm-accommodation-node3814718321",
+      "id": "lodging-node3814718321",
       "kind": "bed",
       "name": "Casa Roxica",
       "at": {
         "lat": 43.066174,
         "lon": -7.911947
       },
-      "frac": 0.61991047772251,
+      "frac": 0.619910478,
       "offLineMeters": 42.5
     },
     {
-      "id": "wp-osm-accommodation-node6201643685",
+      "id": "lodging-node6201643685",
       "kind": "bed",
       "name": "Albergue de Peregrinos de A Cabana",
       "at": {
         "lat": 43.066352,
         "lon": -7.920469
       },
-      "frac": 0.6346755573192742,
+      "frac": 0.634675557,
       "offLineMeters": 180.9
     },
     {
@@ -1839,7 +1905,7 @@
         "lat": 43.065048,
         "lon": -7.919159
       },
-      "frac": 0.6348873935993687,
+      "frac": 0.634887394,
       "offLineMeters": 5.5
     },
     {
@@ -1850,7 +1916,7 @@
         "lat": 43.054421,
         "lon": -7.918285
       },
-      "frac": 0.6662191757959887,
+      "frac": 0.666219176,
       "offLineMeters": 2.4
     },
     {
@@ -1861,7 +1927,7 @@
         "lat": 43.038977,
         "lon": -7.911313
       },
-      "frac": 0.7192359633423615,
+      "frac": 0.719235963,
       "offLineMeters": 2.3
     },
     {
@@ -1872,7 +1938,7 @@
         "lat": 43.03777,
         "lon": -7.958025
       },
-      "frac": 0.8507637976811276,
+      "frac": 0.850763798,
       "offLineMeters": 8.9
     },
     {
@@ -1883,7 +1949,7 @@
         "lat": 43.037515,
         "lon": -7.963834
       },
-      "frac": 0.8628641865835799,
+      "frac": 0.862864187,
       "offLineMeters": 13
     },
     {
@@ -1894,7 +1960,7 @@
         "lat": 43.037576,
         "lon": -7.965439
       },
-      "frac": 0.8647343845827383,
+      "frac": 0.864734385,
       "offLineMeters": 96.5
     },
     {
@@ -1905,30 +1971,74 @@
         "lat": 43.036556,
         "lon": -7.9825
       },
-      "frac": 0.9134989353298926,
+      "frac": 0.913498935,
       "offLineMeters": 131.3
     },
     {
-      "id": "wp-osm-water_source-node3024472785",
+      "id": "service-node3024472785",
       "kind": "water",
       "name": "A Fonte Palomo",
       "at": {
         "lat": 43.039656,
         "lon": -8.021489
       },
-      "frac": 0.995682782356302,
+      "frac": 0.995682782,
       "offLineMeters": 7.6
     },
     {
-      "id": "wp-osm-accommodation-node3158593831",
+      "id": "lodging-node3158593831",
       "kind": "bed",
       "name": "Albergue de Peregrinos de Sobrado",
       "at": {
         "lat": 43.038898,
         "lon": -8.023202
       },
-      "frac": 0.9964266338841726,
+      "frac": 0.996426634,
       "offLineMeters": 152.4
+    },
+    {
+      "id": "lodging-node3024472778",
+      "kind": "bed",
+      "name": "Albergue Lecer",
+      "at": {
+        "lat": 43.041819,
+        "lon": -8.021902
+      },
+      "frac": 0.998347593,
+      "offLineMeters": 187.4
+    },
+    {
+      "id": "service-node3024472777",
+      "kind": "water",
+      "name": "Fonte do Peregrino",
+      "at": {
+        "lat": 43.040342,
+        "lon": -8.023038
+      },
+      "frac": 0.999417731,
+      "offLineMeters": 4
+    },
+    {
+      "id": "lodging-way1250875902",
+      "kind": "bed",
+      "name": "Pensión Vía Sacra",
+      "at": {
+        "lat": 43.040237,
+        "lon": -8.023294
+      },
+      "frac": 0.999834286,
+      "offLineMeters": 13.1
+    },
+    {
+      "id": "service-node14367439784",
+      "kind": "water",
+      "name": "Fonte da Angustia",
+      "at": {
+        "lat": 43.041627,
+        "lon": -8.025018
+      },
+      "frac": 1,
+      "offLineMeters": 196.3
     }
   ],
   "stage": {

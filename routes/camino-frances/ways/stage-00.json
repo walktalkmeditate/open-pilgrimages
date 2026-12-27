@@ -1140,7 +1140,29 @@
   ],
   "marks": [
     {
-      "id": "wp-osm-accommodation-node3398123563",
+      "id": "lodging-casa-camino-real-saint-jean",
+      "kind": "bed",
+      "name": "Casa Camino Real",
+      "at": {
+        "lat": 43.162944,
+        "lon": -1.236804
+      },
+      "frac": 0,
+      "offLineMeters": 75.7
+    },
+    {
+      "id": "lodging-esteban-etxea",
+      "kind": "bed",
+      "name": "Esteban Etxea",
+      "at": {
+        "lat": 43.163285,
+        "lon": -1.236121
+      },
+      "frac": 0,
+      "offLineMeters": 138.5
+    },
+    {
+      "id": "lodging-node3398123563",
       "kind": "bed",
       "name": "Hôtel des Pyrénées",
       "at": {
@@ -1151,7 +1173,7 @@
       "offLineMeters": 124.2
     },
     {
-      "id": "wp-osm-accommodation-node4507848851",
+      "id": "lodging-node4507848851",
       "kind": "bed",
       "name": "Central Hotel",
       "at": {
@@ -1162,7 +1184,7 @@
       "offLineMeters": 102.8
     },
     {
-      "id": "wp-osm-accommodation-node5209301918",
+      "id": "lodging-node5209301918",
       "kind": "bed",
       "name": "Villa Esponda",
       "at": {
@@ -1171,6 +1193,171 @@
       },
       "frac": 0,
       "offLineMeters": 216.4
+    },
+    {
+      "id": "lodging-node5209321421",
+      "kind": "bed",
+      "name": "Itzalpea",
+      "at": {
+        "lat": 43.163961,
+        "lon": -1.236774
+      },
+      "frac": 0,
+      "offLineMeters": 184
+    },
+    {
+      "id": "lodging-node5209321422",
+      "kind": "bed",
+      "name": "Sur le Chemin Au Chant du Coq",
+      "at": {
+        "lat": 43.163261,
+        "lon": -1.235946
+      },
+      "frac": 0,
+      "offLineMeters": 146.3
+    },
+    {
+      "id": "lodging-node5209321423",
+      "kind": "bed",
+      "name": "Beilari (formerly Esprit du Chemin)",
+      "at": {
+        "lat": 43.163298,
+        "lon": -1.235808
+      },
+      "frac": 0,
+      "offLineMeters": 157.2
+    },
+    {
+      "id": "lodging-node5209321425",
+      "kind": "bed",
+      "name": "Maison E. Bernat",
+      "at": {
+        "lat": 43.162947,
+        "lon": -1.236525
+      },
+      "frac": 0,
+      "offLineMeters": 88.7
+    },
+    {
+      "id": "lodging-node5209321428",
+      "kind": "bed",
+      "name": "Gîte Izaxulo",
+      "at": {
+        "lat": 43.163996,
+        "lon": -1.237185
+      },
+      "frac": 0,
+      "offLineMeters": 184.2
+    },
+    {
+      "id": "lodging-node5209321429",
+      "kind": "bed",
+      "name": "Maison Mâje",
+      "at": {
+        "lat": 43.163397,
+        "lon": -1.235955
+      },
+      "frac": 0,
+      "offLineMeters": 156.7
+    },
+    {
+      "id": "lodging-node5209321430",
+      "kind": "bed",
+      "name": "Auberge du Pèlerin",
+      "at": {
+        "lat": 43.163242,
+        "lon": -1.23627
+      },
+      "frac": 0,
+      "offLineMeters": 127.2
+    },
+    {
+      "id": "lodging-node5342868693",
+      "kind": "bed",
+      "name": "Gîte Le Lièvre et La Tortue",
+      "at": {
+        "lat": 43.163139,
+        "lon": -1.23618
+      },
+      "frac": 0,
+      "offLineMeters": 123.3
+    },
+    {
+      "id": "lodging-node7018788404",
+      "kind": "bed",
+      "name": "La vita è bella",
+      "at": {
+        "lat": 43.163734,
+        "lon": -1.23665
+      },
+      "frac": 0,
+      "offLineMeters": 162
+    },
+    {
+      "id": "lodging-node8725359368",
+      "kind": "bed",
+      "name": "Hostel 20 Ramuntcho",
+      "at": {
+        "lat": 43.163128,
+        "lon": -1.23653
+      },
+      "frac": 0,
+      "offLineMeters": 104.6
+    },
+    {
+      "id": "lodging-node9237756877",
+      "kind": "bed",
+      "name": "Refuge Municipal \"Ospitalia\"",
+      "at": {
+        "lat": 43.163724,
+        "lon": -1.234701
+      },
+      "frac": 0,
+      "offLineMeters": 256.7
+    },
+    {
+      "id": "lodging-node9237756878",
+      "kind": "bed",
+      "name": "Gîte Azkorria",
+      "at": {
+        "lat": 43.16354,
+        "lon": -1.235302
+      },
+      "frac": 0,
+      "offLineMeters": 205.8
+    },
+    {
+      "id": "lodging-node9237756879",
+      "kind": "bed",
+      "name": "Gîte de la Porte Saint-Jacques",
+      "at": {
+        "lat": 43.163699,
+        "lon": -1.234922
+      },
+      "frac": 0,
+      "offLineMeters": 240.9
+    },
+    {
+      "id": "service-node2131448815",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.163651,
+        "lon": -1.234619
+      },
+      "frac": 0,
+      "offLineMeters": 257.4
+    },
+    {
+      "id": "service-node2351129596",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.162526,
+        "lon": -1.237094
+      },
+      "frac": 0,
+      "offLineMeters": 23.6
     },
     {
       "id": "wp-osm-food-node3398130453",
@@ -1206,37 +1393,26 @@
       "offLineMeters": 144
     },
     {
-      "id": "wp-osm-water_source-node2131448815",
-      "kind": "water",
-      "name": "Unnamed",
-      "at": {
-        "lat": 43.163651,
-        "lon": -1.234619
-      },
-      "frac": 0,
-      "offLineMeters": 257.4
-    },
-    {
-      "id": "wp-osm-water_source-node2351129596",
-      "kind": "water",
-      "name": "Unnamed",
-      "at": {
-        "lat": 43.162526,
-        "lon": -1.237094
-      },
-      "frac": 0,
-      "offLineMeters": 23.6
-    },
-    {
-      "id": "wp-osm-accommodation-node3335642213",
+      "id": "lodging-node3335642213",
       "kind": "bed",
       "name": "Gîte Compostella",
       "at": {
         "lat": 43.163156,
         "lon": -1.240553
       },
-      "frac": 0.0009714014915304021,
+      "frac": 0.000971401,
       "offLineMeters": 283.2
+    },
+    {
+      "id": "lodging-node8725433723",
+      "kind": "bed",
+      "name": "Les Remparts",
+      "at": {
+        "lat": 43.162527,
+        "lon": -1.239343
+      },
+      "frac": 0.002039613,
+      "offLineMeters": 165.4
     },
     {
       "id": "wp-osm-food-node3351832510",
@@ -1246,8 +1422,19 @@
         "lat": 43.162297,
         "lon": -1.238639
       },
-      "frac": 0.0020779109596948215,
+      "frac": 0.002077911,
       "offLineMeters": 102.7
+    },
+    {
+      "id": "lodging-node8788595111",
+      "kind": "bed",
+      "name": "Bidean",
+      "at": {
+        "lat": 43.161869,
+        "lon": -1.237417
+      },
+      "frac": 0.002267686,
+      "offLineMeters": 7.1
     },
     {
       "id": "wp-osm-supply-node2131448816",
@@ -1257,19 +1444,41 @@
         "lat": 43.162465,
         "lon": -1.239544
       },
-      "frac": 0.0025757156441722044,
+      "frac": 0.002575716,
       "offLineMeters": 177.5
     },
     {
-      "id": "wp-osm-accommodation-node2417775370",
+      "id": "lodging-node2417775370",
       "kind": "bed",
       "name": "Gîte Le Chemin Vers L'Etoile",
       "at": {
         "lat": 43.161648,
         "lon": -1.237542
       },
-      "frac": 0.0033824586123891655,
+      "frac": 0.003382459,
       "offLineMeters": 7.5
+    },
+    {
+      "id": "lodging-way117421067",
+      "kind": "bed",
+      "name": "Camping Municipal Plaza Berri",
+      "at": {
+        "lat": 43.161095,
+        "lon": -1.235974
+      },
+      "frac": 0.00363957,
+      "offLineMeters": 148.6
+    },
+    {
+      "id": "service-node11089034234",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.161834,
+        "lon": -1.238972
+      },
+      "frac": 0.004510466,
+      "offLineMeters": 107.2
     },
     {
       "id": "wp-osm-supply-node2131448814",
@@ -1279,63 +1488,118 @@
         "lat": 43.161806,
         "lon": -1.238971
       },
-      "frac": 0.004627393650749644,
+      "frac": 0.004627394,
       "offLineMeters": 105.9
     },
     {
-      "id": "wp-osm-accommodation-node2417759212",
+      "id": "service-node6749392170",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.161769,
+        "lon": -1.239123
+      },
+      "frac": 0.004990138,
+      "offLineMeters": 115.6
+    },
+    {
+      "id": "lodging-node2417759212",
       "kind": "bed",
       "name": "Maison Kaserna",
       "at": {
         "lat": 43.160862,
         "lon": -1.238048
       },
-      "frac": 0.007429079913952685,
+      "frac": 0.00742908,
       "offLineMeters": 4.4
     },
     {
-      "id": "wp-osm-accommodation-node4507874008",
+      "id": "lodging-node4507874008",
       "kind": "bed",
       "name": "Zuharpeta",
       "at": {
         "lat": 43.16101,
         "lon": -1.238835
       },
-      "frac": 0.007858801904143134,
+      "frac": 0.007858802,
       "offLineMeters": 60.7
     },
     {
-      "id": "wp-osm-water_source-node4530847127",
+      "id": "service-node4530847127",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.160325,
         "lon": -1.238276
       },
-      "frac": 0.010040397429515607,
+      "frac": 0.010040397,
       "offLineMeters": 11
     },
     {
-      "id": "wp-osm-water_source-node8749819417",
+      "id": "service-node8749819417",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.159112,
         "lon": -1.238943
       },
-      "frac": 0.016193442178490208,
+      "frac": 0.016193442,
       "offLineMeters": 9.2
     },
     {
-      "id": "wp-osm-accommodation-node4566631677",
+      "id": "lodging-gite-zazpiak-bat",
+      "kind": "bed",
+      "name": "Gîte Zazpiak Bat",
+      "at": {
+        "lat": 43.157922,
+        "lon": -1.239551
+      },
+      "frac": 0.0223855,
+      "offLineMeters": 3.6
+    },
+    {
+      "id": "lodging-way1216797363",
+      "kind": "bed",
+      "name": "Villa Goxoki",
+      "at": {
+        "lat": 43.153193,
+        "lon": -1.241073
+      },
+      "frac": 0.045435067,
+      "offLineMeters": 62.2
+    },
+    {
+      "id": "lodging-node4566631677",
       "kind": "bed",
       "name": "Albergue La Coquille Napoleón",
       "at": {
         "lat": 43.150318,
         "lon": -1.242999
       },
-      "frac": 0.05974458055441707,
+      "frac": 0.059744581,
       "offLineMeters": 20.4
+    },
+    {
+      "id": "lodging-gite-antton",
+      "kind": "bed",
+      "name": "Gîte Antton",
+      "at": {
+        "lat": 43.1445,
+        "lon": -1.2397
+      },
+      "frac": 0.090083619,
+      "offLineMeters": 38.6
+    },
+    {
+      "id": "lodging-way82849250",
+      "kind": "bed",
+      "name": "Albergue Ferme Ithurburia",
+      "at": {
+        "lat": 43.12462,
+        "lon": -1.245187
+      },
+      "frac": 0.209670703,
+      "offLineMeters": 22.9
     },
     {
       "id": "wp-osm-food-node3360162062",
@@ -1345,30 +1609,41 @@
         "lat": 43.124383,
         "lon": -1.244803
       },
-      "frac": 0.21049312437082926,
+      "frac": 0.210493124,
       "offLineMeters": 12.9
     },
     {
-      "id": "wp-osm-water_source-node3891482999",
+      "id": "service-node3891482999",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.118052,
         "lon": -1.238957
       },
-      "frac": 0.2612512963058944,
+      "frac": 0.261251296,
       "offLineMeters": 2.4
     },
     {
-      "id": "wp-osm-accommodation-node2418174011",
+      "id": "lodging-node2418174011",
       "kind": "bed",
       "name": "Gite Kayola",
       "at": {
         "lat": 43.117824,
         "lon": -1.238143
       },
-      "frac": 0.2637266756093403,
+      "frac": 0.263726676,
       "offLineMeters": 22.8
+    },
+    {
+      "id": "service-node7725247379",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.10888,
+        "lon": -1.239154
+      },
+      "frac": 0.307230822,
+      "offLineMeters": 3
     },
     {
       "id": "wp-osm-supply-node1896341444",
@@ -1378,44 +1653,110 @@
         "lat": 43.10884,
         "lon": -1.239167
       },
-      "frac": 0.30742373820762164,
+      "frac": 0.307423738,
       "offLineMeters": 3
     },
     {
-      "id": "wp-osm-accommodation-node9572026791",
+      "id": "lodging-node3337547778",
+      "kind": "bed",
+      "name": "Le Refuge Orisson",
+      "at": {
+        "lat": 43.108778,
+        "lon": -1.239261
+      },
+      "frac": 0.307777883,
+      "offLineMeters": 9
+    },
+    {
+      "id": "lodging-node9572026791",
       "kind": "bed",
       "name": "Auberge Borda",
       "at": {
         "lat": 43.101402,
         "lon": -1.238859
       },
-      "frac": 0.3474726160970818,
+      "frac": 0.347472616,
       "offLineMeters": 91.7
     },
     {
-      "id": "wp-osm-water_source-node7725253918",
+      "id": "service-node14056129201",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.10124,
+        "lon": -1.238931
+      },
+      "frac": 0.348259326,
+      "offLineMeters": 88.6
+    },
+    {
+      "id": "service-node7725253918",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.046897,
         "lon": -1.264726
       },
-      "frac": 0.6775027619381236,
+      "frac": 0.677502762,
       "offLineMeters": 3.9
     },
     {
-      "id": "wp-osm-water_source-node5037450453",
+      "id": "service-node1627397126",
+      "kind": "water",
+      "name": "Roland's fountain",
+      "at": {
+        "lat": 43.046881,
+        "lon": -1.264689
+      },
+      "frac": 0.677620926,
+      "offLineMeters": 5.9
+    },
+    {
+      "id": "service-node5037450453",
       "kind": "water",
       "name": "Unnamed",
       "at": {
         "lat": 43.034713,
         "lon": -1.293294
       },
-      "frac": 0.8001864211829558,
+      "frac": 0.800186421,
       "offLineMeters": 128.5
     },
     {
-      "id": "wp-osm-accommodation-node4289488213",
+      "id": "service-node535186152",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 43.008006,
+        "lon": -1.319305
+      },
+      "frac": 0.998016405,
+      "offLineMeters": 100.1
+    },
+    {
+      "id": "lodging-node535186143",
+      "kind": "bed",
+      "name": "La Posada de Roncesvalles",
+      "at": {
+        "lat": 43.008349,
+        "lon": -1.319428
+      },
+      "frac": 0.999419042,
+      "offLineMeters": 79.2
+    },
+    {
+      "id": "lodging-node1896340970",
+      "kind": "bed",
+      "name": "Albergue de Peregrinos de Roncesvalles",
+      "at": {
+        "lat": 43.010385,
+        "lon": -1.319281
+      },
+      "frac": 1,
+      "offLineMeters": 162.3
+    },
+    {
+      "id": "lodging-node4289488213",
       "kind": "bed",
       "name": "Casa de los Beneficiados",
       "at": {
@@ -1424,6 +1765,39 @@
       },
       "frac": 1,
       "offLineMeters": 151.4
+    },
+    {
+      "id": "lodging-node535186428",
+      "kind": "bed",
+      "name": "Hotel Roncesvalles",
+      "at": {
+        "lat": 43.009984,
+        "lon": -1.319912
+      },
+      "frac": 1,
+      "offLineMeters": 141.7
+    },
+    {
+      "id": "lodging-way42798234",
+      "kind": "bed",
+      "name": "Casa Sabina",
+      "at": {
+        "lat": 43.009382,
+        "lon": -1.320693
+      },
+      "frac": 1,
+      "offLineMeters": 154.4
+    },
+    {
+      "id": "service-node959121600",
+      "kind": "water",
+      "name": "Andre Mariaren iturria",
+      "at": {
+        "lat": 43.008459,
+        "lon": -1.32144
+      },
+      "frac": 1,
+      "offLineMeters": 214.8
     },
     {
       "id": "wp-osm-supply-node535186424",
@@ -1446,7 +1820,7 @@
     "narrative": "The Pyrenees crossing is the hardest day and it is the first day. This is not an accident. The route breaks you open before you have built up defenses. The climb strips away everything you thought you needed — the extra weight in your pack, the pace you imagined you'd keep, the version of yourself you planned to be. Many pilgrims arrive in Roncesvalles having cried for reasons they cannot articulate.",
     "closing": "What did you carry up that mountain that you did not need?",
     "warnings": [
-      "The Napoleon Route closes in severe weather (typically Nov 1 - Mar 31). Check conditions at the SJPP pilgrim office before departing.",
+      "The Napoléon route is closed every year from November 1 to March 31, whatever the weather, and Navarra charges for a rescue from it then. Walk by Valcarlos in those months. At any other time, ask at the pilgrim office in Saint-Jean before you leave.",
       "This is the hardest day and it is the first day. Many pilgrims underestimate the Pyrenees crossing."
     ],
     "distanceKm": 24.2,

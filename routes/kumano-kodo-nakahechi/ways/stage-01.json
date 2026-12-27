@@ -623,13 +623,13 @@
     },
     {
       "id": "wp-daimon-oji",
-      "frac": 0.2096539748869105,
+      "frac": 0.209653975,
       "kind": "waypoint",
       "label": "Daimon-oji",
       "icon": "building.columns",
       "at": {
-        "lat": 33.797283410316325,
-        "lon": 135.547227309408
+        "lat": 33.79728341,
+        "lon": 135.547227309
       },
       "pin": {
         "lat": 33.797,
@@ -643,13 +643,13 @@
     },
     {
       "id": "wp-jujyo-oji",
-      "frac": 0.3750799805890188,
+      "frac": 0.375079981,
       "kind": "waypoint",
       "label": "Jujyo-oji",
       "icon": "building.columns",
       "at": {
-        "lat": 33.800963228723894,
-        "lon": 135.5600215830197
+        "lat": 33.800963229,
+        "lon": 135.560021583
       },
       "pin": {
         "lat": 33.801,
@@ -663,13 +663,13 @@
     },
     {
       "id": "wp-oosakamoto-oji",
-      "frac": 0.7700219546054947,
+      "frac": 0.770021955,
       "kind": "waypoint",
       "label": "Oosakamoto-oji",
       "icon": "building.columns",
       "at": {
-        "lat": 33.81449646308086,
-        "lon": 135.5885314317055
+        "lat": 33.814496463,
+        "lon": 135.588531432
       },
       "pin": {
         "lat": 33.814,
@@ -730,8 +730,52 @@
         "lat": 33.795038,
         "lon": 135.530467
       },
-      "frac": 0.012243950834544295,
+      "frac": 0.012243951,
       "offLineMeters": 15.4
+    },
+    {
+      "id": "lodging-minshuku-takahara-kameya",
+      "kind": "bed",
+      "name": "Minshuku Takahara Kameya",
+      "at": {
+        "lat": 33.795458,
+        "lon": 135.531208
+      },
+      "frac": 0.022858555,
+      "offLineMeters": 40.6
+    },
+    {
+      "id": "lodging-suzushiro-takahara",
+      "kind": "bed",
+      "name": "Suzushiro",
+      "at": {
+        "lat": 33.796569,
+        "lon": 135.531208
+      },
+      "frac": 0.022858555,
+      "offLineMeters": 161
+    },
+    {
+      "id": "lodging-kiri-no-sato-takahara",
+      "kind": "bed",
+      "name": "Kiri-no-Sato Takahara",
+      "at": {
+        "lat": 33.795736,
+        "lon": 135.532042
+      },
+      "frac": 0.028280011,
+      "offLineMeters": 75.2
+    },
+    {
+      "id": "lodging-keyaki-takahara",
+      "kind": "bed",
+      "name": "Guesthouse Keyaki",
+      "at": {
+        "lat": 33.795181,
+        "lon": 135.533153
+      },
+      "frac": 0.041310504,
+      "offLineMeters": 9.1
     },
     {
       "id": "wp-osm-supply-node3207115281",
@@ -741,7 +785,7 @@
         "lat": 33.799989,
         "lon": 135.559129
       },
-      "frac": 0.3590684562185082,
+      "frac": 0.359068456,
       "offLineMeters": 6.3
     },
     {
@@ -752,41 +796,107 @@
         "lat": 33.81212,
         "lon": 135.59501
       },
-      "frac": 0.8489031377285576,
+      "frac": 0.848903138,
       "offLineMeters": 41.6
     },
     {
-      "id": "wp-osm-accommodation-node11809392249",
+      "id": "lodging-node11809392249",
       "kind": "bed",
       "name": "Kodo-no-Yado Kakidaira",
       "at": {
         "lat": 33.810235,
         "lon": 135.605762
       },
-      "frac": 0.9438425392141719,
+      "frac": 0.943842539,
       "offLineMeters": 295.2
     },
     {
-      "id": "wp-osm-accommodation-node11810297548",
+      "id": "lodging-node11810297548",
       "kind": "bed",
       "name": "Cherry Garden",
       "at": {
         "lat": 33.813936,
         "lon": 135.603945
       },
-      "frac": 0.9810142195439986,
+      "frac": 0.98101422,
       "offLineMeters": 12
     },
     {
-      "id": "wp-osm-accommodation-node11810297553",
+      "id": "lodging-node11810297553",
       "kind": "bed",
       "name": "SORA Chikatsuyu",
       "at": {
         "lat": 33.8166,
         "lon": 135.603576
       },
-      "frac": 0.9846978896348936,
+      "frac": 0.98469789,
       "offLineMeters": 286.4
+    },
+    {
+      "id": "lodging-way1271816629",
+      "kind": "bed",
+      "name": "Happiness Chikatsuyu",
+      "at": {
+        "lat": 33.816063,
+        "lon": 135.604014
+      },
+      "frac": 0.985241927,
+      "offLineMeters": 220.6
+    },
+    {
+      "id": "lodging-kumano-kodo-yado-g-chikatsuyu",
+      "kind": "bed",
+      "name": "Kumano Kodo Yado G Chikatsuyu",
+      "at": {
+        "lat": 33.814374,
+        "lon": 135.608664
+      },
+      "frac": 1,
+      "offLineMeters": 268.6
+    },
+    {
+      "id": "lodging-node12381162101",
+      "kind": "bed",
+      "name": "Minshuku Wago",
+      "at": {
+        "lat": 33.814329,
+        "lon": 135.606487
+      },
+      "frac": 1,
+      "offLineMeters": 67.7
+    },
+    {
+      "id": "lodging-nonagase-guest-house",
+      "kind": "bed",
+      "name": "Nonagase Guest House",
+      "at": {
+        "lat": 33.814641,
+        "lon": 135.607009
+      },
+      "frac": 1,
+      "offLineMeters": 123.1
+    },
+    {
+      "id": "lodging-way706603276",
+      "kind": "bed",
+      "name": "Minshuku Chikatsuyu",
+      "at": {
+        "lat": 33.816809,
+        "lon": 135.605802
+      },
+      "frac": 1,
+      "offLineMeters": 283.9
+    },
+    {
+      "id": "service-node14324731530",
+      "kind": "water",
+      "name": "Unnamed",
+      "at": {
+        "lat": 33.813038,
+        "lon": 135.607094
+      },
+      "frac": 1,
+      "offLineMeters": 183.1
     }
   ],
   "stage": {
