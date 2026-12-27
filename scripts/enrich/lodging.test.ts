@@ -209,6 +209,10 @@ test("a place OSM marks as closed, abandoned or disused is not listed", () => {
   for (const tags of shut) assert.equal(toLodging(element(tags), "test-route"), null, JSON.stringify(tags));
 });
 
+test("an open emergency shelter is not a place to stay", () => {
+  assert.equal(toLodging(element({ tourism: "wilderness_hut" }), "test-route"), null);
+});
+
 test("a plain mobile number is a phone", () => {
   assert.deepEqual(lodging({ mobile: "+34 609 658 158" }).properties.contact, { phone: "+34609658158" });
 });
