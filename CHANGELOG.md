@@ -6,6 +6,30 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [1.17.0] — 2026-12-27
+
+How far to the next water, and a road over the Pyrenees for the winter.
+
+### Added
+
+- **`services.geojson`** on every route with a bed list: 23,433 taps, cafés, shops, pharmacies, public health centers and cash points, measured on the same line as the beds. `npm run build-services` writes it from OpenStreetMap. Nobody has checked it on foot.
+- **The winter road:** `camino-frances/variants/valcarlos`, from Saint-Jean-Pied-de-Port to Roncesvalles through Valcarlos, with its line, stage text, 44 places to stay and services. From November 1 to March 31 it is the only way.
+- **`money`**, a waypoint type for cash, and `hasCash` on a Japanese shop whose machine takes foreign cards.
+
+### Fixed
+
+- **Factual corrections: 47 taps are gone** from `waypoints.geojson`. OpenStreetMap marks them as undrinkable, private, removed or out of order, and the app was reading some of them aloud as water ahead.
+- **Factual corrections: stage 1 of the Francés.** The high route is closed every year from November 1 to March 31, not "typically", and the road by Valcarlos measures 23.5 km, not 28.
+- **Factual corrections: the albergue in Roncesvalles** opens all year. It was listed as March to October. In winter it moves to a smaller building with 34 beds.
+
+### Changed
+
+- **The app's stage packages** draw every checked bed within 300 m of the path and the beds of the town where the day ends: 2,215, up from 786. Water comes from the list of safe taps: 1,950, up from 1,267. Over the app's limit of 400 marks a stage, hotels and cafés go before water, medicine and hostels. Only the day into Bilbao reaches it.
+- Fractions in the packages are written to nine decimals, so every computer writes the same bytes.
+- A variant inherits the hand-checked lodging facts of its parent.
+- `waypoints.geojson` holds 11,733 waypoints on the parent routes, down from 11,776. Only water changed.
+- The catalog's release pin is `v1.17.0`.
+
 ## [1.16.2] — 2026-12-27
 
 Every hostel checked again, and the app no longer draws a bed at a closed door.
@@ -1277,6 +1301,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.17.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.16.2...v1.17.0
 [1.16.2]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.16.1...v1.16.2
 [1.16.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.16.0...v1.16.1
 [1.16.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.15.2...v1.16.0
