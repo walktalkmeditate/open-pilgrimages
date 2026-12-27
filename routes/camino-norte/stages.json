@@ -124,21 +124,24 @@
       "terrainTypes": ["mountain", "forest", "dirt", "paved"],
       "terrainNotes": {
         "en": "The Norte turns inland for a full day of Basque mountain country. Climbs over several small passes through pine and eucalyptus forest, passes the 11th-century hermitage of Calvario at Arnoate and the pilgrim village of Olatz. No large towns en route — carry food and water. The day ends at Markina-Xemein, a small Basque valley town."
-        },
+      },
+      "warnings": [
+        { "en": "After Izarbide, about 5 km from Deba, there is no bed for the next 18 km, until Markina-Xemein." }
+      ],
       "accommodationDensity": "low",
       "waterSources": 3,
       "services": { "atm": true, "pharmacy": true, "grocery": true, "restaurant": true },
       "interior": {
         "theme": { "en": "Inland" },
         "narrative": {
-          "en": "Today the sea leaves you. The route turns inland and climbs into Basque farmland and mountain forest — the interior of Gipuzkoa and Bizkaia that most coastal visitors never see. Small farms with wooden balconies, cattle grazing on impossibly steep pasture, the crack of a falling chestnut in October. You will not see another pilgrim for hours. The village of Olatz is the pilgrim's oasis — two houses, a fountain, and a small albergue. By afternoon you drop into Markina-Xemein, the historical heart of the Basque pelota tradition and home to the Convento de la Merced where pilgrims still stay. The first day without the sea is harder to walk than the coastal days."
+          "en": "Today the sea leaves you. The route turns inland and climbs into Basque farmland and mountain forest — the interior of Gipuzkoa and Bizkaia that most coastal visitors never see. Small farms with wooden balconies, cattle grazing on impossibly steep pasture, the crack of a falling chestnut in October. You will not see another pilgrim for hours. The village of Olatz is the pilgrim's oasis — two houses, a fountain, and a tavern that is not always open. By afternoon you drop into Markina-Xemein, the historical heart of the Basque pelota tradition and home to a Carmelite convent where pilgrims still stay. The first day without the sea is harder to walk than the coastal days."
         },
         "commonExperiences": [
           { "en": "Climbing above the tree line and seeing Basque mountain farms with painted wooden balconies" },
           { "en": "The hermitage at Calvario — small, old, locked" },
           { "en": "Olatz and its fountain — the only water on the stage" },
           { "en": "First day without seeing the Atlantic — disorienting" },
-          { "en": "The Convento de la Merced in Markina — pilgrim albergue inside a 16th-century convent" }
+          { "en": "The Carmelite convent in Markina, where volunteers run the pilgrim albergue" }
         ],
         "reflection": {
           "en": "You left the coast for a day. Did you miss it, or was the silence of the forest a gift?"
@@ -984,21 +987,24 @@
       "difficulty": "moderate",
       "terrainTypes": ["forest", "dirt", "paved", "mountain"],
       "terrainNotes": {
-        "en": "Leaves Ribadeo inland through Vilela and Villamartín Pequeño, then turns south through Barreiros countryside to the small hamlet of Gondán. Moderate climbs and descents on country lanes and forest tracks. Gondán has a pilgrim albergue (converted old school, ~30 beds) and a merendero area."
+        "en": "Leaves Ribadeo inland through Vilela and Villamartín Pequeño, then turns south through Barreiros countryside to the small hamlet of Gondán. Moderate climbs and descents on country lanes and forest tracks. The pilgrim albergues at Gondán and San Xusto have been closed for years, so there is nowhere to sleep at the end of this day."
       },
+      "warnings": [
+        { "en": "There is no bed in Gondán: its albergue and the one at San Xusto are closed. Stop 2.5 km earlier at Vilamartín Grande, where one small guesthouse takes bookings, or go on 7 km to Vilanova de Lourenzá, which has several places." }
+      ],
       "accommodationDensity": "low",
       "waterSources": 3,
       "services": { "atm": false, "pharmacy": false, "grocery": true, "restaurant": true },
       "interior": {
         "theme": { "en": "Inland at last" },
         "narrative": {
-          "en": "The Camino turns inland for the rest of the journey. After 26 days of the Cantabrian coast, the sea is now behind you for good. The Galician interior is different from the coast — smaller villages, Celtic hórreos (wooden granaries on stone stilts, distinctive from Asturian ones), oak and chestnut forests, and the Galician language everywhere. You walk through Vilela and small Barreiros hamlets, climb a low ridge, and drop into Gondán in the late afternoon. The albergue is quiet, set beside a merendero and a small chapel dedicated to the Virgen del Pilar. A bar ~500 m away stamps credentials. The evening is the quietest of the whole Camino so far."
+          "en": "The Camino turns inland for the rest of the journey. After 26 days of the Cantabrian coast, the sea is now behind you for good. The Galician interior is different from the coast — smaller villages, Celtic hórreos (wooden granaries on stone stilts, distinctive from Asturian ones), oak and chestnut forests, and the Galician language everywhere. You walk through Vilela and small Barreiros hamlets, climb a low ridge, and drop into Gondán in the late afternoon. The old albergue, now closed, stands beside a merendero and a small chapel dedicated to the Virgen del Pilar. A bar ~500 m away stamps credentials. The evening is the quietest of the whole Camino so far."
         },
         "commonExperiences": [
           { "en": "First Galician hórreos — wooden granaries on stone stilts, different from Asturian ones" },
           { "en": "The shift in landscape from Cantabrian coast to inland Galicia" },
           { "en": "Galician spoken around you for the first time — a different sound from Spanish or Asturian" },
-          { "en": "The quiet of Gondán at the albergue" }
+          { "en": "The quiet of Gondán, with its albergue shut" }
         ],
         "reflection": {
           "en": "The sea is gone. What fills the space that the sound of the sea used to fill?"

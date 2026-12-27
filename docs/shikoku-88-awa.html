@@ -106,7 +106,7 @@
       </table>
     </div>
     <p>A day ends at a temple whenever one falls between 25 and 30 km along the walked line; where none does, it ends at the nearest named accommodation or town waypoint on the line instead, and a day that comes within 30 km of the section's own end anchor ends there whatever its length. Three of Awa's five days end at a temple and two at a lodging. Every distance is the length of <code>route.main.geojson</code> between that day's own two anchors, and every anchor carries a note in <code>stages.json</code> saying which arm of the rule chose it; the whole rule, its tie-breaks and the readings it refuses are written out in <code>metadata.json</code>'s provenance.</p>
-    <p>Stage 4 runs 52.9 km, the longest day in this section, and it is long because of an absence rather than a distance: OpenStreetMap records no named accommodation and no town on the walked line between Ido-ji and where the day ends, so the fallback had nowhere nearer to stop. The stage carries that as a warning in <code>stages.json</code>. No maximum refuses a day that long, because refusing would leave the stretch with no day-end at all.</p>
+    <p>Stage 4 runs 52.9 km, the longest day in this section, and it is long because of an absence rather than a distance: when the days were cut, the route's waypoints held no named accommodation and no town between Ido-ji and where the day ends, so the fallback had nowhere nearer to stop. There are places to stay on the way: <code>lodging.geojson</code> lists them, and the stage's warning in <code>stages.json</code> says where to split the day. No maximum refuses a day that long, because refusing would leave the stretch with no day-end at all.</p>
     <p>The hours are derived, not reported. Each is Naismith&#39;s rule read at two paces and rounded to whole hours &mdash; five kilometres an hour plus 600 m of ascent at the fast end, 3.5 km/h plus 500 m at the slow &mdash; with no roughness factor, because this dataset holds no walking times for the henro trail to fit one against. Read a window as what a day&#39;s distance and climbing cost rather than as a day anyone walks in one go: stage 4&#39;s 12&ndash;17 hours is what 52.9 km and 1,140 m of ascent come to, and is the same absence the warning describes. <code>metadata.json</code>&#39;s <code>hoursNote</code> gives the rule and what it was checked against.</p>
 
     <h2>Interior Journey</h2>
@@ -145,7 +145,7 @@
         <blockquote class="stage-reflection">
           <p>A day with everything on it but a bed — is it long because the way is, or because of where the map let it end?</p>
         </blockquote>
-        <p><strong>Warning:</strong> 52.9 km, the longest of Awa's five days. OpenStreetMap records no named accommodation or town on the walked line between Ido-ji and this day's end, so the rule had nowhere nearer to stop. Carry water and food for the whole distance, or break the day at a place off the line.</p>
+        <p><strong>Warning:</strong> 52.9 km, the longest of Awa's five days. That is too far for most people in one day, so split it: there are places to stay in Tokushima, in Komatsushima, at Tatsue-ji (Temple 19) and in Katsuura.</p>
       </div>
     </details>
     <details class="stage-interior">
