@@ -49,6 +49,7 @@ test("a national phone number gets its country's code when the route has one cou
   const phone = (countries: string[], number: string) =>
     toLodging(element({ phone: number }), "test-route", countries)?.properties.contact?.phone;
   assert.equal(phone(["JP"], "088-689-0012"), "+81886890012");
+  assert.equal(phone(["JP"], "090-1234-5678"), "+819012345678");
   assert.equal(phone(["ES"], "942 86 01 52"), "+34942860152");
   assert.equal(phone(["NO"], "61 26 46 50"), "+4761264650");
   assert.equal(phone(["PT", "ES"], "258 821 482"), undefined);
@@ -60,6 +61,15 @@ test("a Japanese toll-free number is left out, since it cannot be dialed from ab
 
 test("a number that is the wrong length for its country is left out", () => {
   assert.equal(toLodging(element({ phone: "942 86 01" }), "test-route", ["ES"])?.properties.contact, undefined);
+});
+
+test("an international number that is the wrong length for its country gives way to the next one", () => {
+  const phone = (tags: Record<string, string>) => lodging(tags).properties.contact?.phone;
+  assert.equal(phone({ phone: "+34 663 644 95", "contact:mobile": "+34 600904703" }), "+34600904703");
+  assert.equal(phone({ phone: "+35196436366" }), undefined);
+  assert.equal(phone({ phone: "+81 88 689 0012" }), "+81886890012");
+  assert.equal(phone({ phone: "+81 90 1234 5678" }), "+819012345678");
+  assert.equal(phone({ phone: "+33 5 59 37 28 21" }), "+33559372821");
 });
 
 test("contact details carry the first phone and the website, and never an email", () => {

@@ -214,18 +214,26 @@ const NATIONAL_NUMBERS: Record<string, { code: string; pattern: RegExp }> = {
   ES: { code: "+34", pattern: /^[6-9]\d{8}$/ },
   PT: { code: "+351", pattern: /^[29]\d{8}$/ },
   NO: { code: "+47", pattern: /^[2-9]\d{7}$/ },
-  JP: { code: "+81", pattern: /^0(?!120|800)\d{8,9}$/ },
+  JP: { code: "+81", pattern: /^0(?!120|800)(?:[5789]0\d{8}|[1-9]\d{8})$/ },
 };
 
-/** Without a country code a number is only readable where the route stays in one country. */
+function internationalNumber(phone: string, countries: string[]): string | undefined {
+  // Without a country code a number is only readable where the route stays in one country.
+  const national = countries.length === 1 ? NATIONAL_NUMBERS[countries[0]] : undefined;
+  if (national?.pattern.test(phone)) return national.code + phone.replace(/^0/, "");
+  if (!/^\+\d{8,15}$/.test(phone)) return undefined;
+  const known = Object.values(NATIONAL_NUMBERS).find(({ code }) => phone.startsWith(code));
+  if (!known) return phone;
+  const local = (known.code === "+81" ? "0" : "") + phone.slice(known.code.length);
+  return known.pattern.test(local) ? phone : undefined;
+}
+
 function phoneOf(tags: Record<string, string>, countries: string[]): string | undefined {
   const listed = [tags["contact:phone"], tags.phone, tags["contact:mobile"], tags.mobile].filter(Boolean).join(";");
-  const national = countries.length === 1 ? NATIONAL_NUMBERS[countries[0]] : undefined;
   return listed
     .split(/[;,/]/)
-    .map((phone) => phone.replace(/\(0\)|[^\d+]/g, ""))
-    .map((phone) => (national?.pattern.test(phone) ? national.code + phone.replace(/^0/, "") : phone))
-    .find((phone) => /^\+\d{8,15}$/.test(phone) && !/^\+81(120|800)/.test(phone));
+    .map((phone) => internationalNumber(phone.replace(/\(0\)|[^\d+]/g, ""), countries))
+    .find(Boolean);
 }
 
 function websiteOf(tags: Record<string, string>): string | undefined {
