@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [1.15.1] — 2026-12-26
+
+An emergency shelter is no longer listed as a place to stay.
+
+### Fixed
+
+- **Factual corrections: Izandorre is a shelter, not lodging.** The hut near the Lepoeder pass on the Camino Francés is unstaffed and has no beds. Listing it split the 16 km between Auberge Borda and Roncesvalles into two shorter gaps. `lodging.geojson` loses that one entry and is otherwise unchanged, at 1,194 places.
+- **Pipeline: `build-lodging` no longer asks for `tourism=wilderness_hut`.** Staffed mountain huts are still listed.
+
+### Changed
+
+- The catalog's release pin is `v1.15.1`.
+
 ## [1.15.0] — 2026-12-26
 
 The Camino Francés now lists every place to stay we could find along the route: 1,195, with prices that carry a date and their sources.
@@ -1178,6 +1191,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.15.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.15.0...v1.15.1
 [1.15.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.14.0...v1.15.0
 [1.14.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.13.1...v1.14.0
 [1.13.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.13.0...v1.13.1
