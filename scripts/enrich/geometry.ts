@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, existsSync } from "fs";
 import { join } from "path";
 import { queryOverpass, buildRelationGeomQuery, type OsmRelation } from "./osm.js";
 import { haversineKm, type Coord } from "./geo-utils.js";
+import { collectionText } from "../data-text.js";
 
 const ROOT = join(import.meta.dirname, "../..");
 
@@ -145,7 +146,7 @@ async function main() {
   }
 
   const geojson = { type: "FeatureCollection", features };
-  writeFileSync(routePath, JSON.stringify(geojson, null, 2) + "\n");
+  writeFileSync(routePath, collectionText(geojson));
 
   const newCount = features.reduce(
     (sum: number, f: any) => sum + (f.geometry?.coordinates?.length ?? 0), 0);

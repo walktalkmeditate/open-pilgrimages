@@ -11,6 +11,7 @@ import {
 import { walkedLine, lineLengthMeters, haversineMeters } from "../ways/geo.js";
 import { MOMENT_TYPES } from "../ways/moments.js";
 import { resolveInvokedPath } from "../cli.js";
+import { collectionText } from "../data-text.js";
 
 const ROOT = join(import.meta.dirname, "../..");
 /**
@@ -465,7 +466,7 @@ async function main() {
   allWaypoints.sort((a: any, b: any) =>
     (a.properties.kmFromStart ?? 0) - (b.properties.kmFromStart ?? 0));
 
-  writeFileSync(wpPath, JSON.stringify({ type: "FeatureCollection", features: allWaypoints }, null, 2) + "\n");
+  writeFileSync(wpPath, collectionText({ type: "FeatureCollection", features: allWaypoints }));
 
   console.log(`\nResults:`);
   console.log(`  Curated waypoints preserved: ${curated.length}`);

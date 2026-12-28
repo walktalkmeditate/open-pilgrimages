@@ -8,6 +8,7 @@ import {
   readCurated, readWalk, SAME_PLACE_METERS, sectionBoxes, sectionsFor, type Box, type OsmElement, type Settlement,
 } from "./lodging.js";
 import { extractNameLocalized, queryOverpass } from "./osm.js";
+import { collectionText } from "../data-text.js";
 
 /** Nobody detours half a kilometer for a tap, and one that far off would hide a dry stretch. */
 const BESIDE_THE_PATH_METERS = 300;
@@ -250,14 +251,14 @@ async function main() {
   const added = existsSync(join(routeDir, "services.curated.json")) ? addedServices(read("services.curated.json"), routeId) : [];
   const services = listServices(elements, readableTowns(settlements, readCurated(routeDir)), line, stages, routeId, overview.countries, added);
 
-  writeFileSync(join(routeDir, "services.geojson"), JSON.stringify({ type: "FeatureCollection", features: services }, null, 2) + "\n");
+  writeFileSync(join(routeDir, "services.geojson"), collectionText({ type: "FeatureCollection", features: services }));
   if (existsSync(join(routeDir, "waypoints.geojson"))) {
     const waypoints = read("waypoints.geojson") as { features: Waypoint[] };
     const features = dropUnsafeWater(waypoints.features, elements, line, overview.countries);
     for (const { properties } of waypoints.features.filter((waypoint) => !features.includes(waypoint))) {
       console.log(`  ${properties.osmId} left the waypoints: OSM no longer calls it safe drinking water`);
     }
-    writeFileSync(join(routeDir, "waypoints.geojson"), JSON.stringify({ ...waypoints, features }, null, 2) + "\n");
+    writeFileSync(join(routeDir, "waypoints.geojson"), collectionText({ ...waypoints, features }));
   }
   const count = (type: string) => services.filter(({ properties }) => properties.type === type).length;
   console.log(
