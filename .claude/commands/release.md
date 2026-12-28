@@ -239,6 +239,29 @@ git push origin main
 git push origin v$VERSION
 ```
 
+## Phase 9b: Ask for every file once
+
+Do this before anything points at the new tag. Phase 13 is what makes the
+catalog name it, and from that moment the app downloads from it.
+
+jsDelivr fetches a file from GitHub the first time anyone asks for it, and now
+and then that first fetch fails. It then answers 403 for a minute. In 1.18.0 it
+did so for five of the 208 files the Pilgrim app downloads, and a walker
+downloading the Francés in that minute would have been told it failed. Once
+served, a file is kept for good. So the first to ask is us:
+
+```bash
+npm run warm-cdn
+```
+
+It must end with every file served. It waits a minute and asks again for the
+ones that were refused, so it can take a few minutes. If a file is still
+missing at the end, run it again before you go on.
+
+Keep the repository under 50 MB (`scripts/data-text.test.ts` fails first). Past
+that, jsDelivr loses its second way of getting a file, and refuses missing files
+with a 403 where the website expects a 404.
+
 ## Phase 10: Create the GitHub Release
 
 Use `gh release create` with `--latest` to mark this as the latest release. Use the CHANGELOG entry as the body, formatted for GitHub Markdown. Include sections for ✨ Added, 🐛 Fixed, 🔄 Changed, 📊 Stats, and 📦 CDN.
@@ -305,6 +328,8 @@ If the description has drifted, restore it with `gh repo edit walktalkmeditate/o
 
 ## Phase 13: Purge jsDelivr cache
 
+Only after Phase 9b has served every file.
+
 No longer optional: Phase 14 depends on it. jsDelivr caches by ref, and `@main`
 is the ref the catalog is read from, so until it is purged Phase 14 can fail on
 `@main` URLs that are actually fine — just still serving the previous release
@@ -320,26 +345,6 @@ jsDelivr re-resolve `@main` to the new commit for every other path too. If
 Phase 14 still reports a stale-looking failure on some other URL afterward,
 purge that specific URL the same way (swap `cdn.jsdelivr.net` for
 `purge.jsdelivr.net`, keep the path) and re-run it.
-
-## Phase 13b: Ask for every file once
-
-jsDelivr fetches a file from GitHub the first time anyone asks for it, and now
-and then that first fetch fails. It then answers 403 for a minute. In 1.18.0 it
-did so for five of the 208 files the Pilgrim app downloads, and a walker
-downloading the Francés in that minute would have been told it failed. Once
-served, a file is kept for good. So the first to ask is us:
-
-```bash
-npm run warm-cdn
-```
-
-It must end with every file served. It waits a minute and asks again for the
-ones that were refused, so it can take a few minutes. If a file is still
-missing at the end, run it again before you tell anyone about the release.
-
-Keep the repository under 50 MB (`scripts/data-text.test.ts` fails first). Past
-that, jsDelivr loses its second way of getting a file, and refuses missing files
-with a 403 where the website expects a 404.
 
 ## Phase 14: Verify every CDN link resolves
 
@@ -384,7 +389,7 @@ Summarize:
   cache made it a promise this project could not keep, and the app reads
   `@main` instead.
 - **Never skip Phase 13 (purge) or Phase 14 (`npm run check-cdn`)** — this is the pair that would have caught the v1.5.0 GPX-link regression (every CDN link the site references 404ing because `v1` hadn't advanced yet); a release isn't done until Phase 14 is green
-- **Never skip Phase 13b (`npm run warm-cdn`)**: it is what keeps a walker from being the first to ask for a file
+- **Never skip Phase 9b (`npm run warm-cdn`)**: it is what keeps a walker from being the first to ask for a file
 - **`check-cdn` is deliberately not part of CI** (`.github/workflows/validate.yml` never runs it) — CI stays offline and deterministic, so this phase is the only place it runs
 - **Never use `--no-verify`** to bypass commit hooks
 - **If anything fails partway through**, do not "retry" from the beginning. Diagnose, fix, and resume from the failed phase. Tags can be deleted with `git tag -d v$VERSION && git push origin :refs/tags/v$VERSION` if a tag was created prematurely.
