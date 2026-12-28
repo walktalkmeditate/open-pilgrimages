@@ -223,15 +223,15 @@
       "start": { "name": { "en": "Lezama" }, "coordinates": [-2.832, 43.276, 68] },
       "end": { "name": { "en": "Bilbao", "eu": "Bilbo" }, "coordinates": [-2.924, 43.257, 19] },
       "distanceKm": 11.0,
-      "elevationGainMeters": 280,
-      "elevationLossMeters": 330,
+      "elevationGainMeters": 330,
+      "elevationLossMeters": 370,
       "highPointMeters": 360,
       "lowPointMeters": 10,
       "estimatedHours": { "min": 2, "max": 3 },
       "difficulty": "easy",
       "terrainTypes": ["urban", "paved", "forest"],
       "terrainNotes": {
-        "en": "The short entry day into Bilbao. Descends from Lezama through suburban forest to the Mount Avril viewpoint, then drops via stairs into the Casco Viejo old town. Most pilgrims use the afternoon for the Guggenheim or the old town."
+        "en": "The short entry day into Bilbao. Climbs from Lezama through suburban forest to the Mount Avril viewpoint, with the highest ground at about 360 m, then drops via stairs into the Casco Viejo old town. Most pilgrims use the afternoon for the Guggenheim or the old town."
       },
       "accommodationDensity": "high",
       "waterSources": 5,
@@ -831,7 +831,7 @@
         "name": { "en": "Cadavedo" },
         "coordinates": [-6.386, 43.548, 45],
         "offLineMeters": 1247,
-        "note": "OpenStreetMap place node/108478808 (place=hamlet, name=\"Cadavéu\", name:es=\"Cadavedo\") sits 1,354 m off the walked line — 107 m further than this coordinate — so moving the anchor to the node would make it worse, not better. Cadavedo sits about 1.3 km north of where the OSM main relation runs through Valdés; that gap is the trail's route, not a drift to correct."
+        "note": "OpenStreetMap place node/108478808 (place=hamlet, name=\"Cadavéu\", name:es=\"Cadavedo\") sits 1,354 m off the walked line — 107 m further than this coordinate — so moving the anchor to the node would make it worse, not better. Cadavedo sits about 1.3 km north of where the OSM main relation runs through Valdés; that gap is the trail's route, not a drift to correct. The line passes there at about 135 m, and the climbs and descents of the stages on both sides are measured to that point, not down to the village."
       },
       "distanceKm": 18.5,
       "elevationGainMeters": 650,
@@ -846,7 +846,10 @@
       },
       "warnings": [
         {
-          "en": "At the marker 1.4 km out of Soto de Luiña, 'Ballota' straight on is the coast road and 'Camino' to the left is the mountain. Take the mountain only in clear weather, with food and water for the whole day. In fog it is easy to lose the path on the open tops, and in some years it is overgrown."
+          "en": "The line on this stage goes over an empty mountain, the Sierra de Las Palancas. Nearly everyone walks the coast road instead. At the marker 1.4 km out of Soto de Luiña, 'Ballota' straight on is the coast and 'Camino' to the left is the mountain."
+        },
+        {
+          "en": "Take the mountain road to Cadavedo only in clear weather, with food and water for the whole day. In fog it is easy to lose the path on the open tops, and in some years it is overgrown."
         }
       ],
       "accommodationDensity": "low",
@@ -875,7 +878,7 @@
         "name": { "en": "Cadavedo" },
         "coordinates": [-6.386, 43.548, 45],
         "offLineMeters": 1247,
-        "note": "OpenStreetMap place node/108478808 (place=hamlet, name=\"Cadavéu\", name:es=\"Cadavedo\") sits 1,354 m off the walked line — 107 m further than this coordinate — so moving the anchor to the node would make it worse, not better. Cadavedo sits about 1.3 km north of where the OSM main relation runs through Valdés; that gap is the trail's route, not a drift to correct."
+        "note": "OpenStreetMap place node/108478808 (place=hamlet, name=\"Cadavéu\", name:es=\"Cadavedo\") sits 1,354 m off the walked line — 107 m further than this coordinate — so moving the anchor to the node would make it worse, not better. Cadavedo sits about 1.3 km north of where the OSM main relation runs through Valdés; that gap is the trail's route, not a drift to correct. The line passes there at about 135 m, and the climbs and descents of the stages on both sides are measured to that point, not down to the village."
       },
       "end": { "name": { "en": "Luarca" }, "coordinates": [-6.536, 43.542, 10] },
       "distanceKm": 15.3,

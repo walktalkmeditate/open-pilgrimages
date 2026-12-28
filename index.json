@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "release": "v1.18.0",
-  "generatedAt": "2026-12-28T01:40:23.342Z",
+  "generatedAt": "2026-12-28T01:48:35.121Z",
   "pilgrimages": [
     {
       "id": "camino-de-santiago",
@@ -191,7 +191,7 @@
       "pilgrimage": "camino-de-santiago",
       "ways": {
         "stageCount": 34,
-        "bytes": 1519129,
+        "bytes": 1519276,
         "placesPerStage": 4.1,
         "sparse": false
       }
@@ -327,7 +327,7 @@
       "pilgrimage": "kumano-kodo",
       "ways": {
         "stageCount": 4,
-        "bytes": 72073,
+        "bytes": 72075,
         "placesPerStage": 2.5,
         "sparse": false
       }
@@ -437,7 +437,7 @@
       "pilgrimage": "st-olav-ways",
       "ways": {
         "stageCount": 24,
-        "bytes": 722150,
+        "bytes": 722312,
         "placesPerStage": 1.8,
         "sparse": false
       }

@@ -28,7 +28,7 @@ const NAME_MAX = 120;
 const THEME_MAX = 80;
 const NARRATIVE_MAX = 2000;
 const CLOSING_MAX = 400;
-const WARNING_MAX = 300;
+export const WARNING_MAX = 300;
 
 /**
  * A stage with no estimated range still needs a clock, because
