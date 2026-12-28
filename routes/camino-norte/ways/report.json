@@ -4,8 +4,8 @@
   "generatedAt": "2026-04-10T00:00:00Z",
   "walkedLine": {
     "source": "route.main.geojson",
-    "points": 36812,
-    "lengthKm": 799.935
+    "points": 37014,
+    "lengthKm": 800.135
   },
   "stages": [
     {
@@ -116,7 +116,7 @@
       "moments": 3,
       "momentsBeyondEnds": 1,
       "momentsWithText": 2,
-      "marks": 73,
+      "marks": 72,
       "marksTrimmed": 0,
       "dropped": []
     },
@@ -431,36 +431,34 @@
     {
       "index": 23,
       "name": "Soto de Luiña to Cadavedo",
-      "sliceKm": 19.406,
+      "sliceKm": 19.396,
       "distanceKm": 18.5,
-      "ratio": 1.049,
+      "ratio": 1.0484,
       "passedGate": true,
       "boundaryMode": "snap",
-      "routePoints": 178,
-      "moments": 2,
-      "momentsBeyondEnds": 0,
-      "momentsWithText": 0,
-      "marks": 6,
+      "routePoints": 243,
+      "moments": 3,
+      "momentsBeyondEnds": 1,
+      "momentsWithText": 1,
+      "marks": 39,
       "marksTrimmed": 0,
       "dropped": []
     },
     {
       "index": 24,
       "name": "Cadavedo to Luarca",
-      "sliceKm": 15.693,
+      "sliceKm": 15.822,
       "distanceKm": 15.3,
-      "ratio": 1.0257,
+      "ratio": 1.0341,
       "passedGate": true,
       "boundaryMode": "snap",
-      "routePoints": 155,
+      "routePoints": 153,
       "moments": 4,
       "momentsBeyondEnds": 2,
       "momentsWithText": 2,
-      "marks": 39,
+      "marks": 43,
       "marksTrimmed": 0,
-      "dropped": [
-        "service-node6841974885 (\"Unnamed\") is 1331 m from the line, beyond the 300 m limit"
-      ]
+      "dropped": []
     },
     {
       "index": 25,
@@ -638,7 +636,7 @@
   "dropped": [],
   "places": {
     "sparse": false,
-    "stagesWithMomentBeyondEnds": 29,
+    "stagesWithMomentBeyondEnds": 30,
     "halfOfStages": 17,
     "placesPerStage": 4.1
   }

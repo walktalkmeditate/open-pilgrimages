@@ -829,36 +829,34 @@
       "start": { "name": { "en": "Soto de Luiña" }, "coordinates": [-6.231, 43.561, 16] },
       "end": {
         "name": { "en": "Cadavedo" },
-        "coordinates": [-6.386, 43.548, 45],
-        "offLineMeters": 1247,
-        "note": "OpenStreetMap place node/108478808 (place=hamlet, name=\"Cadavéu\", name:es=\"Cadavedo\") sits 1,354 m off the walked line — 107 m further than this coordinate — so moving the anchor to the node would make it worse, not better. Cadavedo sits about 1.3 km north of where the OSM main relation runs through Valdés; that gap is the trail's route, not a drift to correct. The line passes there at about 135 m, and the climbs and descents of the stages on both sides are measured to that point, not down to the village."
+        "coordinates": [-6.3902, 43.5454, 90]
       },
       "distanceKm": 18.5,
-      "elevationGainMeters": 650,
-      "elevationLossMeters": 540,
-      "highPointMeters": 640,
-      "lowPointMeters": 0,
+      "elevationGainMeters": 530,
+      "elevationLossMeters": 460,
+      "highPointMeters": 160,
+      "lowPointMeters": 20,
       "estimatedHours": { "min": 5, "max": 6 },
       "difficulty": "moderate",
       "terrainTypes": ["coastal", "forest", "dirt", "paved"],
       "terrainNotes": {
-        "en": "Two roads leave Soto de Luiña. The line and the heights on this stage follow the historic one over the Sierra de Las Palancas, a mountain path up to about 630 m with no village, water or bed before Cadavedo. Nearly everyone walks the coast road instead, through Novellana and Ballota: seven short, steep valleys, sea cliffs, and places to eat and sleep on the way. Cadavedo (Cadavéu in Asturian) is a small parish famous for its 17th-century Regalina chapel (Ermita de la Regalina) on a cliff above the sea."
+        "en": "The coast road, called the Camín Real de Las Ballotas. It crosses seven short, steep valleys: the path leaves a village, drops to a brook and climbs to the next one, by Novellana, Castañeras, Santa Marina, Ballota, Tablizo and Ribón. An older road over the Sierra de Las Palancas turns off 1.4 km out of Soto de Luiña and comes back at Villademoros, after Cadavedo. It climbs to about 630 m with no village, water or bed on the way, and few walk it. Cadavedo (Cadavéu in Asturian) is a small parish famous for the Regalina chapel (Ermita de la Regalina), built in 1931 on a cliff above the sea."
       },
       "warnings": [
         {
-          "en": "The line on this stage goes over an empty mountain, the Sierra de Las Palancas. Nearly everyone walks the coast road instead. At the marker 1.4 km out of Soto de Luiña, 'Ballota' straight on is the coast and 'Camino' to the left is the mountain."
+          "en": "At the marker 1.4 km out of Soto de Luiña, go straight on, where it says 'Ballota'. The sign 'Camino' to the left leads over an empty mountain, with no village, water or bed before Cadavedo. Take that road only in clear weather, with food and water for the whole day."
         },
         {
-          "en": "Take the mountain road to Cadavedo only in clear weather, with food and water for the whole day. In fog it is easy to lose the path on the open tops, and in some years it is overgrown."
+          "en": "After heavy rain the brooks between the villages run high, and some have no bridge. If you cannot cross safely, take the old main road, the N-632a, and walk facing the traffic."
         }
       ],
-      "accommodationDensity": "low",
-      "waterSources": 3,
+      "accommodationDensity": "moderate",
+      "waterSources": 7,
       "services": { "atm": false, "pharmacy": true, "grocery": true, "restaurant": true },
       "interior": {
         "theme": { "en": "Regalina" },
         "narrative": {
-          "en": "The Ermita de la Regalina is one of the most photogenic chapels in Asturias — a small whitewashed hermitage on a grassy cliff above the sea, with hórreos (traditional Asturian wooden granaries on stone stilts) scattered around it. On August 29 there is a pilgrimage (romería) to the chapel with traditional Asturian music, dancing, and cider. On any other day it is quiet. Cadavedo itself is a small parish with a pilgrim albergue."
+          "en": "The Ermita de la Regalina is one of the most photogenic chapels in Asturias — a small whitewashed hermitage on a grassy cliff above the sea, with hórreos (traditional Asturian wooden granaries on stone stilts) scattered around it. On the last Sunday of August there is a pilgrimage (romería) to the chapel with traditional Asturian music, dancing, and cider. On any other day it is quiet. Cadavedo itself is a small parish with a pilgrim albergue."
         },
         "commonExperiences": [
           { "en": "First sight of the Regalina chapel on its cliff" },
@@ -876,15 +874,13 @@
       "name": { "en": "Cadavedo to Luarca" },
       "start": {
         "name": { "en": "Cadavedo" },
-        "coordinates": [-6.386, 43.548, 45],
-        "offLineMeters": 1247,
-        "note": "OpenStreetMap place node/108478808 (place=hamlet, name=\"Cadavéu\", name:es=\"Cadavedo\") sits 1,354 m off the walked line — 107 m further than this coordinate — so moving the anchor to the node would make it worse, not better. Cadavedo sits about 1.3 km north of where the OSM main relation runs through Valdés; that gap is the trail's route, not a drift to correct. The line passes there at about 135 m, and the climbs and descents of the stages on both sides are measured to that point, not down to the village."
+        "coordinates": [-6.3902, 43.5454, 90]
       },
       "end": { "name": { "en": "Luarca" }, "coordinates": [-6.536, 43.542, 10] },
       "distanceKm": 15.3,
-      "elevationGainMeters": 230,
-      "elevationLossMeters": 340,
-      "highPointMeters": 150,
+      "elevationGainMeters": 240,
+      "elevationLossMeters": 300,
+      "highPointMeters": 140,
       "lowPointMeters": 0,
       "estimatedHours": { "min": 4, "max": 5 },
       "difficulty": "easy",

@@ -12,8 +12,8 @@ test("totals match the figures published on the site and README", () => {
   const { totals } = computeStats(ROOT);
 
   assert.equal(totals.routes, 15);
-  assert.equal(totals.routePoints, 191891);
-  assert.equal(totals.waypoints, 11733);
+  assert.equal(totals.routePoints, 192083);
+  assert.equal(totals.waypoints, 11766);
   assert.equal(totals.stages, 167);
 });
 
@@ -210,5 +210,5 @@ test("running stats.ts as a CLI script prints the route points total the site an
 
   // #then the totals block prints a thousands-separated Route points line
   // matching the figure the site and README publish
-  assert.match(output, /Route points: 191,891/);
+  assert.match(output, /Route points: 192,083/);
 });

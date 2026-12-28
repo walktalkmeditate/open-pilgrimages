@@ -2,7 +2,7 @@
 
 A canonical, open-source dataset of pilgrimage routes worldwide.
 
-191,891 GPS points. 11,733 waypoints. 167 stages. 15 routes across 3 traditions. All structured as JSON and GeoJSON.
+192,083 GPS points. 11,766 waypoints. 167 stages. 15 routes across 3 traditions. All structured as JSON and GeoJSON.
 
 ## What's In the Box
 
@@ -13,7 +13,7 @@ The Route Points column counts `route.geojson` only. `route.main.geojson`, where
 | Route | Distance | Topology | Tradition | Route Points | Waypoints | Stats |
 |-------|----------|----------|-----------|-------------|-----------|-------|
 | [Camino Frances](routes/camino-frances/) | 764 km | Linear | Christian | 33,192 | 2,912 | 41 years (1985-2025) |
-| [Camino del Norte](routes/camino-norte/) | 788 km | Linear | Christian | 38,640 | 2,911 | 23 years (2003-2025) |
+| [Camino del Norte](routes/camino-norte/) | 788 km | Linear | Christian | 38,832 | 2,944 | 23 years (2003-2025) |
 | [Camino Primitivo](routes/camino-primitivo/) | 263 km | Linear | Christian | 13,303 | 726 | 23 years (2003-2025) |
 | [Camino Portugués (Central)](routes/camino-portugues/) | 243 km | Linear | Christian | 13,722 | 1,616 | 23 years (2003-2025) |
 | [Camino Portugués da Costa (Coastal)](routes/camino-portugues/variants/coastal/) | 110 km | Linear | Christian | 5,546 | 1,043 | 23 years (2003-2025) |
@@ -96,7 +96,7 @@ and the gap between the Binasco tracks are documented in the [route guide](docs/
 
 **Layer 1 — Geometry:** Full-resolution GPS trails from OpenStreetMap. Not simplified stage endpoints — actual trail paths with 3k-39k coordinate points per route.
 
-**Layer 2 — Logistics:** 11,733 waypoints including water sources, pharmacies, hospitals, accommodation, restaurants, convenience stores, bus stops, and train stations. All but three carry a `stageIndex` and all but six a `kmFromStart`, for route-aware queries. All six exceptions are Kumano Kodō (Nakahechi) waypoints that its walked line does not reach.
+**Layer 2 — Logistics:** 11,766 waypoints including water sources, pharmacies, hospitals, accommodation, restaurants, convenience stores, bus stops, and train stations. All but three carry a `stageIndex` and all but six a `kmFromStart`, for route-aware queries. All six exceptions are Kumano Kodō (Nakahechi) waypoints that its walked line does not reach.
 
 **Layer 3 — Cultural & Spiritual:** Credential systems (Compostela, nokyocho, Dual Pilgrim), sacred site protocols, cultural practices, associated literature, and interior journey narratives per stage.
 
@@ -104,12 +104,12 @@ and the gap between the Binasco tracks are documented in the [route guide](docs/
 
 | Type | Frances | Norte | Primitivo | Portugués | Coastal | Inglés | Awa | Tosa | Iyo | Sanuki | Nakahechi | Kohechi | Gudbrandsdalsleden |
 |------|---------|-------|-----------|-----------|---------|--------|-----|------|-----|--------|-----------|---------|--------------------|
-| Water sources | 764 | 658 | 92 | 167 | 48 | 84 | 1 | 1 | 4 | 1 | 1 | — | 21 |
-| Medical (pharmacy/hospital) | 172 | 206 | 63 | 112 | 50 | 44 | 14 | 18 | 45 | 18 | — | — | 26 |
-| Accommodation | 532 | 250 | 75 | 180 | 92 | 39 | 9 | 33 | 41 | 9 | 16 | 9 | 22 |
-| Food (restaurant/cafe) | 713 | 764 | 265 | 600 | 425 | 152 | 29 | 27 | 92 | 85 | 10 | 2 | 170 |
-| Transport (bus/train) | 511 | 657 | 180 | 431 | 302 | 136 | 25 | 162 | 494 | 111 | 28 | 8 | 696 |
-| Supply (convenience/toilet) | 189 | 235 | 53 | 134 | 122 | 26 | 70 | 75 | 117 | 103 | 40 | 10 | 69 |
+| Water sources | 764 | 665 | 92 | 167 | 48 | 84 | 1 | 1 | 4 | 1 | 1 | — | 21 |
+| Medical (pharmacy/hospital) | 172 | 207 | 63 | 112 | 50 | 44 | 14 | 18 | 45 | 18 | — | — | 26 |
+| Accommodation | 532 | 243 | 75 | 180 | 92 | 39 | 9 | 33 | 41 | 9 | 16 | 9 | 22 |
+| Food (restaurant/cafe) | 713 | 772 | 265 | 600 | 425 | 152 | 29 | 27 | 92 | 85 | 10 | 2 | 170 |
+| Transport (bus/train) | 511 | 664 | 180 | 431 | 302 | 136 | 25 | 162 | 494 | 111 | 28 | 8 | 696 |
+| Supply (convenience/toilet) | 189 | 238 | 53 | 134 | 122 | 26 | 70 | 75 | 117 | 103 | 40 | 10 | 69 |
 | Sacred sites | 9 | 68 | — | — | — | — | 43 | 39 | 136 | 50 | 18 | 5 | 36 |
 | Towns | 36 | 51 | — | — | — | — | 2 | 8 | 7 | 6 | 2 | — | 16 |
 
