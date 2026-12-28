@@ -346,17 +346,35 @@ export function toLodging(element: OsmElement, routeId: string, countries: strin
   };
 }
 
-function nearestWithin(at: Position, settlements: Settlement[], reach: Record<string, number>): string | undefined {
-  let best: { name: string; share: number } | undefined;
-  for (const { name, kind, coordinates } of settlements) {
-    const share = haversineMeters(at, coordinates) / (reach[kind] ?? 0);
-    if (share <= 1 && share < (best?.share ?? Infinity)) best = { name, share };
+function nearestWithin(at: Position, settlements: Settlement[], reach: Record<string, number>): Settlement | undefined {
+  let best: { settlement: Settlement; share: number } | undefined;
+  for (const settlement of settlements) {
+    const share = haversineMeters(at, settlement.coordinates) / (reach[settlement.kind] ?? 0);
+    if (share <= 1 && share < (best?.share ?? Infinity)) best = { settlement, share };
   }
-  return best?.name;
+  return best?.settlement;
 }
 
-export const localityOf = (at: Position, settlements: Settlement[]): string | undefined =>
+const settlementOf = (at: Position, settlements: Settlement[]): Settlement | undefined =>
   nearestWithin(at, settlements, SETTLEMENT_REACH_METERS) ?? nearestWithin(at, settlements, QUARTER_REACH_METERS);
+
+export const localityOf = (at: Position, settlements: Settlement[]): string | undefined => settlementOf(at, settlements)?.name;
+
+/** OSM gives a town with two languages both names, as in "Grau / Grado". */
+const isNamedIn = (town: string, text: string): boolean =>
+  town.split("/").some((name) => ` ${wordsOf(text).join(" ")} `.includes(` ${wordsOf(name).join(" ")} `));
+
+/**
+ * Northern Spain maps a street corner as a hamlet, so Padrón's public hostel is nearer to one of those than to Padrón.
+ * Only a hamlet gives way: a hostel in Grado can be called "La Quintana" with a hamlet of that name close by.
+ * A campsite is named after the town it lies outside of, so the hamlet says better where it is.
+ */
+function ownTownOf({ geometry: { coordinates }, properties: { name, subtype } }: Lodging, settlements: Settlement[]): string | undefined {
+  const nearest = settlementOf(coordinates, settlements);
+  if (nearest?.kind !== "hamlet" || subtype === "campsite" || isNamedIn(nearest.name, name)) return nearest?.name;
+  const named = settlements.filter((town) => isNamedIn(town.name, name) && !isNamedIn(town.name, nearest.name));
+  return (nearestWithin(coordinates, named, SETTLEMENT_REACH_METERS) ?? nearest).name;
+}
 
 /**
  * Stages declare rounded distances that differ slightly from the line's own
@@ -368,6 +386,7 @@ export function placeAlong<T extends RoadsidePlace>(
   line: Position[],
   stages: ReadonlyArray<AnchoredStage & { index: number }>,
   settlements: Settlement[],
+  townOf: (place: T) => string | undefined = ({ geometry }) => localityOf(geometry.coordinates, settlements),
 ): T[] {
   const cumulative = cumulativeMeters(line);
   const total = cumulative[cumulative.length - 1];
@@ -384,7 +403,7 @@ export function placeAlong<T extends RoadsidePlace>(
     const i = next === -1 ? stages.length - 1 : next - 1;
     const share = Math.max(0, Math.min(1, (along - edges[i]) / (edges[i + 1] - edges[i])));
     const before = stages.slice(0, i).reduce((sum, stage) => sum + stage.distanceKm, 0);
-    const locality = localityOf(at, settlements);
+    const locality = townOf(place);
 
     return [{
       ...place,
@@ -536,7 +555,9 @@ export function listLodging(
     ...added.map(({ id }) => id),
     ...places.filter(({ properties }) => curated.places?.[properties.osmId ?? ""]?.set).map(({ id }) => id),
   ]);
-  const listed = mergeDuplicates(placeAlong([...added, ...places], line, stages, readableTowns(settlements, curated)), checkedIds);
+  const towns = readableTowns(settlements, curated);
+  const placed = placeAlong([...added, ...places], line, stages, towns, (lodging) => lodging.properties.locality ?? ownTownOf(lodging, towns));
+  const listed = mergeDuplicates(placed, checkedIds);
   listed.sort((a, b) => a.properties.kmFromStart! - b.properties.kmFromStart! || byCodepoint(a.id, b.id));
   for (const { after, checkedOn } of curated.stretches ?? []) {
     const last = listed.find(({ id, properties }) => properties.osmId === after || id === `lodging-${after}`);
