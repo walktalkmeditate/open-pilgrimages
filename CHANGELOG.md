@@ -6,6 +6,30 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [1.19.0] — 2026-12-27
+
+Heights and climbs that agree with the ground, and a release small enough for the CDN.
+
+### Added
+
+- **`npm run warm-cdn`**, a release step that requests every file of a new tag from jsDelivr once, before the catalog names it. About one first request in forty was refused for a minute, and a walker could be the one to make it.
+- **Two tests on the stages:** a climb must be able to reach the stage's own high point, and no warning may be longer than the 300 characters the app shows.
+
+### Fixed
+
+- **Factual corrections: heights and climbs on 57 stages** of the Francés, Norte, Primitivo, Portugués, Inglés and Nakahechi, 101 figures in all. High and low points more than 30 m off are corrected from SRTM 30 m readings along the walked line, and so are climbs that miss the height difference of the stage's two ends or that no way of counting can give. The Primitivo climbs 6,360 m in all, not 7,800 m. La Mesa to Grandas climbs 670 m, not 280 m. The Nakahechi's highest point is 690 m, not 870 m. Each route's `elevationNote` says what was changed. Walking hours are as they were.
+- **Factual corrections: the heights of six villages** (Colombres, Colunga, La Caridad, Gondán, Abadín and Rubiães), which were 30 to 65 m off.
+- **Factual corrections: Soto de Luiña to Cadavedo.** The text described the coast road, but the line goes over the Sierra de Las Palancas, a mountain with no village, water or bed. The stage says so now, and warns where the two roads part.
+- **Factual corrections: Tsugizakura-oji** is on the third day of the Nakahechi, not the second, and is not one of the five great oji.
+- **The warning for Dovrefjell**, on three stages of the Gudbrandsdalsleden, lost its end in the app, with the advice to take the train. It is two warnings now.
+- Terrain notes on the Norte (Irún to San Sebastián, Gernika to Lezama, Lezama to Bilbao, and the day into Gijón), the Primitivo and the Inglés agree with the corrected heights.
+
+### Changed
+
+- **The repository is 44 MB, down from 60 MB,** with every value the same. Each GeoJSON file has one line for each place instead of being indented all the way down. Past 50 MB, jsDelivr refuses files it has not served before; a test fails at 47.5 MB.
+- The Kohechi's `hoursNote` says that its factor was fitted on the Nakahechi's old climbs, and what still stands behind its hours.
+- The catalog's release pin is `v1.19.0`.
+
 ## [1.18.0] — 2026-12-27
 
 The winter road over the Pyrenees, in the app.
@@ -1322,6 +1346,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.19.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.18.0...v1.19.0
 [1.18.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.17.0...v1.18.0
 [1.17.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.16.2...v1.17.0
 [1.16.2]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.16.1...v1.16.2
