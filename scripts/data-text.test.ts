@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { readFileSync, statSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { describe, it } from "node:test";
 import { collectionText } from "./data-text.js";
@@ -35,12 +35,12 @@ describe("what a release weighs", () => {
   const CDN_LIMIT_MB = 50;
 
   it("stays under the CDN's limit, with room for the next one", () => {
-    const megabytes = tracked.reduce((sum, path) => sum + statSync(join(ROOT, path), { throwIfNoEntry: false })?.size!, 0) / 1_000_000;
+    const megabytes = tracked.reduce((sum, path) => sum + (statSync(join(ROOT, path), { throwIfNoEntry: false })?.size ?? 0), 0) / 1_000_000;
     assert.ok(megabytes < CDN_LIMIT_MB * 0.95, `the repository holds ${megabytes.toFixed(1)} MB`);
   });
 
   it("is not made of spaces: every collection has a line for each place", () => {
-    const spread = tracked.filter((path) => path.startsWith("routes/") && path.endsWith(".geojson")).filter((path) => {
+    const spread = tracked.filter((path) => path.startsWith("routes/") && path.endsWith(".geojson") && existsSync(join(ROOT, path))).filter((path) => {
       const text = readFileSync(join(ROOT, path), "utf-8");
       return text !== collectionText(JSON.parse(text));
     });

@@ -13,7 +13,7 @@ import { CDN_REPO_BASE } from "./cdn.js";
  * Whoever asks first should be this script and not a walker.
  */
 const ROOT = join(import.meta.dirname, "..", "..");
-const USER_AGENT = "open-pilgrimages-warm-cdn/1.0 (+https://github.com/walktalkmeditate/open-pilgrimages)";
+const USER_AGENT = "warm-cdn/1.0";
 const AT_ONCE = 8;
 const ROUNDS = 4;
 const TIMEOUT_MS = 30_000;
