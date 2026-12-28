@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [1.20.1] — 2026-12-28
+
+Hostels listed in the town they are named after.
+
+### Fixed
+
+- **32 places to stay were listed under a hamlet and not under their own town.** The list took the closest name on the map, and OpenStreetMap maps street corners in Galicia and Asturias as hamlets, so Padrón's public hostel stood under A Trabanca. When the closest name is a hamlet, a town that the place's own name holds now wins. Twelve of the 32 are public or pilgrim hostels, in Neda, Presedo, Castro-Urdiales, Cadavedo, Ribadeo, Boimorto, Valga, Herbón, Padrón, Caminha, Peñaseita and Castroverde. Only `locality` in `lodging.geojson` changes; the `ways/` packages do not carry it and are the same.
+
+### Changed
+
+- `lodging.curated.json` can set a `locality` by hand, which wins over the map.
+- The catalog's release pin is `v1.20.1`.
+
 ## [1.20.0] — 2026-12-27
 
 The Camino del Norte takes the coast road from Soto de Luiña to Cadavedo.
@@ -1370,6 +1383,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.20.1]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.20.0...v1.20.1
 [1.20.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.19.0...v1.20.0
 [1.19.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.18.0...v1.19.0
 [1.18.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.17.0...v1.18.0
