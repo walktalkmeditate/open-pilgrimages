@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from "fs";
 import { join } from "path";
 import { queryOverpass, buildRelationGeomQuery, type OsmRelation } from "./osm.js";
+import { collectionText } from "../data-text.js";
 
 const ROOT = join(import.meta.dirname, "../..");
 
@@ -72,7 +73,7 @@ async function main() {
   };
 
   const routePath = join(ROOT, "routes", routeId, "route.geojson");
-  writeFileSync(routePath, JSON.stringify(geojson) + "\n");
+  writeFileSync(routePath, collectionText(geojson));
   console.log(`\nWrote route.geojson: ${coords.length} points`);
 }
 

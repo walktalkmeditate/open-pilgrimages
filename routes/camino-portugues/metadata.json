@@ -46,8 +46,9 @@
     "elevationRange": {
       "minMeters": 5,
       "maxMeters": 410,
-      "totalAscentMeters": 3100,
-      "totalDescentMeters": 2920
+      "totalAscentMeters": 3160,
+      "totalDescentMeters": 2965,
+      "elevationNote": "Totals are the sum of the stages. In December 2026, figures that the terrain contradicts were corrected on 6 stages from SRTM 30 m readings along the walked line: high or low points more than 30 m off, and climbs that fit neither the heights of a stage's two ends nor any way of counting. Those climbs count every rise of 10 m or more, the threshold that comes closest to the published climbs of the Camino Francés."
     },
     "difficulty": "easy",
     "terrainTypes": ["paved", "cobblestone", "dirt", "forest", "urban", "gravel"],

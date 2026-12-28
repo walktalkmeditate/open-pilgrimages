@@ -4,6 +4,7 @@ import { queryOverpass, buildRelationGeomQuery, type OsmRelation } from "./osm.j
 import { haversineMeters, lineLengthMeters, SNAP_METERS } from "../ways/geo.js";
 import type { Position } from "../ways/types.js";
 import { resolveInvokedPath } from "../cli.js";
+import { collectionText } from "../data-text.js";
 
 const ROOT = join(import.meta.dirname, "../..");
 
@@ -493,7 +494,7 @@ async function main(): Promise<void> {
     ],
   };
 
-  writeFileSync(join(routeDir, "route.main.geojson"), JSON.stringify(geojson) + "\n");
+  writeFileSync(join(routeDir, "route.main.geojson"), collectionText(geojson));
 
   const totalKm = lineLengthMeters(result.line) / 1000;
   const declaredKm = declaredLegKm

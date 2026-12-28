@@ -1,8 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "fs";
+import { existsSync, readdirSync, readFileSync } from "fs";
 import { join } from "path";
-import { buildStageBlock, closingFor, lastSentence, midpointHours, type DatasetStage } from "./stage.js";
+import { buildStageBlock, closingFor, lastSentence, midpointHours, WARNING_MAX, type DatasetStage } from "./stage.js";
 
 const FIXTURE = join(import.meta.dirname, "..", "fixtures", "way-fixture-route");
 const stages: DatasetStage[] = JSON.parse(readFileSync(join(FIXTURE, "stages.json"), "utf-8")).stages;
@@ -67,6 +67,17 @@ test("the stage block carries warnings when the dataset has them, and an empty a
   ]);
   // Never undefined: the app's WayStage declares `warnings` non-optional.
   assert.deepEqual(buildStageBlock("fixture-way", 3, stages[0]).warnings, []);
+});
+
+test("no warning in the dataset is long enough to lose its end in the app", () => {
+  const routes = join(import.meta.dirname, "..", "..", "routes");
+  const cutOff = readdirSync(routes).filter((route) => existsSync(join(routes, route, "stages.json"))).flatMap((route) => {
+    const { stages: committed } = JSON.parse(readFileSync(join(routes, route, "stages.json"), "utf-8")) as { stages: DatasetStage[] };
+    return committed.flatMap(({ name, warnings = [] }) => warnings
+      .filter(({ en }) => en.length > WARNING_MAX)
+      .map(({ en }) => `${route}, ${name.en}: ${en.length} characters`));
+  });
+  assert.deepEqual(cutOff, []);
 });
 
 test("a stage with no interior still writes every key the app requires", () => {

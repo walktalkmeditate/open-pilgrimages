@@ -38,9 +38,9 @@
     "elevationRange": {
       "minMeters": 172,
       "maxMeters": 1505,
-      "totalAscentMeters": 11024,
-      "totalDescentMeters": 10680,
-      "elevationNote": "Totals are the sum of stages.json per-stage gain/loss values. The widely-cited Brierley figure of ~13,300 m total ascent/descent reflects micro-climbs along the route that are not captured in simple per-stage start/end deltas."
+      "totalAscentMeters": 10851,
+      "totalDescentMeters": 10752,
+      "elevationNote": "Totals are the sum of stages.json per-stage gain/loss values. The widely-cited Brierley figure of ~13,300 m total ascent/descent reflects micro-climbs along the route that are not captured in simple per-stage start/end deltas. In December 2026, figures that the terrain contradicts were corrected on 14 stages from SRTM 30 m readings along the walked line: high or low points more than 30 m off, and climbs that fit neither the heights of a stage's two ends nor any way of counting. Those climbs count every rise of 10 m or more, the threshold that comes closest to the published climbs of the Camino Francés."
     },
     "difficulty": "moderate",
     "terrainTypes": ["paved", "gravel", "dirt", "cobblestone", "mountain", "forest", "urban"],

@@ -51,6 +51,20 @@ index.json                  # Route registry (auto-generated)
   beyond it declares `overview.elevationRange.dataset` (`eudem25m`, EU-DEM 25 m)
   and its elevationNote says why; `fetch-elevation` refuses any dataset not in
   its `DATASETS` list.
+- Guidebook heights on the five Caminos and the Nakahechi stand unless the
+  terrain contradicts them. In December 2026, 57 stages were corrected from the
+  same SRTM readings: a high or low point more than 30 m off, and a climb that
+  misses the height difference of the stage's two ends by more than 60 m or
+  falls outside what counting rises of 5 m to 20 m can give. The Caminos count
+  rises of 10 m or more there, because that reproduces the Francés' published
+  climbs; the Nakahechi keeps 20 m. Measure along `readWalk()` in
+  `scripts/enrich/lodging.ts`: the source `apply-elevation` reads carries side
+  branches on the Primitivo, Portugués and Inglés, about doubling their length.
+  Each route's `elevationNote` says what was changed.
+- Every committed `routes/**/*.geojson` is written by `collectionText` in
+  `scripts/data-text.ts`: one feature per line. jsDelivr refuses files from a
+  release of 50 MB or more, so `scripts/data-text.test.ts` fails when the
+  tracked files pass 47.5 MB.
 - Derived hours: a section whose `estimatedHours` were computed rather than
   authored says so in `overview.hoursNote` — the rule, any factor and where it
   was fitted, and the published times the result was checked against. The four
@@ -121,6 +135,7 @@ npm run build-roads   # Render docs/assets/roads/{route-id}.svg from the .cache/
 npm run fetch-elevation # Sample SRTM 30 m elevations at every vertex of the walked line into .cache/ (gitignored) — network; writes nothing to routes/
 npm run apply-elevation # Write per-stage gain/loss/high/low and Naismith hours into routes/{route-id}/stages.json from the .cache/ readings above; no network. Never replaces a figure the file already declares unless given --overwrite
 npm run build-assets  # Regenerate docs/ pages and assets — routes/{route-id}/route.gpx, the glyphs, profiles and sparklines, and docs/{pilgrimage-id}.html
+npm run warm-cdn [tag] # After a release, request every file of it from jsDelivr once, so no walker meets a first refusal — network
 npm run check-site    # Check docs/, README.md and index.json still agree; run it after build-assets
 ```
 

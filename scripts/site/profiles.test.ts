@@ -16,8 +16,8 @@ test("stagesOf reads every stage with its elevation bounds", () => {
   assert.equal(stages.length, 11);
   assert.equal(stages[0].name, "Oviedo to Grado");
   assert.equal(stages[0].distanceKm, 25.2);
-  assert.equal(stages[0].highPointMeters, 350);
-  assert.equal(stages[0].lowPointMeters, 76);
+  assert.equal(stages[0].highPointMeters, 260);
+  assert.equal(stages[0].lowPointMeters, 40);
 });
 
 test("stagesOf finds the Puerto del Palo high point on the Primitivo", () => {

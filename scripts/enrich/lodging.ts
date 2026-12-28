@@ -8,6 +8,7 @@ import {
 import type { Position } from "../ways/types.js";
 import { anchorsFrom, mainLine } from "./build-main-line.js";
 import { extractNameLocalized, queryOverpass, resolveName } from "./osm.js";
+import { collectionText } from "../data-text.js";
 
 const ROOT = join(import.meta.dirname, "../..");
 const SECTION_METERS = 32_000;
@@ -652,10 +653,7 @@ async function main() {
   const elements = await fetchLodging(line, path.replaceAll("/", "-"));
   const { places, unmatched } = listLodging(elements, settlements, line, stages, curated, routeId, overview.countries);
 
-  writeFileSync(
-    join(routeDir, "lodging.geojson"),
-    JSON.stringify({ type: "FeatureCollection", features: places }, null, 2) + "\n",
-  );
+  writeFileSync(join(routeDir, "lodging.geojson"), collectionText({ type: "FeatureCollection", features: places }));
   if (existsSync(join(routeDir, "waypoints.geojson"))) {
     const waypoints = read("waypoints.geojson");
     const features = syncWaypoints<Waypoint>(waypoints.features, places, line, curated);
@@ -664,7 +662,7 @@ async function main() {
       if (properties.type !== "accommodation" || kept.has(properties.osmId)) continue;
       console.log(`  ${properties.name} (${properties.osmId}) left the waypoints; put it back by hand if it is open`);
     }
-    writeFileSync(join(routeDir, "waypoints.geojson"), JSON.stringify({ ...waypoints, features }, null, 2) + "\n");
+    writeFileSync(join(routeDir, "waypoints.geojson"), collectionText({ ...waypoints, features }));
   }
   const declaredKm = stages.reduce((sum, stage) => sum + stage.distanceKm, 0);
   console.log(
