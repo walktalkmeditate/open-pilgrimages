@@ -321,6 +321,26 @@ Phase 14 still reports a stale-looking failure on some other URL afterward,
 purge that specific URL the same way (swap `cdn.jsdelivr.net` for
 `purge.jsdelivr.net`, keep the path) and re-run it.
 
+## Phase 13b: Ask for every file once
+
+jsDelivr fetches a file from GitHub the first time anyone asks for it, and now
+and then that first fetch fails. It then answers 403 for a minute. In 1.18.0 it
+did so for five of the 208 files the Pilgrim app downloads, and a walker
+downloading the Francés in that minute would have been told it failed. Once
+served, a file is kept for good. So the first to ask is us:
+
+```bash
+npm run warm-cdn
+```
+
+It must end with every file served. It waits a minute and asks again for the
+ones that were refused, so it can take a few minutes. If a file is still
+missing at the end, run it again before you tell anyone about the release.
+
+Keep the repository under 50 MB (`scripts/data-text.test.ts` fails first). Past
+that, jsDelivr loses its second way of getting a file, and refuses missing files
+with a 403 where the website expects a 404.
+
 ## Phase 14: Verify every CDN link resolves
 
 **Do not skip this phase, and do not mark the release done until it's green.** This is the check that would have caught the v1.5.0 GPX regression: seven detail pages linked `route.gpx` at `@v1` while `v1` still pointed at the release before GPX generation existed, and every one of those links 404'd in production. Nothing before this phase ever actually fetches a CDN URL — Phase 5's `npm run validate` and check-site's own CI guard both work entirely offline, by design (see check-cdn.ts's own doc comment for why that split exists) — so this is the only point in the whole release where a link is confirmed to resolve, not just to look plausible.
@@ -364,6 +384,7 @@ Summarize:
   cache made it a promise this project could not keep, and the app reads
   `@main` instead.
 - **Never skip Phase 13 (purge) or Phase 14 (`npm run check-cdn`)** — this is the pair that would have caught the v1.5.0 GPX-link regression (every CDN link the site references 404ing because `v1` hadn't advanced yet); a release isn't done until Phase 14 is green
+- **Never skip Phase 13b (`npm run warm-cdn`)**: it is what keeps a walker from being the first to ask for a file
 - **`check-cdn` is deliberately not part of CI** (`.github/workflows/validate.yml` never runs it) — CI stays offline and deterministic, so this phase is the only place it runs
 - **Never use `--no-verify`** to bypass commit hooks
 - **If anything fails partway through**, do not "retry" from the beginning. Diagnose, fix, and resume from the failed phase. Tags can be deleted with `git tag -d v$VERSION && git push origin :refs/tags/v$VERSION` if a tag was created prematurely.
