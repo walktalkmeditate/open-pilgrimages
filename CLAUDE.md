@@ -171,6 +171,11 @@ writes `routes/{wholeRoute.id}/ways/`, and `build-index` lists it with
 numbers are public links like any other route's. With `months`, beds known to
 shut for most of them are left out, because the app's marks carry no season.
 
+Where the official relation is not the road people walk, the walked one goes
+under `osm.replacements` in `metadata.json`, never at the end of
+`osm.relations`: those are joined in order, so it would become a tail. The
+Norte takes the coast from Soto de Luiña to Cadavedo this way.
+
 Stages are cut from `route.main.geojson` when a route has one, never from
 `route.geojson`, which bundles optional variants: the Camino Francés' committed
 geometry is 994 km against 764 km of stages.

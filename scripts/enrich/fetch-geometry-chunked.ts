@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync } from "fs";
 import { join } from "path";
 import { queryOverpass, buildRelationGeomQuery, type OsmRelation } from "./osm.js";
 import { collectionText } from "../data-text.js";
+import { extractWays, replaceStretch } from "./build-main-line.js";
 
 const ROOT = join(import.meta.dirname, "../..");
 
@@ -22,8 +23,11 @@ async function main() {
 
   const relations: OsmRelation[] = [];
 
-  for (let idx = 0; idx < osmConfig.relations.length; idx++) {
-    const relId = osmConfig.relations[idx];
+  const replacementIds: number[] = osmConfig.replacements ?? [];
+  const relationIds: number[] = [...osmConfig.relations, ...replacementIds];
+
+  for (let idx = 0; idx < relationIds.length; idx++) {
+    const relId = relationIds[idx];
     if (idx > 0) {
       console.log("  Waiting 10s between requests...");
       await new Promise((r) => setTimeout(r, 10000));
@@ -43,8 +47,8 @@ async function main() {
     process.exit(1);
   }
 
-  const coords: Array<[number, number]> = [];
-  for (const rel of relations) {
+  let coords: Array<[number, number]> = [];
+  for (const rel of relations.filter(({ id }) => !replacementIds.includes(id))) {
     for (const member of rel.members) {
       if (member.type === "way" && member.geometry && member.role !== "alternative") {
         for (const pt of member.geometry) {
@@ -55,6 +59,10 @@ async function main() {
         }
       }
     }
+  }
+
+  for (const replacement of relations.filter(({ id }) => replacementIds.includes(id))) {
+    coords = replaceStretch(coords, extractWays([replacement])) as Array<[number, number]>;
   }
 
   const geojson = {

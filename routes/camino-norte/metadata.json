@@ -438,7 +438,9 @@
   },
 
   "osm": {
-    "relations": [1116809, 360167, 2201058, 1554697, 19031834],
+    "relations": [1116809, 360167, 2201058, 1554697],
+    "replacements": [19031834],
+    "note": "19031834 is the coast road from Soto de Luiña past Cadavedo, which nearly everyone walks. 2201058 crosses the Sierra de Las Palancas there.",
     "superroute": 19001007,
     "trimStart": {
       "name": "Irún, Spain",

@@ -288,7 +288,7 @@ export function relationsFrom(data: unknown, routeId: string): OsmRelation[] {
   );
 }
 
-function extractWays(relations: OsmRelation[]): Position[][] {
+export function extractWays(relations: OsmRelation[]): Position[][] {
   const ways: Position[][] = [];
   for (const relation of relations) {
     for (const member of relation.members) {
@@ -306,7 +306,7 @@ function extractWays(relations: OsmRelation[]): Position[][] {
  */
 export function requireRelations(routeDir: string, routeId: string): number[] {
   const metadata = loadJson(join(routeDir, "metadata.json")) as {
-    osm?: { relations?: number[] };
+    osm?: { relations?: number[]; replacements?: number[] };
   };
   const relations = metadata.osm?.relations;
   if (!Array.isArray(relations) || relations.length === 0) {
@@ -315,7 +315,25 @@ export function requireRelations(routeDir: string, routeId: string): number[] {
         `A section whose relations cannot be pinned ships metadata-only with ways: null.`,
     );
   }
-  return relations;
+  return [...relations, ...(metadata.osm?.replacements ?? [])];
+}
+
+/**
+ * Some official stretches are not the ones walked: the Norte's own relation
+ * crosses an empty mountain where nearly everyone takes the coast. A relation
+ * under `osm.replacements` stands in for the stretch between its two ends.
+ */
+export function replaceStretch(line: Position[], ways: Position[][]): Position[] {
+  const ends = ways.flatMap((way) => [way[0], way[way.length - 1]]);
+  const loose = ends.filter((end) => ends.filter((other) => key(other) === key(end)).length === 1);
+  const at = loose.map((end) => line.findIndex((point) => key(point) === key(end))).sort((a, b) => a - b);
+  if (at.length !== 2 || at[0] === -1) {
+    throw new Error("a relation under osm.replacements does not start and end on the line it replaces a part of");
+  }
+  const [from, to] = at;
+  const { line: walked, missing } = mainLine(ways, [line[from], line[to]]);
+  if (missing.length > 0) throw new Error(missing.join("; "));
+  return [...line.slice(0, from), ...walked, ...line.slice(to + 1)];
 }
 
 export interface Anchor {

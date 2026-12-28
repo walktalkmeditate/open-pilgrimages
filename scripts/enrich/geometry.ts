@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, existsSync } from "fs";
 import { join } from "path";
 import { queryOverpass, buildRelationGeomQuery, type OsmRelation } from "./osm.js";
 import { haversineKm, type Coord } from "./geo-utils.js";
+import { extractWays, replaceStretch } from "./build-main-line.js";
 import { collectionText } from "../data-text.js";
 
 const ROOT = join(import.meta.dirname, "../..");
@@ -47,7 +48,7 @@ async function main() {
 
   let query: string;
   if (osmConfig.relations) {
-    query = buildRelationGeomQuery(osmConfig.relations);
+    query = buildRelationGeomQuery([...osmConfig.relations, ...(osmConfig.replacements ?? [])]);
   } else if (osmConfig.query) {
     query = osmConfig.query;
   } else {
@@ -63,6 +64,10 @@ async function main() {
     console.error("No relations returned from Overpass. Aborting to preserve existing data.");
     process.exit(1);
   }
+
+  const isReplacement = ({ id }: OsmRelation) => osmConfig.replacements?.includes(id) ?? false;
+  const replacements = relations.filter(isReplacement);
+  relations = relations.filter((relation) => !isReplacement(relation));
 
   // Preserve the order from osm.relations so concatenation walks in the
   // intended sequence (Overpass returns relations in document order, which
@@ -132,6 +137,10 @@ async function main() {
       }
     }
 
+    for (const replacement of replacements) {
+      allCoords = replaceStretch(allCoords, extractWays([replacement])) as Array<[number, number]>;
+    }
+
     features.push({
       type: "Feature",
       id: `${routeId}-main`,
@@ -140,7 +149,7 @@ async function main() {
         routeId,
         name: meta.name.en,
         type: "main",
-        source: `OpenStreetMap (${relations.length} relations, fetched ${new Date().toISOString().split("T")[0]})`,
+        source: `OpenStreetMap (${relations.length + replacements.length} relations, fetched ${new Date().toISOString().split("T")[0]})`,
       },
     });
   }

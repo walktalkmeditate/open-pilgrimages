@@ -461,6 +461,12 @@
       "type": "object",
       "properties": {
         "relations": { "type": "array", "items": { "type": "integer" }, "minItems": 1 },
+        "replacements": {
+          "type": "array",
+          "items": { "type": "integer" },
+          "minItems": 1,
+          "description": "Relations walked in place of a stretch of the ones above, each between its own two ends, both of which lie on that line."
+        },
         "superroute": { "type": "integer" },
         "query": { "type": "string" },
         "note": {
