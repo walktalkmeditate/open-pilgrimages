@@ -48,8 +48,8 @@
     "elevationRange": {
       "minMeters": 0,
       "maxMeters": 710,
-      "totalAscentMeters": 15140,
-      "totalDescentMeters": 14775,
+      "totalAscentMeters": 15030,
+      "totalDescentMeters": 14655,
       "elevationNote": "The Norte has no single dramatic mountain pass like the Primitivo's Puerto del Palo or the Francés's Pyrenean crossing, but it accumulates more total elevation gain than either because of constant short climbs and descents across coastal headlands. The highest points are in Galicia on the approach to Sobrado dos Monxes (~710 m). Totals are the sum of the stages. In December 2026, figures that the terrain contradicts were corrected on 19 stages from SRTM 30 m readings along the walked line: high or low points more than 30 m off, and climbs that fit neither the heights of a stage's two ends nor any way of counting. Those climbs count every rise of 10 m or more, the threshold that comes closest to the published climbs of the Camino Francés."
     },
     "difficulty": "hard",
@@ -439,6 +439,8 @@
 
   "osm": {
     "relations": [1116809, 360167, 2201058, 1554697],
+    "replacements": [19031834],
+    "note": "19031834 is the coast road from Soto de Luiña past Cadavedo, which nearly everyone walks. 2201058 crosses the Sierra de Las Palancas there.",
     "superroute": 19001007,
     "trimStart": {
       "name": "Irún, Spain",

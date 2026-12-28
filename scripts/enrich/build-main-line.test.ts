@@ -12,6 +12,7 @@ import {
   refuseDistantAnchors,
   anchorsFrom,
   relationsFrom,
+  replaceStretch,
   requireRelations,
 } from "./build-main-line.js";
 import { SNAP_METERS } from "../ways/geo.js";
@@ -431,6 +432,28 @@ test("anchorsFrom refuses a section whose endpoints have nothing between them", 
   });
   try {
     assert.throws(() => anchorsFrom(dir, "shikoku-88-awa"), /no curated waypoints/);
+  } finally {
+    cleanup();
+  }
+});
+
+test("a replacement is walked in place of the stretch between its two ends", () => {
+  const mountain: Position[] = [[0, 0], [1, 0], [2, 5], [3, 0], [4, 0]];
+  // The relation lists its ways in no useful direction, as OSM does.
+  const coast: Position[][] = [[[2, -1], [1, 0]], [[2, -1], [3, 0]]];
+
+  assert.deepEqual(replaceStretch(mountain, coast), [[0, 0], [1, 0], [2, -1], [3, 0], [4, 0]]);
+});
+
+test("a replacement that does not start and end on the line is refused, not guessed at", () => {
+  const line: Position[] = [[0, 0], [1, 0], [2, 0]];
+  assert.throws(() => replaceStretch(line, [[[1, 0], [1, 3]]]), /does not start and end on the line/);
+});
+
+test("the replacements are fetched with the relations, after them", () => {
+  const { dir, cleanup } = routeDir({ "metadata.json": { osm: { relations: [1, 2], replacements: [3] } } });
+  try {
+    assert.deepEqual(requireRelations(dir, "somewhere"), [1, 2, 3]);
   } finally {
     cleanup();
   }

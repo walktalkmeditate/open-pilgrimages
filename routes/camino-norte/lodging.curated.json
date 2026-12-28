@@ -2050,6 +2050,95 @@
       "sources": [
         "https://www.alberguescaminosantiago.com/camino-del-norte/albergues-galicia/"
       ]
+    },
+    "node/3782579677": {
+      "hide": true,
+      "note": "Pensión Prada (node/3614957844) again: its reception, with the same phone number"
+    },
+    "node/3614957844": {
+      "name": "Pensión Prada",
+      "set": {
+        "capacity": 35,
+        "rooms": 20,
+        "contact": {
+          "phone": "+34985598184"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/pensiones/prada"
+      ]
+    },
+    "way/427631154": {
+      "name": "Hotel Casa Fernando III",
+      "set": {
+        "capacity": 13,
+        "rooms": 8,
+        "contact": {
+          "phone": "+34985598264"
+        },
+        "hours": "Closed Oct 15-Nov 9",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/hoteles/casa-fernando-iii"
+      ]
+    },
+    "node/1957342426": {
+      "name": "Casa Fernando",
+      "set": {
+        "capacity": 13,
+        "rooms": 7,
+        "contact": {
+          "phone": "+34985598264",
+          "url": "https://casafernando.net/"
+        },
+        "hours": "Closed Oct 15-Nov 9",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/hoteles/casa-fernando"
+      ]
+    },
+    "node/1978522990": {
+      "name": "Astur-Regal",
+      "set": {
+        "capacity": 16,
+        "rooms": 8,
+        "contact": {
+          "phone": "+34985645777"
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/alojamiento/hoteles/astur-regal"
+      ]
+    },
+    "node/1955670582": {
+      "name": "Casa Roja",
+      "set": {
+        "capacity": 17,
+        "rooms": 7,
+        "contact": {
+          "phone": "+34985645768",
+          "url": "https://hotelcasaroja.com/"
+        },
+        "hours": "May 31-Oct 14",
+        "seasonalAvailability": {
+          "openMonths": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "notice": "In the closed months it opens on public holidays and for groups of six or more.",
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.turismoasturias.es/organiza-tu-viaje/donde-dormir/turismo-rural/hoteles-rurales/casa-roja"
+      ]
     }
   },
   "added": [
@@ -2260,15 +2349,70 @@
           "url": "https://www.alberguenovellana.com/"
         },
         "hours": "Mar 1-Nov 15",
-        "notice": "On the coast route, not the hill route our distances follow.",
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-27",
+        "seasonalAvailability": {
+          "openMonths": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
       },
       "sources": [
         "https://www.alberguenovellana.com/",
         "https://www.caminosantiago.org/cpperegrino/caminos/albficha.asp?AlbergueId=2422&PoblacionId=820&CaminoId=3"
       ]
+    },
+    {
+      "id": "albergue-playa-del-silencio",
+      "name": "Albergue Playa del Silencio",
+      "subtype": "hostel",
+      "coordinates": [
+        -6.297796,
+        43.562856
+      ],
+      "facts": {
+        "host": "private",
+        "capacity": 12,
+        "reservable": true,
+        "contact": {
+          "phone": "+34625445665",
+          "url": "https://www.alojamientosplayadelsilencio.com/"
+        },
+        "hours": "Apr 1-Oct 30",
+        "seasonalAvailability": {
+          "openMonths": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "checkedOn": "2026-12-27"
+      },
+      "sources": [
+        "https://www.alojamientosplayadelsilencio.com/224/localinfo?idtranslation=870",
+        "https://www.alojamientosplayadelsilencio.com/224/localinfo?idtranslation=1180",
+        "https://www.alberguescaminosantiago.com/camino-del-norte/albergue-playa-del-silencio-castaneras/"
+      ]
     }
   ],
+  "localities": {
+    "Nuviana": "Novellana",
+    "Vaḷḷouta": "Ballota",
+    "Viḷḷamouros": "Villademoros",
+    "Cadavéu": "Cadavedo",
+    "Llanurrozu": "Llanorrozo"
+  },
   "stretches": [
     {
       "after": "way/49450852",
