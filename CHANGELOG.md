@@ -6,6 +6,30 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 Consumers read the catalog from `https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json` and pin every file they then download to the tag that index's `release` field names. The `v1` alias is no longer maintained — jsDelivr caches tag URLs permanently, so moving it changed nothing a consumer saw.
 
+## [1.20.0] — 2026-12-27
+
+The Camino del Norte takes the coast road from Soto de Luiña to Cadavedo.
+
+### Added
+
+- **Eight places to stay between Soto de Luiña and Cadavedo**, six of them checked with the regional tourist board or on the host's own site, and the water, food and transport of the coast villages. The app has 39 places to draw on that day, up from 6.
+- **`osm.replacements`** in `metadata.json`, for relations walked in place of a stretch of the ones in `osm.relations`. A refresh from OpenStreetMap puts the Norte back on the coast by itself.
+
+### Fixed
+
+- **Factual corrections: the Regalina chapel** in Cadavedo was built in 1931, not in the 17th century, and its festival is on the last Sunday of August, not on August 29.
+- **Cadavedo's stage point** is in the center of the village, on the line and near the pilgrim hostel. It was 1.2 km off the line, and moves by 440 m.
+
+### Changed
+
+- **The Norte's line from Soto de Luiña to Cadavedo follows the coast** (OpenStreetMap relation 19031834) and no longer crosses the Sierra de Las Palancas, an empty mountain that few walk. The rest of the line is the same, and so are the distances and the walking hours, which were the coast's already. The day climbs 530 m, not 650, and its highest point is 160 m, not 640. Cadavedo to Luarca climbs 240 m and drops 300. The whole Norte climbs 15,030 m.
+- **The two warnings for that day** name the sign that leads to the mountain, and say what to do when the brooks run high after rain.
+- The catalog's release pin is `v1.20.0`.
+
+### Documentation
+
+- The README's accommodation counts match the waypoint files again on every route.
+
 ## [1.19.0] — 2026-12-27
 
 Heights and climbs that agree with the ground, and a release small enough for the CDN.
@@ -1346,6 +1370,7 @@ Each route ships with `metadata.json` (overview, tradition, cultural, logistics)
 
 ---
 
+[1.20.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.19.0...v1.20.0
 [1.19.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.18.0...v1.19.0
 [1.18.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.17.0...v1.18.0
 [1.17.0]: https://github.com/walktalkmeditate/open-pilgrimages/compare/v1.16.2...v1.17.0

@@ -106,7 +106,7 @@ and the gap between the Binasco tracks are documented in the [route guide](docs/
 |------|---------|-------|-----------|-----------|---------|--------|-----|------|-----|--------|-----------|---------|--------------------|
 | Water sources | 764 | 665 | 92 | 167 | 48 | 84 | 1 | 1 | 4 | 1 | 1 | — | 21 |
 | Medical (pharmacy/hospital) | 172 | 207 | 63 | 112 | 50 | 44 | 14 | 18 | 45 | 18 | — | — | 26 |
-| Accommodation | 532 | 243 | 75 | 180 | 92 | 39 | 9 | 33 | 41 | 9 | 16 | 9 | 22 |
+| Accommodation | 511 | 243 | 73 | 172 | 86 | 38 | 9 | 32 | 37 | 7 | 15 | 9 | 20 |
 | Food (restaurant/cafe) | 713 | 772 | 265 | 600 | 425 | 152 | 29 | 27 | 92 | 85 | 10 | 2 | 170 |
 | Transport (bus/train) | 511 | 664 | 180 | 431 | 302 | 136 | 25 | 162 | 494 | 111 | 28 | 8 | 696 |
 | Supply (convenience/toilet) | 189 | 238 | 53 | 134 | 122 | 26 | 70 | 75 | 117 | 103 | 40 | 10 | 69 |
@@ -140,14 +140,14 @@ its `release` field names:
 
 ```
 https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.19.0/routes/camino-frances/route.geojson
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.19.0/routes/camino-frances/route.gpx
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.19.0/routes/camino-frances/waypoints.geojson
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.19.0/routes/camino-frances/lodging.geojson
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.19.0/routes/camino-frances/services.geojson
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.19.0/routes/camino-frances/stages.json
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.19.0/routes/camino-frances/metadata.json
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.19.0/routes/camino-frances/stats.json
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.20.0/routes/camino-frances/route.geojson
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.20.0/routes/camino-frances/route.gpx
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.20.0/routes/camino-frances/waypoints.geojson
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.20.0/routes/camino-frances/lodging.geojson
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.20.0/routes/camino-frances/services.geojson
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.20.0/routes/camino-frances/stages.json
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.20.0/routes/camino-frances/metadata.json
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.20.0/routes/camino-frances/stats.json
 ```
 
 Not `@v1`: jsDelivr caches a tag URL permanently, so that alias is frozen at a
@@ -202,7 +202,7 @@ package files pinned at the exact tag its `release` field names:
 
 ```
 https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@main/index.json
-https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.19.0/routes/camino-frances/ways/route.json
+https://cdn.jsdelivr.net/gh/walktalkmeditate/open-pilgrimages@v1.20.0/routes/camino-frances/ways/route.json
 ```
 
 Not `@v1`: jsDelivr caches a tag URL permanently, so that alias still serves a
