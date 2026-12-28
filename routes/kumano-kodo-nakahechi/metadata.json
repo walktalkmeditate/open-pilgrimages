@@ -14,8 +14,8 @@
     "order": 1
   },
   "description": {
-    "en": "The central route across the Kii Peninsula: 36 km from Takijiri-oji to Kumano Hongu Taisha by way of Takahara and Chikatsuyu-oji, climbing 2,230 m across four days. The shortest of the four Kumano Kodo routes.",
-    "ja": "紀伊半島を横断する中央の道。滝尻王子から熊野本宮大社まで36km、高原と近露王子を経て、4日間で累積2,230mを登る。熊野古道の四路のうち最短。"
+    "en": "The central route across the Kii Peninsula: 36 km from Takijiri-oji to Kumano Hongu Taisha by way of Takahara and Chikatsuyu-oji, climbing 1,910 m across four days. The shortest of the four Kumano Kodo routes.",
+    "ja": "紀伊半島を横断する中央の道。滝尻王子から熊野本宮大社まで36km、高原と近露王子を経て、4日間で累積1,910mを登る。熊野古道の四路のうち最短。"
   },
 
   "overview": {
@@ -33,9 +33,10 @@
     },
     "elevationRange": {
       "minMeters": 80,
-      "maxMeters": 870,
-      "totalAscentMeters": 2230,
-      "totalDescentMeters": 2100
+      "maxMeters": 690,
+      "totalAscentMeters": 1910,
+      "totalDescentMeters": 1990,
+      "elevationNote": "Totals are the sum of the stages. In December 2026, figures that the terrain contradicts were corrected on 3 stages from SRTM 30 m readings along the walked line: high or low points more than 30 m off, and climbs that fit neither the heights of a stage's two ends nor any way of counting. Those climbs count every rise of 20 m or more, as on the Kohechi."
     },
     "difficulty": "moderate",
     "terrainTypes": ["forest", "mountain", "cobblestone", "dirt"],

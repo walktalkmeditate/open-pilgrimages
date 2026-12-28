@@ -45,9 +45,10 @@
     },
     "elevationRange": {
       "minMeters": 2,
-      "maxMeters": 410,
-      "totalAscentMeters": 1850,
-      "totalDescentMeters": 1620
+      "maxMeters": 460,
+      "totalAscentMeters": 1640,
+      "totalDescentMeters": 1440,
+      "elevationNote": "Totals are the sum of the stages. In December 2026, figures that the terrain contradicts were corrected on 4 stages from SRTM 30 m readings along the walked line: high or low points more than 30 m off, and climbs that fit neither the heights of a stage's two ends nor any way of counting. Those climbs count every rise of 10 m or more, the threshold that comes closest to the published climbs of the Camino Francés."
     },
     "difficulty": "moderate",
     "terrainTypes": ["paved", "cobblestone", "dirt", "forest", "urban", "coastal"],
@@ -120,7 +121,7 @@
       {
         "name": { "en": "Hospital de Bruma — confluence point", "gl": "Hospital de Bruma" },
         "description": {
-          "en": "A tiny hilltop hamlet where the historic Ferrol path meets the historic A Coruña path. Named for a medieval pilgrim hospital that served both routes. The albergue today sits at ~394 m, the highest point of the Camino Inglés. Pilgrims arriving from either start meet here on the climb out of the coastal plain."
+          "en": "A tiny hilltop hamlet where the historic Ferrol path meets the historic A Coruña path. Named for a medieval pilgrim hospital that served both routes. The albergue today sits at ~394 m, about 3 km after the highest point of the Camino Inglés (~460 m). Pilgrims arriving from either start meet here on the climb out of the coastal plain."
         },
         "location": { "coordinates": [-8.363, 43.150], "stageIndex": 4 }
       },
@@ -253,7 +254,7 @@
     "seasonalAvailability": {
       "openMonths": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
       "notes": {
-        "en": "Open year-round with no seasonal closures. Galicia has a wet Atlantic climate — expect rain in any month. The high point at Hospital de Bruma (~394 m) can be cold and exposed in winter; April-October is most popular. Albergues outside the high season may have reduced services."
+        "en": "Open year-round with no seasonal closures. Galicia has a wet Atlantic climate — expect rain in any month. The high ground around Hospital de Bruma (394 to 460 m) can be cold and exposed in winter; April-October is most popular. Albergues outside the high season may have reduced services."
       }
     },
     "accommodationTypes": ["albergue", "hotel", "pension", "casa_rural", "hostel"],

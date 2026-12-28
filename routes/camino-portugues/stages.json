@@ -105,7 +105,7 @@
       "distanceKm": 33.0,
       "elevationGainMeters": 420,
       "elevationLossMeters": 435,
-      "highPointMeters": 280,
+      "highPointMeters": 200,
       "lowPointMeters": 20,
       "estimatedHours": { "min": 8, "max": 10 },
       "difficulty": "hard",
@@ -147,11 +147,11 @@
       },
       "end": {
         "name": { "en": "Rubiães" },
-        "coordinates": [-8.625, 41.896, 160]
+        "coordinates": [-8.625, 41.896, 225]
       },
       "distanceKm": 18.0,
-      "elevationGainMeters": 450,
-      "elevationLossMeters": 320,
+      "elevationGainMeters": 460,
+      "elevationLossMeters": 230,
       "highPointMeters": 410,
       "lowPointMeters": 25,
       "estimatedHours": { "min": 5, "max": 7 },
@@ -189,16 +189,16 @@
       },
       "start": {
         "name": { "en": "Rubiães" },
-        "coordinates": [-8.625, 41.896, 160]
+        "coordinates": [-8.625, 41.896, 225]
       },
       "end": {
         "name": { "en": "Tui", "es": "Tui", "gl": "Tui" },
         "coordinates": [-8.645, 42.046, 40]
       },
       "distanceKm": 20.0,
-      "elevationGainMeters": 180,
-      "elevationLossMeters": 295,
-      "highPointMeters": 180,
+      "elevationGainMeters": 260,
+      "elevationLossMeters": 440,
+      "highPointMeters": 280,
       "lowPointMeters": 10,
       "estimatedHours": { "min": 5, "max": 7 },
       "difficulty": "moderate",
@@ -373,9 +373,9 @@
         "coordinates": [-8.639, 42.603, 40]
       },
       "distanceKm": 19.0,
-      "elevationGainMeters": 310,
-      "elevationLossMeters": 290,
-      "highPointMeters": 185,
+      "elevationGainMeters": 180,
+      "elevationLossMeters": 180,
+      "highPointMeters": 130,
       "lowPointMeters": 20,
       "estimatedHours": { "min": 5, "max": 6 },
       "difficulty": "moderate",
@@ -416,7 +416,7 @@
       "distanceKm": 19.0,
       "elevationGainMeters": 220,
       "elevationLossMeters": 235,
-      "highPointMeters": 135,
+      "highPointMeters": 170,
       "lowPointMeters": 20,
       "estimatedHours": { "min": 5, "max": 6 },
       "difficulty": "easy",
@@ -457,7 +457,7 @@
       "distanceKm": 25.0,
       "elevationGainMeters": 430,
       "elevationLossMeters": 200,
-      "highPointMeters": 300,
+      "highPointMeters": 260,
       "lowPointMeters": 20,
       "estimatedHours": { "min": 6, "max": 8 },
       "difficulty": "moderate",
