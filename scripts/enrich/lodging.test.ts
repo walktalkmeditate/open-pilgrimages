@@ -552,6 +552,43 @@ test("a town whose name OSM has only in its own script can be given one a visito
   assert.equal(places[0].properties.locality, "Nagahama");
 });
 
+const HAMLET = { name: "A Trabanca", kind: "hamlet", coordinates: [0.01, 42] as Position };
+const townOf = (tags: Record<string, string>, settlements: Parameters<typeof listLodging>[1], curated = {}) =>
+  listLodging([element(tags)], settlements, LINE, STAGES, curated, "test-route").places[0].properties.locality;
+
+test("a hostel named after its town is filed there, not under the hamlet beside it", () => {
+  const padron = { name: "Padrón", kind: "town", coordinates: [0.015, 42] as Position };
+  assert.equal(townOf({ name: "Albergue de Peregrinos de Padrón" }, [HAMLET, padron]), "Padrón");
+  assert.equal(townOf({ name: "Albergue Uno" }, [HAMLET, padron]), "A Trabanca");
+});
+
+test("a town in the name counts in either of its languages, and only within its reach", () => {
+  const grado = (lon: number) => ({ name: "Grau / Grado", kind: "town", coordinates: [lon, 42] as Position });
+  assert.equal(townOf({ name: "Albergue de Grado" }, [HAMLET, grado(0.03)]), "Grau / Grado");
+  assert.equal(townOf({ name: "Albergue de Grado" }, [HAMLET, grado(0.09)]), "A Trabanca");
+});
+
+test("a town keeps a place that is named after a hamlet nearby", () => {
+  const grado = { name: "Grado", kind: "town", coordinates: [0.01, 42] as Position };
+  const quintana = { name: "La Quintana", kind: "hamlet", coordinates: [0.015, 42] as Position };
+  assert.equal(townOf({ name: "Albergue La Quintana" }, [grado, quintana]), "Grado");
+});
+
+test("a campsite stays under the hamlet it lies in, not the town it is named after", () => {
+  const ribadesella = { name: "Ribadesella", kind: "town", coordinates: [0.03, 42] as Position };
+  assert.equal(townOf({ name: "Camping Ribadesella", tourism: "camp_site" }, [HAMLET, ribadesella]), "A Trabanca");
+});
+
+test("a hamlet whose own name holds the shorter one keeps its places", () => {
+  const abaixo = { name: "Gontán de Abaixo", kind: "hamlet", coordinates: [0.01, 42] as Position };
+  const gontan = { name: "Gontán", kind: "hamlet", coordinates: [0.012, 42] as Position };
+  assert.equal(townOf({ name: "Albergue de Gontán" }, [abaixo, gontan]), "Gontán de Abaixo");
+});
+
+test("a town someone wrote down by hand wins over the map", () => {
+  assert.equal(townOf({}, [HAMLET], { places: { "node/1": { set: { locality: "Neda" } } } }), "Neda");
+});
+
 test("a side route knows what was checked on its parent, and its own facts win", () => {
   const added = (id: string, lon: number) => ({ id, name: id, subtype: "hostel", coordinates: [lon, 42] as Position, facts: {}, sources: [] });
   const parent = {
